@@ -1,0 +1,1255 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>12.3 Optimization Applications &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch12/03-optimization';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="12.6 Curve Sketching" href="06-curve-sketching.html" />
+    <link rel="prev" title="12.2 The Second Derivative" href="02-second-derivative.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch12/03-optimization.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>12.3 Optimization Applications</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-largest-and-the-smallest-value">12.3.1 The largest and the smallest value</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#closed-intervals-check-the-ends">12.3.2 Closed intervals: check the ends</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#only-one-critical-number">12.3.3 Only one critical number</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#five-steps-for-a-word-problem">12.3.4 Five steps for a word problem</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-best-price">12.3.5 The best price</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-lowest-cost">12.3.6 The lowest cost</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">12.3.7 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-an-optimization-with-the-ti-84">Check an optimization with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">12.3.8 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-the-cheapest-speed">12.3.9 Explore real data: the cheapest speed</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">12.3.10 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">12.3.11 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="optimization-applications">
+<h1>12.3 Optimization Applications<a class="headerlink" href="#optimization-applications" title="Link to this heading">#</a></h1>
+<p>A company cuts boxes from square sheets of cardboard. Each sheet costs the same. If the box is very flat, it holds almost nothing. If it is very tall and thin, it also holds almost nothing. Somewhere between, there is a box that holds the <em>most</em>.</p>
+<p>Every business has questions like this one. Which price brings in the most money? How many items cost the least per item? How fast should a driver go? They all ask for the best choice. Finding the best choice is called <strong>optimization</strong>, and the derivative does most of the work.</p>
+<!-- photo -->
+<figure class="align-default" id="id1">
+<img alt="A tall stack of flat brown cardboard sheets, seen from the side, with the waves inside the cardboard" src="../_images/cardboard.jpg" />
+<figcaption>
+<p><span class="caption-number">Fig. 12 </span><span class="caption-text">Flat cardboard before it is folded into boxes. Photo: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Cardboard_boxes_by_Henry_S%C3%B6derlund.jpg">Henry Söderlund</a>, <a class="reference external" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<!-- /photo -->
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>12.3.1 The largest and the smallest value</p></li>
+<li><p>12.3.2 Closed intervals: check the ends</p></li>
+<li><p>12.3.3 Only one critical number</p></li>
+<li><p>12.3.4 Five steps for a word problem</p></li>
+<li><p>12.3.5 The best price</p></li>
+<li><p>12.3.6 The lowest cost</p></li>
+<li><p>12.3.7 Step-by-step calculations</p></li>
+<li><p>12.3.8 Use Python</p></li>
+<li><p>12.3.9 Explore real data: the cheapest speed</p></li>
+<li><p>12.3.10 Exercises</p></li>
+<li><p>12.3.11 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>the difference between a local and an absolute extremum;</p></li>
+<li><p>why the best choice can be at the end of an interval;</p></li>
+<li><p>how to turn a word problem into a function.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>find the absolute maximum and minimum on a closed interval;</p></li>
+<li><p>use the Critical-Point Theorem when there is only one critical number;</p></li>
+<li><p>find the best size, price or speed in an application.</p></li>
+</ul>
+</div>
+<section id="the-largest-and-the-smallest-value">
+<h2>12.3.1 The largest and the smallest value<a class="headerlink" href="#the-largest-and-the-smallest-value" title="Link to this heading">#</a></h2>
+<div class="admonition-definition-12-3-1-absolute-extrema admonition">
+<p class="admonition-title">Definition 12.3.1 (Absolute extrema)</p>
+<p>A function <span class="math notranslate nohighlight">\(f\)</span> has an <strong>absolute maximum</strong> at <span class="math notranslate nohighlight">\(c\)</span> if <span class="math notranslate nohighlight">\(f(c) \ge f(x)\)</span> for <em>every</em> <span class="math notranslate nohighlight">\(x\)</span> in its interval. It has an <strong>absolute minimum</strong> at <span class="math notranslate nohighlight">\(c\)</span> if <span class="math notranslate nohighlight">\(f(c) \le f(x)\)</span> for every <span class="math notranslate nohighlight">\(x\)</span> in its interval.</p>
+</div>
+<p>A local maximum is the highest point nearby. An absolute maximum is the highest point of all. A question about the “best” choice asks for an <em>absolute</em> extremum.</p>
+<p><img alt="A curve on the interval from -2 to 6. It has a local maximum at (-1, 10), a local minimum at (3, -22) and ends at the highest point (6, 59)" src="../_images/fig_12_7_closed.png" /></p>
+<p><em>Figure 12.7. The local maximum at <span class="math notranslate nohighlight">\(x = -1\)</span> is not the highest point. The highest point is at the right end.</em></p>
+</section>
+<section id="closed-intervals-check-the-ends">
+<h2>12.3.2 Closed intervals: check the ends<a class="headerlink" href="#closed-intervals-check-the-ends" title="Link to this heading">#</a></h2>
+<p>A <strong>closed interval</strong> <span class="math notranslate nohighlight">\([a, b]\)</span> contains both of its ends.</p>
+<div class="admonition-rule-12-3-2-extreme-value-theorem admonition">
+<p class="admonition-title">Rule 12.3.2 (Extreme-Value Theorem)</p>
+<p>If <span class="math notranslate nohighlight">\(f\)</span> is continuous on a closed interval <span class="math notranslate nohighlight">\([a, b]\)</span>, then <span class="math notranslate nohighlight">\(f\)</span> has an absolute maximum and an absolute minimum on <span class="math notranslate nohighlight">\([a, b]\)</span>. Each one is at a critical number or at an end of the interval.</p>
+</div>
+<p>So there are only a few points to check.</p>
+<div class="admonition-method-12-3-3-absolute-extrema-on-a-b admonition">
+<p class="admonition-title">Method 12.3.3 (Absolute extrema on <span class="math notranslate nohighlight">\([a, b]\)</span>)</p>
+<ol class="arabic simple">
+<li><p>Find the critical numbers of <span class="math notranslate nohighlight">\(f\)</span> between <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>.</p></li>
+<li><p>Find <span class="math notranslate nohighlight">\(f\)</span> at each of them, and at <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>.</p></li>
+<li><p>The largest value is the absolute maximum. The smallest value is the absolute minimum.</p></li>
+</ol>
+</div>
+<p>You do not need a sign chart here.</p>
+<p><strong>Example 12.3.1.</strong> Find the absolute extrema of <span class="math notranslate nohighlight">\(f(x) = x^3 - 3x^2 - 9x + 5\)</span> on <span class="math notranslate nohighlight">\([-2, 6]\)</span>.</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(f'(x) = 3x^2 - 6x - 9 = 3(x + 1)(x - 3)\)</span>. The critical numbers <span class="math notranslate nohighlight">\(-1\)</span> and 3 are both in the interval.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(-2\)</span> (end)</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(-1\)</span></p></th>
+<th class="head"><p>3</p></th>
+<th class="head"><p>6 (end)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(f(x)\)</span></p></td>
+<td><p>3</p></td>
+<td><p>10</p></td>
+<td><p><span class="math notranslate nohighlight">\(-22\)</span></p></td>
+<td><p>59</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The absolute maximum is 59 at <span class="math notranslate nohighlight">\(x = 6\)</span>. The absolute minimum is <span class="math notranslate nohighlight">\(-22\)</span> at <span class="math notranslate nohighlight">\(x = 3\)</span>.</p>
+<p><strong>Both conditions are needed.</strong> <span class="math notranslate nohighlight">\(f(x) = \dfrac1x\)</span> on <span class="math notranslate nohighlight">\(0 &lt; x \le 1\)</span> has no absolute maximum. The left end is missing, and near it the values grow without limit.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Forgetting the ends.</strong> In Example 12.3.1, the largest value is at an end.</p>
+<p><strong>Using a critical number outside the interval.</strong> Cross it out before step 2.</p>
+<p><strong>Putting the numbers into <span class="math notranslate nohighlight">\(f'\)</span>.</strong> Step 2 uses <span class="math notranslate nohighlight">\(f\)</span>.</p>
+</div>
+<p><strong>Quick Check 1.</strong> Find the absolute maximum of <span class="math notranslate nohighlight">\(f(x) = x^2 - 2x\)</span> on <span class="math notranslate nohighlight">\([0, 4]\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p><span class="math notranslate nohighlight">\(f'(x) = 2x - 2\)</span> is 0 at <span class="math notranslate nohighlight">\(x = 1\)</span>. <span class="math notranslate nohighlight">\(f(0) = 0\)</span>, <span class="math notranslate nohighlight">\(f(1) = -1\)</span>, <span class="math notranslate nohighlight">\(f(4) = 8\)</span>. The absolute maximum is 8 at <span class="math notranslate nohighlight">\(x = 4\)</span>.</p>
+</div>
+</section>
+<section id="only-one-critical-number">
+<h2>12.3.3 Only one critical number<a class="headerlink" href="#only-one-critical-number" title="Link to this heading">#</a></h2>
+<p>Many business functions do not have a closed interval. For example, a number of items can be any <span class="math notranslate nohighlight">\(x &gt; 0\)</span>. Often there is a shortcut.</p>
+<div class="admonition-rule-12-3-4-critical-point-theorem admonition">
+<p class="admonition-title">Rule 12.3.4 (Critical-Point Theorem)</p>
+<p>Let <span class="math notranslate nohighlight">\(f\)</span> be continuous on an interval (open or closed), and let <span class="math notranslate nohighlight">\(c\)</span> be its <strong>only</strong> critical number there.</p>
+<ul class="simple">
+<li><p>If <span class="math notranslate nohighlight">\(f\)</span> has a local maximum at <span class="math notranslate nohighlight">\(c\)</span>, it is the <strong>absolute maximum</strong>.</p></li>
+<li><p>If <span class="math notranslate nohighlight">\(f\)</span> has a local minimum at <span class="math notranslate nohighlight">\(c\)</span>, it is the <strong>absolute minimum</strong>.</p></li>
+</ul>
+</div>
+<p>The reason: after a minimum the graph rises. To go lower again, it would have to turn. But then there would be a second critical number.</p>
+<p><strong>Example 12.3.2.</strong> Find the absolute minimum of <span class="math notranslate nohighlight">\(f(x) = x + \dfrac{100}{x}\)</span> for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>.</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(f'(x) = 1 - \dfrac{100}{x^2}\)</span> is 0 when <span class="math notranslate nohighlight">\(x^2 = 100\)</span>. For <span class="math notranslate nohighlight">\(x &gt; 0\)</span>, the only critical number is <span class="math notranslate nohighlight">\(x = 10\)</span>. Now <span class="math notranslate nohighlight">\(f''(x) = \dfrac{200}{x^3}\)</span> and <span class="math notranslate nohighlight">\(f''(10) = 0.2 &gt; 0\)</span>: a local minimum. By the theorem it is the absolute minimum: <span class="math notranslate nohighlight">\(f(10) = 20\)</span>.</p>
+</section>
+<section id="five-steps-for-a-word-problem">
+<h2>12.3.4 Five steps for a word problem<a class="headerlink" href="#five-steps-for-a-word-problem" title="Link to this heading">#</a></h2>
+<div class="admonition-method-12-3-5-optimization-in-five-steps admonition">
+<p class="admonition-title">Method 12.3.5 (Optimization in five steps)</p>
+<ol class="arabic simple">
+<li><p><strong>Read and draw.</strong> What should be largest or smallest? Give a letter to each quantity.</p></li>
+<li><p><strong>Write a function</strong> for this quantity.</p></li>
+<li><p><strong>Use one variable only.</strong> If there are two, use another fact from the problem to remove one. Write the interval that makes sense.</p></li>
+<li><p><strong>Find the critical numbers</strong>, and find the absolute extremum with Method 12.3.3 or Rule 12.3.4.</p></li>
+<li><p><strong>Answer the question</strong> in a sentence, with units.</p></li>
+</ol>
+</div>
+<p><strong>Example 12.3.3 (The best box).</strong> A company cuts a square of <span class="math notranslate nohighlight">\(x\)</span> by <span class="math notranslate nohighlight">\(x\)</span> inches from each corner of a 24-inch square sheet. Then it folds up the sides to make an open box. Which <span class="math notranslate nohighlight">\(x\)</span> gives the largest volume?</p>
+<p><img alt="Left: a square sheet with a small square cut from each corner. Right: the graph of the volume, which rises to the point (4, 1024) and falls to 0 at x = 12" src="../_images/fig_12_8_box.png" /></p>
+<p><em>Figure 12.8. The sheet with the cuts, and the volume of the box.</em></p>
+<p><em>Solution.</em></p>
+<ol class="arabic">
+<li><p>We want the largest volume <span class="math notranslate nohighlight">\(V\)</span>. The cut <span class="math notranslate nohighlight">\(x\)</span> is also the height of the box.</p></li>
+<li><p>Two cuts are on each side, so the bottom is <span class="math notranslate nohighlight">\(24 - 2x\)</span> by <span class="math notranslate nohighlight">\(24 - 2x\)</span> inches. The volume is length times width times height:</p>
+<div class="math notranslate nohighlight">
+\[V(x) = x(24 - 2x)^2.\]</div>
+</li>
+<li><p>There is only one variable. The cuts must fit, so <span class="math notranslate nohighlight">\(0 \le x \le 12\)</span>.</p></li>
+<li><p>Use the product rule and the chain rule:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\begin{aligned} V'(x) &amp;= 1 \cdot (24 - 2x)^2 + x \cdot 2(24 - 2x)(-2) \\ &amp;= \enclose{box}{(24 - 2x)} \cdot (24 - 2x) - \enclose{box}{(24 - 2x)} \cdot 4x \\ &amp;= (24 - 2x)(24 - 6x). \end{aligned}\end{split}\]</div>
+<p>The critical numbers are 12 and 4. Check: <span class="math notranslate nohighlight">\(V(0) = 0\)</span>, <span class="math notranslate nohighlight">\(V(4) = 4 \cdot 16^2 = 1024\)</span>, <span class="math notranslate nohighlight">\(V(12) = 0\)</span>.</p>
+</li>
+<li><p>The company should cut squares of 4 by 4 inches. Then the box holds the most, 1,024 cubic inches.</p></li>
+</ol>
+<p><strong>Quick Check 2.</strong> Why is the interval in Example 12.3.3 not longer than <span class="math notranslate nohighlight">\(0 \le x \le 12\)</span>?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p>A cut cannot be negative. And two cuts must fit on a side of 24 inches, so <span class="math notranslate nohighlight">\(2x \le 24\)</span>.</p>
+</div>
+</section>
+<section id="the-best-price">
+<h2>12.3.5 The best price<a class="headerlink" href="#the-best-price" title="Link to this heading">#</a></h2>
+<p>If the price goes up, fewer people buy. The revenue is price times quantity, so one factor grows and the other one shrinks.</p>
+<p><strong>Example 12.3.4 (A gym).</strong> A gym has 300 members who pay $40 per month. For each increase of $1, it loses 5 members. (The numbers are made up.) Which price brings in the most revenue?</p>
+<p><em>Solution.</em> Let <span class="math notranslate nohighlight">\(x\)</span> be the number of $1 increases.</p>
+<ul class="simple">
+<li><p>New price: <span class="math notranslate nohighlight">\(40 + x\)</span> dollars.</p></li>
+<li><p>New number of members: <span class="math notranslate nohighlight">\(300 - 5x\)</span>.</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[R(x) = (40 + x)(300 - 5x) = 12{,}000 + 100x - 5x^2\]</div>
+<p><span class="math notranslate nohighlight">\(R'(x) = 100 - 10x\)</span> is 0 at <span class="math notranslate nohighlight">\(x = 10\)</span>. <span class="math notranslate nohighlight">\(R''(x) = -10 &lt; 0\)</span>, and there is only one critical number. So the absolute maximum is at <span class="math notranslate nohighlight">\(x = 10\)</span>.</p>
+<p>The best <em>price</em> is <span class="math notranslate nohighlight">\(40 + 10 = 50\)</span> dollars. The gym then has 250 members, and the revenue is <span class="math notranslate nohighlight">\(R(10) = 12{,}500\)</span> dollars per month. At the old price it was $12,000.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Answering with <span class="math notranslate nohighlight">\(x\)</span>.</strong> Here <span class="math notranslate nohighlight">\(x = 10\)</span> is the number of increases. The question asks for the price, $50. Read the question again before you write the answer.</p>
+<p><strong>Mixing up revenue and profit.</strong> The price with the most revenue does not always give the most profit. For profit, subtract the cost first.</p>
+</div>
+</section>
+<section id="the-lowest-cost">
+<h2>12.3.6 The lowest cost<a class="headerlink" href="#the-lowest-cost" title="Link to this heading">#</a></h2>
+<p>Here there are two variables at first.</p>
+<p><strong>Example 12.3.5 (A fence).</strong> A garden store wants a rectangular yard of 1,600 square feet behind its building. The building closes one side. The front fence is nice and costs $40 per foot. The two side fences are simple and cost $5 per foot. (The numbers are made up.) Which size is the cheapest?</p>
+<p><em>Solution.</em></p>
+<ol class="arabic">
+<li><p>Let <span class="math notranslate nohighlight">\(x\)</span> be the length of the front and <span class="math notranslate nohighlight">\(y\)</span> the length of each side, in feet. We want the lowest cost.</p></li>
+<li><p><span class="math notranslate nohighlight">\(C = 40x + 5y + 5y = 40x + 10y\)</span></p></li>
+<li><p>The area gives a second fact: <span class="math notranslate nohighlight">\(xy = 1600\)</span>, so <span class="math notranslate nohighlight">\(y = \dfrac{1600}{x}\)</span>. Then</p>
+<div class="math notranslate nohighlight">
+\[C(x) = 40x + 10 \cdot \frac{1600}{x} = 40x + \frac{16{,}000}{x}, \quad x &gt; 0.\]</div>
+</li>
+<li><p><span class="math notranslate nohighlight">\(C'(x) = 40 - \dfrac{16{,}000}{x^2}\)</span> is 0 when <span class="math notranslate nohighlight">\(x^2 = 400\)</span>, so <span class="math notranslate nohighlight">\(x = 20\)</span>. <span class="math notranslate nohighlight">\(C''(x) = \dfrac{32{,}000}{x^3} &gt; 0\)</span>, so this only critical number gives the absolute minimum.</p></li>
+<li><p>The front is 20 feet, and each side is <span class="math notranslate nohighlight">\(\dfrac{1600}{20} = 80\)</span> feet. The cost is <span class="math notranslate nohighlight">\(C(20) = 800 + 800 = 1600\)</span> dollars.</p></li>
+</ol>
+<p>The answer makes sense: the expensive side is short.</p>
+<p><strong>Quick Check 3.</strong> Two positive numbers <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span> have the product 36. Write their sum as a function of <span class="math notranslate nohighlight">\(x\)</span> only.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p><span class="math notranslate nohighlight">\(y = \dfrac{36}{x}\)</span>, so the sum is <span class="math notranslate nohighlight">\(S(x) = x + \dfrac{36}{x}\)</span> for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>.</p>
+</div>
+</section>
+<section id="step-by-step-calculations">
+<h2>12.3.7 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (Closed interval).</strong> Find the absolute extrema of <span class="math notranslate nohighlight">\(f(x) = 2x^3 - 15x^2 + 24x + 10\)</span> on <span class="math notranslate nohighlight">\([0, 5]\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Differentiate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = 6x^2 - 30x + 24\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Factor.</p></td>
+<td><p><span class="math notranslate nohighlight">\(6(x^2 - 5x + 4) = 6(x - 1)(x - 4)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Critical numbers.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x = 1\)</span> and <span class="math notranslate nohighlight">\(x = 4\)</span>, both in <span class="math notranslate nohighlight">\([0, 5]\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Values there.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f(1) = 21\)</span>, <span class="math notranslate nohighlight">\(f(4) = -6\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Values at the ends.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f(0) = 10\)</span>, <span class="math notranslate nohighlight">\(f(5) = 5\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Result</strong></p></td>
+<td><p>Absolute maximum 21 at <span class="math notranslate nohighlight">\(x = 1\)</span>, absolute minimum <span class="math notranslate nohighlight">\(-6\)</span> at <span class="math notranslate nohighlight">\(x = 4\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (A box).</strong> Squares of <span class="math notranslate nohighlight">\(x\)</span> inches are cut from an 18-inch square sheet. Find the largest volume of the open box.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Function.</p></td>
+<td><p><span class="math notranslate nohighlight">\(V(x) = x(18 - 2x)^2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Interval.</p></td>
+<td><p><span class="math notranslate nohighlight">\(0 \le x \le 9\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Differentiate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(V'(x) = (18 - 2x)^2 - 4x(18 - 2x)\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Factor.</p></td>
+<td><p><span class="math notranslate nohighlight">\((18 - 2x)(18 - 6x)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Critical numbers.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x = 9\)</span> and <span class="math notranslate nohighlight">\(x = 3\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>6. Values.</p></td>
+<td><p><span class="math notranslate nohighlight">\(V(0) = 0\)</span>, <span class="math notranslate nohighlight">\(V(3) = 3 \cdot 12^2 = 432\)</span>, <span class="math notranslate nohighlight">\(V(9) = 0\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Meaning</strong></p></td>
+<td><p>Cuts of 3 inches give the largest box, 432 cubic inches</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (A ticket price).</strong> A theater sells 200 tickets at $30. Each increase of $1 loses 4 customers (made up). Find the price with the most revenue.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Variable.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x\)</span> = number of $1 increases</p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Function.</p></td>
+<td><p><span class="math notranslate nohighlight">\(R(x) = (30 + x)(200 - 4x)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Multiply.</p></td>
+<td><p><span class="math notranslate nohighlight">\(R(x) = 6000 + 80x - 4x^2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Differentiate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(R'(x) = 80 - 8x = 0\)</span> at <span class="math notranslate nohighlight">\(x = 10\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Kind.</p></td>
+<td><p><span class="math notranslate nohighlight">\(R''(x) = -8 &lt; 0\)</span>, the only critical number</p></td>
+</tr>
+<tr class="row-odd"><td><p>6. Price and tickets.</p></td>
+<td><p><span class="math notranslate nohighlight">\(30 + 10 = 40\)</span> dollars, <span class="math notranslate nohighlight">\(200 - 40 = 160\)</span> tickets</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Meaning</strong></p></td>
+<td><p>At $40 per ticket the revenue is highest, $6,400</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 4 (A can).</strong> A closed can must hold <span class="math notranslate nohighlight">\(54\pi\)</span> cubic inches. Which radius needs the least metal?</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Area of the metal.</p></td>
+<td><p><span class="math notranslate nohighlight">\(S = 2\pi r^2 + 2\pi r h\)</span> (two circles and the side)</p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Second fact.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\pi r^2 h = 54\pi\)</span>, so <span class="math notranslate nohighlight">\(h = \dfrac{54}{r^2}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. One variable.</p></td>
+<td><p><span class="math notranslate nohighlight">\(S(r) = 2\pi r^2 + \dfrac{108\pi}{r}\)</span>, for <span class="math notranslate nohighlight">\(r &gt; 0\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Differentiate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(S'(r) = 4\pi r - \dfrac{108\pi}{r^2}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Set it equal to 0.</p></td>
+<td><p><span class="math notranslate nohighlight">\(r^3 = 27\)</span>, so <span class="math notranslate nohighlight">\(r = 3\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>6. Kind.</p></td>
+<td><p><span class="math notranslate nohighlight">\(S''(r) = 4\pi + \dfrac{216\pi}{r^3} &gt; 0\)</span>: a minimum</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Meaning</strong></p></td>
+<td><p>A radius of 3 inches and a height of 6 inches need the least metal, <span class="math notranslate nohighlight">\(54\pi \approx 169.6\)</span> square inches</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="check-an-optimization-with-the-ti-84">
+<h3>Check an optimization with the TI-84<a class="headerlink" href="#check-an-optimization-with-the-ti-84" title="Link to this heading">#</a></h3>
+<p>Check Example 12.3.3.</p>
+<ol class="arabic simple">
+<li><p>Press <kbd>y=</kbd> and enter <code class="docutils literal notranslate"><span class="pre">X(24-2X)²</span></code> in <code class="docutils literal notranslate"><span class="pre">Y1</span></code>.</p></li>
+<li><p>Press <kbd>window</kbd>. Set <code class="docutils literal notranslate"><span class="pre">Xmin=0</span></code>, <code class="docutils literal notranslate"><span class="pre">Xmax=12</span></code>, <code class="docutils literal notranslate"><span class="pre">Ymin=0</span></code>, <code class="docutils literal notranslate"><span class="pre">Ymax=1200</span></code>. Press <kbd>graph</kbd>.</p></li>
+<li><p>Press <kbd>2nd</kbd> <kbd>trace</kbd> and choose <code class="docutils literal notranslate"><span class="pre">4:maximum</span></code>. Choose a left bound of 2 and a right bound of 6, and press <kbd>enter</kbd> for the guess.</p></li>
+<li><p>Read the result: <span class="math notranslate nohighlight">\(x \approx 4\)</span> and <span class="math notranslate nohighlight">\(y = 1024\)</span>.</p></li>
+</ol>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>An empty screen</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">Ymax</span></code> is too small for a volume of 1024</p></td>
+<td><p>Use the interval of the problem for <span class="math notranslate nohighlight">\(x\)</span>, and a table for <span class="math notranslate nohighlight">\(y\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>The graph rises again on the right</p></td>
+<td><p><span class="math notranslate nohighlight">\(x\)</span> is larger than 12, where no box exists</p></td>
+<td><p>Set <code class="docutils literal notranslate"><span class="pre">Xmax</span></code> to the end of the interval</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR:</span> <span class="pre">INVALID</span> <span class="pre">DIM</span></code> or a wrong curve</p></td>
+<td><p>An old plot or an old function is still on</p></td>
+<td><p>Turn off <code class="docutils literal notranslate"><span class="pre">Plot1</span></code>, and clear the other lines in <kbd>y=</kbd></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">X=3.9999985</span></code></p></td>
+<td><p>The calculator searches with small steps</p></td>
+<td><p>Read it as 4, and check <span class="math notranslate nohighlight">\(V'(4) = 0\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>12.3.8 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/68faf3f1d4c38e12ab157f2b49ad722a/Section_12.3_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_12.3_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (A closed interval).</strong> This block follows Method 12.3.3 for Example 12.3.1.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">diff</span><span class="p">,</span> <span class="n">solve</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">real</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">f</span> <span class="o">=</span> <span class="n">x</span><span class="o">**</span><span class="mi">3</span> <span class="o">-</span> <span class="mi">3</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">9</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">5</span>              <span class="c1"># CHANGE the function</span>
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">6</span>                             <span class="c1"># CHANGE the interval</span>
+
+<span class="n">inside</span> <span class="o">=</span> <span class="p">[</span><span class="n">c</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">solve</span><span class="p">(</span><span class="n">diff</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">),</span> <span class="n">x</span><span class="p">)</span> <span class="k">if</span> <span class="n">a</span> <span class="o">&lt;</span> <span class="n">c</span> <span class="o">&lt;</span> <span class="n">b</span><span class="p">]</span>
+<span class="n">points</span> <span class="o">=</span> <span class="p">[</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">]</span> <span class="o">+</span> <span class="n">inside</span>                 <span class="c1"># the ends and the critical numbers</span>
+<span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">points</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"x = </span><span class="si">{</span><span class="nb">float</span><span class="p">(</span><span class="n">p</span><span class="p">)</span><span class="si">:</span><span class="s2">6.2f</span><span class="si">}</span><span class="s2">   f(x) = </span><span class="si">{</span><span class="nb">float</span><span class="p">(</span><span class="n">f</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">))</span><span class="si">:</span><span class="s2">8.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">best</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">points</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">p</span><span class="p">:</span> <span class="n">f</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">p</span><span class="p">))</span>
+<span class="n">worst</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">points</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">p</span><span class="p">:</span> <span class="n">f</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">p</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"absolute maximum at x ="</span><span class="p">,</span> <span class="n">best</span><span class="p">,</span> <span class="s2">" absolute minimum at x ="</span><span class="p">,</span> <span class="n">worst</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>x =  -2.00   f(x) =     3.00
+x =  -1.00   f(x) =    10.00
+x =   3.00   f(x) =   -22.00
+x =   6.00   f(x) =    59.00
+absolute maximum at x = 6  absolute minimum at x = 3
+</pre></div>
+</div>
+<p><em>Read it:</em> the block compares only four points. The theorem says that this is enough.</p>
+<p><strong>Python Example 2 (Try many boxes).</strong> Before calculus, look at the numbers. This block tries many cuts for the 24-inch sheet.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="n">side</span> <span class="o">=</span> <span class="mi">24</span>                                <span class="c1"># CHANGE the size of the sheet</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">volume</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="p">(</span><span class="n">side</span> <span class="o">-</span> <span class="mi">2</span><span class="o">*</span><span class="n">x</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">side</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1201</span><span class="p">)</span>
+<span class="n">best</span> <span class="o">=</span> <span class="n">x</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">argmax</span><span class="p">(</span><span class="n">volume</span><span class="p">(</span><span class="n">x</span><span class="p">))]</span>
+<span class="k">for</span> <span class="n">cut</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">]:</span>              <span class="c1"># CHANGE the cuts</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"cut </span><span class="si">{</span><span class="n">cut</span><span class="si">}</span><span class="s2"> inches: </span><span class="si">{</span><span class="n">volume</span><span class="p">(</span><span class="n">cut</span><span class="p">)</span><span class="si">:</span><span class="s2">6.0f</span><span class="si">}</span><span class="s2"> cubic inches"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"best cut in the list: </span><span class="si">{</span><span class="n">best</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> inches, volume </span><span class="si">{</span><span class="n">volume</span><span class="p">(</span><span class="n">best</span><span class="p">)</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">volume</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">best</span><span class="p">,</span> <span class="n">volume</span><span class="p">(</span><span class="n">best</span><span class="p">),</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"cut (inches)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"volume (cubic inches)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>cut 2 inches:    800 cubic inches
+cut 3 inches:    972 cubic inches
+cut 4 inches:   1024 cubic inches
+cut 5 inches:    980 cubic inches
+cut 6 inches:    864 cubic inches
+best cut in the list: 4.00 inches, volume 1024
+</pre></div>
+</div>
+<p><img alt="Python graph of the volume of the box. It rises to the red point at 4 inches and falls to 0 at 12 inches" src="../_images/py_12_3_2.png" /></p>
+<p><em>Read it:</em> the list agrees with the calculus. Change <code class="docutils literal notranslate"><span class="pre">side</span></code> to 18 and compare with Step-by-step 2.</p>
+<p><strong>Python Example 3 (Revenue and profit).</strong> The gym of Example 12.3.4 now also has a cost of $10 per member. Which price is best for the <em>profit</em>?</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">diff</span><span class="p">,</span> <span class="n">solve</span><span class="p">,</span> <span class="n">expand</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+<span class="n">price</span> <span class="o">=</span> <span class="mi">40</span> <span class="o">+</span> <span class="n">x</span>                           <span class="c1"># CHANGE the starting price</span>
+<span class="n">members</span> <span class="o">=</span> <span class="mi">300</span> <span class="o">-</span> <span class="mi">5</span><span class="o">*</span><span class="n">x</span>                      <span class="c1"># CHANGE the members and the loss</span>
+<span class="n">cost</span> <span class="o">=</span> <span class="mi">10</span> <span class="o">*</span> <span class="n">members</span>                      <span class="c1"># CHANGE the cost per member</span>
+
+<span class="n">revenue</span> <span class="o">=</span> <span class="n">expand</span><span class="p">(</span><span class="n">price</span> <span class="o">*</span> <span class="n">members</span><span class="p">)</span>
+<span class="n">profit</span> <span class="o">=</span> <span class="n">expand</span><span class="p">(</span><span class="n">revenue</span> <span class="o">-</span> <span class="n">cost</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">f</span> <span class="ow">in</span> <span class="p">[(</span><span class="s2">"revenue"</span><span class="p">,</span> <span class="n">revenue</span><span class="p">),</span> <span class="p">(</span><span class="s2">"profit"</span><span class="p">,</span> <span class="n">profit</span><span class="p">)]:</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="n">solve</span><span class="p">(</span><span class="n">diff</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">),</span> <span class="n">x</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Best </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">: price </span><span class="si">{</span><span class="n">price</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">)</span><span class="si">}</span><span class="s2"> dollars, </span><span class="si">{</span><span class="n">members</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">)</span><span class="si">}</span><span class="s2"> members"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> there: </span><span class="si">{</span><span class="n">f</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">)</span><span class="si">}</span><span class="s2"> dollars per month"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Best revenue: price 50 dollars, 250 members
+   revenue there: 12500 dollars per month
+Best profit: price 55 dollars, 225 members
+   profit there: 10125 dollars per month
+</pre></div>
+</div>
+<p><em>Read it:</em> each member costs money, so for profit it is better to have fewer members and a higher price.</p>
+<p><strong>Try it.</strong> In Python Example 1, change the interval to <span class="math notranslate nohighlight">\([-2, 4]\)</span>. Where is the absolute maximum now?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p>At <span class="math notranslate nohighlight">\(x = -1\)</span>, with <span class="math notranslate nohighlight">\(f(-1) = 10\)</span>. At the new right end, <span class="math notranslate nohighlight">\(f(4) = -15\)</span>.</p>
+</div>
+</section>
+<section id="explore-real-data-the-cheapest-speed">
+<h2>12.3.9 Explore real data: the cheapest speed<a class="headerlink" href="#explore-real-data-the-cheapest-speed" title="Link to this heading">#</a></h2>
+<p>If you drive fast, you save time. But a fast car also needs more fuel. Oak Ridge National Laboratory measured this for 74 cars and light trucks.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Speed <span class="math notranslate nohighlight">\(v\)</span> (miles per hour)</p></th>
+<th class="head"><p>40</p></th>
+<th class="head"><p>50</p></th>
+<th class="head"><p>60</p></th>
+<th class="head"><p>70</p></th>
+<th class="head"><p>80</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Miles per gallon</p></td>
+<td><p>33.2</p></td>
+<td><p>31.9</p></td>
+<td><p>27.9</p></td>
+<td><p>24.1</p></td>
+<td><p>20.5</p></td>
+</tr>
+<tr class="row-odd"><td><p>Gallons for 100 miles</p></td>
+<td><p>3.01</p></td>
+<td><p>3.13</p></td>
+<td><p>3.58</p></td>
+<td><p>4.15</p></td>
+<td><p>4.88</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The last row is <span class="math notranslate nohighlight">\(100 \div\)</span> (miles per gallon). A computer fitted this model:</p>
+<div class="math notranslate nohighlight">
+\[G(v) = 2.23 + 0.0004v^2 \quad \text{gallons for 100 miles.}\]</div>
+<p><strong>Example 12.3.6 (Fuel or time?).</strong> Gas costs $3.82 per gallon, the U.S. average in November 2026. An hour of the driver’s time is worth $7.25, the federal minimum wage. Which speed makes a trip of 100 miles cheapest, for <span class="math notranslate nohighlight">\(40 \le v \le 80\)</span>?</p>
+<p><em>Solution.</em> The trip takes <span class="math notranslate nohighlight">\(\dfrac{100}{v}\)</span> hours. So the time costs <span class="math notranslate nohighlight">\(7.25 \cdot \dfrac{100}{v} = \dfrac{725}{v}\)</span> dollars. Add the fuel:</p>
+<div class="math notranslate nohighlight">
+\[C(v) = 3.82(2.23 + 0.0004v^2) + \frac{725}{v} = 8.5186 + 0.001528v^2 + \frac{725}{v}.\]</div>
+<div class="math notranslate nohighlight">
+\[C'(v) = 0.003056v - \frac{725}{v^2} = 0, \quad \text{so} \quad v^3 = \frac{725}{0.003056} \approx 237{,}238 \quad \text{and} \quad v \approx 61.9.\]</div>
+<p>This is the only critical number, and <span class="math notranslate nohighlight">\(C''(v) = 0.003056 + \dfrac{1450}{v^3} &gt; 0\)</span>. So it gives the absolute minimum. The cheapest speed is about 62 miles per hour, and the trip costs <span class="math notranslate nohighlight">\(C(61.9) \approx 26.09\)</span> dollars.</p>
+<p><strong>What the model does and does not say.</strong> The cost changes little near the best speed: at 70 miles per hour it is only about $0.28 more. The answer depends on how much an hour is worth, as Exercise 22 shows. The model uses the average of many cars, and yours may be different. It also leaves out the most important things: safety and the speed limit.</p>
+<p><strong>Python Example 4 (Find the cheapest speed).</strong> This block fits the fuel model and finds the lowest cost.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="n">speed</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">40</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">70</span><span class="p">,</span> <span class="mi">80</span><span class="p">])</span>
+<span class="n">mpg</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">33.2</span><span class="p">,</span> <span class="mf">31.9</span><span class="p">,</span> <span class="mf">27.9</span><span class="p">,</span> <span class="mf">24.1</span><span class="p">,</span> <span class="mf">20.5</span><span class="p">])</span>       <span class="c1"># 74 cars and light trucks</span>
+<span class="n">gallons</span> <span class="o">=</span> <span class="mi">100</span> <span class="o">/</span> <span class="n">mpg</span>                                  <span class="c1"># for 100 miles</span>
+
+<span class="n">b</span><span class="p">,</span> <span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">speed</span><span class="o">**</span><span class="mi">2</span><span class="p">,</span> <span class="n">gallons</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>              <span class="c1"># the model a + b v^2</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"G(v) = </span><span class="si">{</span><span class="n">a</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> + </span><span class="si">{</span><span class="n">b</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> v^2"</span><span class="p">)</span>
+
+<span class="n">gas</span> <span class="o">=</span> <span class="mf">3.82</span>                               <span class="c1"># CHANGE dollars per gallon</span>
+<span class="n">hour</span> <span class="o">=</span> <span class="mf">7.25</span>                              <span class="c1"># CHANGE the value of one hour</span>
+
+<span class="n">v</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="mi">4001</span><span class="p">)</span>
+<span class="n">fuel</span> <span class="o">=</span> <span class="n">gas</span> <span class="o">*</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span> <span class="o">*</span> <span class="n">v</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">time</span> <span class="o">=</span> <span class="n">hour</span> <span class="o">*</span> <span class="mi">100</span> <span class="o">/</span> <span class="n">v</span>
+<span class="n">total</span> <span class="o">=</span> <span class="n">fuel</span> <span class="o">+</span> <span class="n">time</span>
+<span class="n">i</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">argmin</span><span class="p">(</span><span class="n">total</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Cheapest: </span><span class="si">{</span><span class="n">v</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> miles per hour, </span><span class="si">{</span><span class="n">total</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> dollars for 100 miles"</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="n">fuel</span><span class="p">,</span> <span class="s2">"--"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"seagreen"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"fuel"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="n">time</span><span class="p">,</span> <span class="s2">"--"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"time"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="n">total</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"total"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">v</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">total</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"speed (miles per hour)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"cost for 100 miles (dollars)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>G(v) = 2.23 + 0.0004 v^2
+Cheapest: 61.9 miles per hour, 26.09 dollars for 100 miles
+</pre></div>
+</div>
+<p><img alt="Python graph of three curves. The fuel cost rises with the speed, the time cost falls, and the total has its lowest point near 62 miles per hour" src="../_images/py_12_3_4.png" /></p>
+<p><em>Read it:</em> one cost rises and the other one falls. The total is lowest where the two slopes balance each other. This is a common pattern in business.</p>
+<p><em>Data sources:</em> Miles per gallon: Oak Ridge National Laboratory, <a class="reference external" href="https://tedb.ornl.gov/downloads/TEDB_Ed_40.pdf">Transportation Energy Data Book, Edition 40</a>, Table 4.34 (2012 study). Gas price: U.S. Energy Information Administration, <a class="reference external" href="https://fred.stlouisfed.org/series/GASREGM">GASREGM</a>. Minimum wage: U.S. Department of Labor, <a class="reference external" href="https://fred.stlouisfed.org/series/FEDMINNFRWG">FEDMINNFRWG</a>. The last two are from FRED, Federal Reserve Bank of St. Louis. All accessed December 28, 2026. The model is our own.</p>
+</section>
+<section id="exercises">
+<h2>12.3.10 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>A continuous function on <span class="math notranslate nohighlight">\([2, 9]\)</span> has the critical number 5. Which three values do you compare to find its absolute maximum?</p></li>
+<li><p>True or false: an absolute maximum is always at a critical number.</p></li>
+<li><p>What does the Critical-Point Theorem need before you can use it?</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>Find the absolute maximum and minimum on the interval.</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^2 - 4x + 7\)</span> on <span class="math notranslate nohighlight">\([0, 5]\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^3 - 12x\)</span> on <span class="math notranslate nohighlight">\([-3, 3]\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^4 - 2x^2\)</span> on <span class="math notranslate nohighlight">\([0, 2]\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x e^{-x}\)</span> on <span class="math notranslate nohighlight">\([0, 3]\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x + \dfrac{25}{x}\)</span> on <span class="math notranslate nohighlight">\([1, 10]\)</span></p></li>
+</ol>
+<p>Use the Critical-Point Theorem.</p>
+<ol class="arabic simple" start="9">
+<li><p>Find the absolute minimum of <span class="math notranslate nohighlight">\(f(x) = x + \dfrac{36}{x}\)</span> for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>.</p></li>
+<li><p>Find the absolute maximum of <span class="math notranslate nohighlight">\(f(x) = 10x - x^2\)</span>.</p></li>
+<li><p>Two positive numbers have the sum 40. Find the largest possible product.</p></li>
+<li><p>Find the absolute maximum of <span class="math notranslate nohighlight">\(f(x) = \dfrac{\ln x}{x}\)</span> for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>.</p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 13 to 16 are made up.</em></p>
+<ol class="arabic simple" start="13">
+<li><p><strong>A box.</strong> Squares of <span class="math notranslate nohighlight">\(x\)</span> inches are cut from the corners of a 30-inch square sheet, and the sides are folded up. Which <span class="math notranslate nohighlight">\(x\)</span> gives the largest volume? What is it?</p></li>
+<li><p><strong>A hotel.</strong> A hotel rents 120 rooms at $80 per night. For each increase of $5, it rents 4 rooms fewer. Which price brings in the most revenue?</p></li>
+<li><p><strong>A small factory.</strong> The profit from <span class="math notranslate nohighlight">\(x\)</span> lamps is <span class="math notranslate nohighlight">\(P(x) = -0.1x^2 + 80x - 3000\)</span> dollars per week. The factory can make at most 300 lamps per week. How many should it make?</p></li>
+<li><p><strong>A garden.</strong> You have 120 feet of fence for a rectangular garden. One side is a wall and needs no fence. Which size gives the largest area?</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="17">
+<li><p>Explain the difference between a local maximum and an absolute maximum.</p></li>
+<li><p>Why must you check the ends of a closed interval?</p></li>
+<li><p>A student solves Example 12.3.4 and answers: “The best price is $10.” What went wrong?</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="20">
+<li><p><strong>Table.</strong> The table shows the volume of a box from a 24-inch sheet. Between which two cuts must the best one be? Why is a table not enough to be sure that it is exactly 4?</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Cut <span class="math notranslate nohighlight">\(x\)</span> (inches)</p></th>
+<th class="head"><p>2</p></th>
+<th class="head"><p>3</p></th>
+<th class="head"><p>4</p></th>
+<th class="head"><p>5</p></th>
+<th class="head"><p>6</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(V(x)\)</span></p></td>
+<td><p>800</p></td>
+<td><p>972</p></td>
+<td><p>1024</p></td>
+<td><p>980</p></td>
+<td><p>864</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> Use the graph on <span class="math notranslate nohighlight">\([0, 6]\)</span>. Where is the absolute maximum, and where is the absolute minimum? Which local extremum is not absolute?</p>
+<p><img alt="Graph on the interval from 0 to 6. The curve starts at height 2, has a local maximum at 1, a low point at 4, and ends at its highest point at 6" src="../_images/fig_12_9_ends.png" /></p>
+<p><em>Figure 12.9. The graph for Exercise 21.</em></p>
+</li>
+<li><p><strong>Real data.</strong> In Example 12.3.6, an hour is now worth $25. Find the critical number. Which speed in <span class="math notranslate nohighlight">\(40 \le v \le 80\)</span> is cheapest? What if the speed limit is 70?</p></li>
+<li><p><strong>Draw.</strong> Sketch a continuous function on <span class="math notranslate nohighlight">\([0, 5]\)</span> with its absolute maximum at <span class="math notranslate nohighlight">\(x = 0\)</span> and its absolute minimum at <span class="math notranslate nohighlight">\(x = 3\)</span>.</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="24">
+<li><p>A rectangle has a perimeter of <span class="math notranslate nohighlight">\(P\)</span> feet. Show that its area is largest when it is a square.</p></li>
+<li><p>Show that for positive <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>, the function <span class="math notranslate nohighlight">\(f(x) = ax + \dfrac{b}{x}\)</span> with <span class="math notranslate nohighlight">\(x &gt; 0\)</span> has its absolute minimum at <span class="math notranslate nohighlight">\(x = \sqrt{\dfrac{b}{a}}\)</span>, and that the minimum is <span class="math notranslate nohighlight">\(2\sqrt{ab}\)</span>.</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> <span class="math notranslate nohighlight">\(f(2)\)</span>, <span class="math notranslate nohighlight">\(f(5)\)</span> and <span class="math notranslate nohighlight">\(f(9)\)</span>.</p>
+<p><strong>2.</strong> False. It can also be at an end of the interval.</p>
+<p><strong>3.</strong> <span class="math notranslate nohighlight">\(f\)</span> must be continuous on the interval and have only one critical number there.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(f(0) = 7\)</span>, <span class="math notranslate nohighlight">\(f(2) = 3\)</span>, <span class="math notranslate nohighlight">\(f(5) = 12\)</span>. Maximum 12 at <span class="math notranslate nohighlight">\(x = 5\)</span>, minimum 3 at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(f(-3) = 9\)</span>, <span class="math notranslate nohighlight">\(f(-2) = 16\)</span>, <span class="math notranslate nohighlight">\(f(2) = -16\)</span>, <span class="math notranslate nohighlight">\(f(3) = -9\)</span>. Maximum 16 at <span class="math notranslate nohighlight">\(x = -2\)</span>, minimum <span class="math notranslate nohighlight">\(-16\)</span> at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(f(0) = 0\)</span>, <span class="math notranslate nohighlight">\(f(1) = -1\)</span>, <span class="math notranslate nohighlight">\(f(2) = 8\)</span>. Maximum 8 at <span class="math notranslate nohighlight">\(x = 2\)</span>, minimum <span class="math notranslate nohighlight">\(-1\)</span> at <span class="math notranslate nohighlight">\(x = 1\)</span>.</p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(f(0) = 0\)</span>, <span class="math notranslate nohighlight">\(f(1) = e^{-1} \approx 0.368\)</span>, <span class="math notranslate nohighlight">\(f(3) = 3e^{-3} \approx 0.149\)</span>. Maximum about 0.368 at <span class="math notranslate nohighlight">\(x = 1\)</span>, minimum 0 at <span class="math notranslate nohighlight">\(x = 0\)</span>.</p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(f(1) = 26\)</span>, <span class="math notranslate nohighlight">\(f(5) = 10\)</span>, <span class="math notranslate nohighlight">\(f(10) = 12.5\)</span>. Maximum 26 at <span class="math notranslate nohighlight">\(x = 1\)</span>, minimum 10 at <span class="math notranslate nohighlight">\(x = 5\)</span>.</p>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(f'(x) = 1 - \dfrac{36}{x^2} = 0\)</span> at <span class="math notranslate nohighlight">\(x = 6\)</span>, and <span class="math notranslate nohighlight">\(f''(x) &gt; 0\)</span>. Minimum 12.</p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(f'(x) = 10 - 2x = 0\)</span> at <span class="math notranslate nohighlight">\(x = 5\)</span>, and <span class="math notranslate nohighlight">\(f''(x) = -2\)</span>. Maximum 25.</p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(f(x) = x(40 - x)\)</span> has its maximum at <span class="math notranslate nohighlight">\(x = 20\)</span>. Both numbers are 20, and the product is 400.</p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(f'(x) = \dfrac{1 - \ln x}{x^2} = 0\)</span> at <span class="math notranslate nohighlight">\(x = e\)</span>. The sign changes from <span class="math notranslate nohighlight">\(+\)</span> to <span class="math notranslate nohighlight">\(-\)</span>. Maximum <span class="math notranslate nohighlight">\(\dfrac1e \approx 0.368\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (13 to 16)</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(V(x) = x(30 - 2x)^2\)</span> for <span class="math notranslate nohighlight">\(0 \le x \le 15\)</span>. <span class="math notranslate nohighlight">\(V'(x) = (30 - 2x)(30 - 6x)\)</span> is 0 at 15 and 5. <span class="math notranslate nohighlight">\(V(5) = 5 \cdot 20^2 = 2000\)</span>. Cuts of 5 inches give 2,000 cubic inches.</p>
+<p><strong>14.</strong> Let <span class="math notranslate nohighlight">\(x\)</span> be the number of $5 increases. <span class="math notranslate nohighlight">\(R(x) = (80 + 5x)(120 - 4x) = 9600 + 280x - 20x^2\)</span>. <span class="math notranslate nohighlight">\(R'(x) = 280 - 40x = 0\)</span> at <span class="math notranslate nohighlight">\(x = 7\)</span>. The price is <span class="math notranslate nohighlight">\(80 + 35 = 115\)</span> dollars, with 92 rooms and a revenue of $10,580 per night.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(P'(x) = -0.2x + 80 = 0\)</span> at <span class="math notranslate nohighlight">\(x = 400\)</span>, but this is outside <span class="math notranslate nohighlight">\(0 \le x \le 300\)</span>. Check the ends: <span class="math notranslate nohighlight">\(P(0) = -3000\)</span> and <span class="math notranslate nohighlight">\(P(300) = 12{,}000\)</span>. It should make 300 lamps, for $12,000 per week.</p>
+<p><strong>16.</strong> Let <span class="math notranslate nohighlight">\(x\)</span> be the two equal sides. <span class="math notranslate nohighlight">\(A(x) = x(120 - 2x)\)</span>, and <span class="math notranslate nohighlight">\(A'(x) = 120 - 4x = 0\)</span> at <span class="math notranslate nohighlight">\(x = 30\)</span>. The garden is 30 by 60 feet, with 1,800 square feet.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
+<p><strong>17.</strong> A local maximum is the largest value nearby. An absolute maximum is the largest value on the whole interval.</p>
+<p><strong>18.</strong> The function can be highest or lowest at an end without a slope of 0 there. It just stops.</p>
+<p><strong>19.</strong> <span class="math notranslate nohighlight">\(x = 10\)</span> is the number of $1 increases. The price is <span class="math notranslate nohighlight">\(40 + 10 = 50\)</span> dollars.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
+<p><strong>20.</strong> Between 3 and 5 inches. The table does not show cuts such as 3.9 or 4.1. The derivative shows that <span class="math notranslate nohighlight">\(x = 4\)</span> is exact.</p>
+<p><strong>21.</strong> Absolute maximum at <span class="math notranslate nohighlight">\(x = 6\)</span> (an end), absolute minimum at <span class="math notranslate nohighlight">\(x = 4\)</span>. The local maximum at <span class="math notranslate nohighlight">\(x = 1\)</span> is not absolute.</p>
+<p><strong>22.</strong> <span class="math notranslate nohighlight">\(C'(v) = 0.003056v - \dfrac{2500}{v^2} = 0\)</span> gives <span class="math notranslate nohighlight">\(v^3 \approx 818{,}063\)</span> and <span class="math notranslate nohighlight">\(v \approx 93.5\)</span>. This is outside the interval. The cost falls all the way from 40 to 80, so 80 is the cheapest speed in the interval. With a speed limit of 70, the interval ends at 70, and 70 is the best legal choice.</p>
+<p><strong>23.</strong> Answers vary. The graph starts at its highest point, falls to <span class="math notranslate nohighlight">\(x = 3\)</span>, and ends at <span class="math notranslate nohighlight">\(x = 5\)</span> between these two heights.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (24 and 25)</p>
+<p><strong>24.</strong> Let the sides be <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(\dfrac{P}{2} - x\)</span>. Then <span class="math notranslate nohighlight">\(A(x) = \dfrac{P}{2}x - x^2\)</span> and <span class="math notranslate nohighlight">\(A'(x) = \dfrac{P}{2} - 2x = 0\)</span> at <span class="math notranslate nohighlight">\(x = \dfrac{P}{4}\)</span>. <span class="math notranslate nohighlight">\(A''(x) = -2 &lt; 0\)</span>, so this is the maximum. The other side is also <span class="math notranslate nohighlight">\(\dfrac{P}{4}\)</span>: a square.</p>
+<p><strong>25.</strong> <span class="math notranslate nohighlight">\(f'(x) = a - \dfrac{b}{x^2} = 0\)</span> gives <span class="math notranslate nohighlight">\(x^2 = \dfrac{b}{a}\)</span>. <span class="math notranslate nohighlight">\(f''(x) = \dfrac{2b}{x^3} &gt; 0\)</span>, so it is the minimum. Its value is <span class="math notranslate nohighlight">\(a\sqrt{\dfrac{b}{a}} + b\sqrt{\dfrac{a}{b}} = \sqrt{ab} + \sqrt{ab} = 2\sqrt{ab}\)</span>.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>12.3.11 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p><strong>Optimization</strong> means finding the best choice: an <strong>absolute</strong> maximum or minimum. On a closed interval, compare the values at the critical numbers and at the ends. With only one critical number, a local extremum is also the absolute one. For a word problem, write a function for the quantity that should be largest or smallest, use a second fact to keep only one variable, write the interval that makes sense, find the critical numbers, and answer the question with units.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for the owner of the gym: <em>Why does a higher price bring in more money, but only up to a point?</em> Use the words <strong>revenue</strong>, <strong>derivative</strong> and <strong>maximum</strong>.</p>
+</div>
+<p><strong>Looking ahead.</strong> You can now find turning points, concavity and the best choice. Section 12.6 puts everything together in one picture of a function.</p>
+<p><em>Parallel reading:</em> E-text, Section 12.3 (Optimization Applications).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch12"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="02-second-derivative.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">12.2 The Second Derivative</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="06-curve-sketching.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">12.6 Curve Sketching</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-largest-and-the-smallest-value">12.3.1 The largest and the smallest value</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#closed-intervals-check-the-ends">12.3.2 Closed intervals: check the ends</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#only-one-critical-number">12.3.3 Only one critical number</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#five-steps-for-a-word-problem">12.3.4 Five steps for a word problem</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-best-price">12.3.5 The best price</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-lowest-cost">12.3.6 The lowest cost</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">12.3.7 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-an-optimization-with-the-ti-84">Check an optimization with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">12.3.8 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-the-cheapest-speed">12.3.9 Explore real data: the cheapest speed</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">12.3.10 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">12.3.11 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

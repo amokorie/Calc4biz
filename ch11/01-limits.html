@@ -1,0 +1,1560 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>11.1 Limits &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch11/01-limits';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="11.2 One-Sided Limits and Limits Involving Infinity" href="02-one-sided-limits.html" />
+    <link rel="prev" title="Calculus for Business and Social Sciences I" href="../index.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch11/01-limits.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>11.1 Limits</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-a-limit-says">11.1.1 What a limit says</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#read-a-limit-from-a-graph">11.1.2 Read a limit from a graph</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#properties-of-limits">11.1.3 Properties of limits</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#algebra-you-need-factoring">11.1.4 Algebra you need: factoring</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-substitution-gives-frac-0-0">11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-a-limit-does-not-exist">11.1.6 When a limit does not exist</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-limit-in-business-the-cost-of-a-few-more-items">11.1.7 A limit in business: the cost of a few more items</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">11.1.8 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-a-limit-with-the-ti-84">Check a limit with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">11.1.9 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-the-missing-month">11.1.10 Explore real data: the missing month</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">11.1.11 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">11.1.12 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="limits">
+<h1>11.1 Limits<a class="headerlink" href="#limits" title="Link to this heading">#</a></h1>
+<p>Every month the U.S. government publishes the unemployment rate. The rate was 4.4% in September 2025 and 4.5% in November 2025. For October 2025 there is no rate at all. The government was shut down, so nobody collected the data, and the table has an empty cell.</p>
+<p>We cannot say what the October rate <em>was</em>. But we can ask a different question: which number do the values <em>near</em> October point to? Calculus asks this question all the time. The answer is called a <strong>limit</strong>.</p>
+<!-- photo -->
+<figure class="align-default" id="id1">
+<img alt="A Now Hiring sign for Chatham County, North Carolina, beside a sidewalk" src="../_images/hiring.jpg" />
+<figcaption>
+<p><span class="caption-number">Fig. 1 </span><span class="caption-text">Who is working and who is looking for work? A monthly survey answers this, except for October 2025. Photo: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:%22Now_Hiring%22_Sign.jpg">DiscoA340</a>, logo design by Chatham County Government, <a class="reference external" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<!-- /photo -->
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>11.1.1 What a limit says</p></li>
+<li><p>11.1.2 Read a limit from a graph</p></li>
+<li><p>11.1.3 Properties of limits</p></li>
+<li><p>11.1.4 Algebra you need: factoring</p></li>
+<li><p>11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span></p></li>
+<li><p>11.1.6 When a limit does not exist</p></li>
+<li><p>11.1.7 A limit in business: the cost of a few more items</p></li>
+<li><p>11.1.8 Step-by-step calculations</p></li>
+<li><p>11.1.9 Use Python</p></li>
+<li><p>11.1.10 Explore real data: the missing month</p></li>
+<li><p>11.1.11 Exercises</p></li>
+<li><p>11.1.12 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>that a limit describes the values of a function <em>near</em> a point, not <em>at</em> the point;</p></li>
+<li><p>why a limit can exist where the function has no value;</p></li>
+<li><p>what <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span> tells you, and what it does not tell you.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>estimate a limit from a table or a graph;</p></li>
+<li><p>find limits of polynomial and rational functions with algebra;</p></li>
+<li><p>find a limit by factoring when substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span>;</p></li>
+<li><p>decide when a limit does not exist, and say why;</p></li>
+<li><p>run a short Python program and read its table, graph or limit.</p></li>
+</ul>
+</div>
+<section id="what-a-limit-says">
+<h2>11.1.1 What a limit says<a class="headerlink" href="#what-a-limit-says" title="Link to this heading">#</a></h2>
+<p><strong>Example 11.1.1 (A table from both sides).</strong> Let</p>
+<div class="math notranslate nohighlight">
+\[f(x) = \frac{x^2 + x - 12}{x - 3}.\]</div>
+<p>What happens to <span class="math notranslate nohighlight">\(f(x)\)</span> when <span class="math notranslate nohighlight">\(x\)</span> is close to 3?</p>
+<p><em>Solution.</em> We cannot use <span class="math notranslate nohighlight">\(x = 3\)</span>, because the denominator would be 0. So we use numbers close to 3: three on its left (smaller) and three on its right (larger).</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p>2.9</p></th>
+<th class="head"><p>2.99</p></th>
+<th class="head"><p>2.999</p></th>
+<th class="head"><p>3</p></th>
+<th class="head"><p>3.001</p></th>
+<th class="head"><p>3.01</p></th>
+<th class="head"><p>3.1</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(f(x)\)</span></p></td>
+<td><p>6.9</p></td>
+<td><p>6.99</p></td>
+<td><p>6.999</p></td>
+<td><p>undefined</p></td>
+<td><p>7.001</p></td>
+<td><p>7.01</p></td>
+<td><p>7.1</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>From both sides, the values of <span class="math notranslate nohighlight">\(f(x)\)</span> get closer and closer to 7. We write</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to 3} \frac{x^2 + x - 12}{x - 3} = 7,\]</div>
+<p>and we say “the limit of <span class="math notranslate nohighlight">\(f(x)\)</span> as <span class="math notranslate nohighlight">\(x\)</span> approaches 3 is 7.”</p>
+<p><img alt="The graph of f is a rising line with an open circle at the point (3, 7)" src="../_images/fig_11_1_hole.png" /></p>
+<p><em>Figure 11.1. The graph of <span class="math notranslate nohighlight">\(f\)</span> has a hole at <span class="math notranslate nohighlight">\((3, 7)\)</span>. The function has no value at <span class="math notranslate nohighlight">\(x = 3\)</span>, but the limit there is 7.</em></p>
+<div class="admonition-definition-11-1-1-limit-informal admonition">
+<p class="admonition-title">Definition 11.1.1 (Limit, informal)</p>
+<p>Let <span class="math notranslate nohighlight">\(f(x)\)</span> be defined for all <span class="math notranslate nohighlight">\(x\)</span> near <span class="math notranslate nohighlight">\(a\)</span>, except possibly at <span class="math notranslate nohighlight">\(a\)</span> itself. We write</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to a} f(x) = L\]</div>
+<p>if the values of <span class="math notranslate nohighlight">\(f(x)\)</span> get as close as we like to the one number <span class="math notranslate nohighlight">\(L\)</span> whenever <span class="math notranslate nohighlight">\(x\)</span> is close enough to <span class="math notranslate nohighlight">\(a\)</span>, on both sides of <span class="math notranslate nohighlight">\(a\)</span>, with <span class="math notranslate nohighlight">\(x \neq a\)</span>.</p>
+</div>
+<p>The words “with <span class="math notranslate nohighlight">\(x \neq a\)</span>” matter. The limit does not use the value <span class="math notranslate nohighlight">\(f(a)\)</span>. That value may be equal to <span class="math notranslate nohighlight">\(L\)</span>, it may be a different number, or it may not exist.</p>
+<p><strong>Example 11.1.2 (A limit we can only estimate, for now).</strong> Estimate <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 0} \frac{2^x - 1}{x}\)</span> to three decimal places.</p>
+<p><em>Solution.</em> Substituting <span class="math notranslate nohighlight">\(x = 0\)</span> gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span>, and there is nothing to factor. Use a table.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(-0.01\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(-0.001\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(-0.0001\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0.0001\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0.001\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0.01\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\dfrac{2^x - 1}{x}\)</span></p></td>
+<td><p>0.69075</p></td>
+<td><p>0.69291</p></td>
+<td><p>0.69312</p></td>
+<td><p>0.69317</p></td>
+<td><p>0.69339</p></td>
+<td><p>0.69556</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The values from both sides approach a number near 0.693. A table is good evidence, but it is not a proof. In Section 11.8 you will see that the exact limit is <span class="math notranslate nohighlight">\(\ln 2\)</span>.</p>
+<p><strong>Quick Check 1.</strong> Use <span class="math notranslate nohighlight">\(x = 1.9\)</span>, <span class="math notranslate nohighlight">\(1.99\)</span>, <span class="math notranslate nohighlight">\(2.01\)</span> and <span class="math notranslate nohighlight">\(2.1\)</span> to estimate <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} \frac{x^2 - 4}{x - 2}\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p>The values are 3.9, 3.99, 4.01 and 4.1. The limit appears to be 4.</p>
+</div>
+</section>
+<section id="read-a-limit-from-a-graph">
+<h2>11.1.2 Read a limit from a graph<a class="headerlink" href="#read-a-limit-from-a-graph" title="Link to this heading">#</a></h2>
+<p>To read <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a} f(x)\)</span> from a graph, follow the curve toward <span class="math notranslate nohighlight">\(x = a\)</span> from the left, and then from the right. If both sides lead to the same height, that height is the limit. Ignore any separate dot at <span class="math notranslate nohighlight">\(x = a\)</span>.</p>
+<ul class="simple">
+<li><p>An <strong>open circle</strong> means the point is not on the graph.</p></li>
+<li><p>A <strong>filled dot</strong> shows the value of the function.</p></li>
+</ul>
+<p><strong>Example 11.1.3.</strong> Figure 11.2 shows a function <span class="math notranslate nohighlight">\(g\)</span>. Find each limit and each value.</p>
+<p><img alt="The graph of g: two line segments meet at an open circle at (1, 3), with a filled dot at (1, 1). At x = 4 the graph jumps from an open circle at (4, 0) to a filled dot at (4, 2)" src="../_images/fig_11_2_read.png" /></p>
+<p><em>Figure 11.2. The function <span class="math notranslate nohighlight">\(g\)</span> for Example 11.1.3.</em></p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>At</p></th>
+<th class="head"><p>From the left</p></th>
+<th class="head"><p>From the right</p></th>
+<th class="head"><p>Limit</p></th>
+<th class="head"><p>Value</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(x = 1\)</span></p></td>
+<td><p>3</p></td>
+<td><p>3</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 1} g(x) = 3\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(g(1) = 1\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(x = 2\)</span></p></td>
+<td><p>2</p></td>
+<td><p>2</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} g(x) = 2\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(g(2) = 2\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(x = 4\)</span></p></td>
+<td><p>0</p></td>
+<td><p>2</p></td>
+<td><p>does not exist</p></td>
+<td><p><span class="math notranslate nohighlight">\(g(4) = 2\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>At <span class="math notranslate nohighlight">\(x = 1\)</span> the limit and the value are different numbers. At <span class="math notranslate nohighlight">\(x = 2\)</span> they agree. At <span class="math notranslate nohighlight">\(x = 4\)</span> the two sides lead to different heights, so there is no single number <span class="math notranslate nohighlight">\(L\)</span>, and the limit does not exist.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Reading the dot instead of the curve.</strong> At <span class="math notranslate nohighlight">\(x = 1\)</span> the dot is at height 1, but the curve leads to height 3. The limit is 3.</p>
+<p><strong>Looking at one side only.</strong> A limit needs both sides to agree.</p>
+</div>
+</section>
+<section id="properties-of-limits">
+<h2>11.1.3 Properties of limits<a class="headerlink" href="#properties-of-limits" title="Link to this heading">#</a></h2>
+<p>Tables take time. For most functions in this course there is a faster way, built from a few properties.</p>
+<div class="admonition-property-11-1-2-properties-of-limits admonition">
+<p class="admonition-title">Property 11.1.2 (Properties of limits)</p>
+<p>Let <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(c\)</span>, <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> be real numbers, with <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a} f(x) = A\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a} g(x) = B\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Name</p></th>
+<th class="head"><p>In words</p></th>
+<th class="head"><p>In symbols</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Constant</p></td>
+<td><p>The limit of a constant is that constant.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a} c = c\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Identity</p></td>
+<td><p>As <span class="math notranslate nohighlight">\(x\)</span> approaches <span class="math notranslate nohighlight">\(a\)</span>, <span class="math notranslate nohighlight">\(x\)</span> approaches <span class="math notranslate nohighlight">\(a\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a} x = a\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Sum, difference</p></td>
+<td><p>Take each limit, then add or subtract.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a} [f(x) \pm g(x)] = A \pm B\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Product</p></td>
+<td><p>Take each limit, then multiply.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a} [f(x) \cdot g(x)] = A \cdot B\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Quotient</p></td>
+<td><p>Take each limit, then divide, if <span class="math notranslate nohighlight">\(B \neq 0\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a} \frac{f(x)}{g(x)} = \frac{A}{B}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Power</p></td>
+<td><p>Take the limit, then the power, if <span class="math notranslate nohighlight">\(A^r\)</span> exists.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a} [f(x)]^r = A^r\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>For the power property we also need <span class="math notranslate nohighlight">\([f(x)]^r\)</span> to exist for <span class="math notranslate nohighlight">\(x\)</span> near <span class="math notranslate nohighlight">\(a\)</span>.</p>
+</div>
+<p><strong>Example 11.1.4 (Use the properties).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} (3x^2 - 5x + 4)\)</span>.</p>
+<p><em>Solution.</em></p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\begin{aligned} \lim_{x \to 2} (3x^2 - 5x + 4) &amp;= \lim_{x \to 2} 3x^2 - \lim_{x \to 2} 5x + \lim_{x \to 2} 4 &amp;&amp; \text{sum and difference} \\ &amp;= 3(2)^2 - 5(2) + 4 &amp;&amp; \text{product, power, constant} \\ &amp;= 12 - 10 + 4 = 6. \end{aligned}\end{split}\]</div>
+<p>The answer is what you get when you substitute 2 for <span class="math notranslate nohighlight">\(x\)</span>. This always works for polynomials. It works for quotients of polynomials too, if the denominator is not 0.</p>
+<div class="admonition-rule-11-1-3-direct-substitution admonition">
+<p class="admonition-title">Rule 11.1.3 (Direct substitution)</p>
+<p><strong>In words:</strong> if a polynomial or a rational function is defined at <span class="math notranslate nohighlight">\(a\)</span>, its limit there is its value there.</p>
+<p><strong>In symbols:</strong> <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a} f(x) = f(a)\)</span>.</p>
+</div>
+<p><strong>Example 11.1.5 (Direct substitution).</strong></p>
+<p>(a) <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 3} \frac{x^2 + 1}{2x - 1} = \frac{3^2 + 1}{2(3) - 1} = \frac{10}{5} = 2.\)</span></p>
+<p>(b) <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} \sqrt{5x + 16} = \lim_{x \to 4} (5x + 16)^{1/2}\)</span></p>
+<div class="math notranslate nohighlight">
+\[= (5 \cdot 4 + 16)^{1/2} = 36^{1/2} = 6.\]</div>
+<p>Part (b) uses the power property, because a square root is the power <span class="math notranslate nohighlight">\(\frac12\)</span>.</p>
+<p><strong>Quick Check 2.</strong> Find (a) <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -1} (x^2 - 6x)\)</span> and (b) <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 5} \frac{x + 1}{x - 2}\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p>(a) <span class="math notranslate nohighlight">\((-1)^2 - 6(-1) = 1 + 6 = 7\)</span>.</p>
+<p>(b) <span class="math notranslate nohighlight">\(\frac{5 + 1}{5 - 2} = \frac{6}{3} = 2\)</span>.</p>
+</div>
+</section>
+<section id="algebra-you-need-factoring">
+<h2>11.1.4 Algebra you need: factoring<a class="headerlink" href="#algebra-you-need-factoring" title="Link to this heading">#</a></h2>
+<p>In the next part we simplify fractions. To simplify a fraction, factor first and then cancel. Here are the patterns you need.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Pattern</p></th>
+<th class="head"><p>Rule</p></th>
+<th class="head"><p>Example</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Common factor</p></td>
+<td><p><span class="math notranslate nohighlight">\(ab + ac = a(b + c)\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(x^2 + 2x = x(x + 2)\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Difference of squares</p></td>
+<td><p><span class="math notranslate nohighlight">\(a^2 - b^2 = (a - b)(a + b)\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(x^2 - 25 = (x - 5)(x + 5)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Trinomial, first coefficient 1</p></td>
+<td><p><span class="math notranslate nohighlight">\(x^2 + (m + n)x + mn = (x + m)(x + n)\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(x^2 - 3x - 10 = (x - 5)(x + 2)\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Trinomial, other first coefficient</p></td>
+<td><p>Try factor pairs, then multiply to check</p></td>
+<td><p><span class="math notranslate nohighlight">\(2x^2 + 5x - 3 = (2x - 1)(x + 3)\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>A useful shortcut.</strong> If a polynomial is 0 at <span class="math notranslate nohighlight">\(x = a\)</span>, then <span class="math notranslate nohighlight">\((x - a)\)</span> is one of its factors. For example, <span class="math notranslate nohighlight">\(x^2 - 3x - 10\)</span> is 0 at <span class="math notranslate nohighlight">\(x = 5\)</span>, so <span class="math notranslate nohighlight">\((x - 5)\)</span> must be a factor.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Canceling terms.</strong> You may cancel <em>factors</em>, which are multiplied. You may not cancel <em>terms</em>, which are added. In <span class="math notranslate nohighlight">\(\frac{x^2 + 3}{x + 3}\)</span> nothing cancels.</p>
+</div>
+</section>
+<section id="when-substitution-gives-frac-0-0">
+<h2>11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span><a class="headerlink" href="#when-substitution-gives-frac-0-0" title="Link to this heading">#</a></h2>
+<p>If substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span>, the limit is not decided yet. The numerator and the denominator are both 0 at <span class="math notranslate nohighlight">\(a\)</span>, so <span class="math notranslate nohighlight">\((x - a)\)</span> is a factor of both. Cancel it. This is allowed because in a limit <span class="math notranslate nohighlight">\(x \neq a\)</span>, so <span class="math notranslate nohighlight">\(x - a\)</span> is not 0.</p>
+<p>In these notes, the common factor is always in a box.</p>
+<p><strong>Example 11.1.6.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 5} \frac{x^2 - 25}{x^2 - 3x - 10}\)</span>.</p>
+<p><em>Solution.</em> Substitution gives <span class="math notranslate nohighlight">\(\frac{25 - 25}{25 - 15 - 10} = \frac{0}{0}\)</span>. Factor, cancel and substitute again:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\begin{aligned} \lim_{x \to 5} \frac{x^2 - 25}{x^2 - 3x - 10} &amp;= \lim_{x \to 5} \frac{\enclose{box}{(x - 5)}(x + 5)}{\enclose{box}{(x - 5)}(x + 2)} &amp;&amp; \text{factor} \\[4pt] &amp;= \lim_{x \to 5} \frac{x + 5}{x + 2} &amp;&amp; \text{cancel the common factor} \\[4pt] &amp;= \frac{5 + 5}{5 + 2} = \frac{10}{7}. &amp;&amp; \text{substitute} \end{aligned}\end{split}\]</div>
+<p><strong>Example 11.1.7.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -2} \frac{x^2 + 2x}{x^2 - 4}\)</span>.</p>
+<p><em>Solution.</em> Substitution gives <span class="math notranslate nohighlight">\(\frac{4 - 4}{4 - 4} = \frac{0}{0}\)</span>. Since <span class="math notranslate nohighlight">\(a = -2\)</span>, the common factor is <span class="math notranslate nohighlight">\(x - (-2) = x + 2\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to -2} \frac{x\,\enclose{box}{(x + 2)}}{(x - 2)\,\enclose{box}{(x + 2)}} = \lim_{x \to -2} \frac{x}{x - 2} = \frac{-2}{-4} = \frac12.\]</div>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Saying <span class="math notranslate nohighlight">\(\frac{0}{0} = 0\)</span> or <span class="math notranslate nohighlight">\(\frac{0}{0} = 1\)</span>.</strong> The symbol <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span> is not a number. In Example 11.1.6 it led to <span class="math notranslate nohighlight">\(\frac{10}{7}\)</span>, and in Example 11.1.7 it led to <span class="math notranslate nohighlight">\(\frac12\)</span>.</p>
+<p><strong>Saying <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span> means “does not exist.”</strong> It means “not decided yet.” Do more algebra.</p>
+<p><strong>Dropping the limit sign too early.</strong> Write <span class="math notranslate nohighlight">\(\lim\)</span> on every line until you substitute.</p>
+</div>
+<p><strong>Quick Check 3.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 1} \frac{x^2 + 4x - 5}{x - 1}\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p>Substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span>. Factor and cancel:</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to 1} \frac{\enclose{box}{(x - 1)}(x + 5)}{\enclose{box}{(x - 1)}} = \lim_{x \to 1} (x + 5) = 6.\]</div>
+</div>
+</section>
+<section id="when-a-limit-does-not-exist">
+<h2>11.1.6 When a limit does not exist<a class="headerlink" href="#when-a-limit-does-not-exist" title="Link to this heading">#</a></h2>
+<p>A limit fails to exist when the values of <span class="math notranslate nohighlight">\(f(x)\)</span> do not approach one single number. Two cases are common in this course.</p>
+<p><strong>Example 11.1.8 (The values grow without bound).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 3} \frac{x + 2}{x - 3}\)</span>, if it exists.</p>
+<p><em>Solution.</em> Substitution gives <span class="math notranslate nohighlight">\(\frac{5}{0}\)</span>. The numerator is not 0, so there is no common factor to cancel. Look at a table.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p>2.9</p></th>
+<th class="head"><p>2.99</p></th>
+<th class="head"><p>2.999</p></th>
+<th class="head"><p>3.001</p></th>
+<th class="head"><p>3.01</p></th>
+<th class="head"><p>3.1</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\dfrac{x + 2}{x - 3}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-49\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-499\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-4999\)</span></p></td>
+<td><p>5001</p></td>
+<td><p>501</p></td>
+<td><p>51</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>From the left the values become large and negative. From the right they become large and positive. They do not approach a number, so the limit does not exist.</p>
+<p><strong>Example 11.1.9 (The two sides disagree).</strong> A delivery company charges $5 for a package of up to 1 pound and $8 for a package over 1 pound and up to 2 pounds. (These prices are made up.) Let <span class="math notranslate nohighlight">\(D(w)\)</span> be the price in dollars for <span class="math notranslate nohighlight">\(w\)</span> pounds. Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{w \to 1} D(w)\)</span>, if it exists.</p>
+<p><em>Solution.</em> For <span class="math notranslate nohighlight">\(w\)</span> a little less than 1, the price is 5. For <span class="math notranslate nohighlight">\(w\)</span> a little more than 1, the price is 8. The two sides approach different numbers, so the limit does not exist. The price <span class="math notranslate nohighlight">\(D(1) = 5\)</span> does exist.</p>
+<p><img alt="Left, the graph of (x + 2) over (x - 3) falls without bound on the left of x = 3 and rises without bound on the right. Right, the delivery price jumps from 5 to 8 dollars at 1 pound" src="../_images/fig_11_3_fail.png" /></p>
+<p><em>Figure 11.3. Two ways for a limit to fail. Left: the values grow without bound. Right: the two sides disagree.</em></p>
+<div class="admonition-method-11-1-4-find-the-limit-of-a-rational-function admonition">
+<p class="admonition-title">Method 11.1.4 (Find the limit of a rational function)</p>
+<ol class="arabic simple">
+<li><p><strong>Substitute</strong> <span class="math notranslate nohighlight">\(x = a\)</span>.</p></li>
+<li><p><strong>Read the result.</strong></p></li>
+</ol>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Substitution gives</p></th>
+<th class="head"><p>What it means</p></th>
+<th class="head"><p>What to do</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>a number</p></td>
+<td><p>That number is the limit.</p></td>
+<td><p>Stop.</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\frac{0}{0}\)</span></p></td>
+<td><p>Not decided yet.</p></td>
+<td><p>Go to step 3.</p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\frac{\text{nonzero}}{0}\)</span></p></td>
+<td><p>The limit does not exist.</p></td>
+<td><p>Stop, and say why.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ol class="arabic simple" start="3">
+<li><p><strong>Factor</strong> the top and the bottom, and <strong>cancel</strong> the common factor.</p></li>
+<li><p><strong>Substitute again</strong>, starting at step 1.</p></li>
+<li><p><strong>Check</strong> with one value of <span class="math notranslate nohighlight">\(x\)</span> on each side of <span class="math notranslate nohighlight">\(a\)</span>.</p></li>
+</ol>
+</div>
+</section>
+<section id="a-limit-in-business-the-cost-of-a-few-more-items">
+<h2>11.1.7 A limit in business: the cost of a few more items<a class="headerlink" href="#a-limit-in-business-the-cost-of-a-few-more-items" title="Link to this heading">#</a></h2>
+<p><strong>Example 11.1.10 (T-shirts).</strong> A student club prints T-shirts. The cost of <span class="math notranslate nohighlight">\(x\)</span> shirts, in dollars, is</p>
+<div class="math notranslate nohighlight">
+\[C(x) = 0.02x^2 + 5x + 400.\]</div>
+<p>(This is a made-up cost function.) The club has ordered 50 shirts and might change the order to <span class="math notranslate nohighlight">\(x\)</span> shirts. The cost for each additional shirt is</p>
+<div class="math notranslate nohighlight">
+\[\frac{C(x) - C(50)}{x - 50} \quad \text{dollars per shirt.}\]</div>
+<p>What does this approach when <span class="math notranslate nohighlight">\(x\)</span> is close to 50?</p>
+<p><em>Solution.</em> First, <span class="math notranslate nohighlight">\(C(50) = 0.02(2500) + 250 + 400 = 700\)</span>. Substituting <span class="math notranslate nohighlight">\(x = 50\)</span> gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span>: no extra shirts and no extra cost. Factor the numerator:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\begin{aligned} C(x) - 700 &amp;= 0.02x^2 + 5x - 300 \\ &amp;= 0.02(x^2 + 250x - 15{,}000) \\ &amp;= 0.02(x - 50)(x + 300). \end{aligned}\end{split}\]</div>
+<p>So</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to 50} \frac{0.02\,\enclose{box}{(x - 50)}(x + 300)}{\enclose{box}{(x - 50)}} = \lim_{x \to 50} 0.02(x + 300) = 0.02(350) = 7.\]</div>
+<p>Near an order of 50 shirts, each additional shirt costs about $7. A table agrees.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p>45</p></th>
+<th class="head"><p>49</p></th>
+<th class="head"><p>51</p></th>
+<th class="head"><p>55</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Dollars per additional shirt</p></td>
+<td><p>6.90</p></td>
+<td><p>6.98</p></td>
+<td><p>7.02</p></td>
+<td><p>7.10</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Remember this fraction. In Section 11.3 it becomes a rate of change, and in Section 11.4 its limit becomes the <em>derivative</em>, <span class="math notranslate nohighlight">\(C'(50)\)</span>.</p>
+</section>
+<section id="step-by-step-calculations">
+<h2>11.1.8 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p>Each example follows Method 11.1.4, with every step shown.</p>
+<p><strong>Step-by-step 1 (Substitution is enough).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} \frac{x^3 - 4x + 6}{x + 3}\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Substitute in the numerator.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2^3 - 4(2) + 6 = 8 - 8 + 6 = 6\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Substitute in the denominator.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2 + 3 = 5\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Read the result.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac{6}{5}\)</span> is a number, so we are done.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Limit</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac65 = 1.2\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (Factor and cancel).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -3} \frac{2x^2 + 5x - 3}{x + 3}\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Substitute in the numerator.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2(-3)^2 + 5(-3) - 3 = 18 - 15 - 3 = 0\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Substitute in the denominator.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-3 + 3 = 0\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Read the result.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac00\)</span>: not decided yet.</p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Name the common factor.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x - (-3) = x + 3\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Factor the numerator.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2x^2 + 5x - 3 = (2x - 1)\enclose{box}{(x + 3)}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>6. Multiply to check.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2x^2 + 6x - x - 3 = 2x^2 + 5x - 3\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>7. Cancel.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -3} \frac{(2x - 1)\enclose{box}{(x + 3)}}{\enclose{box}{(x + 3)}} = \lim_{x \to -3} (2x - 1)\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>8. Substitute again.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2(-3) - 1 = -7\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Limit</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(-7\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><em>Check:</em> at <span class="math notranslate nohighlight">\(x = -3.01\)</span> the fraction is <span class="math notranslate nohighlight">\(-7.02\)</span>, and at <span class="math notranslate nohighlight">\(x = -2.99\)</span> it is <span class="math notranslate nohighlight">\(-6.98\)</span>.</p>
+<p><strong>Step-by-step 3 (A fraction inside a fraction).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} \frac{\frac1x - \frac14}{x - 4}\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Substitute.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac14 - \frac14 = 0\)</span> and <span class="math notranslate nohighlight">\(4 - 4 = 0\)</span>, so <span class="math notranslate nohighlight">\(\frac00\)</span>: not decided yet.</p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Write the numerator with one denominator.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac1x - \frac14 = \frac{4}{4x} - \frac{x}{4x} = \frac{4 - x}{4x}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Take out <span class="math notranslate nohighlight">\(-1\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(4 - x = -(x - 4)\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Divide by <span class="math notranslate nohighlight">\(x - 4\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac{-(x - 4)}{4x} \cdot \frac{1}{x - 4}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Cancel.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} \frac{-\enclose{box}{(x - 4)}}{4x\,\enclose{box}{(x - 4)}} = \lim_{x \to 4} \frac{-1}{4x}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>6. Substitute again.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac{-1}{4(4)} = -\frac{1}{16}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Limit</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\frac{1}{16} = -0.0625\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 4 (Revenue).</strong> The revenue from <span class="math notranslate nohighlight">\(x\)</span> items is <span class="math notranslate nohighlight">\(R(x) = 60x - 0.5x^2\)</span> dollars (a made-up function). Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 20} \frac{R(x) - R(20)}{x - 20}\)</span> and give its units.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Find <span class="math notranslate nohighlight">\(R(20)\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(60(20) - 0.5(20)^2 = 1200 - 200 = 1000\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Write the numerator.</p></td>
+<td><p><span class="math notranslate nohighlight">\(60x - 0.5x^2 - 1000\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Take out <span class="math notranslate nohighlight">\(-0.5\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-0.5(x^2 - 120x + 2000)\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Factor the trinomial.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x^2 - 120x + 2000 = (x - 20)(x - 100)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Cancel.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 20} \frac{-0.5\,\enclose{box}{(x - 20)}(x - 100)}{\enclose{box}{(x - 20)}} = \lim_{x \to 20} -0.5(x - 100)\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>6. Substitute.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-0.5(20 - 100) = -0.5(-80) = 40\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Limit</strong></p></td>
+<td><p>$40 per item</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><em>In words:</em> when about 20 items are sold, one more item brings in about $40.</p>
+<section id="check-a-limit-with-the-ti-84">
+<h3>Check a limit with the TI-84<a class="headerlink" href="#check-a-limit-with-the-ti-84" title="Link to this heading">#</a></h3>
+<p>Check Step-by-step 2 with a table.</p>
+<ol class="arabic simple">
+<li><p>Press <kbd>y=</kbd>. For <code class="docutils literal notranslate"><span class="pre">Y1</span></code> type <kbd>(</kbd> <code class="docutils literal notranslate"><span class="pre">2</span></code> <kbd>X,T,θ,n</kbd> <kbd>x<sup>2</sup></kbd> <kbd>+</kbd> <code class="docutils literal notranslate"><span class="pre">5</span></code> <kbd>X,T,θ,n</kbd> <kbd>-</kbd> <code class="docutils literal notranslate"><span class="pre">3</span></code> <kbd>)</kbd> <kbd>÷</kbd> <kbd>(</kbd> <kbd>X,T,θ,n</kbd> <kbd>+</kbd> <code class="docutils literal notranslate"><span class="pre">3</span></code> <kbd>)</kbd>.</p></li>
+<li><p>Press <kbd>2nd</kbd> <kbd>window</kbd> (<strong>TBLSET</strong>). Beside <code class="docutils literal notranslate"><span class="pre">Indpnt</span></code>, choose <strong>Ask</strong>.</p></li>
+<li><p>Press <kbd>2nd</kbd> <kbd>graph</kbd> (<strong>TABLE</strong>). Type <code class="docutils literal notranslate"><span class="pre">-3.01</span></code>, <code class="docutils literal notranslate"><span class="pre">-3.001</span></code>, <code class="docutils literal notranslate"><span class="pre">-2.999</span></code> and <code class="docutils literal notranslate"><span class="pre">-2.99</span></code>, with <kbd>enter</kbd> after each one. Use the <kbd>(−)</kbd> key for the negative sign.</p></li>
+</ol>
+<p>The table shows <span class="math notranslate nohighlight">\(-7.02\)</span>, <span class="math notranslate nohighlight">\(-7.002\)</span>, <span class="math notranslate nohighlight">\(-6.998\)</span> and <span class="math notranslate nohighlight">\(-6.98\)</span>, which approach <span class="math notranslate nohighlight">\(-7\)</span>.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Values that do not settle near the limit</p></td>
+<td><p>Missing parentheses: <code class="docutils literal notranslate"><span class="pre">X²-25/X-5</span></code> means <span class="math notranslate nohighlight">\(x^2 - \frac{25}{x} - 5\)</span></p></td>
+<td><p>Put the whole numerator and the whole denominator in parentheses</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR</span></code> in the table at <span class="math notranslate nohighlight">\(x = a\)</span></p></td>
+<td><p>The function is not defined there</p></td>
+<td><p>Nothing is wrong. Use values near <span class="math notranslate nohighlight">\(a\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR:</span> <span class="pre">SYNTAX</span></code></p></td>
+<td><p>The subtraction key was used for a negative number</p></td>
+<td><p>Use <kbd>(−)</kbd> for a negative number</p></td>
+</tr>
+<tr class="row-odd"><td><p>Values that settle, then jump or become 0</p></td>
+<td><p><span class="math notranslate nohighlight">\(x\)</span> is too close to <span class="math notranslate nohighlight">\(a\)</span>, and the calculator has rounded</p></td>
+<td><p>Stop at about 0.001 or 0.0001 from <span class="math notranslate nohighlight">\(a\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>11.1.9 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Python is a free language that people use every day to analyze data. You do not need to know how to program. Every block below is complete: run it as it is, and it gives the result shown under it.</p>
+<p><strong>How to run a block.</strong></p>
+<ol class="arabic simple">
+<li><p>Open <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and choose <strong>New notebook</strong>. You need a Google account. There is nothing to install.</p></li>
+<li><p>Copy a whole block, paste it in the empty cell, and press <kbd>Shift</kbd> <kbd>Enter</kbd>.</p></li>
+<li><p>To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. Then run the cell again.</p></li>
+</ol>
+<p>All the blocks are also in one notebook, <a class="reference download internal" download="" href="../_downloads/9eaeea304047e90f2fc2c6f9abe37f4a/Section_11.1_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_11.1_Python.ipynb</span></code></a>. In Colab, choose <strong>File &gt; Upload notebook</strong> to open it.</p>
+<p><strong>Python Example 1 (A table from both sides).</strong> This block makes the table of Example 11.1.1, with <span class="math notranslate nohighlight">\(f(x) = \dfrac{x^2 + x - 12}{x - 3}\)</span> and <span class="math notranslate nohighlight">\(a = 3\)</span>.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span> <span class="o">-</span> <span class="mi">12</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="mi">3</span><span class="p">)</span>     <span class="c1"># CHANGE the function here</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="mi">3</span>                                    <span class="c1"># CHANGE the number x approaches</span>
+
+<span class="n">distance</span> <span class="o">=</span> <span class="p">[</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.001</span><span class="p">]</span>
+<span class="n">table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+    <span class="s2">"x on the left"</span><span class="p">:</span>  <span class="p">[</span><span class="n">a</span> <span class="o">-</span> <span class="n">d</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
+    <span class="s2">"f(x), left"</span><span class="p">:</span>     <span class="p">[</span><span class="n">f</span><span class="p">(</span><span class="n">a</span> <span class="o">-</span> <span class="n">d</span><span class="p">)</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
+    <span class="s2">"x on the right"</span><span class="p">:</span> <span class="p">[</span><span class="n">a</span> <span class="o">+</span> <span class="n">d</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
+    <span class="s2">"f(x), right"</span><span class="p">:</span>    <span class="p">[</span><span class="n">f</span><span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">d</span><span class="p">)</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
+<span class="p">})</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">table</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span> x on the left  f(x), left  x on the right  f(x), right
+         2.900       6.900           3.100        7.100
+         2.990       6.990           3.010        7.010
+         2.999       6.999           3.001        7.001
+</pre></div>
+</div>
+<p><em>Read it:</em> go down the table, and <span class="math notranslate nohighlight">\(x\)</span> gets closer to 3. Both columns of values approach 7. In Python, <code class="docutils literal notranslate"><span class="pre">**</span></code> means a power and <code class="docutils literal notranslate"><span class="pre">*</span></code> means multiply.</p>
+<p><strong>Python Example 2 (A graph with a hole).</strong> This block draws the same function and puts an open circle where <span class="math notranslate nohighlight">\(f\)</span> has no value.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span> <span class="o">-</span> <span class="mi">12</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="mi">3</span><span class="p">)</span>     <span class="c1"># CHANGE the function here</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="mi">3</span>                                    <span class="c1"># CHANGE the number x approaches</span>
+<span class="n">left</span><span class="p">,</span> <span class="n">right</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">6</span>                       <span class="c1"># CHANGE the part of the x-axis to show</span>
+
+<span class="n">height</span> <span class="o">=</span> <span class="p">(</span><span class="n">f</span><span class="p">(</span><span class="n">a</span> <span class="o">-</span> <span class="mf">0.0001</span><span class="p">)</span> <span class="o">+</span> <span class="n">f</span><span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="mf">0.0001</span><span class="p">))</span> <span class="o">/</span> <span class="mi">2</span>      <span class="c1"># the value that f approaches</span>
+<span class="n">x1</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="n">left</span><span class="p">,</span> <span class="n">a</span> <span class="o">-</span> <span class="mf">0.0001</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+<span class="n">x2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="mf">0.0001</span><span class="p">,</span> <span class="n">right</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x1</span><span class="p">,</span> <span class="n">f</span><span class="p">(</span><span class="n">x1</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x2</span><span class="p">,</span> <span class="n">f</span><span class="p">(</span><span class="n">x2</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">height</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">markerfacecolor</span><span class="o">=</span><span class="s2">"white"</span><span class="p">,</span> <span class="n">markeredgecolor</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span> <span class="n">markersize</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Hole at x = </span><span class="si">{</span><span class="n">a</span><span class="si">}</span><span class="s2">, y = </span><span class="si">{</span><span class="n">height</span><span class="si">:</span><span class="s2">.4g</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"f(x)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="n">alpha</span><span class="o">=</span><span class="mf">0.3</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<p><img alt="Python graph of f, a rising line from (0, 4) to (6, 10) with an open circle at (3, 7)" src="../_images/py_11_1_2.png" /></p>
+<p><em>Read it:</em> the title gives the hole, <span class="math notranslate nohighlight">\((3, 7)\)</span>. Use this block only for a graph with a hole. It would draw a wrong circle where the values grow without bound.</p>
+<p><strong>Python Example 3 (Exact limits).</strong> The <code class="docutils literal notranslate"><span class="pre">sympy</span></code> tool does algebra, so it gives exact answers. This block checks Examples 11.1.6, 11.1.7, 11.1.2 and 11.1.8.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">limit</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+
+<span class="n">problems</span> <span class="o">=</span> <span class="p">[</span>                             <span class="c1"># CHANGE: (function, number x approaches)</span>
+    <span class="p">((</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">25</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">3</span><span class="o">*</span><span class="n">x</span> <span class="o">-</span> <span class="mi">10</span><span class="p">),</span> <span class="mi">5</span><span class="p">),</span>
+    <span class="p">((</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">2</span><span class="o">*</span><span class="n">x</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">4</span><span class="p">),</span> <span class="o">-</span><span class="mi">2</span><span class="p">),</span>
+    <span class="p">((</span><span class="mi">2</span><span class="o">**</span><span class="n">x</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="n">x</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span>
+    <span class="p">((</span><span class="n">x</span> <span class="o">+</span> <span class="mi">2</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="mi">3</span><span class="p">),</span> <span class="mi">3</span><span class="p">),</span>
+<span class="p">]</span>
+
+<span class="k">for</span> <span class="n">f</span><span class="p">,</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">problems</span><span class="p">:</span>
+    <span class="n">from_left</span> <span class="o">=</span> <span class="n">limit</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="s2">"-"</span><span class="p">)</span>
+    <span class="n">from_right</span> <span class="o">=</span> <span class="n">limit</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="s2">"+"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">from_left</span> <span class="o">==</span> <span class="n">from_right</span> <span class="ow">and</span> <span class="n">from_left</span><span class="o">.</span><span class="n">is_finite</span><span class="p">:</span>
+        <span class="n">answer</span> <span class="o">=</span> <span class="n">from_left</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">answer</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"does not exist (left: </span><span class="si">{</span><span class="n">from_left</span><span class="si">}</span><span class="s2">, right: </span><span class="si">{</span><span class="n">from_right</span><span class="si">}</span><span class="s2">)"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"x -&gt; </span><span class="si">{</span><span class="n">a</span><span class="si">}</span><span class="s2">:  </span><span class="si">{</span><span class="n">answer</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>x -&gt; 5:  10/7
+x -&gt; -2:  1/2
+x -&gt; 0:  log(2)
+x -&gt; 3:  does not exist (left: -oo, right: oo)
+</pre></div>
+</div>
+<p><em>Read it:</em> the first two answers are the ones we found by factoring. In Python, <code class="docutils literal notranslate"><span class="pre">log(2)</span></code> means the natural logarithm, <span class="math notranslate nohighlight">\(\ln 2\)</span>. The symbol <code class="docutils literal notranslate"><span class="pre">oo</span></code> means that the values grow without bound, so the last limit does not exist.</p>
+<p>Python gives the answer, not the reasons. On a test you show the factoring and the steps yourself.</p>
+<div class="warning admonition">
+<p class="admonition-title">If Python shows an error</p>
+<p>Read the <em>last</em> line of the message first.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Last line starts with</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ZeroDivisionError</span></code></p></td>
+<td><p>You computed <span class="math notranslate nohighlight">\(f(a)\)</span> itself, and the denominator is 0</p></td>
+<td><p>Use values near <span class="math notranslate nohighlight">\(a\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">SyntaxError</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">2x</span></code> in place of <code class="docutils literal notranslate"><span class="pre">2*x</span></code>, or a missing parenthesis</p></td>
+<td><p>Write every <code class="docutils literal notranslate"><span class="pre">*</span></code>, and count the parentheses</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">TypeError</span></code> with <code class="docutils literal notranslate"><span class="pre">^</span></code> in it</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">x^2</span></code> in place of <code class="docutils literal notranslate"><span class="pre">x**2</span></code></p></td>
+<td><p>Use <code class="docutils literal notranslate"><span class="pre">**</span></code> for powers</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">NameError</span></code></p></td>
+<td><p>Part of the block was not copied</p></td>
+<td><p>Copy the whole block again, from the first <code class="docutils literal notranslate"><span class="pre">import</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">IndentationError</span></code></p></td>
+<td><p>The spaces at the start of a line were lost</p></td>
+<td><p>Copy the block again, and keep the spaces</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><strong>Try it.</strong> In Python Example 1, change the function to <code class="docutils literal notranslate"><span class="pre">(x**2</span> <span class="pre">-</span> <span class="pre">16)</span> <span class="pre">/</span> <span class="pre">(x</span> <span class="pre">-</span> <span class="pre">4)</span></code> and change <code class="docutils literal notranslate"><span class="pre">a</span></code> to 4. What limit does the table suggest?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p>The values on the left are 7.9, 7.99 and 7.999. The values on the right are 8.1, 8.01 and 8.001. The limit appears to be 8, as in Exercise 8.</p>
+</div>
+</section>
+<section id="explore-real-data-the-missing-month">
+<h2>11.1.10 Explore real data: the missing month<a class="headerlink" href="#explore-real-data-the-missing-month" title="Link to this heading">#</a></h2>
+<p>Here is the unemployment rate from the opening. Let <span class="math notranslate nohighlight">\(t\)</span> be the number of months after October 2025, so October is <span class="math notranslate nohighlight">\(t = 0\)</span>. Let <span class="math notranslate nohighlight">\(U(t)\)</span> be the rate in percent.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Month</p></th>
+<th class="head"><p>Jul 2025</p></th>
+<th class="head"><p>Aug</p></th>
+<th class="head"><p>Sep</p></th>
+<th class="head"><p><strong>Oct</strong></p></th>
+<th class="head"><p>Nov</p></th>
+<th class="head"><p>Dec</p></th>
+<th class="head"><p>Jan 2026</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(t\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-3\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-2\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-1\)</span></p></td>
+<td><p><strong>0</strong></p></td>
+<td><p>1</p></td>
+<td><p>2</p></td>
+<td><p>3</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(U(t)\)</span> (percent)</p></td>
+<td><p>4.3</p></td>
+<td><p>4.3</p></td>
+<td><p>4.4</p></td>
+<td><p><strong>no value</strong></p></td>
+<td><p>4.5</p></td>
+<td><p>4.4</p></td>
+<td><p>4.3</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Example 11.1.11 (A line with a hole).</strong> Use the two closest months to model the rate near October. What limit does the model give at <span class="math notranslate nohighlight">\(t = 0\)</span>?</p>
+<p><em>Solution.</em> The line through <span class="math notranslate nohighlight">\((-1, 4.4)\)</span> and <span class="math notranslate nohighlight">\((1, 4.5)\)</span> has slope</p>
+<div class="math notranslate nohighlight">
+\[\frac{4.5 - 4.4}{1 - (-1)} = \frac{0.1}{2} = 0.05,\]</div>
+<p>and it is <span class="math notranslate nohighlight">\(L(t) = 4.45 + 0.05t\)</span>. Leave out <span class="math notranslate nohighlight">\(t = 0\)</span>, because October has no value. Then</p>
+<div class="math notranslate nohighlight">
+\[\lim_{t \to 0} L(t) = 4.45 + 0.05(0) = 4.45.\]</div>
+<p><img alt="Unemployment rate for July 2025 to January 2026 with no point for October, and a line through September and November with an open circle at 4.45" src="../_images/fig_11_4_missing.png" /></p>
+<p><em>Figure 11.4. The rates with the line through September and November. The open circle is the limit of the model, 4.45. It is not a data value.</em></p>
+<p><strong>What the limit does and does not say.</strong> The number 4.45 is the limit of <em>our model</em>. It is not the October unemployment rate, which nobody measured. Monthly data can come only within one month of October, while a true limit needs values as close as we like. A model fills that gap with an assumption: here, that the rate changed along a line.</p>
+<p><strong>Python Example 4 (The missing month).</strong> This block stores the rates in a table, finds the empty month, computes the model and draws the graph.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># U.S. unemployment rate in percent (UNRATE, from FRED). None means no data.</span>
+<span class="n">data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+    <span class="s2">"month"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"Jul"</span><span class="p">,</span> <span class="s2">"Aug"</span><span class="p">,</span> <span class="s2">"Sep"</span><span class="p">,</span> <span class="s2">"Oct"</span><span class="p">,</span> <span class="s2">"Nov"</span><span class="p">,</span> <span class="s2">"Dec"</span><span class="p">,</span> <span class="s2">"Jan"</span><span class="p">],</span>
+    <span class="s2">"t"</span><span class="p">:</span> <span class="p">[</span><span class="o">-</span><span class="mi">3</span><span class="p">,</span> <span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">],</span>
+    <span class="s2">"rate"</span><span class="p">:</span> <span class="p">[</span><span class="mf">4.3</span><span class="p">,</span> <span class="mf">4.3</span><span class="p">,</span> <span class="mf">4.4</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="mf">4.5</span><span class="p">,</span> <span class="mf">4.4</span><span class="p">,</span> <span class="mf">4.3</span><span class="p">],</span>
+<span class="p">})</span>
+<span class="n">t1</span><span class="p">,</span> <span class="n">t2</span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span>                           <span class="c1"># CHANGE the two months for the line</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Months with no data:"</span><span class="p">,</span> <span class="nb">list</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="n">data</span><span class="p">[</span><span class="s2">"rate"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()][</span><span class="s2">"month"</span><span class="p">]))</span>
+
+<span class="n">rate</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"t"</span><span class="p">)[</span><span class="s2">"rate"</span><span class="p">]</span>
+<span class="n">slope</span> <span class="o">=</span> <span class="p">(</span><span class="n">rate</span><span class="p">[</span><span class="n">t2</span><span class="p">]</span> <span class="o">-</span> <span class="n">rate</span><span class="p">[</span><span class="n">t1</span><span class="p">])</span> <span class="o">/</span> <span class="p">(</span><span class="n">t2</span> <span class="o">-</span> <span class="n">t1</span><span class="p">)</span>
+<span class="n">model_limit</span> <span class="o">=</span> <span class="n">rate</span><span class="p">[</span><span class="n">t1</span><span class="p">]</span> <span class="o">+</span> <span class="n">slope</span> <span class="o">*</span> <span class="p">(</span><span class="mi">0</span> <span class="o">-</span> <span class="n">t1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Slope of the line: </span><span class="si">{</span><span class="n">slope</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> percentage points per month"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Limit of the model as t approaches 0: </span><span class="si">{</span><span class="n">model_limit</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> percent"</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">([</span><span class="n">t1</span><span class="p">,</span> <span class="n">t2</span><span class="p">],</span> <span class="p">[</span><span class="n">rate</span><span class="p">[</span><span class="n">t1</span><span class="p">],</span> <span class="n">rate</span><span class="p">[</span><span class="n">t2</span><span class="p">]],</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"model"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="s2">"t"</span><span class="p">],</span> <span class="n">data</span><span class="p">[</span><span class="s2">"rate"</span><span class="p">],</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"data"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">model_limit</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">markerfacecolor</span><span class="o">=</span><span class="s2">"white"</span><span class="p">,</span> <span class="n">markeredgecolor</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"limit of the model"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xticks</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="s2">"t"</span><span class="p">],</span> <span class="n">data</span><span class="p">[</span><span class="s2">"month"</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"month (July 2025 to January 2026)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"unemployment rate (percent)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Months with no data: ['Oct']
+Slope of the line: 0.050 percentage points per month
+Limit of the model as t approaches 0: 4.45 percent
+</pre></div>
+</div>
+<p><img alt="Python graph of the seven months with a gap at October, a red line from September to November and an open circle at 4.45" src="../_images/py_11_1_4.png" /></p>
+<p><em>Read it:</em> Python found the empty month by itself. The slope and the limit agree with Example 11.1.11. You can also use this block for Exercise 24: change <code class="docutils literal notranslate"><span class="pre">t1,</span> <span class="pre">t2</span> <span class="pre">=</span> <span class="pre">-1,</span> <span class="pre">1</span></code> to <code class="docutils literal notranslate"><span class="pre">t1,</span> <span class="pre">t2</span> <span class="pre">=</span> <span class="pre">-2,</span> <span class="pre">2</span></code>.</p>
+<p><em>Data source:</em> U.S. Bureau of Labor Statistics, Unemployment Rate (UNRATE), seasonally adjusted, from <a class="reference external" href="https://fred.stlouisfed.org/series/UNRATE">FRED, Federal Reserve Bank of St. Louis</a>, accessed December 28, 2026. The reason for the missing month is in the Bureau’s <a class="reference external" href="https://www.bls.gov/news.release/archives/empsit_01092026.htm">Employment Situation release for December 2025</a>. The model is our own.</p>
+</section>
+<section id="exercises">
+<h2>11.1.11 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic">
+<li><p>True or false: if <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} f(x) = 5\)</span>, then <span class="math notranslate nohighlight">\(f(2) = 5\)</span>.</p></li>
+<li><p>Use the table to estimate <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 3} k(x)\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p>2.9</p></th>
+<th class="head"><p>2.99</p></th>
+<th class="head"><p>3.01</p></th>
+<th class="head"><p>3.1</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(k(x)\)</span></p></td>
+<td><p>10.7</p></td>
+<td><p>10.97</p></td>
+<td><p>11.03</p></td>
+<td><p>11.3</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p>You substitute <span class="math notranslate nohighlight">\(x = a\)</span> and get <span class="math notranslate nohighlight">\(\frac00\)</span>. What do you know about the limit?</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>Find each limit. If it does not exist, say why.</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 3} (2x^2 - 4x + 1)\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -1} (x^3 + 5x)\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 6} \sqrt{2x + 4}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} \frac{x^2 + 3x}{x + 8}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} \frac{x^2 - 16}{x - 4}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -5} \frac{x^2 + 3x - 10}{x + 5}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 1} \frac{x^2 - 6x + 5}{x^2 - 1}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 0} \frac{x^2 + 7x}{3x}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} \frac{x + 4}{x - 2}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 3} \frac{3x^2 - 8x - 3}{x - 3}\)</span></p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p>The functions and prices in this part are made up.</p>
+<ol class="arabic simple" start="14">
+<li><p><strong>Average cost.</strong> The cost of <span class="math notranslate nohighlight">\(x\)</span> candles is <span class="math notranslate nohighlight">\(C(x) = 0.1x^2 + 4x + 150\)</span> dollars. The average cost is <span class="math notranslate nohighlight">\(\bar{C}(x) = \frac{C(x)}{x}\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 50} \bar{C}(x)\)</span>, with units.</p></li>
+<li><p><strong>A few more candles.</strong> For the same <span class="math notranslate nohighlight">\(C(x)\)</span>, find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 10} \frac{C(x) - C(10)}{x - 10}\)</span>. Give the units, and say in one sentence what the number means.</p></li>
+<li><p><strong>Parking.</strong> A garage charges $4 for up to 1 hour, and $7 for more than 1 hour and up to 2 hours. Let <span class="math notranslate nohighlight">\(G(t)\)</span> be the price for <span class="math notranslate nohighlight">\(t\)</span> hours. Find each limit, if it exists: (a) <span class="math notranslate nohighlight">\(\displaystyle\lim_{t \to 0.5} G(t)\)</span>, (b) <span class="math notranslate nohighlight">\(\displaystyle\lim_{t \to 1} G(t)\)</span>, (c) <span class="math notranslate nohighlight">\(\displaystyle\lim_{t \to 1.5} G(t)\)</span>.</p></li>
+<li><p><strong>Profit.</strong> The profit from <span class="math notranslate nohighlight">\(x\)</span> items is <span class="math notranslate nohighlight">\(P(x) = -0.2x^2 + 30x - 400\)</span> dollars. Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 40} P(x)\)</span>, with units.</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="18">
+<li><p><strong>Valid or invalid?</strong> “The value <span class="math notranslate nohighlight">\(f(4)\)</span> is undefined, so <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} f(x)\)</span> does not exist.”</p></li>
+<li><p><strong>Find the mistake.</strong> A student writes <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} \frac{x^2 - 16}{x - 4} = \frac00 = 0\)</span>. What is wrong?</p></li>
+<li><p><strong>Find the mistake.</strong> For <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} \frac{x^2 + 3}{x + 3}\)</span>, a student cancels the 3s, gets <span class="math notranslate nohighlight">\(\frac{x^2}{x} = x\)</span>, and answers 2. Find the correct limit.</p></li>
+<li><p>Explain why we may cancel <span class="math notranslate nohighlight">\(x - a\)</span> in a limit, even though <span class="math notranslate nohighlight">\(x - a = 0\)</span> when <span class="math notranslate nohighlight">\(x = a\)</span>.</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="22">
+<li><p><strong>Table.</strong> Use Python Example 1 or a calculator to complete the table to five decimal places. Then estimate <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 0} \frac{3^x - 1}{x}\)</span> to two decimal places.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(-0.01\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(-0.001\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0.001\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0.01\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\dfrac{3^x - 1}{x}\)</span></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> Use Figure 11.5 to find (a) <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -1} q(x)\)</span>, (b) <span class="math notranslate nohighlight">\(q(-1)\)</span>, (c) <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 0} q(x)\)</span>, (d) <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} q(x)\)</span>, and (e) <span class="math notranslate nohighlight">\(q(2)\)</span>.</p>
+<p><img alt="The graph of q has an open circle at (-1, 2) and no dot there. At x = 2 it jumps from an open circle at (2, -1) to a filled dot at (2, 1)" src="../_images/fig_11_5_exercise.png" /></p>
+<p><em>Figure 11.5. The function <span class="math notranslate nohighlight">\(q\)</span> for Exercise 23.</em></p>
+</li>
+<li><p><strong>Real data.</strong> In Section 11.1.10, use August <span class="math notranslate nohighlight">\((-2, 4.3)\)</span> and December <span class="math notranslate nohighlight">\((2, 4.4)\)</span> in place of September and November. Find the line and its limit as <span class="math notranslate nohighlight">\(t \to 0\)</span>. Why is the answer different from 4.45? Which one would you trust more?</p></li>
+<li><p><strong>Draw.</strong> Sketch the graph of a function with <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} f(x) = 4\)</span> and <span class="math notranslate nohighlight">\(f(2) = 1\)</span>.</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="26">
+<li><p>Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} \frac{\sqrt{x + 5} - 3}{x - 4}\)</span>. (Multiply the numerator and the denominator by <span class="math notranslate nohighlight">\(\sqrt{x + 5} + 3\)</span>.)</p></li>
+<li><p>Find the number <span class="math notranslate nohighlight">\(k\)</span> for which <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} \frac{x^2 + kx - 12}{x - 4}\)</span> exists. Then find the limit.</p></li>
+<li><p>Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{h \to 0} \frac{(5 + h)^2 - 25}{h}\)</span>.</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check</p>
+<p><strong>1.</strong> False. The limit depends only on values near 2. The value <span class="math notranslate nohighlight">\(f(2)\)</span> may be different, or it may not exist.</p>
+<p><strong>2.</strong> The values approach 11 from both sides, so the limit appears to be 11.</p>
+<p><strong>3.</strong> Nothing yet. The limit may exist or not. Factor, cancel and substitute again.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(2(9) - 4(3) + 1 = 18 - 12 + 1 = 7\)</span>.</p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\((-1)^3 + 5(-1) = -1 - 5 = -6\)</span>.</p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(\sqrt{2(6) + 4} = \sqrt{16} = 4\)</span>.</p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\frac{4 + 6}{2 + 8} = \frac{10}{10} = 1\)</span>.</p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>, so factor:</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to 4} \frac{\enclose{box}{(x - 4)}(x + 4)}{\enclose{box}{(x - 4)}} = \lim_{x \to 4} (x + 4) = 8.\]</div>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>, so factor:</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to -5} \frac{\enclose{box}{(x + 5)}(x - 2)}{\enclose{box}{(x + 5)}} = \lim_{x \to -5} (x - 2) = -7.\]</div>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>, so factor:</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to 1} \frac{\enclose{box}{(x - 1)}(x - 5)}{\enclose{box}{(x - 1)}(x + 1)} = \lim_{x \to 1} \frac{x - 5}{x + 1} = \frac{-4}{2} = -2.\]</div>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>, so factor:</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to 0} \frac{\enclose{box}{x}\,(x + 7)}{3\,\enclose{box}{x}} = \lim_{x \to 0} \frac{x + 7}{3} = \frac73.\]</div>
+<p><strong>12.</strong> Substitution gives <span class="math notranslate nohighlight">\(\frac60\)</span>. The limit does not exist. The values are large and negative on the left of 2, and large and positive on the right.</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>, so factor:</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to 3} \frac{(3x + 1)\enclose{box}{(x - 3)}}{\enclose{box}{(x - 3)}} = \lim_{x \to 3} (3x + 1) = 10.\]</div>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(C(50) = 0.1(2500) + 200 + 150 = 600\)</span>, so <span class="math notranslate nohighlight">\(\bar{C}(50) = \frac{600}{50} = 12\)</span>. The limit is $12 per candle.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(C(10) = 10 + 40 + 150 = 200\)</span>. Then</p>
+<div class="math notranslate nohighlight">
+\[C(x) - 200 = 0.1x^2 + 4x - 50 = 0.1(x^2 + 40x - 500) = 0.1(x - 10)(x + 50),\]</div>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to 10} \frac{0.1\,\enclose{box}{(x - 10)}(x + 50)}{\enclose{box}{(x - 10)}} = 0.1(60) = 6.\]</div>
+<p>The limit is $6 per candle. When about 10 candles are made, one more candle costs about $6.</p>
+<p><strong>16.</strong> (a) 4. (b) Does not exist: the price is 4 just before 1 hour and 7 just after. (c) 7.</p>
+<p><strong>17.</strong> <span class="math notranslate nohighlight">\(-0.2(1600) + 1200 - 400 = -320 + 1200 - 400 = 480\)</span>. The limit is $480.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding</p>
+<p><strong>18.</strong> Invalid. The limit does not use <span class="math notranslate nohighlight">\(f(4)\)</span>. In Example 11.1.1, <span class="math notranslate nohighlight">\(f(3)\)</span> is undefined and the limit is 7.</p>
+<p><strong>19.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span> is not a number, so it is not equal to 0. It means that more algebra is needed. The limit is 8 (Exercise 8).</p>
+<p><strong>20.</strong> The 3s are terms, not factors, so they do not cancel. Substitute: <span class="math notranslate nohighlight">\(\frac{2^2 + 3}{2 + 3} = \frac75\)</span>.</p>
+<p><strong>21.</strong> In a limit as <span class="math notranslate nohighlight">\(x \to a\)</span> we use only values with <span class="math notranslate nohighlight">\(x \neq a\)</span>. For these, <span class="math notranslate nohighlight">\(x - a\)</span> is not 0, so dividing by it is allowed.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs</p>
+<p><strong>22.</strong> The values are 1.09260, 1.09801, 1.09922 and 1.10467. The limit is about 1.10. (The exact value is <span class="math notranslate nohighlight">\(\ln 3 \approx 1.0986\)</span>.)</p>
+<p><strong>23.</strong> (a) 2. (b) Undefined: there is an open circle and no dot. (c) 1. (d) Does not exist: the left side leads to <span class="math notranslate nohighlight">\(-1\)</span> and the right side to 1. (e) 1.</p>
+<p><strong>24.</strong> The slope is <span class="math notranslate nohighlight">\(\frac{4.4 - 4.3}{2 - (-2)} = 0.025\)</span>. The midpoint of the two points is at <span class="math notranslate nohighlight">\(t = 0\)</span>, so the line is <span class="math notranslate nohighlight">\(4.35 + 0.025t\)</span> and the limit is 4.35. The answer changed because a different model was used. September and November are closer to October, so 4.45 uses better evidence for a limit. Neither number is the October rate.</p>
+<p><strong>25.</strong> Answers vary. The curve must lead to height 4 from both sides of <span class="math notranslate nohighlight">\(x = 2\)</span>, with an open circle at <span class="math notranslate nohighlight">\((2, 4)\)</span> and a filled dot at <span class="math notranslate nohighlight">\((2, 1)\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge</p>
+<p><strong>26.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>. Multiply as suggested:</p>
+<div class="math notranslate nohighlight">
+\[\frac{\sqrt{x + 5} - 3}{x - 4} \cdot \frac{\sqrt{x + 5} + 3}{\sqrt{x + 5} + 3} = \frac{(x + 5) - 9}{(x - 4)(\sqrt{x + 5} + 3)} = \frac{\enclose{box}{(x - 4)}}{\enclose{box}{(x - 4)}(\sqrt{x + 5} + 3)}.\]</div>
+<p>The limit is <span class="math notranslate nohighlight">\(\frac{1}{\sqrt9 + 3} = \frac16\)</span>.</p>
+<p><strong>27.</strong> The denominator is 0 at <span class="math notranslate nohighlight">\(x = 4\)</span>, so the numerator must also be 0 there: <span class="math notranslate nohighlight">\(16 + 4k - 12 = 0\)</span>, which gives <span class="math notranslate nohighlight">\(k = -1\)</span>. Then</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to 4} \frac{\enclose{box}{(x - 4)}(x + 3)}{\enclose{box}{(x - 4)}} = 7.\]</div>
+<p><strong>28.</strong></p>
+<div class="math notranslate nohighlight">
+\[\lim_{h \to 0} \frac{25 + 10h + h^2 - 25}{h} = \lim_{h \to 0} \frac{\enclose{box}{h}\,(10 + h)}{\enclose{box}{h}} = \lim_{h \to 0} (10 + h) = 10.\]</div>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>11.1.12 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>The <strong>limit</strong> of <span class="math notranslate nohighlight">\(f(x)\)</span> as <span class="math notranslate nohighlight">\(x\)</span> approaches <span class="math notranslate nohighlight">\(a\)</span> is the one number that <span class="math notranslate nohighlight">\(f(x)\)</span> approaches from both sides. It does not depend on <span class="math notranslate nohighlight">\(f(a)\)</span>. You can estimate a limit with a <strong>table</strong> or a <strong>graph</strong>, and you can often find it exactly with <strong>algebra</strong>. Substitute first. If you get a number, that is the limit. If you get <span class="math notranslate nohighlight">\(\frac00\)</span>, factor, cancel the common factor and substitute again. If you get a nonzero number over 0, the limit does not exist. A limit also fails to exist when the two sides approach different numbers.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for a classmate: <em>How can a function have a limit at a point where it has no value?</em> Use the words <strong>near</strong>, <strong>both sides</strong> and <strong>hole</strong>.</p>
+</div>
+<p><strong>Looking ahead.</strong> In Example 11.1.9 the two sides disagreed. Section 11.2 gives each side its own limit, and it describes what happens when values grow without bound.</p>
+<p><em>Parallel reading:</em> E-text, Section 11.1 (Limits).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch11"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../index.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Calculus for Business and Social Sciences I</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="02-one-sided-limits.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">11.2 One-Sided Limits and Limits Involving Infinity</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-a-limit-says">11.1.1 What a limit says</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#read-a-limit-from-a-graph">11.1.2 Read a limit from a graph</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#properties-of-limits">11.1.3 Properties of limits</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#algebra-you-need-factoring">11.1.4 Algebra you need: factoring</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-substitution-gives-frac-0-0">11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-a-limit-does-not-exist">11.1.6 When a limit does not exist</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-limit-in-business-the-cost-of-a-few-more-items">11.1.7 A limit in business: the cost of a few more items</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">11.1.8 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-a-limit-with-the-ti-84">Check a limit with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">11.1.9 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-the-missing-month">11.1.10 Explore real data: the missing month</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">11.1.11 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">11.1.12 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

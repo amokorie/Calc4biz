@@ -1,0 +1,1277 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>13.4 Area and the Definite Integral &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch13/04-definite-integral';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="13.5 The Fundamental Theorem of Calculus" href="05-fundamental-theorem.html" />
+    <link rel="prev" title="13.2 Integration by Substitution" href="02-substitution.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch13/04-definite-integral.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>13.4 Area and the Definite Integral</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-total-is-an-area">13.4.1 A total is an area</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#estimating-with-rectangles">13.4.2 Estimating with rectangles</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#more-rectangles-better-estimates">13.4.3 More rectangles, better estimates</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-definite-integral">13.4.4 The definite integral</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exact-values-from-geometry">13.4.5 Exact values from geometry</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#area-below-the-axis">13.4.6 Area below the axis</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rules-for-definite-integrals">13.4.7 Rules for definite integrals</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#totals-from-a-table">13.4.8 Totals from a table</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">13.4.9 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#definite-integrals-with-the-ti-84">Definite integrals with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">13.4.10 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-carbon-dioxide">13.4.11 Explore real data: carbon dioxide</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">13.4.12 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">13.4.13 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="area-and-the-definite-integral">
+<h1>13.4 Area and the Definite Integral<a class="headerlink" href="#area-and-the-definite-integral" title="Link to this heading">#</a></h1>
+<p>In 2025, the United States put about 5.0 billion tonnes of carbon dioxide into the air from fuels and industry. In 2000 it was 6.0 billion tonnes. The amount per year went down. But the gas stays in the air for a very long time. So the climate reacts to the <em>total</em> over many years, and not only to the amount of one year.</p>
+<p>How do you find a total when the rate changes all the time? This section gives an answer that you can see: the total is an <em>area</em> under the graph of the rate. You can always estimate this area with rectangles, even if you have no formula at all.</p>
+<!-- photo -->
+<figure class="align-default" id="id1">
+<img alt="A tall chimney with large dark clouds of smoke in front of the sky" src="../_images/smoke.jpg" />
+<figcaption>
+<p><span class="caption-number">Fig. 16 </span><span class="caption-text">A chimney of a power plant in Helsinki, Finland. Photo: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Smoke_plume_from_power_plant_chimney.jpg">Pöllö</a>, <a class="reference external" href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<!-- /photo -->
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>13.4.1 A total is an area</p></li>
+<li><p>13.4.2 Estimating with rectangles</p></li>
+<li><p>13.4.3 More rectangles, better estimates</p></li>
+<li><p>13.4.4 The definite integral</p></li>
+<li><p>13.4.5 Exact values from geometry</p></li>
+<li><p>13.4.6 Area below the axis</p></li>
+<li><p>13.4.7 Rules for definite integrals</p></li>
+<li><p>13.4.8 Totals from a table</p></li>
+<li><p>13.4.9 Step-by-step calculations</p></li>
+<li><p>13.4.10 Use Python</p></li>
+<li><p>13.4.11 Explore real data: carbon dioxide</p></li>
+<li><p>13.4.12 Exercises</p></li>
+<li><p>13.4.13 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>why the area under a rate is a total;</p></li>
+<li><p>what the definite integral is, and why it can be negative.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>estimate an area with left, right and midpoint rectangles;</p></li>
+<li><p>find some definite integrals with triangles, rectangles and circles;</p></li>
+<li><p>use the rules for definite integrals;</p></li>
+<li><p>find a total from a table of rates, with its unit.</p></li>
+</ul>
+</div>
+<section id="a-total-is-an-area">
+<h2>13.4.1 A total is an area<a class="headerlink" href="#a-total-is-an-area" title="Link to this heading">#</a></h2>
+<p>A machine fills 30 bottles per minute. In 4 minutes it fills <span class="math notranslate nohighlight">\(30 \cdot 4 = 120\)</span> bottles. On a graph, this product is the area of a rectangle: height 30, width 4.</p>
+<p>If the machine speeds up, the area still gives the total. In the second graph, the rate goes from 10 to 50 bottles per minute. The area is a trapezoid: <span class="math notranslate nohighlight">\(\dfrac{10 + 50}{2} \cdot 4 = 120\)</span> bottles.</p>
+<p><img alt="Two graphs of a rate. On the left, a rectangle under a horizontal line at 30. On the right, a trapezoid under a line that rises from 10 to 50" src="../_images/fig_13_4_totals.png" /></p>
+<p><em>Figure 13.4. The shaded area is the number of bottles. (The numbers are made up.)</em></p>
+<p><strong>The unit of the area</strong> is the unit of the height times the unit of the width: <span class="math notranslate nohighlight">\(\dfrac{\text{bottles}}{\text{minute}} \cdot \text{minutes} = \text{bottles}\)</span>.</p>
+</section>
+<section id="estimating-with-rectangles">
+<h2>13.4.2 Estimating with rectangles<a class="headerlink" href="#estimating-with-rectangles" title="Link to this heading">#</a></h2>
+<p>What if the top is a curve? Then cut the area into thin strips, and replace each strip by a rectangle.</p>
+<div class="admonition-method-13-4-1-riemann-sums admonition">
+<p class="admonition-title">Method 13.4.1 (Riemann sums)</p>
+<p>To estimate the area under <span class="math notranslate nohighlight">\(f\)</span> from <span class="math notranslate nohighlight">\(x = a\)</span> to <span class="math notranslate nohighlight">\(x = b\)</span> with <span class="math notranslate nohighlight">\(n\)</span> rectangles:</p>
+<ol class="arabic simple">
+<li><p>Find the width <span class="math notranslate nohighlight">\(\Delta x = \dfrac{b - a}{n}\)</span>.</p></li>
+<li><p>In each strip, choose one <span class="math notranslate nohighlight">\(x\)</span>: the left end, the right end, or the middle.</p></li>
+<li><p>Find the heights <span class="math notranslate nohighlight">\(f(x)\)</span> at these points.</p></li>
+<li><p>Add the heights, and multiply by <span class="math notranslate nohighlight">\(\Delta x\)</span>.</p></li>
+</ol>
+</div>
+<p>A sum like this is called a <strong>Riemann sum</strong>, after the mathematician Bernhard Riemann.</p>
+<p><strong>Example 13.4.1.</strong> Estimate the area under <span class="math notranslate nohighlight">\(f(x) = x^2 + 1\)</span> from 0 to 4 with <span class="math notranslate nohighlight">\(n = 4\)</span>: (a) left ends (b) right ends (c) midpoints.</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(\Delta x = \dfrac{4 - 0}{4} = 1\)</span>.</p>
+<p>(a) Left ends 0, 1, 2, 3: <span class="math notranslate nohighlight">\(\quad (1 + 2 + 5 + 10) \cdot 1 = 18\)</span></p>
+<p>(b) Right ends 1, 2, 3, 4: <span class="math notranslate nohighlight">\(\quad (2 + 5 + 10 + 17) \cdot 1 = 34\)</span></p>
+<p>(c) Midpoints 0.5, 1.5, 2.5, 3.5: <span class="math notranslate nohighlight">\(\quad (1.25 + 3.25 + 7.25 + 13.25) \cdot 1 = 25\)</span></p>
+<p><img alt="Two graphs of the same rising curve with four rectangles. On the left, the rectangles are below the curve. On the right, they go above it" src="../_images/fig_13_5_left_right.png" /></p>
+<p><em>Figure 13.5. The left sum is too small and the right sum is too large, because this function is increasing.</em></p>
+<p>So the true area is between 18 and 34. The midpoints usually give the best estimate, because each rectangle is too high on one side and too low on the other.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>One end too many.</strong> Four rectangles need four heights, not five. The left sum leaves out the last point, and the right sum leaves out the first one.</p>
+<p><strong>Forgetting <span class="math notranslate nohighlight">\(\Delta x\)</span>.</strong> The sum of the heights is not an area yet. In Example 13.4.1 the width is 1, so you do not see the mistake there.</p>
+</div>
+<p><strong>Quick Check 1.</strong> Estimate the area under <span class="math notranslate nohighlight">\(f(x) = 2x\)</span> from 0 to 6 with 3 rectangles and left ends.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p><span class="math notranslate nohighlight">\(\Delta x = 2\)</span> and the left ends are 0, 2, 4. The sum is <span class="math notranslate nohighlight">\((0 + 4 + 8) \cdot 2 = 24\)</span>. (The exact area is a triangle, 36.)</p>
+</div>
+</section>
+<section id="more-rectangles-better-estimates">
+<h2>13.4.3 More rectangles, better estimates<a class="headerlink" href="#more-rectangles-better-estimates" title="Link to this heading">#</a></h2>
+<p>The table shows the sums for <span class="math notranslate nohighlight">\(f(x) = x^2 + 1\)</span> from 0 to 4 with more and more rectangles.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(n\)</span></p></th>
+<th class="head"><p>4</p></th>
+<th class="head"><p>10</p></th>
+<th class="head"><p>100</p></th>
+<th class="head"><p>1000</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Left sum</p></td>
+<td><p>18</p></td>
+<td><p>22.240</p></td>
+<td><p>25.014</p></td>
+<td><p>25.301</p></td>
+</tr>
+<tr class="row-odd"><td><p>Right sum</p></td>
+<td><p>34</p></td>
+<td><p>28.640</p></td>
+<td><p>25.654</p></td>
+<td><p>25.365</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Both rows come closer to the same number, about 25.33. This number is the exact area. It is a <em>limit</em>, just as the derivative is a limit.</p>
+</section>
+<section id="the-definite-integral">
+<h2>13.4.4 The definite integral<a class="headerlink" href="#the-definite-integral" title="Link to this heading">#</a></h2>
+<div class="admonition-definition-13-4-2-definite-integral admonition">
+<p class="admonition-title">Definition 13.4.2 (Definite integral)</p>
+<p>Let <span class="math notranslate nohighlight">\(f\)</span> be continuous from <span class="math notranslate nohighlight">\(a\)</span> to <span class="math notranslate nohighlight">\(b\)</span>. The <strong>definite integral</strong> of <span class="math notranslate nohighlight">\(f\)</span> from <span class="math notranslate nohighlight">\(a\)</span> to <span class="math notranslate nohighlight">\(b\)</span> is the limit of the Riemann sums:</p>
+<div class="math notranslate nohighlight">
+\[\int_a^b f(x)\,dx = \lim_{n \to \infty}\big(f(x_1) + f(x_2) + \cdots + f(x_n)\big) \cdot \Delta x\]</div>
+<p>The numbers <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span> are the <strong>limits of integration</strong>.</p>
+</div>
+<p>The sign <span class="math notranslate nohighlight">\(\int\)</span> is an old letter S, for “sum”. And <span class="math notranslate nohighlight">\(dx\)</span> reminds you of <span class="math notranslate nohighlight">\(\Delta x\)</span>, the width of a very thin rectangle.</p>
+<p>From the table, <span class="math notranslate nohighlight">\(\displaystyle\int_0^4 (x^2 + 1)\,dx \approx 25.33\)</span>. The exact value is <span class="math notranslate nohighlight">\(\dfrac{76}{3}\)</span>. Section 13.5 shows how to find it in one line.</p>
+<p><strong>Do not mix up the two kinds of integrals.</strong></p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p>Indefinite integral</p></th>
+<th class="head"><p>Definite integral</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Looks like</p></td>
+<td><p><span class="math notranslate nohighlight">\(\int 2x\,dx\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\int_0^3 2x\,dx\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Is</p></td>
+<td><p>a family of functions, <span class="math notranslate nohighlight">\(x^2 + C\)</span></p></td>
+<td><p>one number, 9</p></td>
+</tr>
+<tr class="row-even"><td><p>Tells you</p></td>
+<td><p>which functions have this derivative</p></td>
+<td><p>a total, or an area</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="exact-values-from-geometry">
+<h2>13.4.5 Exact values from geometry<a class="headerlink" href="#exact-values-from-geometry" title="Link to this heading">#</a></h2>
+<p>If the graph makes a simple shape, use its area formula.</p>
+<p><strong>Example 13.4.2.</strong> Find: (a) <span class="math notranslate nohighlight">\(\displaystyle\int_0^3 2x\,dx\)</span> (b) <span class="math notranslate nohighlight">\(\displaystyle\int_0^6 (2x + 1)\,dx\)</span> (c) <span class="math notranslate nohighlight">\(\displaystyle\int_{-3}^{3} \sqrt{9 - x^2}\,dx\)</span></p>
+<p><em>Solution.</em></p>
+<p>(a) A triangle with base 3 and height 6: <span class="math notranslate nohighlight">\(\dfrac12 \cdot 3 \cdot 6 = 9\)</span>.</p>
+<p>(b) A trapezoid. The heights are 1 and 13, and the width is 6: <span class="math notranslate nohighlight">\(\dfrac{1 + 13}{2} \cdot 6 = 42\)</span>.</p>
+<p>(c) <span class="math notranslate nohighlight">\(y = \sqrt{9 - x^2}\)</span> is the upper half of a circle with radius 3: <span class="math notranslate nohighlight">\(\dfrac12 \pi \cdot 3^2 = 4.5\pi \approx 14.14\)</span>.</p>
+<p><strong>Quick Check 2.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int_2^7 4\,dx\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p>A rectangle with width 5 and height 4: the integral is 20.</p>
+</div>
+</section>
+<section id="area-below-the-axis">
+<h2>13.4.6 Area below the axis<a class="headerlink" href="#area-below-the-axis" title="Link to this heading">#</a></h2>
+<p>Where <span class="math notranslate nohighlight">\(f(x)\)</span> is negative, the heights in the Riemann sum are negative too. So these parts count as <em>minus</em> area.</p>
+<div class="admonition-rule-13-4-3-signed-area admonition">
+<p class="admonition-title">Rule 13.4.3 (Signed area)</p>
+<p><span class="math notranslate nohighlight">\(\displaystyle\int_a^b f(x)\,dx\)</span> = (area above the <span class="math notranslate nohighlight">\(x\)</span>-axis) <span class="math notranslate nohighlight">\(-\)</span> (area below the <span class="math notranslate nohighlight">\(x\)</span>-axis)</p>
+</div>
+<p><strong>Example 13.4.3 (Money in an account).</strong> Money goes into an account at the rate <span class="math notranslate nohighlight">\(f(t) = 4 - 2t\)</span> thousand dollars per month. When the rate is negative, money goes out. (The numbers are made up.) Find <span class="math notranslate nohighlight">\(\displaystyle\int_0^5 (4 - 2t)\,dt\)</span>, and explain it.</p>
+<p><img alt="A falling line from 4 to minus 6. The triangle above the axis from 0 to 2 is marked plus 4. The triangle below the axis from 2 to 5 is marked minus 9" src="../_images/fig_13_6_signed.png" /></p>
+<p><em>Figure 13.6. The part above the axis counts as plus, and the part below as minus.</em></p>
+<p><em>Solution.</em> The line crosses the axis at <span class="math notranslate nohighlight">\(t = 2\)</span>. The first triangle has the area <span class="math notranslate nohighlight">\(\frac12 \cdot 2 \cdot 4 = 4\)</span>. The second one has the area <span class="math notranslate nohighlight">\(\frac12 \cdot 3 \cdot 6 = 9\)</span> and is below the axis.</p>
+<div class="math notranslate nohighlight">
+\[\int_0^5 (4 - 2t)\,dt = 4 - 9 = -5\]</div>
+<p>After 5 months, the account has $5,000 less than at the start.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>“An area cannot be negative, so the answer is 5.”</strong> An area cannot be negative, but a definite integral can. It measures a <em>change</em>.</p>
+<p><strong>Adding when the question asks for the net change.</strong> <span class="math notranslate nohighlight">\(4 + 9 = 13\)</span> is the total amount of money that moved, in or out. The change of the account is <span class="math notranslate nohighlight">\(-5\)</span>.</p>
+</div>
+</section>
+<section id="rules-for-definite-integrals">
+<h2>13.4.7 Rules for definite integrals<a class="headerlink" href="#rules-for-definite-integrals" title="Link to this heading">#</a></h2>
+<div class="admonition-rule-13-4-4-properties admonition">
+<p class="admonition-title">Rule 13.4.4 (Properties)</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\begin{aligned} \int_a^a f(x)\,dx &amp;= 0 \\[4pt] \int_b^a f(x)\,dx &amp;= -\int_a^b f(x)\,dx \\[4pt] \int_a^b k f(x)\,dx &amp;= k\int_a^b f(x)\,dx \\[4pt] \int_a^b \big(f(x) \pm g(x)\big)\,dx &amp;= \int_a^b f(x)\,dx \pm \int_a^b g(x)\,dx \\[4pt] \int_a^c f(x)\,dx + \int_c^b f(x)\,dx &amp;= \int_a^b f(x)\,dx \end{aligned}\end{split}\]</div>
+</div>
+<p>The last rule says: the total from Monday to Friday is the total from Monday to Wednesday, plus the total from Wednesday to Friday.</p>
+<p><strong>Example 13.4.4.</strong> You know that <span class="math notranslate nohighlight">\(\displaystyle\int_0^2 f(x)\,dx = 5\)</span>, <span class="math notranslate nohighlight">\(\displaystyle\int_2^6 f(x)\,dx = -3\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\int_0^2 g(x)\,dx = 4\)</span>. Find: (a) <span class="math notranslate nohighlight">\(\displaystyle\int_0^6 f(x)\,dx\)</span> (b) <span class="math notranslate nohighlight">\(\displaystyle\int_0^2 \big(3f(x) - g(x)\big)\,dx\)</span> (c) <span class="math notranslate nohighlight">\(\displaystyle\int_6^2 f(x)\,dx\)</span></p>
+<p><em>Solution.</em> (a) <span class="math notranslate nohighlight">\(5 + (-3) = 2\)</span>. (b) <span class="math notranslate nohighlight">\(3(5) - 4 = 11\)</span>. (c) The limits are exchanged, so the sign changes: <span class="math notranslate nohighlight">\(-(-3) = 3\)</span>.</p>
+<p><strong>Quick Check 3.</strong> <span class="math notranslate nohighlight">\(\displaystyle\int_1^8 f(x)\,dx = 20\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\int_1^5 f(x)\,dx = 12\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle\int_5^8 f(x)\,dx\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p><span class="math notranslate nohighlight">\(20 - 12 = 8\)</span></p>
+</div>
+</section>
+<section id="totals-from-a-table">
+<h2>13.4.8 Totals from a table<a class="headerlink" href="#totals-from-a-table" title="Link to this heading">#</a></h2>
+<p>In real life you often have no formula, only some measurements. Then a Riemann sum is all you need.</p>
+<p><strong>Example 13.4.5 (Visitors).</strong> A museum counts how fast visitors come in, every 2 hours. (The numbers are made up.) Estimate the number of visitors from 10:00 to 18:00.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Time</p></th>
+<th class="head"><p>10:00</p></th>
+<th class="head"><p>12:00</p></th>
+<th class="head"><p>14:00</p></th>
+<th class="head"><p>16:00</p></th>
+<th class="head"><p>18:00</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Visitors per hour</p></td>
+<td><p>40</p></td>
+<td><p>90</p></td>
+<td><p>120</p></td>
+<td><p>100</p></td>
+<td><p>60</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><em>Solution.</em> There are 4 strips, and each one is 2 hours wide.</p>
+<p>Left sum: <span class="math notranslate nohighlight">\((40 + 90 + 120 + 100) \cdot 2 = 700\)</span>. Right sum: <span class="math notranslate nohighlight">\((90 + 120 + 100 + 60) \cdot 2 = 740\)</span>.</p>
+<p>A good estimate is the average of the two: <span class="math notranslate nohighlight">\(\dfrac{700 + 740}{2} = 720\)</span> visitors.</p>
+<p>The average of the left and the right sum is the same as using trapezoids. It is usually better than each of the two sums alone.</p>
+</section>
+<section id="step-by-step-calculations">
+<h2>13.4.9 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (Left sum).</strong> Estimate <span class="math notranslate nohighlight">\(\displaystyle\int_1^4 \frac{12}{x}\,dx\)</span> with 6 left rectangles.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Width.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\Delta x = \dfrac{4 - 1}{6} = 0.5\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Left ends.</p></td>
+<td><p>1, 1.5, 2, 2.5, 3, 3.5</p></td>
+</tr>
+<tr class="row-even"><td><p>3. Heights.</p></td>
+<td><p><span class="math notranslate nohighlight">\(12,\ 8,\ 6,\ 4.8,\ 4,\ 3.4286\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Sum of the heights.</p></td>
+<td><p><span class="math notranslate nohighlight">\(38.2286\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Multiply by the width.</p></td>
+<td><p><span class="math notranslate nohighlight">\(38.2286 \cdot 0.5 \approx 19.11\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Meaning</strong></p></td>
+<td><p>Too large, because the function is decreasing</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (Midpoints).</strong> Estimate the same integral with 3 midpoint rectangles.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Width.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\Delta x = \dfrac{4 - 1}{3} = 1\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Midpoints.</p></td>
+<td><p>1.5, 2.5, 3.5</p></td>
+</tr>
+<tr class="row-even"><td><p>3. Heights.</p></td>
+<td><p><span class="math notranslate nohighlight">\(8,\ 4.8,\ 3.4286\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Add and multiply.</p></td>
+<td><p><span class="math notranslate nohighlight">\(16.2286 \cdot 1 \approx 16.23\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Meaning</strong></p></td>
+<td><p>Close to the exact value, about 16.64, with only 3 rectangles</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (Signed area).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int_0^6 (x - 2)\,dx\)</span> with geometry.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Where is <span class="math notranslate nohighlight">\(x - 2 = 0\)</span>?</p></td>
+<td><p>At <span class="math notranslate nohighlight">\(x = 2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. From 0 to 2.</p></td>
+<td><p>Below the axis: <span class="math notranslate nohighlight">\(\frac12 \cdot 2 \cdot 2 = 2\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. From 2 to 6.</p></td>
+<td><p>Above the axis: <span class="math notranslate nohighlight">\(\frac12 \cdot 4 \cdot 4 = 8\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Above minus below.</p></td>
+<td><p><span class="math notranslate nohighlight">\(8 - 2\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(6\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 4 (Total cost).</strong> The marginal cost is <span class="math notranslate nohighlight">\(C'(x) = 40 - 0.1x\)</span> dollars per item (made up). How much more does it cost to make 200 items than 100?</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Write the integral.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\int_{100}^{200} (40 - 0.1x)\,dx\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Heights at the ends.</p></td>
+<td><p><span class="math notranslate nohighlight">\(C'(100) = 30\)</span> and <span class="math notranslate nohighlight">\(C'(200) = 20\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Trapezoid.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{30 + 20}{2} \cdot 100 = 2500\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Unit.</p></td>
+<td><p>dollars per item <span class="math notranslate nohighlight">\(\cdot\)</span> items = dollars</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Meaning</strong></p></td>
+<td><p>The second hundred items cost $2,500 more. The fixed cost is not needed</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="definite-integrals-with-the-ti-84">
+<h3>Definite integrals with the TI-84<a class="headerlink" href="#definite-integrals-with-the-ti-84" title="Link to this heading">#</a></h3>
+<p>Find <span class="math notranslate nohighlight">\(\displaystyle\int_0^4 (x^2 + 1)\,dx\)</span>.</p>
+<ol class="arabic simple">
+<li><p>Press <kbd>math</kbd> <kbd>9</kbd>. This is <code class="docutils literal notranslate"><span class="pre">fnInt(</span></code>.</p></li>
+<li><p>Fill in the template, or type <code class="docutils literal notranslate"><span class="pre">fnInt(X²+1,X,0,4)</span></code>.</p></li>
+<li><p>Press <kbd>enter</kbd>: <code class="docutils literal notranslate"><span class="pre">25.33333333</span></code>.</p></li>
+</ol>
+<p>For the left sum with 4 rectangles, type <code class="docutils literal notranslate"><span class="pre">1*sum(seq(X²+1,X,0,3,1))</span></code>. The parts are: the function, the variable, the first point, the last point and the step. The result is 18. You find <code class="docutils literal notranslate"><span class="pre">sum(</span></code> in <kbd>2nd</kbd> <kbd>stat</kbd> MATH, and <code class="docutils literal notranslate"><span class="pre">seq(</span></code> in <kbd>2nd</kbd> <kbd>stat</kbd> OPS.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>The right number with the wrong sign</p></td>
+<td><p>The limits are exchanged</p></td>
+<td><p>Smaller limit first</p></td>
+</tr>
+<tr class="row-odd"><td><p>35 instead of 18 for the left sum</p></td>
+<td><p>The last point is 4, so there are 5 heights</p></td>
+<td><p>Stop at 3</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR:</span> <span class="pre">DOMAIN</span></code></p></td>
+<td><p>The function is not defined somewhere between the limits</p></td>
+<td><p>Look at the graph first</p></td>
+</tr>
+<tr class="row-odd"><td><p>A sum, but too large or too small by a fixed factor</p></td>
+<td><p>The width is missing in front of <code class="docutils literal notranslate"><span class="pre">sum(</span></code></p></td>
+<td><p>Multiply by <span class="math notranslate nohighlight">\(\Delta x\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>13.4.10 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/24a76fb4ee30ea10bf8094855925effe/Section_13.4_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_13.4_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (Three Riemann sums).</strong> This block makes the table of Section 13.4.3, with midpoints too.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">1</span>                      <span class="c1"># CHANGE the function</span>
+
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">4</span>                              <span class="c1"># CHANGE the limits</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"    n      left  midpoint     right"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">1000</span><span class="p">]:</span>             <span class="c1"># CHANGE the numbers of rectangles</span>
+    <span class="n">width</span> <span class="o">=</span> <span class="p">(</span><span class="n">b</span> <span class="o">-</span> <span class="n">a</span><span class="p">)</span> <span class="o">/</span> <span class="n">n</span>
+    <span class="n">left_ends</span> <span class="o">=</span> <span class="n">a</span> <span class="o">+</span> <span class="n">width</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
+    <span class="n">left</span> <span class="o">=</span> <span class="n">f</span><span class="p">(</span><span class="n">left_ends</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="n">width</span>
+    <span class="n">middle</span> <span class="o">=</span> <span class="n">f</span><span class="p">(</span><span class="n">left_ends</span> <span class="o">+</span> <span class="n">width</span><span class="o">/</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="n">width</span>
+    <span class="n">right</span> <span class="o">=</span> <span class="n">f</span><span class="p">(</span><span class="n">left_ends</span> <span class="o">+</span> <span class="n">width</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="n">width</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">5d</span><span class="si">}{</span><span class="n">left</span><span class="si">:</span><span class="s2">10.3f</span><span class="si">}{</span><span class="n">middle</span><span class="si">:</span><span class="s2">10.3f</span><span class="si">}{</span><span class="n">right</span><span class="si">:</span><span class="s2">10.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>    n      left  midpoint     right
+    4    18.000    25.000    34.000
+   10    22.240    25.280    28.640
+  100    25.014    25.333    25.654
+ 1000    25.301    25.333    25.365
+</pre></div>
+</div>
+<p><em>Read it:</em> the midpoint sum is almost right with only 10 rectangles.</p>
+<p><strong>Python Example 2 (See the rectangles).</strong> <code class="docutils literal notranslate"><span class="pre">bar</span></code> draws one rectangle for each strip.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">12</span> <span class="o">/</span> <span class="n">x</span>                        <span class="c1"># CHANGE the function</span>
+
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">n</span> <span class="o">=</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">6</span>                        <span class="c1"># CHANGE the limits and the number of rectangles</span>
+<span class="n">width</span> <span class="o">=</span> <span class="p">(</span><span class="n">b</span> <span class="o">-</span> <span class="n">a</span><span class="p">)</span> <span class="o">/</span> <span class="n">n</span>
+<span class="n">left_ends</span> <span class="o">=</span> <span class="n">a</span> <span class="o">+</span> <span class="n">width</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
+<span class="n">heights</span> <span class="o">=</span> <span class="n">f</span><span class="p">(</span><span class="n">left_ends</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"left sum:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">heights</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="n">width</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="n">left_ends</span><span class="p">,</span> <span class="n">heights</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="n">width</span><span class="p">,</span> <span class="n">align</span><span class="o">=</span><span class="s2">"edge"</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="s2">"lightsteelblue"</span><span class="p">,</span> <span class="n">edgecolor</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">2.5</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"f(x)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>left sum: 19.11
+</pre></div>
+</div>
+<p><img alt="Python graph of a falling curve with six rectangles. Every rectangle goes a little above the curve" src="../_images/py_13_4_2.png" /></p>
+<p><em>Read it:</em> this is Step-by-step 1. The parts of the rectangles above the curve are the error.</p>
+<p><strong>Python Example 3 (An integral without a formula).</strong> In Section 13.2 you learned that <span class="math notranslate nohighlight">\(\int e^{x^2}\,dx\)</span> has no simple formula. But the definite integral from 0 to 1 is an area, so it is a number.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.integrate</span><span class="w"> </span><span class="kn">import</span> <span class="n">quad</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>                  <span class="c1"># CHANGE the function</span>
+
+<span class="n">area</span><span class="p">,</span> <span class="n">error</span> <span class="o">=</span> <span class="n">quad</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>              <span class="c1"># CHANGE the limits</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"area:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">area</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+
+<span class="n">middles</span> <span class="o">=</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">1000</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">/</span> <span class="mi">1000</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"midpoint sum, 1000 rectangles:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">f</span><span class="p">(</span><span class="n">middles</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="mi">1000</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>area: 1.46265
+midpoint sum, 1000 rectangles: 1.46265
+</pre></div>
+</div>
+<p><em>Read it:</em> <code class="docutils literal notranslate"><span class="pre">quad</span></code> finds a definite integral with numbers only. Our own Riemann sum agrees.</p>
+<p><strong>Try it.</strong> In Python Example 2, change <code class="docutils literal notranslate"><span class="pre">n</span></code> to 60. Which left sum do you get? The exact value is about 16.64.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p>About 16.86. The rectangles are now so thin that you almost cannot see the error.</p>
+</div>
+</section>
+<section id="explore-real-data-carbon-dioxide">
+<h2>13.4.11 Explore real data: carbon dioxide<a class="headerlink" href="#explore-real-data-carbon-dioxide" title="Link to this heading">#</a></h2>
+<p>The table shows how much carbon dioxide (CO₂) the United States put into the air from fossil fuels and industry.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Year</p></th>
+<th class="head"><p>2000</p></th>
+<th class="head"><p>2005</p></th>
+<th class="head"><p>2010</p></th>
+<th class="head"><p>2015</p></th>
+<th class="head"><p>2020</p></th>
+<th class="head"><p>2025</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Billion tonnes per year</p></td>
+<td><p>6.02</p></td>
+<td><p>6.13</p></td>
+<td><p>5.66</p></td>
+<td><p>5.37</p></td>
+<td><p>4.69</p></td>
+<td><p>5.04</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Example 13.4.6 (Twenty-five years).</strong> Estimate the total from 2000 to 2025 with the table.</p>
+<p><em>Solution.</em> There are 5 strips, and each one is 5 years wide.</p>
+<p>Left sum: <span class="math notranslate nohighlight">\((6.02 + 6.13 + 5.66 + 5.37 + 4.69) \cdot 5 = 27.87 \cdot 5 = 139.35\)</span>.</p>
+<p>Right sum: <span class="math notranslate nohighlight">\((6.13 + 5.66 + 5.37 + 4.69 + 5.04) \cdot 5 = 26.89 \cdot 5 = 134.45\)</span>.</p>
+<p>The average is 136.9 billion tonnes. The unit is right: billion tonnes per year times years.</p>
+<p><strong>Compare with all the data.</strong> The table uses only 6 of the 26 years. With every year and strips of 1 year, the average of the left and the right sum is 137.72 billion tonnes. Our estimate is only 0.6% lower.</p>
+<p><strong>What the model does and does not say.</strong> The five-year estimate does not see what happens <em>between</em> the years of the table. The year 2020 was special: because of the COVID-19 pandemic, people traveled much less. In the five-year sum, this one low year counts for five whole years in the left sum. The estimate is still good, because other errors go in the opposite direction. You cannot always hope for such luck. The numbers also leave out the gas from changes in land use, such as cutting down forests.</p>
+<p><strong>Python Example 4 (Every year).</strong> This block draws the 25 strips and adds them.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># U.S. carbon dioxide, billion tonnes per year, 2000 to 2025 (Our World in Data)</span>
+<span class="n">co2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span>
+    <span class="mf">6.02</span><span class="p">,</span> <span class="mf">5.90</span><span class="p">,</span> <span class="mf">5.94</span><span class="p">,</span> <span class="mf">6.00</span><span class="p">,</span> <span class="mf">6.11</span><span class="p">,</span> <span class="mf">6.13</span><span class="p">,</span> <span class="mf">6.05</span><span class="p">,</span> <span class="mf">6.12</span><span class="p">,</span> <span class="mf">5.92</span><span class="p">,</span> <span class="mf">5.48</span><span class="p">,</span> <span class="mf">5.66</span><span class="p">,</span> <span class="mf">5.53</span><span class="p">,</span> <span class="mf">5.33</span><span class="p">,</span>
+    <span class="mf">5.47</span><span class="p">,</span> <span class="mf">5.53</span><span class="p">,</span> <span class="mf">5.37</span><span class="p">,</span> <span class="mf">5.25</span><span class="p">,</span> <span class="mf">5.19</span><span class="p">,</span> <span class="mf">5.36</span><span class="p">,</span> <span class="mf">5.24</span><span class="p">,</span> <span class="mf">4.69</span><span class="p">,</span> <span class="mf">5.02</span><span class="p">,</span> <span class="mf">5.07</span><span class="p">,</span> <span class="mf">4.92</span><span class="p">,</span> <span class="mf">4.91</span><span class="p">,</span> <span class="mf">5.04</span><span class="p">])</span>
+<span class="n">year</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">2000</span><span class="p">,</span> <span class="mi">2026</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">step</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">5</span><span class="p">,</span> <span class="mi">1</span><span class="p">]:</span>                      <span class="c1"># width of the strips in years</span>
+    <span class="n">rate</span> <span class="o">=</span> <span class="n">co2</span><span class="p">[::</span><span class="n">step</span><span class="p">]</span>                   <span class="c1"># take every value, or every fifth one</span>
+    <span class="n">left</span> <span class="o">=</span> <span class="n">rate</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="n">step</span>
+    <span class="n">right</span> <span class="o">=</span> <span class="n">rate</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="n">step</span>
+    <span class="n">average</span> <span class="o">=</span> <span class="p">(</span><span class="n">left</span> <span class="o">+</span> <span class="n">right</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"strips of </span><span class="si">{</span><span class="n">step</span><span class="si">}</span><span class="s2">: left </span><span class="si">{</span><span class="n">left</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">, right </span><span class="si">{</span><span class="n">right</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">, average </span><span class="si">{</span><span class="n">average</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">fill_between</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">co2</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"lightsteelblue"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">co2</span><span class="p">,</span> <span class="s2">"o-"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylim</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">7</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"billion tonnes per year"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>strips of 5: left 139.35, right 134.45, average 136.90
+strips of 1: left 138.21, right 137.23, average 137.72
+</pre></div>
+</div>
+<p><img alt="Python graph of the yearly emissions from 2000 to 2025. The area under the graph is shaded" src="../_images/py_13_4_4.png" /></p>
+<p><em>Read it:</em> the shaded area is the total, about 138 billion tonnes. The vertical axis starts at 0. Otherwise the picture would not show the whole area.</p>
+<p><em>Data source:</em> Global Carbon Budget (2026), processed by Our World in Data, <a class="reference external" href="https://ourworldindata.org/grapher/annual-co2-emissions-per-country?country=~USA">Annual CO₂ emissions</a>, accessed December 28, 2026. The numbers are rounded. The model is our own.</p>
+</section>
+<section id="exercises">
+<h2>13.4.12 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>Water flows at the rate <span class="math notranslate nohighlight">\(r(t)\)</span> liters per minute, and <span class="math notranslate nohighlight">\(t\)</span> is in minutes. What is the unit of <span class="math notranslate nohighlight">\(\displaystyle\int_0^{10} r(t)\,dt\)</span>?</p></li>
+<li><p>True or false: a definite integral can be negative.</p></li>
+<li><p>Find <span class="math notranslate nohighlight">\(\displaystyle\int_3^3 x^5\,dx\)</span>.</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>Find the Riemann sum.</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^2\)</span> from 0 to 3, <span class="math notranslate nohighlight">\(n = 3\)</span>, left ends</p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^2\)</span> from 0 to 3, <span class="math notranslate nohighlight">\(n = 3\)</span>, right ends</p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^2\)</span> from 0 to 3, <span class="math notranslate nohighlight">\(n = 3\)</span>, midpoints</p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = 2x + 1\)</span> from 1 to 3, <span class="math notranslate nohighlight">\(n = 4\)</span>, left ends</p></li>
+</ol>
+<p>Find the exact value with geometry.</p>
+<ol class="arabic simple" start="8">
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_0^5 4\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_0^4 3x\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_0^6 (3 - x)\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_{-2}^{2} \sqrt{4 - x^2}\,dx\)</span></p></li>
+</ol>
+<p>Use the rules.</p>
+<ol class="arabic simple" start="12">
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_1^5 f(x)\,dx = 10\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\int_1^3 f(x)\,dx = 4\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle\int_3^5 f(x)\,dx\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\int_1^5 2f(x)\,dx\)</span>.</p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 13 to 16 are made up.</em></p>
+<ol class="arabic" start="13">
+<li><p><strong>A water tank.</strong> Water leaves a tank at the rate <span class="math notranslate nohighlight">\(r(t) = 20 - 2t\)</span> liters per minute, until the rate is 0. How much water leaves the tank?</p></li>
+<li><p><strong>Profit.</strong> The marginal profit is <span class="math notranslate nohighlight">\(P'(x) = 50 - 0.2x\)</span> dollars per item. By how much does the profit change from 200 to 300 items? Use geometry, and explain the sign.</p></li>
+<li><p><strong>Electricity.</strong> The table shows how fast a house uses electricity. Estimate the total from 12:00 to 24:00 with the average of the left and the right sum.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Time</p></th>
+<th class="head"><p>12:00</p></th>
+<th class="head"><p>15:00</p></th>
+<th class="head"><p>18:00</p></th>
+<th class="head"><p>21:00</p></th>
+<th class="head"><p>24:00</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Kilowatts</p></td>
+<td><p>1.2</p></td>
+<td><p>1.6</p></td>
+<td><p>3.4</p></td>
+<td><p>2.8</p></td>
+<td><p>0.8</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Braking.</strong> A car goes 88 feet per second (60 miles per hour) and brakes. Its speed after <span class="math notranslate nohighlight">\(t\)</span> seconds is <span class="math notranslate nohighlight">\(v(t) = 88 - 22t\)</span> feet per second. How far does it go before it stops?</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="17">
+<li><p>Explain the difference between <span class="math notranslate nohighlight">\(\displaystyle\int f(x)\,dx\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\int_a^b f(x)\,dx\)</span>.</p></li>
+<li><p>Why is the left sum too small when a function is increasing? What happens when it is decreasing?</p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_0^4 (x - 2)\,dx = 0\)</span>. A student says: “So there is no area between the line and the axis.” Is this right?</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="20">
+<li><p><strong>Table.</strong> Use the values of <span class="math notranslate nohighlight">\(f\)</span>. Find the left sum and the right sum from 0 to 8.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p>0</p></th>
+<th class="head"><p>2</p></th>
+<th class="head"><p>4</p></th>
+<th class="head"><p>6</p></th>
+<th class="head"><p>8</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(f(x)\)</span></p></td>
+<td><p>3</p></td>
+<td><p>5</p></td>
+<td><p>6</p></td>
+<td><p>4</p></td>
+<td><p>1</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> The graph of <span class="math notranslate nohighlight">\(f\)</span> is made of straight lines. Find <span class="math notranslate nohighlight">\(\displaystyle\int_0^2 f(x)\,dx\)</span>, <span class="math notranslate nohighlight">\(\displaystyle\int_0^3 f(x)\,dx\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\int_0^6 f(x)\,dx\)</span>.</p>
+<p><img alt="Graph of f. It is 2 from x = 0 to x = 2, falls in a straight line to minus 2 at x = 4, and rises in a straight line to 0 at x = 6" src="../_images/fig_13_7_lines.png" /></p>
+<p><em>Figure 13.7. The graph for Exercise 21.</em></p>
+</li>
+<li><p><strong>Real data.</strong> From 2020 to 2025, the emissions in Section 13.4.11 were 4.69, 5.02, 5.07, 4.92, 4.91 and 5.04 billion tonnes per year. Find the left and the right sum with strips of 1 year, and their average.</p></li>
+<li><p><strong>Draw.</strong> Sketch <span class="math notranslate nohighlight">\(f(x) = \dfrac8x\)</span> from 1 to 5, with 4 rectangles and <em>right</em> ends. Is the sum too large or too small? Find it.</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="24">
+<li><p>The right sum for <span class="math notranslate nohighlight">\(f(x) = x^2\)</span> from 0 to 3 with <span class="math notranslate nohighlight">\(n\)</span> rectangles is <span class="math notranslate nohighlight">\(\dfrac{9(n + 1)(2n + 1)}{2n^2}\)</span>. Check this for <span class="math notranslate nohighlight">\(n = 3\)</span> with Exercise 5. What is the limit for <span class="math notranslate nohighlight">\(n \to \infty\)</span>, and what does it mean?</p></li>
+<li><p>Find <span class="math notranslate nohighlight">\(\displaystyle\int_0^4 |x - 1|\,dx\)</span> with geometry.</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> Liters.</p>
+<p><strong>2.</strong> True. It is negative if more area is below the axis than above it.</p>
+<p><strong>3.</strong> 0, because the two limits are the same.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\((0 + 1 + 4) \cdot 1 = 5\)</span></p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\((1 + 4 + 9) \cdot 1 = 14\)</span></p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\((0.25 + 2.25 + 6.25) \cdot 1 = 8.75\)</span></p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\Delta x = 0.5\)</span>, left ends 1, 1.5, 2, 2.5: <span class="math notranslate nohighlight">\((3 + 4 + 5 + 6) \cdot 0.5 = 9\)</span></p>
+<p><strong>8.</strong> Rectangle: <span class="math notranslate nohighlight">\(5 \cdot 4 = 20\)</span></p>
+<p><strong>9.</strong> Triangle: <span class="math notranslate nohighlight">\(\frac12 \cdot 4 \cdot 12 = 24\)</span></p>
+<p><strong>10.</strong> Two equal triangles, one above and one below: <span class="math notranslate nohighlight">\(4.5 - 4.5 = 0\)</span></p>
+<p><strong>11.</strong> Half a circle with radius 2: <span class="math notranslate nohighlight">\(\frac12\pi \cdot 4 = 2\pi \approx 6.28\)</span></p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(10 - 4 = 6\)</span> and <span class="math notranslate nohighlight">\(2 \cdot 10 = 20\)</span></p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (13 to 16)</p>
+<p><strong>13.</strong> The rate is 0 at <span class="math notranslate nohighlight">\(t = 10\)</span>. The triangle has the area <span class="math notranslate nohighlight">\(\frac12 \cdot 10 \cdot 20 = 100\)</span> liters.</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(P'(200) = 10\)</span> and <span class="math notranslate nohighlight">\(P'(300) = -10\)</span>. The two triangles from 200 to 250 and from 250 to 300 are equal: <span class="math notranslate nohighlight">\(250 - 250 = 0\)</span> dollars. The profit first rises by $250, and then it falls by $250.</p>
+<p><strong>15.</strong> Left: <span class="math notranslate nohighlight">\((1.2 + 1.6 + 3.4 + 2.8) \cdot 3 = 27\)</span>. Right: <span class="math notranslate nohighlight">\((1.6 + 3.4 + 2.8 + 0.8) \cdot 3 = 25.8\)</span>. Average: 26.4 kilowatt-hours.</p>
+<p><strong>16.</strong> The car stops at <span class="math notranslate nohighlight">\(t = 4\)</span>. The triangle has the area <span class="math notranslate nohighlight">\(\frac12 \cdot 4 \cdot 88 = 176\)</span> feet.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
+<p><strong>17.</strong> The first one is a family of functions, all the antiderivatives of <span class="math notranslate nohighlight">\(f\)</span>. The second one is a number, the signed area from <span class="math notranslate nohighlight">\(a\)</span> to <span class="math notranslate nohighlight">\(b\)</span>.</p>
+<p><strong>18.</strong> In each strip, the left end has the smallest height. So each rectangle is below the curve. For a decreasing function, the left end has the largest height, and the left sum is too large.</p>
+<p><strong>19.</strong> No. There are two triangles, each with area 2. The area is 4. The integral is 0 because <span class="math notranslate nohighlight">\(2 - 2 = 0\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
+<p><strong>20.</strong> Left: <span class="math notranslate nohighlight">\((3 + 5 + 6 + 4) \cdot 2 = 36\)</span>. Right: <span class="math notranslate nohighlight">\((5 + 6 + 4 + 1) \cdot 2 = 32\)</span>.</p>
+<p><strong>21.</strong> From 0 to 2: a rectangle, 4. From 2 to 3: a triangle, 1. So <span class="math notranslate nohighlight">\(\int_0^3 = 5\)</span>. From 3 to 4 the triangle counts <span class="math notranslate nohighlight">\(-1\)</span>, and from 4 to 6 it counts <span class="math notranslate nohighlight">\(-2\)</span>. So <span class="math notranslate nohighlight">\(\int_0^6 = 5 - 3 = 2\)</span>.</p>
+<p><strong>22.</strong> Left: <span class="math notranslate nohighlight">\(4.69 + 5.02 + 5.07 + 4.92 + 4.91 = 24.61\)</span>. Right: <span class="math notranslate nohighlight">\(5.02 + 5.07 + 4.92 + 4.91 + 5.04 = 24.96\)</span>. The average is about 24.8 billion tonnes.</p>
+<p><strong>23.</strong> Too small, because the function is decreasing. <span class="math notranslate nohighlight">\(\left(4 + \frac83 + 2 + 1.6\right) \cdot 1 \approx 10.27\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (24 and 25)</p>
+<p><strong>24.</strong> <span class="math notranslate nohighlight">\(n = 3\)</span>: <span class="math notranslate nohighlight">\(\dfrac{9 \cdot 4 \cdot 7}{18} = 14\)</span>, the same as in Exercise 5. For large <span class="math notranslate nohighlight">\(n\)</span>, the top is close to <span class="math notranslate nohighlight">\(18n^2\)</span> and the bottom is <span class="math notranslate nohighlight">\(2n^2\)</span>, so the limit is 9. This is the exact area: <span class="math notranslate nohighlight">\(\displaystyle\int_0^3 x^2\,dx = 9\)</span>.</p>
+<p><strong>25.</strong> The graph is a V that touches the axis at 1. Two triangles: <span class="math notranslate nohighlight">\(\frac12 \cdot 1 \cdot 1 + \frac12 \cdot 3 \cdot 3 = 0.5 + 4.5 = 5\)</span>.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>13.4.13 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>The area under the graph of a rate is a <strong>total</strong>. You can estimate it with rectangles: a <strong>Riemann sum</strong> is the sum of the heights times the width <span class="math notranslate nohighlight">\(\Delta x\)</span>. More rectangles give a better estimate, and the limit is the <strong>definite integral</strong> <span class="math notranslate nohighlight">\(\int_a^b f(x)\,dx\)</span>. It is a number, not a function. Area below the axis counts as minus. For simple shapes, use geometry. For a table, use the left sum, the right sum, or their average. The unit is always the unit of the rate times the unit of <span class="math notranslate nohighlight">\(x\)</span>.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for a classmate: <em>Emissions per year are going down. Why is the total still going up?</em> Use the words <strong>rate</strong>, <strong>area</strong> and <strong>definite integral</strong>.</p>
+</div>
+<p><strong>Looking ahead.</strong> Riemann sums are a lot of work. In Section 13.5 you will meet one of the great ideas of mathematics: an antiderivative gives the exact area in two steps.</p>
+<p><em>Parallel reading:</em> E-text, Section 13.4 (Area and the Definite Integral).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch13"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="02-substitution.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">13.2 Integration by Substitution</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="05-fundamental-theorem.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">13.5 The Fundamental Theorem of Calculus</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-total-is-an-area">13.4.1 A total is an area</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#estimating-with-rectangles">13.4.2 Estimating with rectangles</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#more-rectangles-better-estimates">13.4.3 More rectangles, better estimates</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-definite-integral">13.4.4 The definite integral</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exact-values-from-geometry">13.4.5 Exact values from geometry</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#area-below-the-axis">13.4.6 Area below the axis</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rules-for-definite-integrals">13.4.7 Rules for definite integrals</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#totals-from-a-table">13.4.8 Totals from a table</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">13.4.9 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#definite-integrals-with-the-ti-84">Definite integrals with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">13.4.10 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-carbon-dioxide">13.4.11 Explore real data: carbon dioxide</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">13.4.12 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">13.4.13 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

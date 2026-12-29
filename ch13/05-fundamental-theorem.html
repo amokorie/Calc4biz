@@ -1,0 +1,1163 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>13.5 The Fundamental Theorem of Calculus &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch13/05-fundamental-theorem';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="13.6 Applications of Integrals" href="06-applications-of-integrals.html" />
+    <link rel="prev" title="13.4 Area and the Definite Integral" href="04-definite-integral.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch13/05-fundamental-theorem.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>13.5 The Fundamental Theorem of Calculus</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#why-an-antiderivative-gives-the-area">13.5.1 Why an antiderivative gives the area</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-fundamental-theorem">13.5.2 The Fundamental Theorem</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#definite-integrals-with-substitution">13.5.3 Definite integrals with substitution</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#integral-or-area">13.5.4 Integral or area?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-total-change">13.5.5 The total change</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">13.5.6 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-with-the-ti-84">Check with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">13.5.7 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-the-federal-deficit">13.5.8 Explore real data: the federal deficit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">13.5.9 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">13.5.10 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="the-fundamental-theorem-of-calculus">
+<h1>13.5 The Fundamental Theorem of Calculus<a class="headerlink" href="#the-fundamental-theorem-of-calculus" title="Link to this heading">#</a></h1>
+<p>In fiscal year 2015, the U.S. government spent 439 billion dollars more than it took in. This difference is called the <strong>deficit</strong>. In 2019, the deficit was 984 billion dollars. It grew in every year between.</p>
+<p>The deficit is a rate: billions of dollars <em>per year</em>. How much was it in the five years together? Section 13.4 gives you an estimate with rectangles. In this section you will find such totals exactly, in two steps, and without any rectangles. The tool is the antiderivative. That areas and derivatives belong together is one of the most important discoveries in mathematics.</p>
+<!-- photo -->
+<figure class="align-default" id="id1">
+<img alt="A large gray building with tall columns, seen from above. Behind it are trees and the tall white Washington Monument" src="../_images/treasury.jpg" />
+<figcaption>
+<p><span class="caption-number">Fig. 17 </span><span class="caption-text">The building of the U.S. Department of the Treasury in Washington, D.C. Photo: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg">MeanieHyaena</a>, <a class="reference external" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<!-- /photo -->
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>13.5.1 Why an antiderivative gives the area</p></li>
+<li><p>13.5.2 The Fundamental Theorem</p></li>
+<li><p>13.5.3 Definite integrals with substitution</p></li>
+<li><p>13.5.4 Integral or area?</p></li>
+<li><p>13.5.5 The total change</p></li>
+<li><p>13.5.6 Step-by-step calculations</p></li>
+<li><p>13.5.7 Use Python</p></li>
+<li><p>13.5.8 Explore real data: the federal deficit</p></li>
+<li><p>13.5.9 Exercises</p></li>
+<li><p>13.5.10 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>how areas and antiderivatives belong together;</p></li>
+<li><p>the difference between a definite integral and an area.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>find definite integrals with the Fundamental Theorem;</p></li>
+<li><p>change the limits in a substitution;</p></li>
+<li><p>find the area between a graph and the <span class="math notranslate nohighlight">\(x\)</span>-axis;</p></li>
+<li><p>find the total change of a quantity from its rate.</p></li>
+</ul>
+</div>
+<section id="why-an-antiderivative-gives-the-area">
+<h2>13.5.1 Why an antiderivative gives the area<a class="headerlink" href="#why-an-antiderivative-gives-the-area" title="Link to this heading">#</a></h2>
+<p>Let <span class="math notranslate nohighlight">\(A(x)\)</span> be the area under the graph of <span class="math notranslate nohighlight">\(f\)</span> from <span class="math notranslate nohighlight">\(a\)</span> to <span class="math notranslate nohighlight">\(x\)</span>. If you move <span class="math notranslate nohighlight">\(x\)</span> a little to the right, by <span class="math notranslate nohighlight">\(h\)</span>, the area grows by a thin strip.</p>
+<p><img alt="A curve with a shaded area from a to x, and a thin strip from x to x plus h in another color" src="../_images/fig_13_8_strip.png" /></p>
+<p><em>Figure 13.8. The new strip is almost a rectangle with height <span class="math notranslate nohighlight">\(f(x)\)</span> and width <span class="math notranslate nohighlight">\(h\)</span>.</em></p>
+<p>The strip has the area <span class="math notranslate nohighlight">\(A(x + h) - A(x) \approx f(x) \cdot h\)</span>. Divide by <span class="math notranslate nohighlight">\(h\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[\frac{A(x + h) - A(x)}{h} \approx f(x).\]</div>
+<p>The left side is the difference quotient from Section 11.4. For <span class="math notranslate nohighlight">\(h \to 0\)</span> it becomes the derivative, and the strip becomes a perfect rectangle. So <span class="math notranslate nohighlight">\(A'(x) = f(x)\)</span>. <strong>The area function is an antiderivative of <span class="math notranslate nohighlight">\(f\)</span>.</strong></p>
+</section>
+<section id="the-fundamental-theorem">
+<h2>13.5.2 The Fundamental Theorem<a class="headerlink" href="#the-fundamental-theorem" title="Link to this heading">#</a></h2>
+<div class="admonition-theorem-13-5-1-fundamental-theorem-of-calculus admonition">
+<p class="admonition-title">Theorem 13.5.1 (Fundamental Theorem of Calculus)</p>
+<p>Let <span class="math notranslate nohighlight">\(f\)</span> be continuous from <span class="math notranslate nohighlight">\(a\)</span> to <span class="math notranslate nohighlight">\(b\)</span>, and let <span class="math notranslate nohighlight">\(F\)</span> be any antiderivative of <span class="math notranslate nohighlight">\(f\)</span>. Then</p>
+<div class="math notranslate nohighlight">
+\[\int_a^b f(x)\,dx = F(b) - F(a).\]</div>
+<p>We write <span class="math notranslate nohighlight">\(F(b) - F(a)\)</span> as <span class="math notranslate nohighlight">\(\Big[F(x)\Big]_a^b\)</span>.</p>
+</div>
+<p>There are two steps: find an antiderivative, and subtract its values. <em>Top limit first, minus bottom limit.</em></p>
+<p><strong>You do not need <span class="math notranslate nohighlight">\(+ C\)</span>.</strong> It cancels: <span class="math notranslate nohighlight">\(\big(F(b) + C\big) - \big(F(a) + C\big) = F(b) - F(a)\)</span>.</p>
+<p><strong>Example 13.5.1.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int_0^4 (x^2 + 1)\,dx\)</span>.</p>
+<p><em>Solution.</em></p>
+<div class="math notranslate nohighlight">
+\[\left[\frac{x^3}{3} + x\right]_0^4 = \left(\frac{64}{3} + 4\right) - 0 = \frac{76}{3} \approx 25.33\]</div>
+<p>In Section 13.4.3, you needed 1,000 rectangles to come close to this number.</p>
+<p><strong>Example 13.5.2.</strong> Find: (a) <span class="math notranslate nohighlight">\(\displaystyle\int_1^4 \frac{12}{x}\,dx\)</span> (b) <span class="math notranslate nohighlight">\(\displaystyle\int_0^2 e^{3x}\,dx\)</span> (c) <span class="math notranslate nohighlight">\(\displaystyle\int_1^9 (3\sqrt{x} - 2)\,dx\)</span></p>
+<p><em>Solution.</em></p>
+<p>(a) <span class="math notranslate nohighlight">\(\Big[12\ln|x|\Big]_1^4 = 12\ln 4 - 12\ln 1 = 12\ln 4 \approx 16.64\)</span></p>
+<p>(b) <span class="math notranslate nohighlight">\(\left[\dfrac{e^{3x}}{3}\right]_0^2 = \dfrac{e^6}{3} - \dfrac{e^0}{3} = \dfrac{e^6 - 1}{3} \approx 134.14\)</span></p>
+<p>(c) <span class="math notranslate nohighlight">\(\Big[2x^{3/2} - 2x\Big]_1^9 = (54 - 18) - (2 - 2) = 36\)</span></p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Thinking that the value at 0 is always 0.</strong> In (b), <span class="math notranslate nohighlight">\(e^0 = 1\)</span>, so the bottom limit gives <span class="math notranslate nohighlight">\(\frac13\)</span>. Always put it in.</p>
+<p><strong>Losing a minus sign.</strong> Write <span class="math notranslate nohighlight">\(F(a)\)</span> in parentheses: <span class="math notranslate nohighlight">\(F(b) - \big(F(a)\big)\)</span>.</p>
+<p><strong>Using <span class="math notranslate nohighlight">\(f\)</span> instead of <span class="math notranslate nohighlight">\(F\)</span>.</strong> <span class="math notranslate nohighlight">\(f(b) - f(a)\)</span> is the change of the <em>rate</em>, not the total.</p>
+</div>
+<p><strong>Quick Check 1.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int_1^2 4x^3\,dx\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p><span class="math notranslate nohighlight">\(\Big[x^4\Big]_1^2 = 16 - 1 = 15\)</span></p>
+</div>
+</section>
+<section id="definite-integrals-with-substitution">
+<h2>13.5.3 Definite integrals with substitution<a class="headerlink" href="#definite-integrals-with-substitution" title="Link to this heading">#</a></h2>
+<p>If you substitute, the limits must change too. The limits 0 and 2 below are values of <span class="math notranslate nohighlight">\(x\)</span>. The new ones must be values of <span class="math notranslate nohighlight">\(u\)</span>.</p>
+<div class="admonition-method-13-5-2-change-the-limits admonition">
+<p class="admonition-title">Method 13.5.2 (Change the limits)</p>
+<ol class="arabic simple">
+<li><p>Choose <span class="math notranslate nohighlight">\(u\)</span>, and find <span class="math notranslate nohighlight">\(du\)</span>, as in Section 13.2.</p></li>
+<li><p>Put the old limits into <span class="math notranslate nohighlight">\(u\)</span>. This gives the new limits.</p></li>
+<li><p>Integrate in <span class="math notranslate nohighlight">\(u\)</span>, and use the new limits. You do not go back to <span class="math notranslate nohighlight">\(x\)</span>.</p></li>
+</ol>
+</div>
+<p><strong>Example 13.5.3.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int_0^2 x(x^2 + 1)^3\,dx\)</span>.</p>
+<p><em>Solution.</em> Let <span class="math notranslate nohighlight">\(u = x^2 + 1\)</span>. Then <span class="math notranslate nohighlight">\(du = 2x\,dx\)</span>, so <span class="math notranslate nohighlight">\(x\,dx = \frac12\,du\)</span>.</p>
+<p>New limits: <span class="math notranslate nohighlight">\(x = 0\)</span> gives <span class="math notranslate nohighlight">\(u = 1\)</span>, and <span class="math notranslate nohighlight">\(x = 2\)</span> gives <span class="math notranslate nohighlight">\(u = 5\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[\frac12\int_1^5 u^3\,du = \frac12\left[\frac{u^4}{4}\right]_1^5 = \frac{625 - 1}{8} = 78\]</div>
+<p><em>The other way:</em> go back to <span class="math notranslate nohighlight">\(x\)</span> first, and keep the old limits: <span class="math notranslate nohighlight">\(\left[\dfrac{(x^2 + 1)^4}{8}\right]_0^2 = \dfrac{625}{8} - \dfrac18 = 78\)</span>.</p>
+<p>Both ways are right. Just do not mix them.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Old limits with the new variable.</strong> <span class="math notranslate nohighlight">\(\frac12\Big[\frac{u^4}{4}\Big]_0^2 = 2\)</span> is wrong. The numbers 0 and 2 belong to <span class="math notranslate nohighlight">\(x\)</span>, not to <span class="math notranslate nohighlight">\(u\)</span>.</p>
+</div>
+<p><strong>Quick Check 2.</strong> For <span class="math notranslate nohighlight">\(\displaystyle\int_1^3 (2x - 1)^5\,dx\)</span> with <span class="math notranslate nohighlight">\(u = 2x - 1\)</span>, what are the new limits?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p><span class="math notranslate nohighlight">\(x = 1\)</span> gives <span class="math notranslate nohighlight">\(u = 1\)</span>, and <span class="math notranslate nohighlight">\(x = 3\)</span> gives <span class="math notranslate nohighlight">\(u = 5\)</span>.</p>
+</div>
+</section>
+<section id="integral-or-area">
+<h2>13.5.4 Integral or area?<a class="headerlink" href="#integral-or-area" title="Link to this heading">#</a></h2>
+<p>The definite integral counts area below the axis as minus. If you want the real <em>area</em>, split the integral where the graph crosses the axis.</p>
+<div class="admonition-method-13-5-3-area-between-a-graph-and-the-x-axis admonition">
+<p class="admonition-title">Method 13.5.3 (Area between a graph and the <span class="math notranslate nohighlight">\(x\)</span>-axis)</p>
+<ol class="arabic simple">
+<li><p>Solve <span class="math notranslate nohighlight">\(f(x) = 0\)</span> to find where the graph crosses the axis between <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>.</p></li>
+<li><p>Integrate each part separately.</p></li>
+<li><p>Make every result positive, and add.</p></li>
+</ol>
+</div>
+<p><strong>Example 13.5.4.</strong> For <span class="math notranslate nohighlight">\(f(x) = x^2 - 4\)</span> from 0 to 3, find (a) the definite integral (b) the area between the graph and the <span class="math notranslate nohighlight">\(x\)</span>-axis.</p>
+<p><img alt="The curve x squared minus 4 from 0 to 3. The part from 0 to 2 below the axis and the part from 2 to 3 above the axis are shaded in two colors" src="../_images/fig_13_9_area.png" /></p>
+<p><em>Figure 13.9. A large part below the axis and a small part above it.</em></p>
+<p><em>Solution.</em> An antiderivative is <span class="math notranslate nohighlight">\(F(x) = \dfrac{x^3}{3} - 4x\)</span>.</p>
+<p>(a) <span class="math notranslate nohighlight">\(F(3) - F(0) = (9 - 12) - 0 = -3\)</span>.</p>
+<p>(b) <span class="math notranslate nohighlight">\(x^2 - 4 = 0\)</span> at <span class="math notranslate nohighlight">\(x = 2\)</span>. Split there:</p>
+<ul class="simple">
+<li><p>from 0 to 2: <span class="math notranslate nohighlight">\(F(2) - F(0) = \dfrac83 - 8 = -\dfrac{16}{3}\)</span>, so the area is <span class="math notranslate nohighlight">\(\dfrac{16}{3}\)</span>;</p></li>
+<li><p>from 2 to 3: <span class="math notranslate nohighlight">\(F(3) - F(2) = -3 + \dfrac{16}{3} = \dfrac73\)</span>.</p></li>
+</ul>
+<p>The area is <span class="math notranslate nohighlight">\(\dfrac{16}{3} + \dfrac73 = \dfrac{23}{3} \approx 7.67\)</span>.</p>
+</section>
+<section id="the-total-change">
+<h2>13.5.5 The total change<a class="headerlink" href="#the-total-change" title="Link to this heading">#</a></h2>
+<div class="admonition-rule-13-5-4-total-change admonition">
+<p class="admonition-title">Rule 13.5.4 (Total change)</p>
+<p>If <span class="math notranslate nohighlight">\(F'(t)\)</span> is the rate of change of a quantity <span class="math notranslate nohighlight">\(F\)</span>, then the total change from <span class="math notranslate nohighlight">\(t = a\)</span> to <span class="math notranslate nohighlight">\(t = b\)</span> is</p>
+<div class="math notranslate nohighlight">
+\[\int_a^b F'(t)\,dt = F(b) - F(a).\]</div>
+</div>
+<p>You do not need to know <span class="math notranslate nohighlight">\(F(a)\)</span> or <span class="math notranslate nohighlight">\(F(b)\)</span> themselves. The rate is enough for the <em>change</em>.</p>
+<p><strong>Example 13.5.5 (Cost).</strong> The marginal cost of <span class="math notranslate nohighlight">\(x\)</span> lamps is <span class="math notranslate nohighlight">\(C'(x) = 0.06x^2 - 1.2x + 20\)</span> dollars per lamp (made up). The company makes 100 lamps instead of 50. How much more does this cost?</p>
+<p><em>Solution.</em></p>
+<div class="math notranslate nohighlight">
+\[\int_{50}^{100} (0.06x^2 - 1.2x + 20)\,dx = \Big[0.02x^3 - 0.6x^2 + 20x\Big]_{50}^{100} = 16{,}000 - 2000 = 14{,}000\]</div>
+<p>It costs $14,000 more. The fixed cost does not matter, because it is the same for 50 and for 100 lamps.</p>
+<p><strong>Example 13.5.6 (Bike trips).</strong> <span class="math notranslate nohighlight">\(t\)</span> days after the start, people take trips with a new bike service at the rate <span class="math notranslate nohighlight">\(r(t) = 300e^{0.1t}\)</span> trips per day (made up). How many trips do they take in the first 10 days?</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(\displaystyle\int_0^{10} 300e^{0.1t}\,dt = \Big[3000e^{0.1t}\Big]_0^{10} = 3000e - 3000 \approx 5155\)</span> trips.</p>
+<p><strong>Quick Check 3.</strong> The temperature changes at the rate <span class="math notranslate nohighlight">\(T'(t) = 6 - 2t\)</span> degrees per hour. By how much does it change from <span class="math notranslate nohighlight">\(t = 0\)</span> to <span class="math notranslate nohighlight">\(t = 4\)</span>?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p><span class="math notranslate nohighlight">\(\Big[6t - t^2\Big]_0^4 = 24 - 16 = 8\)</span> degrees warmer.</p>
+</div>
+</section>
+<section id="step-by-step-calculations">
+<h2>13.5.6 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (Polynomial).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int_1^3 (6x^2 - 4x + 5)\,dx\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Antiderivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(F(x) = 2x^3 - 2x^2 + 5x\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Top limit.</p></td>
+<td><p><span class="math notranslate nohighlight">\(F(3) = 54 - 18 + 15 = 51\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Bottom limit.</p></td>
+<td><p><span class="math notranslate nohighlight">\(F(1) = 2 - 2 + 5 = 5\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Subtract.</p></td>
+<td><p><span class="math notranslate nohighlight">\(51 - 5\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(46\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (Exponential).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int_0^5 40e^{-0.2t}\,dt\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Antiderivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{40e^{-0.2t}}{-0.2} = -200e^{-0.2t}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Top limit.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-200e^{-1} \approx -73.576\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Bottom limit.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-200e^0 = -200\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Subtract.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-73.576 - (-200)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p>About <span class="math notranslate nohighlight">\(126.42\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (Substitution).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int_0^3 \frac{x}{x^2 + 1}\,dx\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Choose <span class="math notranslate nohighlight">\(u\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(u = x^2 + 1\)</span>, so <span class="math notranslate nohighlight">\(x\,dx = \frac12\,du\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. New limits.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x = 0 \to u = 1\)</span> and <span class="math notranslate nohighlight">\(x = 3 \to u = 10\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Integral in <span class="math notranslate nohighlight">\(u\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac12\displaystyle\int_1^{10} \dfrac1u\,du\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Integrate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac12(\ln 10 - \ln 1)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac12\ln 10 \approx 1.151\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 4 (Area).</strong> Find the area between <span class="math notranslate nohighlight">\(f(x) = 6x - 3x^2\)</span> and the <span class="math notranslate nohighlight">\(x\)</span>-axis from 0 to 3.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Where is <span class="math notranslate nohighlight">\(f(x) = 0\)</span>?</p></td>
+<td><p><span class="math notranslate nohighlight">\(3x(2 - x) = 0\)</span> at <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(x = 2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Antiderivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(F(x) = 3x^2 - x^3\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. From 0 to 2.</p></td>
+<td><p><span class="math notranslate nohighlight">\(F(2) - F(0) = 4 - 0 = 4\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. From 2 to 3.</p></td>
+<td><p><span class="math notranslate nohighlight">\(F(3) - F(2) = 0 - 4 = -4\)</span>, so the area is 4</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p>The area is <span class="math notranslate nohighlight">\(4 + 4 = 8\)</span>. (The integral from 0 to 3 is 0)</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="check-with-the-ti-84">
+<h3>Check with the TI-84<a class="headerlink" href="#check-with-the-ti-84" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>Press <kbd>math</kbd> <kbd>9</kbd> for <code class="docutils literal notranslate"><span class="pre">fnInt(</span></code>.</p></li>
+<li><p>Check Step-by-step 1: <code class="docutils literal notranslate"><span class="pre">fnInt(6X²-4X+5,X,1,3)</span></code> gives <code class="docutils literal notranslate"><span class="pre">46</span></code>.</p></li>
+<li><p>For the <em>area</em> in Step-by-step 4, use the absolute value: <code class="docutils literal notranslate"><span class="pre">fnInt(abs(6X-3X²),X,0,3)</span></code> gives 8. You find <code class="docutils literal notranslate"><span class="pre">abs(</span></code> in <kbd>math</kbd> NUM.</p></li>
+</ol>
+<p>On a test, the calculator is your check. The work with the antiderivative still earns the points.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">0</span></code> or a small number for an area</p></td>
+<td><p>Parts above and below cancel</p></td>
+<td><p>Use <code class="docutils literal notranslate"><span class="pre">abs(</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>A negative number for a total that must be positive</p></td>
+<td><p>The limits are exchanged</p></td>
+<td><p>Smaller limit first</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR:</span> <span class="pre">DIVIDE</span> <span class="pre">BY</span> <span class="pre">0</span></code></p></td>
+<td><p>The function is not continuous between the limits</p></td>
+<td><p>The Fundamental Theorem does not work there</p></td>
+</tr>
+<tr class="row-odd"><td><p>46 on the calculator, but not on your paper</p></td>
+<td><p>Often a sign in <span class="math notranslate nohighlight">\(F(a)\)</span></p></td>
+<td><p>Put <span class="math notranslate nohighlight">\(F(a)\)</span> in parentheses</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>13.5.7 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/7facfeb9fd2b1a3599c12ba538f7c20e/Section_13.5_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_13.5_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (The theorem in two steps).</strong> The block shows <span class="math notranslate nohighlight">\(F\)</span>, <span class="math notranslate nohighlight">\(F(b)\)</span> and <span class="math notranslate nohighlight">\(F(a)\)</span>. Then it checks the result with many thin rectangles.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">integrate</span><span class="p">,</span> <span class="n">lambdify</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+<span class="n">f</span> <span class="o">=</span> <span class="mi">6</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">4</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">5</span>                     <span class="c1"># CHANGE the function</span>
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">3</span>                              <span class="c1"># CHANGE the limits</span>
+
+<span class="n">F</span> <span class="o">=</span> <span class="n">integrate</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"F(x) ="</span><span class="p">,</span> <span class="n">F</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"F(b) ="</span><span class="p">,</span> <span class="n">F</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">b</span><span class="p">),</span> <span class="s2">" F(a) ="</span><span class="p">,</span> <span class="n">F</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">a</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"integral ="</span><span class="p">,</span> <span class="n">F</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span> <span class="o">-</span> <span class="n">F</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">a</span><span class="p">))</span>
+
+<span class="n">width</span> <span class="o">=</span> <span class="p">(</span><span class="n">b</span> <span class="o">-</span> <span class="n">a</span><span class="p">)</span> <span class="o">/</span> <span class="mi">100000</span>
+<span class="n">middles</span> <span class="o">=</span> <span class="n">a</span> <span class="o">+</span> <span class="n">width</span> <span class="o">*</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">100000</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"100,000 rectangles:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">lambdify</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">f</span><span class="p">)(</span><span class="n">middles</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="n">width</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>F(x) = 2*x**3 - 2*x**2 + 5*x
+F(b) = 51  F(a) = 5
+integral = 46
+100,000 rectangles: 46.0
+</pre></div>
+</div>
+<p><em>Read it:</em> two values of <span class="math notranslate nohighlight">\(F\)</span> do the same work as 100,000 rectangles.</p>
+<p><strong>Python Example 2 (New limits).</strong> This block does a substitution in both variables, and shows that the results are equal.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">integrate</span><span class="p">,</span> <span class="n">Rational</span>
+
+<span class="n">x</span><span class="p">,</span> <span class="n">u</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x u"</span><span class="p">)</span>
+<span class="n">inside</span> <span class="o">=</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">1</span>                        <span class="c1"># CHANGE u</span>
+<span class="n">low</span><span class="p">,</span> <span class="n">high</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">2</span>                         <span class="c1"># CHANGE the limits for x</span>
+
+<span class="n">in_x</span> <span class="o">=</span> <span class="n">integrate</span><span class="p">(</span><span class="n">x</span> <span class="o">*</span> <span class="p">(</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span><span class="o">**</span><span class="mi">3</span><span class="p">,</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="n">high</span><span class="p">))</span>              <span class="c1"># CHANGE the integrand</span>
+<span class="n">new_low</span><span class="p">,</span> <span class="n">new_high</span> <span class="o">=</span> <span class="n">inside</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">low</span><span class="p">),</span> <span class="n">inside</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">high</span><span class="p">)</span>
+<span class="n">in_u</span> <span class="o">=</span> <span class="n">integrate</span><span class="p">(</span><span class="n">Rational</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">*</span> <span class="n">u</span><span class="o">**</span><span class="mi">3</span><span class="p">,</span> <span class="p">(</span><span class="n">u</span><span class="p">,</span> <span class="n">new_low</span><span class="p">,</span> <span class="n">new_high</span><span class="p">))</span>  <span class="c1"># CHANGE the integrand in u</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"new limits:"</span><span class="p">,</span> <span class="n">new_low</span><span class="p">,</span> <span class="s2">"and"</span><span class="p">,</span> <span class="n">new_high</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"in x:"</span><span class="p">,</span> <span class="n">in_x</span><span class="p">,</span> <span class="s2">"  in u:"</span><span class="p">,</span> <span class="n">in_u</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>new limits: 1 and 5
+in x: 78   in u: 78
+</pre></div>
+</div>
+<p><em>Read it:</em> SymPy takes the limits in the form <code class="docutils literal notranslate"><span class="pre">(variable,</span> <span class="pre">low,</span> <span class="pre">high)</span></code>.</p>
+<p><strong>Python Example 3 (Integral and area).</strong> <code class="docutils literal notranslate"><span class="pre">np.abs</span></code> makes every height positive. The graph shows both kinds of parts.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.integrate</span><span class="w"> </span><span class="kn">import</span> <span class="n">quad</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">4</span>                      <span class="c1"># CHANGE the function</span>
+
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">3</span>                              <span class="c1"># CHANGE the limits</span>
+<span class="n">crossing</span> <span class="o">=</span> <span class="p">[</span><span class="mi">2</span><span class="p">]</span>                           <span class="c1"># CHANGE: where f(x) = 0 between a and b</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"integral:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">quad</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)[</span><span class="mi">0</span><span class="p">],</span> <span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"area:    "</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">quad</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">)),</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">points</span><span class="o">=</span><span class="n">crossing</span><span class="p">)[</span><span class="mi">0</span><span class="p">],</span> <span class="mi">3</span><span class="p">))</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="mi">400</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">fill_between</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">where</span><span class="o">=</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"steelblue"</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"plus"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">fill_between</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">where</span><span class="o">=</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"minus"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>integral: -3.0
+area:     7.667
+</pre></div>
+</div>
+<p><img alt="Python graph of the curve. The part below the axis is red and the part above the axis is blue" src="../_images/py_13_5_3.png" /></p>
+<p><em>Read it:</em> the numbers agree with Example 13.5.4: <span class="math notranslate nohighlight">\(-3\)</span> and <span class="math notranslate nohighlight">\(\frac{23}{3} \approx 7.667\)</span>.</p>
+<p><strong>Try it.</strong> In Python Example 1, change the function to <code class="docutils literal notranslate"><span class="pre">12/x</span></code> and the limits to 1 and 4. Why does the result look strange?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p>SymPy gives the exact value <code class="docutils literal notranslate"><span class="pre">12*log(4)</span></code>. In SymPy, <code class="docutils literal notranslate"><span class="pre">log</span></code> means <span class="math notranslate nohighlight">\(\ln\)</span>. The rectangles show the decimal: 16.635532.</p>
+</div>
+</section>
+<section id="explore-real-data-the-federal-deficit">
+<h2>13.5.8 Explore real data: the federal deficit<a class="headerlink" href="#explore-real-data-the-federal-deficit" title="Link to this heading">#</a></h2>
+<p>The table shows the U.S. federal deficit in billions of dollars. A fiscal year starts on October 1 of the year before. So fiscal year 2015 went from October 2014 to September 2015.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Fiscal year</p></th>
+<th class="head"><p>2015</p></th>
+<th class="head"><p>2016</p></th>
+<th class="head"><p>2017</p></th>
+<th class="head"><p>2018</p></th>
+<th class="head"><p>2019</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Deficit (billions of dollars)</p></td>
+<td><p>439</p></td>
+<td><p>587</p></td>
+<td><p>666</p></td>
+<td><p>779</p></td>
+<td><p>984</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Example 13.5.7 (Five years together).</strong> Let <span class="math notranslate nohighlight">\(t\)</span> be the number of years since the start of fiscal year 2015. A line fitted to these five years gives the rate</p>
+<div class="math notranslate nohighlight">
+\[D(t) = 371 + 128t \quad \text{billion dollars per year.}\]</div>
+<p>(a) Find the total deficit of the five years. (b) What does the model say for the next five years, 2020 to 2024?</p>
+<p><em>Solution.</em></p>
+<p>(a) <span class="math notranslate nohighlight">\(\displaystyle\int_0^5 (371 + 128t)\,dt = \Big[371t + 64t^2\Big]_0^5 = 1855 + 1600 = 3455\)</span> billion dollars. The sum of the table is also 3,455.</p>
+<p>(b) <span class="math notranslate nohighlight">\(\displaystyle\Big[371t + 64t^2\Big]_5^{10} = (3710 + 6400) - 3455 = 6655\)</span> billion dollars.</p>
+<p><strong>What the model does and does not say.</strong> The real deficits of 2020 to 2024 were 3,132, 2,772, 1,375, 1,695 and 1,833 billion dollars. Together this is 10,807 billion, about 4,150 billion more than the model says. In 2020 the COVID-19 pandemic began. The government spent much more, and many people paid less in taxes. A line from quiet years cannot know this. The integral was right, but the <em>rate</em> was wrong. A total can only be as good as the rate that you put in.</p>
+<p><strong>Python Example 4 (The model and what really happened).</strong> This block fits the line to the first five years, integrates it, and compares.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># U.S. federal deficit, billions of dollars, fiscal years 2015 to 2024 (FYFSD, FRED)</span>
+<span class="n">deficit</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">439</span><span class="p">,</span> <span class="mi">587</span><span class="p">,</span> <span class="mi">666</span><span class="p">,</span> <span class="mi">779</span><span class="p">,</span> <span class="mi">984</span><span class="p">,</span> <span class="mi">3132</span><span class="p">,</span> <span class="mi">2772</span><span class="p">,</span> <span class="mi">1375</span><span class="p">,</span> <span class="mi">1695</span><span class="p">,</span> <span class="mi">1833</span><span class="p">])</span>
+<span class="n">middle</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.5</span>             <span class="c1"># the middle of each fiscal year</span>
+
+<span class="n">D</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">poly1d</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">middle</span><span class="p">[:</span><span class="mi">5</span><span class="p">],</span> <span class="n">deficit</span><span class="p">[:</span><span class="mi">5</span><span class="p">],</span> <span class="mi">1</span><span class="p">))</span>    <span class="c1"># fitted to 2015-2019 only</span>
+<span class="n">F</span> <span class="o">=</span> <span class="n">D</span><span class="o">.</span><span class="n">integ</span><span class="p">()</span>                            <span class="c1"># antiderivative</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"D(t) = </span><span class="si">{</span><span class="n">D</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> + </span><span class="si">{</span><span class="n">D</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> t"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"2015-2019: model </span><span class="si">{</span><span class="n">F</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">F</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">, data </span><span class="si">{</span><span class="n">deficit</span><span class="p">[:</span><span class="mi">5</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"2020-2024: model </span><span class="si">{</span><span class="n">F</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">F</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">, data </span><span class="si">{</span><span class="n">deficit</span><span class="p">[</span><span class="mi">5</span><span class="p">:]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">t</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">50</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="n">middle</span><span class="p">,</span> <span class="n">deficit</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mf">0.95</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"lightsteelblue"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">D</span><span class="p">(</span><span class="n">t</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">2.5</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xticks</span><span class="p">(</span><span class="n">middle</span><span class="p">,</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2015</span><span class="p">,</span> <span class="mi">2025</span><span class="p">))</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"deficit (billion dollars per year)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>D(t) = 371 + 128 t
+2015-2019: model 3455, data 3455
+2020-2024: model 6660, data 10807
+</pre></div>
+</div>
+<p><img alt="Python bar graph of the deficits from 2015 to 2024 with the fitted line. The bars of 2020 and 2021 are far above the line" src="../_images/py_13_5_4.png" /></p>
+<p><em>Read it:</em> the bars are rectangles with width 1 year, so their area is the total deficit. The area under the line is the total of the model. The block does not round the line, so its second total is 6,660 and not 6,655.</p>
+<p><em>Data source:</em> U.S. Office of Management and Budget and U.S. Department of the Treasury, through FRED, Federal Reserve Bank of St. Louis, <a class="reference external" href="https://fred.stlouisfed.org/series/FYFSD">Federal Surplus or Deficit (FYFSD)</a>, accessed December 28, 2026. The numbers are rounded. The model is our own.</p>
+</section>
+<section id="exercises">
+<h2>13.5.9 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p><span class="math notranslate nohighlight">\(F\)</span> is an antiderivative of <span class="math notranslate nohighlight">\(f\)</span>, <span class="math notranslate nohighlight">\(F(2) = 3\)</span> and <span class="math notranslate nohighlight">\(F(5) = 10\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle\int_2^5 f(x)\,dx\)</span>.</p></li>
+<li><p>Why do you not need <span class="math notranslate nohighlight">\(+ C\)</span> in a definite integral?</p></li>
+<li><p>True or false: after a substitution, you can use the old limits for <span class="math notranslate nohighlight">\(u\)</span>.</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>Find the definite integral.</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_0^2 3x^2\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_1^4 (2x + 1)\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_1^4 \frac{6}{\sqrt{x}}\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_0^1 e^{2x}\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_1^e \frac5x\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_{-1}^2 (x^2 - x)\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_0^1 x(x^2 + 1)^2\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_0^1 3x^2e^{x^3}\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int_0^4 \frac{1}{2x + 1}\,dx\)</span></p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 13 to 16 are made up.</em></p>
+<ol class="arabic simple" start="13">
+<li><p><strong>Cost.</strong> The marginal cost is <span class="math notranslate nohighlight">\(C'(x) = 50 - 0.1x + 0.0003x^2\)</span> dollars per item. How much more does it cost to make 200 items than 100 items?</p></li>
+<li><p><strong>Sales.</strong> After an ad, a store sells at the rate <span class="math notranslate nohighlight">\(S'(t) = 500e^{-0.25t}\)</span> items per day. How many items does it sell in the first 4 days?</p></li>
+<li><p><strong>A leak.</strong> Water leaks out at the rate <span class="math notranslate nohighlight">\(r(t) = \dfrac{12}{t + 1}\)</span> liters per hour. How much is lost in the first 5 hours?</p></li>
+<li><p><strong>A city.</strong> A city grows at the rate <span class="math notranslate nohighlight">\(P'(t) = 2 + 0.6\sqrt{t}\)</span> thousand people per year. By how much does it grow from <span class="math notranslate nohighlight">\(t = 4\)</span> to <span class="math notranslate nohighlight">\(t = 9\)</span>?</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="17">
+<li><p>Explain in your own words why the area function <span class="math notranslate nohighlight">\(A(x)\)</span> has the derivative <span class="math notranslate nohighlight">\(f(x)\)</span>.</p></li>
+<li><p>A student writes <span class="math notranslate nohighlight">\(\displaystyle\int_{-1}^{1} \frac{1}{x^2}\,dx = \left[-\frac1x\right]_{-1}^{1} = -2\)</span>. How can you see that this is wrong, and what is the reason?</p></li>
+<li><p>You know the rate at which a company gains customers, from <span class="math notranslate nohighlight">\(t = 0\)</span> to <span class="math notranslate nohighlight">\(t = 10\)</span>. Can you find the number of customers at <span class="math notranslate nohighlight">\(t = 10\)</span>? What else do you need?</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="20">
+<li><p><strong>Table.</strong> <span class="math notranslate nohighlight">\(F\)</span> is an antiderivative of <span class="math notranslate nohighlight">\(f\)</span>. Use the table to find <span class="math notranslate nohighlight">\(\displaystyle\int_1^3 f(x)\,dx\)</span>, <span class="math notranslate nohighlight">\(\displaystyle\int_2^4 f(x)\,dx\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\int_4^1 f(x)\,dx\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p>1</p></th>
+<th class="head"><p>2</p></th>
+<th class="head"><p>3</p></th>
+<th class="head"><p>4</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(F(x)\)</span></p></td>
+<td><p>2</p></td>
+<td><p>5</p></td>
+<td><p>4</p></td>
+<td><p>9</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> The graph shows <span class="math notranslate nohighlight">\(f(x) = x^2 - 4x + 3\)</span> from 0 to 3. Find the definite integral, and find the area between the graph and the <span class="math notranslate nohighlight">\(x\)</span>-axis.</p>
+<p><img alt="Graph of f from 0 to 3. The curve starts at 3, crosses the axis at 1, has its lowest point at (2, minus 1) and comes back to the axis at 3" src="../_images/fig_13_10_parabola.png" /></p>
+<p><em>Figure 13.10. The graph for Exercise 21.</em></p>
+</li>
+<li><p><strong>Real data.</strong> Use <span class="math notranslate nohighlight">\(D(t)\)</span> from Example 13.5.7 to find the total deficit of the fiscal years 2016, 2017 and 2018. Compare it with the table.</p></li>
+<li><p><strong>Draw.</strong> Sketch <span class="math notranslate nohighlight">\(f(t) = 2t\)</span> for <span class="math notranslate nohighlight">\(0 \le t \le 3\)</span>. Shade the area from 0 to <span class="math notranslate nohighlight">\(x\)</span>. Find <span class="math notranslate nohighlight">\(A(x)\)</span>, and sketch it below the first graph.</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="24">
+<li><p>Find the number <span class="math notranslate nohighlight">\(b &gt; 0\)</span> with <span class="math notranslate nohighlight">\(\displaystyle\int_0^b (2x + 1)\,dx = 12\)</span>.</p></li>
+<li><p>Let <span class="math notranslate nohighlight">\(A(x) = \displaystyle\int_1^x (t^3 + 2)\,dt\)</span>. Find a formula for <span class="math notranslate nohighlight">\(A(x)\)</span>, and show that <span class="math notranslate nohighlight">\(A'(x) = x^3 + 2\)</span>.</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> <span class="math notranslate nohighlight">\(10 - 3 = 7\)</span></p>
+<p><strong>2.</strong> It is in <span class="math notranslate nohighlight">\(F(b)\)</span> and in <span class="math notranslate nohighlight">\(F(a)\)</span>, so it cancels when you subtract.</p>
+<p><strong>3.</strong> False. The old limits are values of <span class="math notranslate nohighlight">\(x\)</span>. Put them into <span class="math notranslate nohighlight">\(u\)</span> to get the new ones.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(\big[x^3\big]_0^2 = 8\)</span></p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(\big[x^2 + x\big]_1^4 = 20 - 2 = 18\)</span></p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(\big[12\sqrt{x}\big]_1^4 = 24 - 12 = 12\)</span></p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\left[\frac{e^{2x}}{2}\right]_0^1 = \frac{e^2 - 1}{2} \approx 3.19\)</span></p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\big[5\ln|x|\big]_1^e = 5 - 0 = 5\)</span></p>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(\left[\frac{x^3}{3} - \frac{x^2}{2}\right]_{-1}^2 = \frac23 - \left(-\frac56\right) = \frac32\)</span></p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(u = x^2 + 1\)</span>, limits 1 and 2: <span class="math notranslate nohighlight">\(\frac12\left[\frac{u^3}{3}\right]_1^2 = \frac{8 - 1}{6} = \frac76\)</span></p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(u = x^3\)</span>, limits 0 and 1: <span class="math notranslate nohighlight">\(\big[e^u\big]_0^1 = e - 1 \approx 1.72\)</span></p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(u = 2x + 1\)</span>, limits 1 and 9: <span class="math notranslate nohighlight">\(\frac12\ln 9 = \ln 3 \approx 1.10\)</span></p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (13 to 16)</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(\big[50x - 0.05x^2 + 0.0001x^3\big]_{100}^{200} = 8800 - 4600 = 4200\)</span> dollars</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(\big[-2000e^{-0.25t}\big]_0^4 = 2000 - 2000e^{-1} \approx 1264\)</span> items</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(\big[12\ln(t + 1)\big]_0^5 = 12\ln 6 \approx 21.5\)</span> liters</p>
+<p><strong>16.</strong> <span class="math notranslate nohighlight">\(\big[2t + 0.4t^{3/2}\big]_4^9 = 28.8 - 11.2 = 17.6\)</span> thousand people</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
+<p><strong>17.</strong> If <span class="math notranslate nohighlight">\(x\)</span> grows by a small <span class="math notranslate nohighlight">\(h\)</span>, the area grows by a strip with height about <span class="math notranslate nohighlight">\(f(x)\)</span> and width <span class="math notranslate nohighlight">\(h\)</span>. So the area grows at the rate <span class="math notranslate nohighlight">\(\frac{f(x) \cdot h}{h} = f(x)\)</span>.</p>
+<p><strong>18.</strong> <span class="math notranslate nohighlight">\(\frac{1}{x^2}\)</span> is always positive, so the result cannot be negative. The function is not continuous at <span class="math notranslate nohighlight">\(x = 0\)</span>, between the limits. So the Fundamental Theorem does not work here.</p>
+<p><strong>19.</strong> You can find only the <em>change</em> from 0 to 10. You also need the number of customers at one time, for example at <span class="math notranslate nohighlight">\(t = 0\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
+<p><strong>20.</strong> <span class="math notranslate nohighlight">\(4 - 2 = 2\)</span>, <span class="math notranslate nohighlight">\(\;9 - 5 = 4\)</span> and <span class="math notranslate nohighlight">\(2 - 9 = -7\)</span>.</p>
+<p><strong>21.</strong> <span class="math notranslate nohighlight">\(F(x) = \frac{x^3}{3} - 2x^2 + 3x\)</span>, with <span class="math notranslate nohighlight">\(F(0) = 0\)</span>, <span class="math notranslate nohighlight">\(F(1) = \frac43\)</span> and <span class="math notranslate nohighlight">\(F(3) = 0\)</span>. The integral is 0. The area is <span class="math notranslate nohighlight">\(\frac43 + \frac43 = \frac83\)</span>.</p>
+<p><strong>22.</strong> These are the years from <span class="math notranslate nohighlight">\(t = 1\)</span> to <span class="math notranslate nohighlight">\(t = 4\)</span>: <span class="math notranslate nohighlight">\(\big[371t + 64t^2\big]_1^4 = 2508 - 435 = 2073\)</span> billion dollars. The table gives <span class="math notranslate nohighlight">\(587 + 666 + 779 = 2032\)</span> billion, about 2% less.</p>
+<p><strong>23.</strong> The area is a triangle: <span class="math notranslate nohighlight">\(A(x) = \frac12 \cdot x \cdot 2x = x^2\)</span>. Its graph is a parabola from <span class="math notranslate nohighlight">\((0, 0)\)</span> to <span class="math notranslate nohighlight">\((3, 9)\)</span>, and its slope is <span class="math notranslate nohighlight">\(2x\)</span>, the height of the first graph.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (24 and 25)</p>
+<p><strong>24.</strong> <span class="math notranslate nohighlight">\(b^2 + b = 12\)</span>, so <span class="math notranslate nohighlight">\((b + 4)(b - 3) = 0\)</span>. Because <span class="math notranslate nohighlight">\(b &gt; 0\)</span>, <span class="math notranslate nohighlight">\(b = 3\)</span>.</p>
+<p><strong>25.</strong> <span class="math notranslate nohighlight">\(A(x) = \left[\frac{t^4}{4} + 2t\right]_1^x = \frac{x^4}{4} + 2x - \frac94\)</span>. Then <span class="math notranslate nohighlight">\(A'(x) = x^3 + 2\)</span>, the function inside the integral.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>13.5.10 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>The <strong>Fundamental Theorem of Calculus</strong> says <span class="math notranslate nohighlight">\(\int_a^b f(x)\,dx = F(b) - F(a)\)</span>, where <span class="math notranslate nohighlight">\(F\)</span> is any antiderivative of <span class="math notranslate nohighlight">\(f\)</span>. The constant <span class="math notranslate nohighlight">\(C\)</span> cancels. In a substitution, change the limits, or go back to <span class="math notranslate nohighlight">\(x\)</span> first, but do not mix the two ways. The integral of a rate is the <strong>total change</strong>. For the <em>area</em> between a graph and the axis, split the integral at the zeros and make every part positive. The function must be continuous between the limits.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for a classmate: <em>Why can two numbers, <span class="math notranslate nohighlight">\(F(a)\)</span> and <span class="math notranslate nohighlight">\(F(b)\)</span>, replace thousands of rectangles?</em> Use the words <strong>antiderivative</strong>, <strong>strip</strong> and <strong>total change</strong>.</p>
+</div>
+<p><strong>Looking ahead.</strong> In Section 13.6 you will use definite integrals for areas <em>between</em> two curves. With them you can measure the total profit, the trade deficit, and the money that buyers save in a market.</p>
+<p><em>Parallel reading:</em> E-text, Section 13.5 (The Fundamental Theorem of Calculus).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch13"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="04-definite-integral.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">13.4 Area and the Definite Integral</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="06-applications-of-integrals.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">13.6 Applications of Integrals</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#why-an-antiderivative-gives-the-area">13.5.1 Why an antiderivative gives the area</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-fundamental-theorem">13.5.2 The Fundamental Theorem</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#definite-integrals-with-substitution">13.5.3 Definite integrals with substitution</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#integral-or-area">13.5.4 Integral or area?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-total-change">13.5.5 The total change</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">13.5.6 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-with-the-ti-84">Check with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">13.5.7 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-the-federal-deficit">13.5.8 Explore real data: the federal deficit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">13.5.9 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">13.5.10 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

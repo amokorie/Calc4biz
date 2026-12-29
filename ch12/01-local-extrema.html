@@ -1,0 +1,1374 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>12.1 Local Extrema &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch12/01-local-extrema';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="12.2 The Second Derivative" href="02-second-derivative.html" />
+    <link rel="prev" title="11.9 Continuity and Differentiability" href="../ch11/09-continuity-and-differentiability.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch12/01-local-extrema.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>12.1 Local Extrema</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tops-bottoms-and-the-derivative">12.1.1 Tops, bottoms and the derivative</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#increasing-and-decreasing-functions">12.1.2 Increasing and decreasing functions</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#critical-numbers">12.1.3 Critical numbers</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sign-charts">12.1.4 Sign charts</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-first-derivative-test">12.1.5 The First-Derivative Test</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#special-cases">12.1.6 Special cases</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-turning-point-of-a-profit">12.1.7 The turning point of a profit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">12.1.8 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#find-a-turning-point-with-the-ti-84">Find a turning point with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">12.1.9 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-new-houses">12.1.10 Explore real data: new houses</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">12.1.11 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">12.1.12 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="local-extrema">
+<h1>12.1 Local Extrema<a class="headerlink" href="#local-extrema" title="Link to this heading">#</a></h1>
+<p>In 2005, Americans bought 1.28 million newly built houses. It was a record. Six years later they bought only about 0.31 million. Builders, banks and workers who expected the rise to go on lost a lot of money.</p>
+<p>The important moments in this story are the <strong>turning points</strong>: the top, where a rise becomes a fall, and the bottom, where a fall becomes a rise. At both points something special happens to the derivative. This section shows how to find turning points and how to tell a top from a bottom.</p>
+<!-- photo -->
+<figure class="align-default" id="id1">
+<img alt="A two-story house under construction, with wooden frames for the walls and stacks of lumber in front" src="../_images/new-house.jpg" />
+<figcaption>
+<p><span class="caption-number">Fig. 10 </span><span class="caption-text">A new house under construction in Michigan. Photo: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:New_house_under_construction_Pittsfield_Township_Michigan.JPG">Dwight Burdette</a>, <a class="reference external" href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<!-- /photo -->
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>12.1.1 Tops, bottoms and the derivative</p></li>
+<li><p>12.1.2 Increasing and decreasing functions</p></li>
+<li><p>12.1.3 Critical numbers</p></li>
+<li><p>12.1.4 Sign charts</p></li>
+<li><p>12.1.5 The First-Derivative Test</p></li>
+<li><p>12.1.6 Special cases</p></li>
+<li><p>12.1.7 The turning point of a profit</p></li>
+<li><p>12.1.8 Step-by-step calculations</p></li>
+<li><p>12.1.9 Use Python</p></li>
+<li><p>12.1.10 Explore real data: new houses</p></li>
+<li><p>12.1.11 Exercises</p></li>
+<li><p>12.1.12 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>how the sign of the derivative shows where a function rises and falls;</p></li>
+<li><p>why a turning point can be only at a critical number;</p></li>
+<li><p>why not every critical number is a turning point.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>find critical numbers;</p></li>
+<li><p>make a sign chart for <span class="math notranslate nohighlight">\(f'(x)\)</span>;</p></li>
+<li><p>use the First-Derivative Test to find local maxima and local minima;</p></li>
+<li><p>find and explain the turning point of a cost or a profit.</p></li>
+</ul>
+</div>
+<section id="tops-bottoms-and-the-derivative">
+<h2>12.1.1 Tops, bottoms and the derivative<a class="headerlink" href="#tops-bottoms-and-the-derivative" title="Link to this heading">#</a></h2>
+<p><img alt="A curve that rises to a top at (1, 5), falls to a bottom at (3, 1), and rises again. The tangent lines at the top and the bottom are horizontal" src="../_images/fig_12_1_turning.png" /></p>
+<p><em>Figure 12.1. The graph of <span class="math notranslate nohighlight">\(f(x) = x^3 - 6x^2 + 9x + 1\)</span>. Green: rising. Red: falling.</em></p>
+<p>Follow the curve from left to right. It rises, turns at <span class="math notranslate nohighlight">\(x = 1\)</span>, falls, turns at <span class="math notranslate nohighlight">\(x = 3\)</span>, and rises again. At both turning points the tangent line is horizontal, so the derivative is 0.</p>
+<div class="admonition-definition-12-1-1-local-extrema admonition">
+<p class="admonition-title">Definition 12.1.1 (Local extrema)</p>
+<p>A function <span class="math notranslate nohighlight">\(f\)</span> has a <strong>local maximum</strong> at <span class="math notranslate nohighlight">\(c\)</span> if <span class="math notranslate nohighlight">\(f(c)\)</span> is the largest value of <span class="math notranslate nohighlight">\(f\)</span> near <span class="math notranslate nohighlight">\(c\)</span>, on both sides. It has a <strong>local minimum</strong> at <span class="math notranslate nohighlight">\(c\)</span> if <span class="math notranslate nohighlight">\(f(c)\)</span> is the smallest value near <span class="math notranslate nohighlight">\(c\)</span>, on both sides.</p>
+<p>A <strong>local extremum</strong> is a local maximum or a local minimum. The plural is <em>extrema</em>.</p>
+</div>
+<p>“Local” means “compared with the points nearby.” In Figure 12.1 the local maximum is 5, but the function has larger values far to the right.</p>
+</section>
+<section id="increasing-and-decreasing-functions">
+<h2>12.1.2 Increasing and decreasing functions<a class="headerlink" href="#increasing-and-decreasing-functions" title="Link to this heading">#</a></h2>
+<p>The derivative is the slope. A positive slope goes up, and a negative slope goes down.</p>
+<div class="admonition-rule-12-1-2-the-sign-of-the-derivative admonition">
+<p class="admonition-title">Rule 12.1.2 (The sign of the derivative)</p>
+<p>On an interval:</p>
+<ul class="simple">
+<li><p>if <span class="math notranslate nohighlight">\(f'(x) &gt; 0\)</span> for every <span class="math notranslate nohighlight">\(x\)</span>, then <span class="math notranslate nohighlight">\(f\)</span> is <strong>increasing</strong>;</p></li>
+<li><p>if <span class="math notranslate nohighlight">\(f'(x) &lt; 0\)</span> for every <span class="math notranslate nohighlight">\(x\)</span>, then <span class="math notranslate nohighlight">\(f\)</span> is <strong>decreasing</strong>;</p></li>
+<li><p>if <span class="math notranslate nohighlight">\(f'(x) = 0\)</span> for every <span class="math notranslate nohighlight">\(x\)</span>, then <span class="math notranslate nohighlight">\(f\)</span> is constant.</p></li>
+</ul>
+</div>
+<p><strong>Example 12.1.1.</strong> Where is <span class="math notranslate nohighlight">\(f(x) = x^2 - 6x + 2\)</span> increasing, and where is it decreasing?</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(f'(x) = 2x - 6\)</span>. It is 0 at <span class="math notranslate nohighlight">\(x = 3\)</span>. For <span class="math notranslate nohighlight">\(x &lt; 3\)</span> it is negative, and for <span class="math notranslate nohighlight">\(x &gt; 3\)</span> it is positive. So <span class="math notranslate nohighlight">\(f\)</span> is decreasing on <span class="math notranslate nohighlight">\((-\infty, 3)\)</span> and increasing on <span class="math notranslate nohighlight">\((3, \infty)\)</span>.</p>
+<p><strong>Quick Check 1.</strong> The derivative of a cost function is <span class="math notranslate nohighlight">\(C'(x) = 0.2x + 5\)</span> for <span class="math notranslate nohighlight">\(x \ge 0\)</span>. Is the cost ever decreasing?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p>No. For <span class="math notranslate nohighlight">\(x \ge 0\)</span>, <span class="math notranslate nohighlight">\(C'(x) \ge 5\)</span>. It is always positive, so the cost always increases.</p>
+</div>
+</section>
+<section id="critical-numbers">
+<h2>12.1.3 Critical numbers<a class="headerlink" href="#critical-numbers" title="Link to this heading">#</a></h2>
+<p>A function can turn only where its derivative is 0 or does not exist. These numbers have a name.</p>
+<div class="admonition-definition-12-1-3-critical-number admonition">
+<p class="admonition-title">Definition 12.1.3 (Critical number)</p>
+<p>A <strong>critical number</strong> of <span class="math notranslate nohighlight">\(f\)</span> is a number <span class="math notranslate nohighlight">\(c\)</span> in the domain of <span class="math notranslate nohighlight">\(f\)</span> where <span class="math notranslate nohighlight">\(f'(c) = 0\)</span> or <span class="math notranslate nohighlight">\(f'(c)\)</span> does not exist. The point <span class="math notranslate nohighlight">\((c, f(c))\)</span> is a <strong>critical point</strong>.</p>
+</div>
+<p><em>Algebra you need: solve by factoring.</em> If a product is 0, one of its factors is 0. So write <span class="math notranslate nohighlight">\(f'(x)\)</span> as a product.</p>
+<p><strong>Example 12.1.2.</strong> Find the critical numbers: (a) <span class="math notranslate nohighlight">\(f(x) = x^3 - 6x^2 + 9x + 1\)</span> (b) <span class="math notranslate nohighlight">\(f(x) = x^{2/3}(x - 5)\)</span> (c) <span class="math notranslate nohighlight">\(f(x) = x e^{-0.5x}\)</span></p>
+<p><em>Solution.</em></p>
+<p>(a) <span class="math notranslate nohighlight">\(f'(x) = 3x^2 - 12x + 9 = 3(x^2 - 4x + 3) = 3(x - 1)(x - 3)\)</span>. It is 0 at <span class="math notranslate nohighlight">\(x = 1\)</span> and <span class="math notranslate nohighlight">\(x = 3\)</span>.</p>
+<p>(b) Multiply first: <span class="math notranslate nohighlight">\(f(x) = x^{5/3} - 5x^{2/3}\)</span>. Then</p>
+<div class="math notranslate nohighlight">
+\[f'(x) = \frac53 x^{2/3} - \frac{10}{3} x^{-1/3} = \frac{5x - 10}{3x^{1/3}} = \frac{5(x - 2)}{3\sqrt[3]{x}}.\]</div>
+<p>It is 0 where the top is 0: <span class="math notranslate nohighlight">\(x = 2\)</span>. It does not exist where the bottom is 0: <span class="math notranslate nohighlight">\(x = 0\)</span>. The number 0 is in the domain of <span class="math notranslate nohighlight">\(f\)</span>. So the critical numbers are 0 and 2.</p>
+<p>(c) By the product rule, <span class="math notranslate nohighlight">\(f'(x) = e^{-0.5x} - 0.5x e^{-0.5x} = e^{-0.5x}(1 - 0.5x)\)</span>. An exponential is never 0. So <span class="math notranslate nohighlight">\(1 - 0.5x = 0\)</span>, and <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Solving <span class="math notranslate nohighlight">\(f(x) = 0\)</span>.</strong> That gives the points where the graph crosses the <span class="math notranslate nohighlight">\(x\)</span>-axis. For turning points, solve <span class="math notranslate nohighlight">\(f'(x) = 0\)</span>.</p>
+<p><strong>Forgetting where <span class="math notranslate nohighlight">\(f'\)</span> does not exist.</strong> Look at the bottom of <span class="math notranslate nohighlight">\(f'(x)\)</span> too.</p>
+<p><strong>Dividing by <span class="math notranslate nohighlight">\(x\)</span>.</strong> From <span class="math notranslate nohighlight">\(x^2 = 4x\)</span> do not get only <span class="math notranslate nohighlight">\(x = 4\)</span>. Write <span class="math notranslate nohighlight">\(x^2 - 4x = x(x - 4) = 0\)</span>, so also <span class="math notranslate nohighlight">\(x = 0\)</span>.</p>
+</div>
+</section>
+<section id="sign-charts">
+<h2>12.1.4 Sign charts<a class="headerlink" href="#sign-charts" title="Link to this heading">#</a></h2>
+<p>The critical numbers cut the number line into intervals. In each interval, <span class="math notranslate nohighlight">\(f'(x)\)</span> keeps the same sign. So one test number for each interval is enough.</p>
+<div class="admonition-method-12-1-4-sign-chart-for-f admonition">
+<p class="admonition-title">Method 12.1.4 (Sign chart for <span class="math notranslate nohighlight">\(f'\)</span>)</p>
+<ol class="arabic simple">
+<li><p>Find <span class="math notranslate nohighlight">\(f'(x)\)</span> and write it as a product.</p></li>
+<li><p>Mark the critical numbers on a number line. Also mark numbers that are not in the domain.</p></li>
+<li><p>Choose one test number in each interval, and find the sign of <span class="math notranslate nohighlight">\(f'\)</span> there.</p></li>
+<li><p>Write “increasing” for <span class="math notranslate nohighlight">\(+\)</span> and “decreasing” for <span class="math notranslate nohighlight">\(-\)</span>.</p></li>
+</ol>
+</div>
+<p><strong>Example 12.1.3.</strong> Make a sign chart for <span class="math notranslate nohighlight">\(f'(x) = 3(x - 1)(x - 3)\)</span>.</p>
+<p><em>Solution.</em> We need only the signs of the factors, not the exact values.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Interval</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &lt; 1\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(1 &lt; x &lt; 3\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &gt; 3\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Test number</p></td>
+<td><p>0</p></td>
+<td><p>2</p></td>
+<td><p>4</p></td>
+</tr>
+<tr class="row-odd"><td><p>Sign of <span class="math notranslate nohighlight">\(x - 1\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Sign of <span class="math notranslate nohighlight">\(x - 3\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Sign of <span class="math notranslate nohighlight">\(f'(x)\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(f\)</span> is</p></td>
+<td><p>increasing</p></td>
+<td><p>decreasing</p></td>
+<td><p>increasing</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><img alt="A number line with the signs plus, minus, plus of the derivative, and arrows that go up, down and up. The numbers 1 and 3 are marked with 0" src="../_images/fig_12_2_signs.png" /></p>
+<p><em>Figure 12.2. The same sign chart on a number line. The arrows have the shape of the graph.</em></p>
+</section>
+<section id="the-first-derivative-test">
+<h2>12.1.5 The First-Derivative Test<a class="headerlink" href="#the-first-derivative-test" title="Link to this heading">#</a></h2>
+<div class="admonition-rule-12-1-5-first-derivative-test admonition">
+<p class="admonition-title">Rule 12.1.5 (First-Derivative Test)</p>
+<p>Let <span class="math notranslate nohighlight">\(c\)</span> be a critical number, and let <span class="math notranslate nohighlight">\(f\)</span> be continuous at <span class="math notranslate nohighlight">\(c\)</span>.</p>
+<ul class="simple">
+<li><p>If <span class="math notranslate nohighlight">\(f'\)</span> changes from <span class="math notranslate nohighlight">\(+\)</span> to <span class="math notranslate nohighlight">\(-\)</span> at <span class="math notranslate nohighlight">\(c\)</span>, then <span class="math notranslate nohighlight">\(f\)</span> has a <strong>local maximum</strong> at <span class="math notranslate nohighlight">\(c\)</span>.</p></li>
+<li><p>If <span class="math notranslate nohighlight">\(f'\)</span> changes from <span class="math notranslate nohighlight">\(-\)</span> to <span class="math notranslate nohighlight">\(+\)</span> at <span class="math notranslate nohighlight">\(c\)</span>, then <span class="math notranslate nohighlight">\(f\)</span> has a <strong>local minimum</strong> at <span class="math notranslate nohighlight">\(c\)</span>.</p></li>
+<li><p>If <span class="math notranslate nohighlight">\(f'\)</span> has the same sign on both sides, then there is <strong>no local extremum</strong> at <span class="math notranslate nohighlight">\(c\)</span>.</p></li>
+</ul>
+</div>
+<p><strong>Example 12.1.4.</strong> Find the local extrema of <span class="math notranslate nohighlight">\(f(x) = x^3 - 6x^2 + 9x + 1\)</span>.</p>
+<p><em>Solution.</em> From the sign chart, <span class="math notranslate nohighlight">\(f'\)</span> changes from <span class="math notranslate nohighlight">\(+\)</span> to <span class="math notranslate nohighlight">\(-\)</span> at 1, and from <span class="math notranslate nohighlight">\(-\)</span> to <span class="math notranslate nohighlight">\(+\)</span> at 3. Now find the heights with <span class="math notranslate nohighlight">\(f\)</span>, not with <span class="math notranslate nohighlight">\(f'\)</span>:</p>
+<ul class="simple">
+<li><p><span class="math notranslate nohighlight">\(f(1) = 1 - 6 + 9 + 1 = 5\)</span>. There is a local maximum of 5 at <span class="math notranslate nohighlight">\(x = 1\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(f(3) = 27 - 54 + 27 + 1 = 1\)</span>. There is a local minimum of 1 at <span class="math notranslate nohighlight">\(x = 3\)</span>.</p></li>
+</ul>
+<p><strong>Example 12.1.5 (A quotient).</strong> Find the local extrema of <span class="math notranslate nohighlight">\(f(x) = \dfrac{x}{x^2 + 4}\)</span>.</p>
+<p><em>Solution.</em> By the quotient rule,</p>
+<div class="math notranslate nohighlight">
+\[f'(x) = \frac{(x^2 + 4)(1) - x(2x)}{(x^2 + 4)^2} = \frac{4 - x^2}{(x^2 + 4)^2} = \frac{(2 - x)(2 + x)}{(x^2 + 4)^2}.\]</div>
+<p>The bottom is always positive, so only the top gives the sign. The critical numbers are <span class="math notranslate nohighlight">\(-2\)</span> and 2.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Interval</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &lt; -2\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(-2 &lt; x &lt; 2\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &gt; 2\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Test number</p></td>
+<td><p><span class="math notranslate nohighlight">\(-3\)</span></p></td>
+<td><p>0</p></td>
+<td><p>3</p></td>
+</tr>
+<tr class="row-odd"><td><p>Sign of <span class="math notranslate nohighlight">\(f'(x)\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(f\)</span> is</p></td>
+<td><p>decreasing</p></td>
+<td><p>increasing</p></td>
+<td><p>decreasing</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>There is a local minimum of <span class="math notranslate nohighlight">\(f(-2) = -\frac14\)</span> at <span class="math notranslate nohighlight">\(x = -2\)</span>, and a local maximum of <span class="math notranslate nohighlight">\(f(2) = \frac14\)</span> at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Giving only <span class="math notranslate nohighlight">\(x\)</span>.</strong> “Where?” asks for <span class="math notranslate nohighlight">\(x\)</span>. “What is the local maximum?” asks for the value <span class="math notranslate nohighlight">\(f(c)\)</span>.</p>
+<p><strong>Putting <span class="math notranslate nohighlight">\(c\)</span> into <span class="math notranslate nohighlight">\(f'\)</span> to find the height.</strong> You always get 0. Put it into <span class="math notranslate nohighlight">\(f\)</span>.</p>
+</div>
+<p><strong>Quick Check 2.</strong> A function has <span class="math notranslate nohighlight">\(f'(x) = (x + 1)(x - 5)\)</span>. Where does it have a local maximum?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p>At <span class="math notranslate nohighlight">\(x = -1\)</span>. For <span class="math notranslate nohighlight">\(x &lt; -1\)</span>, <span class="math notranslate nohighlight">\(f'\)</span> is positive. Between <span class="math notranslate nohighlight">\(-1\)</span> and <span class="math notranslate nohighlight">\(5\)</span> it is negative. The change is from <span class="math notranslate nohighlight">\(+\)</span> to <span class="math notranslate nohighlight">\(-\)</span>.</p>
+</div>
+</section>
+<section id="special-cases">
+<h2>12.1.6 Special cases<a class="headerlink" href="#special-cases" title="Link to this heading">#</a></h2>
+<p><img alt="Three graphs. The curve x cubed is flat at 0 but does not turn. The second curve has a sharp top at 0. The third one has two branches, with a top on the left and a bottom on the right" src="../_images/fig_12_3_special.png" /></p>
+<p><em>Figure 12.3. Left: flat, but no turn. Middle: a turn at a point without a derivative. Right: a gap at <span class="math notranslate nohighlight">\(x = 0\)</span>.</em></p>
+<p><strong>Case 1: a critical number without a turn.</strong> For <span class="math notranslate nohighlight">\(f(x) = x^3\)</span>, <span class="math notranslate nohighlight">\(f'(x) = 3x^2\)</span>. The critical number is 0. But <span class="math notranslate nohighlight">\(f'\)</span> is positive on both sides. The function rises, is flat for one moment, and rises again. There is no local extremum.</p>
+<p><strong>Case 2: a turn where the derivative does not exist.</strong> Look again at <span class="math notranslate nohighlight">\(f(x) = x^{2/3}(x - 5)\)</span> with <span class="math notranslate nohighlight">\(f'(x) = \dfrac{5(x - 2)}{3\sqrt[3]{x}}\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Interval</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &lt; 0\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0 &lt; x &lt; 2\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &gt; 2\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Sign of <span class="math notranslate nohighlight">\(x - 2\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Sign of <span class="math notranslate nohighlight">\(\sqrt[3]{x}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Sign of <span class="math notranslate nohighlight">\(f'(x)\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>There is a local maximum of <span class="math notranslate nohighlight">\(f(0) = 0\)</span> at <span class="math notranslate nohighlight">\(x = 0\)</span>. It is a cusp. There is a local minimum of <span class="math notranslate nohighlight">\(f(2) = -3\sqrt[3]{4} \approx -4.76\)</span> at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+<p><strong>Case 3: a number that is not in the domain.</strong> For <span class="math notranslate nohighlight">\(f(x) = x + \dfrac4x\)</span>, <span class="math notranslate nohighlight">\(f'(x) = 1 - \dfrac{4}{x^2} = \dfrac{(x - 2)(x + 2)}{x^2}\)</span>. The critical numbers are <span class="math notranslate nohighlight">\(-2\)</span> and 2. The number 0 is not critical, because <span class="math notranslate nohighlight">\(f(0)\)</span> is not defined. But it must be on the sign chart.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Interval</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &lt; -2\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(-2 &lt; x &lt; 0\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0 &lt; x &lt; 2\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &gt; 2\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Sign of <span class="math notranslate nohighlight">\(f'(x)\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>There is a local maximum of <span class="math notranslate nohighlight">\(f(-2) = -4\)</span> and a local minimum of <span class="math notranslate nohighlight">\(f(2) = 4\)</span>. Here the local maximum is <em>lower</em> than the local minimum. This is possible, because “local” compares only with points nearby.</p>
+<p><strong>Quick Check 3.</strong> The only critical number of <span class="math notranslate nohighlight">\(f\)</span> is 6. You know that <span class="math notranslate nohighlight">\(f'(5) = 2\)</span> and <span class="math notranslate nohighlight">\(f'(7) = 1\)</span>. Is there a local extremum at 6?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p>No. The derivative is positive on both sides, so the function does not turn.</p>
+</div>
+</section>
+<section id="the-turning-point-of-a-profit">
+<h2>12.1.7 The turning point of a profit<a class="headerlink" href="#the-turning-point-of-a-profit" title="Link to this heading">#</a></h2>
+<p><strong>Example 12.1.6 (How many candles?).</strong> A company sells <span class="math notranslate nohighlight">\(x\)</span> candles per month at a price of <span class="math notranslate nohighlight">\(p = 50 - 0.05x\)</span> dollars. The cost is <span class="math notranslate nohighlight">\(C(x) = 10x + 3500\)</span> dollars. (The numbers are made up.) Find the local maximum of the profit.</p>
+<p><em>Solution.</em> The revenue is <span class="math notranslate nohighlight">\(R(x) = x \cdot p = 50x - 0.05x^2\)</span>. The profit is</p>
+<div class="math notranslate nohighlight">
+\[P(x) = R(x) - C(x) = -0.05x^2 + 40x - 3500.\]</div>
+<p><span class="math notranslate nohighlight">\(P'(x) = -0.1x + 40\)</span> is 0 at <span class="math notranslate nohighlight">\(x = 400\)</span>. For <span class="math notranslate nohighlight">\(x &lt; 400\)</span> it is positive, and for <span class="math notranslate nohighlight">\(x &gt; 400\)</span> it is negative. So there is a local maximum at <span class="math notranslate nohighlight">\(x = 400\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[P(400) = -8000 + 16{,}000 - 3500 = 4500 \text{ dollars.}\]</div>
+<p>The company should sell 400 candles per month, at <span class="math notranslate nohighlight">\(p = 50 - 0.05(400) = 30\)</span> dollars each.</p>
+<p><strong>Marginal thinking.</strong> <span class="math notranslate nohighlight">\(P'(x) = R'(x) - C'(x)\)</span>. At the turning point it is 0, so</p>
+<div class="math notranslate nohighlight">
+\[R'(x) = C'(x): \quad \text{marginal revenue} = \text{marginal cost.}\]</div>
+<p>Before this point, one more candle brings in more than it costs. After it, one more candle costs more than it brings in.</p>
+</section>
+<section id="step-by-step-calculations">
+<h2>12.1.8 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (Polynomial).</strong> Find the local extrema of <span class="math notranslate nohighlight">\(f(x) = 2x^3 - 3x^2 - 12x + 5\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Differentiate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = 6x^2 - 6x - 12\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Factor.</p></td>
+<td><p><span class="math notranslate nohighlight">\(6(x^2 - x - 2) = 6(x + 1)(x - 2)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Critical numbers.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x = -1\)</span> and <span class="math notranslate nohighlight">\(x = 2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Test numbers.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(-2) = 24\)</span>, <span class="math notranslate nohighlight">\(f'(0) = -12\)</span>, <span class="math notranslate nohighlight">\(f'(3) = 24\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Signs.</p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span>, <span class="math notranslate nohighlight">\(-\)</span>, <span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>6. Heights.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f(-1) = 12\)</span>, <span class="math notranslate nohighlight">\(f(2) = -15\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p>Local maximum of 12 at <span class="math notranslate nohighlight">\(x = -1\)</span>, local minimum of <span class="math notranslate nohighlight">\(-15\)</span> at <span class="math notranslate nohighlight">\(x = 2\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (A critical number without a turn).</strong> Find the local extrema of <span class="math notranslate nohighlight">\(f(x) = x^4 - 4x^3\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Differentiate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = 4x^3 - 12x^2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Factor.</p></td>
+<td><p><span class="math notranslate nohighlight">\(4x^2(x - 3)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Critical numbers.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(x = 3\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Test numbers.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(-1) = -16\)</span>, <span class="math notranslate nohighlight">\(f'(1) = -8\)</span>, <span class="math notranslate nohighlight">\(f'(4) = 64\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Signs.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span>, <span class="math notranslate nohighlight">\(-\)</span>, <span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>6. Height.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f(3) = 81 - 108 = -27\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p>Local minimum of <span class="math notranslate nohighlight">\(-27\)</span> at <span class="math notranslate nohighlight">\(x = 3\)</span>, and no extremum at <span class="math notranslate nohighlight">\(x = 0\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (Exponential).</strong> Find the local extrema of <span class="math notranslate nohighlight">\(f(x) = x^2 e^{-x}\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Product rule.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = 2x e^{-x} - x^2 e^{-x}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Factor.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x(2 - x)e^{-x}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Critical numbers.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(x = 2\)</span>, because <span class="math notranslate nohighlight">\(e^{-x}\)</span> is never 0</p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Signs at <span class="math notranslate nohighlight">\(-1\)</span>, <span class="math notranslate nohighlight">\(1\)</span> and <span class="math notranslate nohighlight">\(3\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span>, <span class="math notranslate nohighlight">\(+\)</span>, <span class="math notranslate nohighlight">\(-\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Heights.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f(0) = 0\)</span>, <span class="math notranslate nohighlight">\(f(2) = 4e^{-2} \approx 0.541\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Result</strong></p></td>
+<td><p>Local minimum of 0 at <span class="math notranslate nohighlight">\(x = 0\)</span>, local maximum of about 0.541 at <span class="math notranslate nohighlight">\(x = 2\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 4 (Average cost).</strong> The cost of <span class="math notranslate nohighlight">\(x\)</span> toys is <span class="math notranslate nohighlight">\(C(x) = 0.02x^2 + 10x + 800\)</span> dollars (made up). When is the average cost lowest, for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>?</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Average cost.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\bar C(x) = 0.02x + 10 + \dfrac{800}{x}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Differentiate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\bar C'(x) = 0.02 - \dfrac{800}{x^2}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Set it equal to 0.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x^2 = \dfrac{800}{0.02} = 40{,}000\)</span>, so <span class="math notranslate nohighlight">\(x = 200\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Signs at 100 and 300.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-0.06\)</span> and about <span class="math notranslate nohighlight">\(0.011\)</span>: from <span class="math notranslate nohighlight">\(-\)</span> to <span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Height.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\bar C(200) = 4 + 10 + 4 = 18\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Meaning</strong></p></td>
+<td><p>At 200 toys the average cost has its local minimum, $18 per toy</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="find-a-turning-point-with-the-ti-84">
+<h3>Find a turning point with the TI-84<a class="headerlink" href="#find-a-turning-point-with-the-ti-84" title="Link to this heading">#</a></h3>
+<p>Find the local maximum of Step-by-step 1.</p>
+<ol class="arabic simple">
+<li><p>Press <kbd>y=</kbd> and enter <code class="docutils literal notranslate"><span class="pre">2X³-3X²-12X+5</span></code> in <code class="docutils literal notranslate"><span class="pre">Y1</span></code>.</p></li>
+<li><p>Press <kbd>window</kbd>. Set <code class="docutils literal notranslate"><span class="pre">Xmin=-4</span></code>, <code class="docutils literal notranslate"><span class="pre">Xmax=4</span></code>, <code class="docutils literal notranslate"><span class="pre">Ymin=-20</span></code>, <code class="docutils literal notranslate"><span class="pre">Ymax=20</span></code>. Press <kbd>graph</kbd>.</p></li>
+<li><p>Press <kbd>2nd</kbd> <kbd>trace</kbd> and choose <code class="docutils literal notranslate"><span class="pre">4:maximum</span></code>.</p></li>
+<li><p>Move left of the top and press <kbd>enter</kbd>. Move right of the top and press <kbd>enter</kbd>. Press <kbd>enter</kbd> again.</p></li>
+<li><p>Read the result: <span class="math notranslate nohighlight">\(x \approx -1\)</span> and <span class="math notranslate nohighlight">\(y = 12\)</span>.</p></li>
+</ol>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">X=-.9999994</span></code></p></td>
+<td><p>The calculator searches with small steps</p></td>
+<td><p>Round, and check <span class="math notranslate nohighlight">\(f'(-1) = 0\)</span> by hand</p></td>
+</tr>
+<tr class="row-odd"><td><p>A point at the edge of your bounds, not a top</p></td>
+<td><p>The top is not between the two bounds</p></td>
+<td><p>Choose one bound on each side of the top</p></td>
+</tr>
+<tr class="row-even"><td><p>No curve, or only a steep line</p></td>
+<td><p>The window is too small</p></td>
+<td><p>Change <code class="docutils literal notranslate"><span class="pre">Ymin</span></code> and <code class="docutils literal notranslate"><span class="pre">Ymax</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>Only one of two turning points</p></td>
+<td><p>The other one is outside the window</p></td>
+<td><p>Find all critical numbers by hand first</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>12.1.9 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/753f99510297d8e8edcf9be7e5d84d1b/Section_12.1_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_12.1_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (Critical numbers).</strong> This block finds the critical numbers for Step-by-step 1.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">diff</span><span class="p">,</span> <span class="n">factor</span><span class="p">,</span> <span class="n">solve</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">real</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">f</span> <span class="o">=</span> <span class="mi">2</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">3</span> <span class="o">-</span> <span class="mi">3</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">12</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">5</span>           <span class="c1"># CHANGE the function</span>
+
+<span class="n">slope</span> <span class="o">=</span> <span class="n">diff</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"f'(x) ="</span><span class="p">,</span> <span class="n">factor</span><span class="p">(</span><span class="n">slope</span><span class="p">))</span>
+<span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">solve</span><span class="p">(</span><span class="n">slope</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"critical number:"</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="s2">"  height f(c):"</span><span class="p">,</span> <span class="n">f</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">c</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>f'(x) = 6*(x - 2)*(x + 1)
+critical number: -1   height f(c): 12
+critical number: 2   height f(c): -15
+</pre></div>
+</div>
+<p><em>Read it:</em> <code class="docutils literal notranslate"><span class="pre">factor</span></code> writes the derivative as a product, and <code class="docutils literal notranslate"><span class="pre">solve</span></code> finds where it is 0. The heights come from <span class="math notranslate nohighlight">\(f\)</span>, not from <span class="math notranslate nohighlight">\(f'\)</span>.</p>
+<p><strong>Python Example 2 (A sign chart).</strong> This block tests one number in each interval, as in Method 12.1.4.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">diff</span><span class="p">,</span> <span class="n">solve</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">real</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">f</span> <span class="o">=</span> <span class="n">x</span><span class="o">**</span><span class="mi">4</span> <span class="o">-</span> <span class="mi">4</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">3</span>                        <span class="c1"># CHANGE the function</span>
+
+<span class="n">slope</span> <span class="o">=</span> <span class="n">diff</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+<span class="n">c</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">solve</span><span class="p">(</span><span class="n">slope</span><span class="p">,</span> <span class="n">x</span><span class="p">))</span>              <span class="c1"># critical numbers, from left to right</span>
+<span class="n">tests</span> <span class="o">=</span> <span class="p">[</span><span class="n">c</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="p">[(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">c</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">c</span><span class="p">[</span><span class="mi">1</span><span class="p">:])]</span> <span class="o">+</span> <span class="p">[</span><span class="n">c</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span>
+
+<span class="n">signs</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">number</span> <span class="ow">in</span> <span class="n">tests</span><span class="p">:</span>
+    <span class="n">value</span> <span class="o">=</span> <span class="n">slope</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">number</span><span class="p">)</span>
+    <span class="n">signs</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">"+"</span> <span class="k">if</span> <span class="n">value</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="s2">"-"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"test number </span><span class="si">{</span><span class="nb">float</span><span class="p">(</span><span class="n">number</span><span class="p">)</span><span class="si">:</span><span class="s2">5.2f</span><span class="si">}</span><span class="s2">:  f' = </span><span class="si">{</span><span class="nb">float</span><span class="p">(</span><span class="n">value</span><span class="p">)</span><span class="si">:</span><span class="s2">7.2f</span><span class="si">}</span><span class="s2">   sign </span><span class="si">{</span><span class="n">signs</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">names</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"+-"</span><span class="p">:</span> <span class="s2">"local maximum"</span><span class="p">,</span> <span class="s2">"-+"</span><span class="p">:</span> <span class="s2">"local minimum"</span><span class="p">}</span>
+<span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">number</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">c</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"x ="</span><span class="p">,</span> <span class="n">number</span><span class="p">,</span> <span class="s2">"-&gt;"</span><span class="p">,</span> <span class="n">names</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">signs</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">+</span> <span class="n">signs</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">],</span> <span class="s2">"no extremum"</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>test number -1.00:  f' =  -16.00   sign -
+test number  1.50:  f' =  -13.50   sign -
+test number  4.00:  f' =   64.00   sign +
+x = 0 -&gt; no extremum
+x = 3 -&gt; local minimum
+</pre></div>
+</div>
+<p><em>Read it:</em> the last two lines are the First-Derivative Test. At 0 the sign does not change, so there is no extremum.</p>
+<p><strong>Python Example 3 (Color the rise and the fall).</strong> This block draws the profit of Example 12.1.6. The color shows the sign of <span class="math notranslate nohighlight">\(P'(x)\)</span>.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">profit</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="o">-</span><span class="mf">0.05</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">40</span><span class="o">*</span><span class="n">x</span> <span class="o">-</span> <span class="mi">3500</span>      <span class="c1"># CHANGE the profit</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">marginal</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="o">-</span><span class="mf">0.1</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">40</span>                   <span class="c1"># CHANGE its derivative</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">801</span><span class="p">)</span>
+<span class="n">rising</span> <span class="o">=</span> <span class="n">marginal</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span>
+<span class="n">best</span> <span class="o">=</span> <span class="n">x</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">argmax</span><span class="p">(</span><span class="n">profit</span><span class="p">(</span><span class="n">x</span><span class="p">))]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Largest profit in the list:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">profit</span><span class="p">(</span><span class="n">best</span><span class="p">),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dollars at x ="</span><span class="p">,</span> <span class="n">best</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="n">rising</span><span class="p">],</span> <span class="n">profit</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="n">rising</span><span class="p">]),</span> <span class="s2">"."</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"green"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"P' &gt; 0"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="o">~</span><span class="n">rising</span><span class="p">],</span> <span class="n">profit</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="o">~</span><span class="n">rising</span><span class="p">]),</span> <span class="s2">"."</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"P' &lt; 0 or P' = 0"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"x (candles)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"profit (dollars)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Largest profit in the list: 4500.0 dollars at x = 400
+</pre></div>
+</div>
+<p><img alt="Python graph of the profit. The left half is green and rises, the right half is red and falls. The top is at 400 candles" src="../_images/py_12_1_3.png" /></p>
+<p><em>Read it:</em> the color changes exactly at the top. Below the black line, the company loses money.</p>
+<p><strong>Try it.</strong> In Python Example 2, change the function to <span class="math notranslate nohighlight">\(x^4 - 8x^2\)</span>. How many local extrema does it have?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p>Three: local minima at <span class="math notranslate nohighlight">\(x = -2\)</span> and <span class="math notranslate nohighlight">\(x = 2\)</span>, and a local maximum at <span class="math notranslate nohighlight">\(x = 0\)</span>.</p>
+</div>
+</section>
+<section id="explore-real-data-new-houses">
+<h2>12.1.10 Explore real data: new houses<a class="headerlink" href="#explore-real-data-new-houses" title="Link to this heading">#</a></h2>
+<p>The table shows how many new one-family houses were sold in the United States each year.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Year</p></th>
+<th class="head"><p>2003</p></th>
+<th class="head"><p>2004</p></th>
+<th class="head"><p>2005</p></th>
+<th class="head"><p>2006</p></th>
+<th class="head"><p>2007</p></th>
+<th class="head"><p>2008</p></th>
+<th class="head"><p>2009</p></th>
+<th class="head"><p>2010</p></th>
+<th class="head"><p>2011</p></th>
+<th class="head"><p>2012</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(t\)</span></p></td>
+<td><p>0</p></td>
+<td><p>1</p></td>
+<td><p>2</p></td>
+<td><p>3</p></td>
+<td><p>4</p></td>
+<td><p>5</p></td>
+<td><p>6</p></td>
+<td><p>7</p></td>
+<td><p>8</p></td>
+<td><p>9</p></td>
+</tr>
+<tr class="row-odd"><td><p>Houses (thousands)</p></td>
+<td><p>1086</p></td>
+<td><p>1203</p></td>
+<td><p>1283</p></td>
+<td><p>1051</p></td>
+<td><p>776</p></td>
+<td><p>485</p></td>
+<td><p>375</p></td>
+<td><p>323</p></td>
+<td><p>306</p></td>
+<td><p>368</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Example 12.1.7 (The top and the bottom).</strong> A computer fitted this model to the ten years:</p>
+<div class="math notranslate nohighlight">
+\[H(t) = 7.86t^3 - 103t^2 + 214t + 1106 \quad \text{thousand houses per year.}\]</div>
+<p>Find the turning points of the model, and compare them with the data.</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(H'(t) = 23.58t^2 - 206t + 214\)</span>. This does not factor with nice numbers, so use the quadratic formula:</p>
+<div class="math notranslate nohighlight">
+\[t = \frac{206 \pm \sqrt{206^2 - 4(23.58)(214)}}{2(23.58)} \approx \frac{206 \pm 149.17}{47.16}\]</div>
+<p>So <span class="math notranslate nohighlight">\(t \approx 1.2\)</span> and <span class="math notranslate nohighlight">\(t \approx 7.5\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Interval</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0 &lt; t &lt; 1.2\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(1.2 &lt; t &lt; 7.5\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(7.5 &lt; t &lt; 9\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Test number</p></td>
+<td><p>1</p></td>
+<td><p>5</p></td>
+<td><p>8</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(H'(t)\)</span></p></td>
+<td><p>31.58</p></td>
+<td><p><span class="math notranslate nohighlight">\(-226.5\)</span></p></td>
+<td><p>75.12</p></td>
+</tr>
+<tr class="row-even"><td><p>Sales</p></td>
+<td><p>rising</p></td>
+<td><p>falling</p></td>
+<td><p>rising</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The model has its local maximum at <span class="math notranslate nohighlight">\(t \approx 1.2\)</span>, early in 2004, and its local minimum at <span class="math notranslate nohighlight">\(t \approx 7.5\)</span>, in 2010. In the data the highest year is 2005 and the lowest one is 2011.</p>
+<p><strong>What the model does and does not say.</strong> The model shows the shape: up, down, up. It is about a year early at both turning points, and its values are up to about 100 thousand houses away from the data. A cubic is only a simple shape. It knows nothing about the reasons: easy loans before 2006, and then a financial crisis. Do not use it after 2012.</p>
+<p><strong>Python Example 4 (Fit a cubic and find its turning points).</strong> This block does the whole example.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># New one-family houses sold in the U.S., thousands per year, 2003 to 2012 (HSN1FA, FRED)</span>
+<span class="n">houses</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1086</span><span class="p">,</span> <span class="mi">1203</span><span class="p">,</span> <span class="mi">1283</span><span class="p">,</span> <span class="mi">1051</span><span class="p">,</span> <span class="mi">776</span><span class="p">,</span> <span class="mi">485</span><span class="p">,</span> <span class="mi">375</span><span class="p">,</span> <span class="mi">323</span><span class="p">,</span> <span class="mi">306</span><span class="p">,</span> <span class="mi">368</span><span class="p">])</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>                        <span class="c1"># 0 = 2003</span>
+
+<span class="n">model</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">poly1d</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">houses</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>          <span class="c1"># the best cubic</span>
+<span class="n">slope</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">deriv</span><span class="p">()</span>                                <span class="c1"># its derivative</span>
+<span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">slope</span><span class="o">.</span><span class="n">roots</span><span class="o">.</span><span class="n">real</span><span class="p">):</span>
+    <span class="n">kind</span> <span class="o">=</span> <span class="s2">"local maximum"</span> <span class="k">if</span> <span class="n">slope</span><span class="p">(</span><span class="n">c</span> <span class="o">-</span> <span class="mf">0.1</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="s2">"local minimum"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">kind</span><span class="si">}</span><span class="s2"> at t = </span><span class="si">{</span><span class="n">c</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">, year </span><span class="si">{</span><span class="mi">2003</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">c</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">, about </span><span class="si">{</span><span class="n">model</span><span class="p">(</span><span class="n">c</span><span class="p">)</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> thousand houses"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Data: highest year"</span><span class="p">,</span> <span class="mi">2003</span> <span class="o">+</span> <span class="n">houses</span><span class="o">.</span><span class="n">argmax</span><span class="p">(),</span> <span class="s2">" lowest year"</span><span class="p">,</span> <span class="mi">2003</span> <span class="o">+</span> <span class="n">houses</span><span class="o">.</span><span class="n">argmin</span><span class="p">())</span>
+
+<span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2003</span> <span class="o">+</span> <span class="n">t</span><span class="p">,</span> <span class="n">houses</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"data"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2003</span> <span class="o">+</span> <span class="n">s</span><span class="p">,</span> <span class="n">model</span><span class="p">(</span><span class="n">s</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"cubic model"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"new houses sold (thousands)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>local maximum at t = 1.21, year 2004.2, about 1228 thousand houses
+local minimum at t = 7.53, year 2010.5, about 234 thousand houses
+Data: highest year 2005  lowest year 2011
+</pre></div>
+</div>
+<p><img alt="Python graph of ten dots and a cubic curve. The dots rise to 2005, fall to 2011 and rise again. The curve has the same shape" src="../_images/py_12_1_4.png" /></p>
+<p><em>Read it:</em> the block uses the First-Derivative Test: if the slope just before the point is positive, the point is a maximum.</p>
+<p><em>Data source:</em> U.S. Census Bureau and U.S. Department of Housing and Urban Development, <a class="reference external" href="https://fred.stlouisfed.org/series/HSN1FA">New One Family Houses Sold (HSN1FA)</a>, yearly, from FRED, Federal Reserve Bank of St. Louis, accessed December 28, 2026. The model is our own.</p>
+</section>
+<section id="exercises">
+<h2>12.1.11 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>If <span class="math notranslate nohighlight">\(f'(x) &lt; 0\)</span> on an interval, what does the graph of <span class="math notranslate nohighlight">\(f\)</span> do there?</p></li>
+<li><p>True or false: every critical number gives a local extremum.</p></li>
+<li><p>The only critical number of <span class="math notranslate nohighlight">\(f\)</span> is 5, and <span class="math notranslate nohighlight">\(f\)</span> is continuous. You know that <span class="math notranslate nohighlight">\(f'(4) = 3\)</span> and <span class="math notranslate nohighlight">\(f'(6) = -2\)</span>. What is at <span class="math notranslate nohighlight">\(x = 5\)</span>?</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="4">
+<li><p>Where is <span class="math notranslate nohighlight">\(f(x) = x^2 - 8x + 3\)</span> increasing, and where is it decreasing?</p></li>
+</ol>
+<p>Find all local extrema. Give <span class="math notranslate nohighlight">\(x\)</span> and the value.</p>
+<ol class="arabic simple" start="5">
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^3 - 27x\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = 2x^3 + 3x^2 - 36x\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^4 - 8x^2\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = (x - 1)^3 + 4\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^{2/3}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x + \dfrac9x\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^2 - 8 \ln x\)</span>, for <span class="math notranslate nohighlight">\(x &gt; 0\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x e^{-x}\)</span></p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 13 to 16 are made up.</em></p>
+<ol class="arabic simple" start="13">
+<li><p><strong>Profit.</strong> The profit from <span class="math notranslate nohighlight">\(x\)</span> backpacks is <span class="math notranslate nohighlight">\(P(x) = -0.02x^2 + 24x - 2200\)</span> dollars. Find its local maximum, and explain it.</p></li>
+<li><p><strong>Average cost.</strong> The average cost of <span class="math notranslate nohighlight">\(x\)</span> chairs is <span class="math notranslate nohighlight">\(\bar C(x) = 0.05x + 12 + \dfrac{500}{x}\)</span> dollars per chair, for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>. For which <span class="math notranslate nohighlight">\(x\)</span> is it lowest?</p></li>
+<li><p><strong>Medicine.</strong> <span class="math notranslate nohighlight">\(t\)</span> hours after a pill, the blood has <span class="math notranslate nohighlight">\(m(t) = \dfrac{20t}{t^2 + 4}\)</span> milligrams of medicine per liter. When is the amount highest, for <span class="math notranslate nohighlight">\(t \ge 0\)</span>? How high is it?</p></li>
+<li><p><strong>Price.</strong> At a price of <span class="math notranslate nohighlight">\(p\)</span> dollars, a museum has <span class="math notranslate nohighlight">\(400e^{-0.05p}\)</span> visitors per day. Find the price with the highest revenue <span class="math notranslate nohighlight">\(R(p) = 400p e^{-0.05p}\)</span>.</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="17">
+<li><p>Explain the difference: “<span class="math notranslate nohighlight">\(f'(c) = 0\)</span>” and “<span class="math notranslate nohighlight">\(f\)</span> has a local extremum at <span class="math notranslate nohighlight">\(c\)</span>.”</p></li>
+<li><p>Can a local maximum be lower than a local minimum? Give an example from this section.</p></li>
+<li><p>At 100 items, the marginal profit is $4 per item. Is the company at the turning point of its profit? What should it do?</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="20">
+<li><p><strong>Table.</strong> The critical numbers of a continuous function are 1 and 4. Use the table to find the local extrema.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p>0</p></th>
+<th class="head"><p>2</p></th>
+<th class="head"><p>5</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(f'(x)\)</span></p></td>
+<td><p>5</p></td>
+<td><p><span class="math notranslate nohighlight">\(-3\)</span></p></td>
+<td><p>2</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> This is the graph of the <em>derivative</em> <span class="math notranslate nohighlight">\(f'\)</span>, not of <span class="math notranslate nohighlight">\(f\)</span>. Where does <span class="math notranslate nohighlight">\(f\)</span> have a local maximum, and where a local minimum?</p>
+<p><img alt="Graph of a derivative. The curve is above the axis for x less than -1, below it between -1 and 3, and above it for x greater than 3" src="../_images/fig_12_4_derivative.png" /></p>
+<p><em>Figure 12.4. The graph of <span class="math notranslate nohighlight">\(f'\)</span>.</em></p>
+</li>
+<li><p><strong>Real data.</strong> Use the model of Example 12.1.7. Find <span class="math notranslate nohighlight">\(H'(5)\)</span> and explain it. Compare it with the real average rate from 2007 to 2009.</p></li>
+<li><p><strong>Draw.</strong> Sketch a function with a local maximum at <span class="math notranslate nohighlight">\(x = 1\)</span> and a local minimum at <span class="math notranslate nohighlight">\(x = 4\)</span>.</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="24">
+<li><p>Find <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span> so that <span class="math notranslate nohighlight">\(f(x) = x^3 + ax^2 + bx\)</span> has the critical numbers 1 and 3.</p></li>
+<li><p>Use the derivative to show that the turning point of <span class="math notranslate nohighlight">\(f(x) = ax^2 + bx + c\)</span>, with <span class="math notranslate nohighlight">\(a \neq 0\)</span>, is at <span class="math notranslate nohighlight">\(x = -\dfrac{b}{2a}\)</span>.</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> It falls from left to right. <span class="math notranslate nohighlight">\(f\)</span> is decreasing.</p>
+<p><strong>2.</strong> False. <span class="math notranslate nohighlight">\(f(x) = x^3\)</span> has the critical number 0, but no local extremum.</p>
+<p><strong>3.</strong> A local maximum. <span class="math notranslate nohighlight">\(f'\)</span> changes from <span class="math notranslate nohighlight">\(+\)</span> to <span class="math notranslate nohighlight">\(-\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(f'(x) = 2x - 8\)</span>. Decreasing for <span class="math notranslate nohighlight">\(x &lt; 4\)</span>, increasing for <span class="math notranslate nohighlight">\(x &gt; 4\)</span>.</p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(f'(x) = 3(x - 3)(x + 3)\)</span>. Local maximum of 54 at <span class="math notranslate nohighlight">\(x = -3\)</span>, local minimum of <span class="math notranslate nohighlight">\(-54\)</span> at <span class="math notranslate nohighlight">\(x = 3\)</span>.</p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(f'(x) = 6(x + 3)(x - 2)\)</span>. Local maximum of 81 at <span class="math notranslate nohighlight">\(x = -3\)</span>, local minimum of <span class="math notranslate nohighlight">\(-44\)</span> at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(f'(x) = 4x(x - 2)(x + 2)\)</span>. Local minima of <span class="math notranslate nohighlight">\(-16\)</span> at <span class="math notranslate nohighlight">\(x = -2\)</span> and <span class="math notranslate nohighlight">\(x = 2\)</span>, local maximum of 0 at <span class="math notranslate nohighlight">\(x = 0\)</span>.</p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(f'(x) = 3(x - 1)^2\)</span>. It is positive on both sides of 1. There is no local extremum.</p>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(f'(x) = \dfrac{2}{3\sqrt[3]{x}}\)</span> does not exist at 0. It changes from <span class="math notranslate nohighlight">\(-\)</span> to <span class="math notranslate nohighlight">\(+\)</span>. Local minimum of 0 at <span class="math notranslate nohighlight">\(x = 0\)</span>.</p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(f'(x) = \dfrac{(x - 3)(x + 3)}{x^2}\)</span>. Local maximum of <span class="math notranslate nohighlight">\(-6\)</span> at <span class="math notranslate nohighlight">\(x = -3\)</span>, local minimum of 6 at <span class="math notranslate nohighlight">\(x = 3\)</span>.</p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(f'(x) = 2x - \dfrac8x = \dfrac{2(x - 2)(x + 2)}{x}\)</span>. For <span class="math notranslate nohighlight">\(x &gt; 0\)</span> there is a local minimum of <span class="math notranslate nohighlight">\(4 - 8 \ln 2 \approx -1.545\)</span> at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(f'(x) = (1 - x)e^{-x}\)</span>. Local maximum of <span class="math notranslate nohighlight">\(e^{-1} \approx 0.368\)</span> at <span class="math notranslate nohighlight">\(x = 1\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (13 to 16)</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(P'(x) = -0.04x + 24 = 0\)</span> at <span class="math notranslate nohighlight">\(x = 600\)</span>, and the sign changes from <span class="math notranslate nohighlight">\(+\)</span> to <span class="math notranslate nohighlight">\(-\)</span>. <span class="math notranslate nohighlight">\(P(600) = 5000\)</span>. With 600 backpacks, the profit is highest: $5,000.</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(\bar C'(x) = 0.05 - \dfrac{500}{x^2} = 0\)</span> gives <span class="math notranslate nohighlight">\(x^2 = 10{,}000\)</span>, so <span class="math notranslate nohighlight">\(x = 100\)</span> chairs. The sign changes from <span class="math notranslate nohighlight">\(-\)</span> to <span class="math notranslate nohighlight">\(+\)</span>. The average cost is <span class="math notranslate nohighlight">\(\bar C(100) = 22\)</span> dollars per chair.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(m'(t) = \dfrac{20(4 - t^2)}{(t^2 + 4)^2}\)</span>. It is 0 at <span class="math notranslate nohighlight">\(t = 2\)</span> and changes from <span class="math notranslate nohighlight">\(+\)</span> to <span class="math notranslate nohighlight">\(-\)</span>. After 2 hours there are <span class="math notranslate nohighlight">\(m(2) = 5\)</span> milligrams per liter.</p>
+<p><strong>16.</strong> <span class="math notranslate nohighlight">\(R'(p) = 400e^{-0.05p}(1 - 0.05p) = 0\)</span> at <span class="math notranslate nohighlight">\(p = 20\)</span> dollars, from <span class="math notranslate nohighlight">\(+\)</span> to <span class="math notranslate nohighlight">\(-\)</span>. The revenue is <span class="math notranslate nohighlight">\(8000e^{-1} \approx 2943\)</span> dollars per day.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
+<p><strong>17.</strong> <span class="math notranslate nohighlight">\(f'(c) = 0\)</span> says only that the graph is flat at <span class="math notranslate nohighlight">\(c\)</span>. For a local extremum, the graph must also turn: <span class="math notranslate nohighlight">\(f'\)</span> must change its sign.</p>
+<p><strong>18.</strong> Yes. <span class="math notranslate nohighlight">\(f(x) = x + \frac4x\)</span> has the local maximum <span class="math notranslate nohighlight">\(-4\)</span> and the local minimum 4.</p>
+<p><strong>19.</strong> No. At the turning point the marginal profit is 0. One more item adds about $4, so the company should make more.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
+<p><strong>20.</strong> At 1 the sign changes from <span class="math notranslate nohighlight">\(+\)</span> to <span class="math notranslate nohighlight">\(-\)</span>: a local maximum. At 4 it changes from <span class="math notranslate nohighlight">\(-\)</span> to <span class="math notranslate nohighlight">\(+\)</span>: a local minimum.</p>
+<p><strong>21.</strong> Local maximum at <span class="math notranslate nohighlight">\(x = -1\)</span>, where <span class="math notranslate nohighlight">\(f'\)</span> goes from above the axis to below it. Local minimum at <span class="math notranslate nohighlight">\(x = 3\)</span>, where it goes from below to above.</p>
+<p><strong>22.</strong> <span class="math notranslate nohighlight">\(H'(5) = -226.5\)</span>. In 2008, sales were falling by about 227 thousand houses per year. The real average rate was <span class="math notranslate nohighlight">\(\dfrac{375 - 776}{2} = -200.5\)</span> thousand houses per year, a little less.</p>
+<p><strong>23.</strong> Answers vary. The graph rises to <span class="math notranslate nohighlight">\(x = 1\)</span>, falls to <span class="math notranslate nohighlight">\(x = 4\)</span>, and then rises.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (24 and 25)</p>
+<p><strong>24.</strong> <span class="math notranslate nohighlight">\(f'(x) = 3x^2 + 2ax + b\)</span> must be <span class="math notranslate nohighlight">\(3(x - 1)(x - 3) = 3x^2 - 12x + 9\)</span>. So <span class="math notranslate nohighlight">\(2a = -12\)</span>, <span class="math notranslate nohighlight">\(a = -6\)</span>, and <span class="math notranslate nohighlight">\(b = 9\)</span>.</p>
+<p><strong>25.</strong> <span class="math notranslate nohighlight">\(f'(x) = 2ax + b = 0\)</span> gives <span class="math notranslate nohighlight">\(x = -\dfrac{b}{2a}\)</span>. The derivative is a line with slope <span class="math notranslate nohighlight">\(2a \neq 0\)</span>, so its sign changes there.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>12.1.12 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>Where <span class="math notranslate nohighlight">\(f'(x) &gt; 0\)</span>, a function is <strong>increasing</strong>, and where <span class="math notranslate nohighlight">\(f'(x) &lt; 0\)</span>, it is <strong>decreasing</strong>. It can turn only at a <strong>critical number</strong>: a number in the domain where <span class="math notranslate nohighlight">\(f'\)</span> is 0 or does not exist. A <strong>sign chart</strong> shows the sign of <span class="math notranslate nohighlight">\(f'\)</span> between the critical numbers. The <strong>First-Derivative Test</strong> reads it: from <span class="math notranslate nohighlight">\(+\)</span> to <span class="math notranslate nohighlight">\(-\)</span> is a local maximum, from <span class="math notranslate nohighlight">\(-\)</span> to <span class="math notranslate nohighlight">\(+\)</span> is a local minimum, and no change means no extremum. At the turning point of a profit, marginal revenue is equal to marginal cost.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for the owner of the candle company: <em>Why is it a mistake to sell as many candles as possible?</em> Use the words <strong>turning point</strong>, <strong>marginal cost</strong> and <strong>marginal revenue</strong>.</p>
+</div>
+<p><strong>Looking ahead.</strong> Between a bottom and a top, growth is first fast and then slow. Section 12.2 uses the derivative of the derivative to find the moment when growth begins to slow down.</p>
+<p><em>Parallel reading:</em> E-text, Section 12.1 (Local Extrema).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch12"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../ch11/09-continuity-and-differentiability.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">11.9 Continuity and Differentiability</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="02-second-derivative.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">12.2 The Second Derivative</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tops-bottoms-and-the-derivative">12.1.1 Tops, bottoms and the derivative</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#increasing-and-decreasing-functions">12.1.2 Increasing and decreasing functions</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#critical-numbers">12.1.3 Critical numbers</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sign-charts">12.1.4 Sign charts</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-first-derivative-test">12.1.5 The First-Derivative Test</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#special-cases">12.1.6 Special cases</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-turning-point-of-a-profit">12.1.7 The turning point of a profit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">12.1.8 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#find-a-turning-point-with-the-ti-84">Find a turning point with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">12.1.9 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-new-houses">12.1.10 Explore real data: new houses</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">12.1.11 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">12.1.12 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

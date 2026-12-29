@@ -1,0 +1,1334 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>11.5 Techniques for Finding Derivatives &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch11/05-techniques-for-finding-derivatives';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="11.6 Derivatives of Products and Quotients" href="06-derivatives-of-products-and-quotients.html" />
+    <link rel="prev" title="11.4 Tangent Lines and Derivatives" href="04-tangent-lines-and-derivatives.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch11/05-techniques-for-finding-derivatives.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>11.5 Techniques for Finding Derivatives</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#algebra-you-need-write-it-as-a-power">11.5.1 Algebra you need: write it as a power</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-constant-rule-and-the-power-rule">11.5.2 The constant rule and the power rule</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-number-times-a-function">11.5.3 A number times a function</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sums-and-differences">11.5.4 Sums and differences</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#marginal-cost-revenue-and-profit">11.5.5 Marginal cost, revenue and profit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">11.5.6 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-a-derivative-with-the-ti-84">Check a derivative with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">11.5.7 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-how-fast-does-the-population-grow">11.5.8 Explore real data: how fast does the population grow?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">11.5.9 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">11.5.10 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="techniques-for-finding-derivatives">
+<h1>11.5 Techniques for Finding Derivatives<a class="headerlink" href="#techniques-for-finding-derivatives" title="Link to this heading">#</a></h1>
+<p>A small company roasts coffee and sells it in bags. It now sells 200 bags per week. The owner asks a simple question: <em>If we roast one more bag, how much more do we earn?</em> And then: <em>How many bags are best?</em></p>
+<p>With the definition of the derivative, each answer takes half a page. In this section you will learn a few short rules. With them, the same answer takes one line.</p>
+<!-- photo -->
+<figure class="align-default" id="id1">
+<img alt="A coffee roasting machine with a large funnel on top, next to bags of green coffee beans" src="../_images/coffee-roaster.jpg" />
+<figcaption>
+<p><span class="caption-number">Fig. 5 </span><span class="caption-text">A coffee roaster with bags of beans. Photo: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Coffee_Roaster_(27317205).jpg">Aaron Gustafson</a>, <a class="reference external" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<!-- /photo -->
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>11.5.1 Algebra you need: write it as a power</p></li>
+<li><p>11.5.2 The constant rule and the power rule</p></li>
+<li><p>11.5.3 A number times a function</p></li>
+<li><p>11.5.4 Sums and differences</p></li>
+<li><p>11.5.5 Marginal cost, revenue and profit</p></li>
+<li><p>11.5.6 Step-by-step calculations</p></li>
+<li><p>11.5.7 Use Python</p></li>
+<li><p>11.5.8 Explore real data: how fast does the population grow?</p></li>
+<li><p>11.5.9 Exercises</p></li>
+<li><p>11.5.10 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>why the power rule brings the exponent down;</p></li>
+<li><p>why a derivative works term by term;</p></li>
+<li><p>why marginal cost is close to the cost of one more item.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>write roots and fractions as powers;</p></li>
+<li><p>differentiate any sum of powers of <span class="math notranslate nohighlight">\(x\)</span>;</p></li>
+<li><p>find and explain marginal cost, marginal revenue and marginal profit;</p></li>
+<li><p>find where a tangent line is horizontal.</p></li>
+</ul>
+</div>
+<section id="algebra-you-need-write-it-as-a-power">
+<h2>11.5.1 Algebra you need: write it as a power<a class="headerlink" href="#algebra-you-need-write-it-as-a-power" title="Link to this heading">#</a></h2>
+<p>The main rule of this section works for powers <span class="math notranslate nohighlight">\(x^n\)</span>. Many expressions do not look like powers, but they are.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Law</p></th>
+<th class="head"><p>Example</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\dfrac{1}{x^n} = x^{-n}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{1}{x^3} = x^{-3}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\sqrt x = x^{1/2}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(6\sqrt x = 6x^{1/2}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\sqrt[n]{x^m} = x^{m/n}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\sqrt[3]{x^2} = x^{2/3}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(x^m \cdot x^n = x^{m + n}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(x \cdot \sqrt x = x^{1} \cdot x^{1/2} = x^{3/2}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\dfrac{x^m}{x^n} = x^{m - n}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{x^5}{x^2} = x^3\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>You also need to subtract 1 from a fraction or from a negative number:</p>
+<div class="math notranslate nohighlight">
+\[\tfrac12 - 1 = -\tfrac12, \qquad \tfrac23 - 1 = -\tfrac13, \qquad -3 - 1 = -4.\]</div>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Moving a number with the power.</strong> <span class="math notranslate nohighlight">\(\dfrac{5}{x^2} = 5x^{-2}\)</span>, and <span class="math notranslate nohighlight">\(\dfrac{1}{5x^2} = \dfrac15 x^{-2}\)</span>. The 5 does not get the exponent.</p>
+<p><strong>Subtracting in the wrong direction.</strong> <span class="math notranslate nohighlight">\(-3 - 1\)</span> is <span class="math notranslate nohighlight">\(-4\)</span>, not <span class="math notranslate nohighlight">\(-2\)</span>.</p>
+</div>
+<p><strong>Quick Check 1.</strong> Write as powers of <span class="math notranslate nohighlight">\(x\)</span>: (a) <span class="math notranslate nohighlight">\(\dfrac{4}{x}\)</span>, (b) <span class="math notranslate nohighlight">\(\sqrt[3]{x}\)</span>, (c) <span class="math notranslate nohighlight">\(\dfrac{1}{\sqrt x}\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p>(a) <span class="math notranslate nohighlight">\(4x^{-1}\)</span>. (b) <span class="math notranslate nohighlight">\(x^{1/3}\)</span>. (c) <span class="math notranslate nohighlight">\(x^{-1/2}\)</span>.</p>
+</div>
+</section>
+<section id="the-constant-rule-and-the-power-rule">
+<h2>11.5.2 The constant rule and the power rule<a class="headerlink" href="#the-constant-rule-and-the-power-rule" title="Link to this heading">#</a></h2>
+<p>The graph of a constant function such as <span class="math notranslate nohighlight">\(y = 7\)</span> is a horizontal line. Its slope is 0 everywhere.</p>
+<div class="admonition-rule-11-5-1-constant-rule admonition">
+<p class="admonition-title">Rule 11.5.1 (Constant rule)</p>
+<p>If <span class="math notranslate nohighlight">\(k\)</span> is a number, then <span class="math notranslate nohighlight">\(\dfrac{d}{dx}(k) = 0\)</span>.</p>
+</div>
+<p>In Section 11.4 we used the definition for several powers. Put the results in a table and look for a pattern.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Function</p></th>
+<th class="head"><p>As a power</p></th>
+<th class="head"><p>Derivative (Section 11.4)</p></th>
+<th class="head"><p>As a power</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(x^2\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(x^2\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(2x\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(2x^{1}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(x^3\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(x^3\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(3x^2\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(3x^{2}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\dfrac1x\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(x^{-1}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\dfrac{1}{x^2}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-1x^{-2}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\sqrt x\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(x^{1/2}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{1}{2\sqrt x}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac12 x^{-1/2}\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>In every row the exponent comes down to the front, and the new exponent is 1 less.</p>
+<div class="admonition-rule-11-5-2-power-rule admonition">
+<p class="admonition-title">Rule 11.5.2 (Power rule)</p>
+<p>For any real number <span class="math notranslate nohighlight">\(n\)</span>,</p>
+<div class="math notranslate nohighlight">
+\[\frac{d}{dx}\left(x^n\right) = n x^{n - 1}.\]</div>
+</div>
+<p><strong>Example 11.5.1.</strong> Find the derivative of (a) <span class="math notranslate nohighlight">\(x^8\)</span>, (b) <span class="math notranslate nohighlight">\(x\)</span>, (c) <span class="math notranslate nohighlight">\(\dfrac{1}{x^3}\)</span>, (d) <span class="math notranslate nohighlight">\(\sqrt[3]{x^2}\)</span>.</p>
+<p><em>Solution.</em></p>
+<ul class="simple">
+<li><p>(a) <span class="math notranslate nohighlight">\(8x^7\)</span></p></li>
+<li><p>(b) <span class="math notranslate nohighlight">\(x = x^1\)</span>, so the derivative is <span class="math notranslate nohighlight">\(1 \cdot x^0 = 1\)</span>. The line <span class="math notranslate nohighlight">\(y = x\)</span> has slope 1.</p></li>
+<li><p>(c) <span class="math notranslate nohighlight">\(\dfrac{d}{dx}\left(x^{-3}\right) = -3x^{-4} = -\dfrac{3}{x^4}\)</span></p></li>
+<li><p>(d) <span class="math notranslate nohighlight">\(\dfrac{d}{dx}\left(x^{2/3}\right) = \dfrac23 x^{-1/3} = \dfrac{2}{3\sqrt[3]{x}}\)</span></p></li>
+</ul>
+<p><strong>Why it works for whole numbers.</strong> When you expand <span class="math notranslate nohighlight">\((x + h)^n\)</span>, you get <span class="math notranslate nohighlight">\(x^n + n x^{n-1} h\)</span> and then terms with <span class="math notranslate nohighlight">\(h^2\)</span> or higher powers. Subtract <span class="math notranslate nohighlight">\(x^n\)</span>, divide by <span class="math notranslate nohighlight">\(h\)</span>, and let <span class="math notranslate nohighlight">\(h \to 0\)</span>. Only <span class="math notranslate nohighlight">\(n x^{n-1}\)</span> is left. (For fractions and negative numbers the rule is also true, but the proof needs other tools.)</p>
+</section>
+<section id="a-number-times-a-function">
+<h2>11.5.3 A number times a function<a class="headerlink" href="#a-number-times-a-function" title="Link to this heading">#</a></h2>
+<p>If every price in a shop doubles, then every price <em>change</em> doubles too.</p>
+<div class="admonition-rule-11-5-3-constant-multiple-rule admonition">
+<p class="admonition-title">Rule 11.5.3 (Constant multiple rule)</p>
+<p>If <span class="math notranslate nohighlight">\(k\)</span> is a number, then <span class="math notranslate nohighlight">\(\dfrac{d}{dx}\left(k \cdot f(x)\right) = k \cdot f'(x)\)</span>.</p>
+</div>
+<p><strong>Example 11.5.2.</strong> Find the derivative of (a) <span class="math notranslate nohighlight">\(5x^4\)</span>, (b) <span class="math notranslate nohighlight">\(\dfrac{10}{x}\)</span>, (c) <span class="math notranslate nohighlight">\(8\sqrt x\)</span>, (d) <span class="math notranslate nohighlight">\(\dfrac{x^3}{6}\)</span>.</p>
+<p><em>Solution.</em></p>
+<ul class="simple">
+<li><p>(a) <span class="math notranslate nohighlight">\(5 \cdot 4x^3 = 20x^3\)</span></p></li>
+<li><p>(b) <span class="math notranslate nohighlight">\(\dfrac{d}{dx}\left(10x^{-1}\right) = -10x^{-2} = -\dfrac{10}{x^2}\)</span></p></li>
+<li><p>(c) <span class="math notranslate nohighlight">\(\dfrac{d}{dx}\left(8x^{1/2}\right) = 4x^{-1/2} = \dfrac{4}{\sqrt x}\)</span></p></li>
+<li><p>(d) <span class="math notranslate nohighlight">\(\dfrac{x^3}{6} = \dfrac16 x^3\)</span>, so the derivative is <span class="math notranslate nohighlight">\(\dfrac16 \cdot 3x^2 = \dfrac{x^2}{2}\)</span></p></li>
+</ul>
+</section>
+<section id="sums-and-differences">
+<h2>11.5.4 Sums and differences<a class="headerlink" href="#sums-and-differences" title="Link to this heading">#</a></h2>
+<div class="admonition-rule-11-5-4-sum-and-difference-rule admonition">
+<p class="admonition-title">Rule 11.5.4 (Sum and difference rule)</p>
+<div class="math notranslate nohighlight">
+\[\frac{d}{dx}\left(f(x) + g(x)\right) = f'(x) + g'(x), \qquad \frac{d}{dx}\left(f(x) - g(x)\right) = f'(x) - g'(x).\]</div>
+</div>
+<p>So you can differentiate a sum <strong>term by term</strong>.</p>
+<p><strong>Example 11.5.3.</strong> Find <span class="math notranslate nohighlight">\(f'(x)\)</span> for <span class="math notranslate nohighlight">\(f(x) = 3x^2 - 5x + 4\)</span>.</p>
+<p><em>Solution.</em> Term by term: <span class="math notranslate nohighlight">\(f'(x) = 3 \cdot 2x - 5 \cdot 1 + 0 = 6x - 5\)</span>. In Example 11.4.4 this took five lines.</p>
+<p><strong>Example 11.5.4.</strong> Find <span class="math notranslate nohighlight">\(\dfrac{dy}{dx}\)</span> for <span class="math notranslate nohighlight">\(y = 2x^5 - \dfrac{6}{x^2} + 4\sqrt x - 9\)</span>.</p>
+<p><em>Solution.</em> Write each term as a power, and then use the rules.</p>
+<div class="math notranslate nohighlight">
+\[y = 2x^5 - 6x^{-2} + 4x^{1/2} - 9\]</div>
+<div class="math notranslate nohighlight">
+\[\frac{dy}{dx} = 10x^4 + 12x^{-3} + 2x^{-1/2} = 10x^4 + \frac{12}{x^3} + \frac{2}{\sqrt x}\]</div>
+<p>Watch the second term: <span class="math notranslate nohighlight">\(-6 \cdot (-2) = +12\)</span>.</p>
+<p><strong>Example 11.5.5 (Simplify first).</strong> Find the derivative of <span class="math notranslate nohighlight">\(f(x) = \dfrac{x^3 + 4x}{x}\)</span> for <span class="math notranslate nohighlight">\(x \neq 0\)</span>, and of <span class="math notranslate nohighlight">\(g(x) = x^2(3x + 1)\)</span>.</p>
+<p><em>Solution.</em> We have no rule for quotients or products yet. But we can simplify.</p>
+<ul class="simple">
+<li><p><span class="math notranslate nohighlight">\(f(x) = \dfrac{x^3}{x} + \dfrac{4x}{x} = x^2 + 4\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = 2x\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(g(x) = 3x^3 + x^2\)</span>, so <span class="math notranslate nohighlight">\(g'(x) = 9x^2 + 2x\)</span>.</p></li>
+</ul>
+<p><strong>Example 11.5.6 (Horizontal tangent lines).</strong> Where does the graph of <span class="math notranslate nohighlight">\(f(x) = x^3 - 12x + 5\)</span> have a horizontal tangent line?</p>
+<p><em>Solution.</em> A horizontal line has slope 0. Solve <span class="math notranslate nohighlight">\(f'(x) = 0\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[3x^2 - 12 = 0 \;\Rightarrow\; x^2 = 4 \;\Rightarrow\; x = -2 \text{ or } x = 2.\]</div>
+<p>The heights are <span class="math notranslate nohighlight">\(f(-2) = -8 + 24 + 5 = 21\)</span> and <span class="math notranslate nohighlight">\(f(2) = 8 - 24 + 5 = -11\)</span>. The points are <span class="math notranslate nohighlight">\((-2, 21)\)</span> and <span class="math notranslate nohighlight">\((2, -11)\)</span>.</p>
+<p><img alt="The graph of a cubic function with horizontal tangent lines at its high point (-2, 21) and its low point (2, -11)" src="../_images/fig_11_15_cubic.png" /></p>
+<p><em>Figure 11.15. The graph of <span class="math notranslate nohighlight">\(f(x) = x^3 - 12x + 5\)</span> has two horizontal tangent lines.</em></p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Multiplying derivatives.</strong> The derivative of <span class="math notranslate nohighlight">\(x^2(3x + 1)\)</span> is <em>not</em> <span class="math notranslate nohighlight">\(2x \cdot 3 = 6x\)</span>. The rule for sums does not work for products.</p>
+<p><strong>Keeping the constant.</strong> The derivative of <span class="math notranslate nohighlight">\(+5\)</span> is 0, so it disappears.</p>
+<p><strong>Using the power rule on <span class="math notranslate nohighlight">\(2^x\)</span>.</strong> In <span class="math notranslate nohighlight">\(x^n\)</span> the <em>base</em> is <span class="math notranslate nohighlight">\(x\)</span>. In <span class="math notranslate nohighlight">\(2^x\)</span> the <em>exponent</em> is <span class="math notranslate nohighlight">\(x\)</span>. That is a different kind of function (Section 11.8).</p>
+</div>
+<p><strong>Quick Check 2.</strong> Find the derivative of <span class="math notranslate nohighlight">\(f(x) = 4x^3 - \dfrac{2}{x} + 7\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p><span class="math notranslate nohighlight">\(f(x) = 4x^3 - 2x^{-1} + 7\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = 12x^2 + 2x^{-2} = 12x^2 + \dfrac{2}{x^2}\)</span>.</p>
+</div>
+</section>
+<section id="marginal-cost-revenue-and-profit">
+<h2>11.5.5 Marginal cost, revenue and profit<a class="headerlink" href="#marginal-cost-revenue-and-profit" title="Link to this heading">#</a></h2>
+<p>In business, “marginal” means “derivative.”</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Function</p></th>
+<th class="head"><p>Meaning</p></th>
+<th class="head"><p>Its derivative</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(C(x)\)</span></p></td>
+<td><p>total cost of <span class="math notranslate nohighlight">\(x\)</span> items</p></td>
+<td><p><span class="math notranslate nohighlight">\(C'(x)\)</span>, <strong>marginal cost</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(R(x) = p \cdot x\)</span></p></td>
+<td><p>revenue: price times number sold</p></td>
+<td><p><span class="math notranslate nohighlight">\(R'(x)\)</span>, <strong>marginal revenue</strong></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(P(x) = R(x) - C(x)\)</span></p></td>
+<td><p>profit</p></td>
+<td><p><span class="math notranslate nohighlight">\(P'(x) = R'(x) - C'(x)\)</span>, <strong>marginal profit</strong></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The units are dollars per item.</p>
+<p><strong>Example 11.5.7 (The coffee company).</strong> The cost of <span class="math notranslate nohighlight">\(x\)</span> bags per week is <span class="math notranslate nohighlight">\(C(x) = 0.01x^2 + 6x + 500\)</span> dollars. To sell <span class="math notranslate nohighlight">\(x\)</span> bags, the price must be <span class="math notranslate nohighlight">\(p = 20 - 0.01x\)</span> dollars per bag. (The numbers are made up.) Find the marginal cost, revenue and profit at <span class="math notranslate nohighlight">\(x = 200\)</span>, and explain them.</p>
+<p><em>Solution.</em> First find the revenue and the profit.</p>
+<div class="math notranslate nohighlight">
+\[R(x) = p \cdot x = (20 - 0.01x)\,x = 20x - 0.01x^2\]</div>
+<div class="math notranslate nohighlight">
+\[P(x) = R(x) - C(x) = 20x - 0.01x^2 - (0.01x^2 + 6x + 500) = -0.02x^2 + 14x - 500\]</div>
+<p>Differentiate, and put <span class="math notranslate nohighlight">\(x = 200\)</span>:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p>Derivative</p></th>
+<th class="head"><p>At <span class="math notranslate nohighlight">\(x = 200\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Cost</p></td>
+<td><p><span class="math notranslate nohighlight">\(C'(x) = 0.02x + 6\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(C'(200) = 10\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Revenue</p></td>
+<td><p><span class="math notranslate nohighlight">\(R'(x) = 20 - 0.02x\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(R'(200) = 16\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Profit</p></td>
+<td><p><span class="math notranslate nohighlight">\(P'(x) = -0.04x + 14\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(P'(200) = 6\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>At 200 bags, one more bag costs about $10 and brings in about $16. So the profit rises by about $6 per bag. It is good to roast more.</p>
+<p><strong>Compare with one more bag.</strong> The exact change in profit is</p>
+<div class="math notranslate nohighlight">
+\[P(201) - P(200) = 1505.98 - 1500 = 5.98 \text{ dollars.}\]</div>
+<p>The derivative gave 6. The difference is only 2 cents.</p>
+<p><strong>How many bags are best?</strong> As long as <span class="math notranslate nohighlight">\(P'(x)\)</span> is positive, one more bag helps. It stops helping when <span class="math notranslate nohighlight">\(P'(x) = 0\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[-0.04x + 14 = 0 \;\Rightarrow\; x = 350 \text{ bags per week.}\]</div>
+<p><img alt="Left, a profit parabola with a horizontal tangent line at its top at x = 350. Right, the marginal profit as a falling line that crosses zero at x = 350" src="../_images/fig_11_16_profit.png" /></p>
+<p><em>Figure 11.16. Left: the profit. Right: the marginal profit. The profit is highest where the marginal profit is 0.</em></p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Forgetting the parentheses in <span class="math notranslate nohighlight">\(R - C\)</span>.</strong> Subtract the <em>whole</em> cost, so every sign in <span class="math notranslate nohighlight">\(C(x)\)</span> changes.</p>
+<p><strong>Using the price as the marginal revenue.</strong> The price at 200 bags is $18, but <span class="math notranslate nohighlight">\(R'(200) = 16\)</span>. To sell one more bag, the company must lower the price of all the bags a little.</p>
+</div>
+<p><strong>Quick Check 3.</strong> A profit function has <span class="math notranslate nohighlight">\(P'(500) = -3\)</span> dollars per item. Should the company make more or fewer items?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p>Fewer. At 500 items, one more item lowers the profit by about $3.</p>
+</div>
+</section>
+<section id="step-by-step-calculations">
+<h2>11.5.6 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (A polynomial).</strong> Find <span class="math notranslate nohighlight">\(f'(x)\)</span> for <span class="math notranslate nohighlight">\(f(x) = 6x^4 - 2x^3 + 9x - 15\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. First term.</p></td>
+<td><p><span class="math notranslate nohighlight">\(6 \cdot 4x^3 = 24x^3\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Second term.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-2 \cdot 3x^2 = -6x^2\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Third term.</p></td>
+<td><p><span class="math notranslate nohighlight">\(9 \cdot 1 = 9\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Constant term.</p></td>
+<td><p><span class="math notranslate nohighlight">\(0\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Derivative</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = 24x^3 - 6x^2 + 9\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (Roots and fractions).</strong> Find <span class="math notranslate nohighlight">\(\dfrac{dy}{dx}\)</span> for <span class="math notranslate nohighlight">\(y = 12\sqrt[3]{x} + \dfrac{5}{x^4}\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Write as powers.</p></td>
+<td><p><span class="math notranslate nohighlight">\(y = 12x^{1/3} + 5x^{-4}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. First term: multiply.</p></td>
+<td><p><span class="math notranslate nohighlight">\(12 \cdot \frac13 = 4\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. First term: subtract 1.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac13 - 1 = -\frac23\)</span>, so the term is <span class="math notranslate nohighlight">\(4x^{-2/3}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Second term: multiply.</p></td>
+<td><p><span class="math notranslate nohighlight">\(5 \cdot (-4) = -20\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Second term: subtract 1.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-4 - 1 = -5\)</span>, so the term is <span class="math notranslate nohighlight">\(-20x^{-5}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>6. Write without negative exponents.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{4}{\sqrt[3]{x^2}} - \dfrac{20}{x^5}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Derivative</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \dfrac{4}{\sqrt[3]{x^2}} - \dfrac{20}{x^5}\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (A tangent line).</strong> Find the tangent line to <span class="math notranslate nohighlight">\(f(x) = x^3 - 4x + 1\)</span> at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Height.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f(2) = 8 - 8 + 1 = 1\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Derivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = 3x^2 - 4\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Slope.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(2) = 12 - 4 = 8\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Line.</p></td>
+<td><p><span class="math notranslate nohighlight">\(y = 1 + 8(x - 2)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Tangent line</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(y = 8x - 15\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 4 (Marginal profit from a demand function).</strong> A shop sells <span class="math notranslate nohighlight">\(x\)</span> chairs per month at the price <span class="math notranslate nohighlight">\(p = 90 - 0.5x\)</span> dollars. The cost is <span class="math notranslate nohighlight">\(C(x) = 30x + 400\)</span> dollars. (Made-up numbers.) Find <span class="math notranslate nohighlight">\(P'(40)\)</span>, and the number of chairs where <span class="math notranslate nohighlight">\(P'(x) = 0\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Revenue.</p></td>
+<td><p><span class="math notranslate nohighlight">\(R(x) = (90 - 0.5x)x = 90x - 0.5x^2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Profit.</p></td>
+<td><p><span class="math notranslate nohighlight">\(P(x) = 90x - 0.5x^2 - 30x - 400 = -0.5x^2 + 60x - 400\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Derivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(P'(x) = -x + 60\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Put <span class="math notranslate nohighlight">\(x = 40\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(P'(40) = 20\)</span> dollars per chair</p></td>
+</tr>
+<tr class="row-even"><td><p>5. Set <span class="math notranslate nohighlight">\(P'(x) = 0\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-x + 60 = 0\)</span>, so <span class="math notranslate nohighlight">\(x = 60\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Result</strong></p></td>
+<td><p>At 40 chairs, one more chair adds about $20. The marginal profit is 0 at 60 chairs</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="check-a-derivative-with-the-ti-84">
+<h3>Check a derivative with the TI-84<a class="headerlink" href="#check-a-derivative-with-the-ti-84" title="Link to this heading">#</a></h3>
+<p>Compare your derivative with the calculator at one or two points. Check Step-by-step 1 at <span class="math notranslate nohighlight">\(x = 1\)</span>.</p>
+<ol class="arabic simple">
+<li><p>Your formula gives <span class="math notranslate nohighlight">\(f'(1) = 24 - 6 + 9 = 27\)</span>.</p></li>
+<li><p>Press <kbd>math</kbd> <kbd>8</kbd>. Fill in <code class="docutils literal notranslate"><span class="pre">nDeriv(6X^4-2X^3+9X-15,X,1)</span></code> and press <kbd>enter</kbd>.</p></li>
+<li><p>The result is about 27.00002. The two values agree.</p></li>
+</ol>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>27.00002 and not 27</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">nDeriv(</span></code> uses a small <span class="math notranslate nohighlight">\(h\)</span></p></td>
+<td><p>This is normal. Round the result</p></td>
+</tr>
+<tr class="row-odd"><td><p>A wrong value for <code class="docutils literal notranslate"><span class="pre">X^1/3</span></code></p></td>
+<td><p>The calculator reads this as <span class="math notranslate nohighlight">\(\frac{x^1}{3}\)</span></p></td>
+<td><p>Type <code class="docutils literal notranslate"><span class="pre">X^(1/3)</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>A wrong value for <code class="docutils literal notranslate"><span class="pre">X^-2</span></code></p></td>
+<td><p>The subtraction key was used for the sign</p></td>
+<td><p>Use the <kbd>(-)</kbd> key</p></td>
+</tr>
+<tr class="row-odd"><td><p>The values agree at <span class="math notranslate nohighlight">\(x = 1\)</span> but not at <span class="math notranslate nohighlight">\(x = 2\)</span></p></td>
+<td><p>An exponent is wrong. At <span class="math notranslate nohighlight">\(x = 1\)</span>, all powers are 1</p></td>
+<td><p>Always check at a second point such as <span class="math notranslate nohighlight">\(x = 2\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>11.5.7 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/9b40fbf1f1e387183682ec4b3f85bf01/Section_11.5_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_11.5_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (Check your derivatives).</strong> The command <code class="docutils literal notranslate"><span class="pre">diff</span></code> finds a derivative. This block checks several answers of this section.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">diff</span><span class="p">,</span> <span class="n">sqrt</span><span class="p">,</span> <span class="n">cbrt</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">positive</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="n">functions</span> <span class="o">=</span> <span class="p">[</span>                            <span class="c1"># CHANGE the functions here</span>
+    <span class="mi">2</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">5</span> <span class="o">-</span> <span class="mi">6</span><span class="o">/</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">4</span><span class="o">*</span><span class="n">sqrt</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="o">-</span> <span class="mi">9</span><span class="p">,</span>
+    <span class="mi">6</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">4</span> <span class="o">-</span> <span class="mi">2</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">3</span> <span class="o">+</span> <span class="mi">9</span><span class="o">*</span><span class="n">x</span> <span class="o">-</span> <span class="mi">15</span><span class="p">,</span>
+    <span class="mi">12</span><span class="o">*</span><span class="n">cbrt</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="o">+</span> <span class="mi">5</span><span class="o">/</span><span class="n">x</span><span class="o">**</span><span class="mi">4</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="n">functions</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"f(x)  ="</span><span class="p">,</span> <span class="n">f</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"f'(x) ="</span><span class="p">,</span> <span class="n">diff</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>f(x)  = 4*sqrt(x) + 2*x**5 - 9 - 6/x**2
+f'(x) = 10*x**4 + 12/x**3 + 2/sqrt(x)
+
+f(x)  = 6*x**4 - 2*x**3 + 9*x - 15
+f'(x) = 24*x**3 - 6*x**2 + 9
+
+f(x)  = 12*x**(1/3) + 5/x**4
+f'(x) = -20/x**5 + 4/x**(2/3)
+</pre></div>
+</div>
+<p><em>Read it:</em> Python writes <code class="docutils literal notranslate"><span class="pre">x**(2/3)</span></code> for <span class="math notranslate nohighlight">\(x^{2/3}\)</span>. Compare each line with Example 11.5.4 and with Step-by-step 1 and 2. The terms may be in a different order.</p>
+<p><strong>Python Example 2 (Marginal profit).</strong> This block repeats Example 11.5.7.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">diff</span><span class="p">,</span> <span class="n">expand</span><span class="p">,</span> <span class="n">solve</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+
+<span class="n">price</span> <span class="o">=</span> <span class="mi">20</span> <span class="o">-</span> <span class="n">x</span><span class="o">/</span><span class="mi">100</span>                       <span class="c1"># CHANGE the price of one bag</span>
+<span class="n">cost</span> <span class="o">=</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span><span class="o">/</span><span class="mi">100</span> <span class="o">+</span> <span class="mi">6</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">500</span>              <span class="c1"># CHANGE the cost</span>
+<span class="n">now</span> <span class="o">=</span> <span class="mi">200</span>                                <span class="c1"># CHANGE the number of bags now</span>
+
+<span class="n">revenue</span> <span class="o">=</span> <span class="n">expand</span><span class="p">(</span><span class="n">price</span> <span class="o">*</span> <span class="n">x</span><span class="p">)</span>
+<span class="n">profit</span> <span class="o">=</span> <span class="n">expand</span><span class="p">(</span><span class="n">revenue</span> <span class="o">-</span> <span class="n">cost</span><span class="p">)</span>
+<span class="n">marginal</span> <span class="o">=</span> <span class="n">diff</span><span class="p">(</span><span class="n">profit</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Profit          P(x)  ="</span><span class="p">,</span> <span class="n">profit</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Marginal profit P'(x) ="</span><span class="p">,</span> <span class="n">marginal</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"At"</span><span class="p">,</span> <span class="n">now</span><span class="p">,</span> <span class="s2">"bags:"</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">marginal</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">now</span><span class="p">)),</span> <span class="s2">"dollars per bag"</span><span class="p">)</span>
+<span class="n">extra</span> <span class="o">=</span> <span class="n">profit</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">now</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">-</span> <span class="n">profit</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">now</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"One more bag really adds"</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">extra</span><span class="p">),</span> <span class="s2">"dollars"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"P'(x) = 0 at x ="</span><span class="p">,</span> <span class="n">solve</span><span class="p">(</span><span class="n">marginal</span><span class="p">,</span> <span class="n">x</span><span class="p">)[</span><span class="mi">0</span><span class="p">])</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Profit          P(x)  = -x**2/50 + 14*x - 500
+Marginal profit P'(x) = 14 - x/25
+At 200 bags: 6.0 dollars per bag
+One more bag really adds 5.98 dollars
+P'(x) = 0 at x = 350
+</pre></div>
+</div>
+<p><em>Read it:</em> we wrote <code class="docutils literal notranslate"><span class="pre">x/100</span></code> for <span class="math notranslate nohighlight">\(0.01x\)</span>, so that Python keeps exact fractions: <span class="math notranslate nohighlight">\(\frac{x}{25}\)</span> is <span class="math notranslate nohighlight">\(0.04x\)</span>. The marginal profit 6.0 and the real change 5.98 are almost the same.</p>
+<p><strong>Python Example 3 (A function and its derivative).</strong> This block draws the two graphs of Example 11.5.6, one above the other.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span><span class="o">**</span><span class="mi">3</span> <span class="o">-</span> <span class="mi">12</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">5</span>               <span class="c1"># CHANGE the function here</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">slope</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">3</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">12</span>                   <span class="c1"># CHANGE its derivative</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="o">-</span><span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">,</span> <span class="p">(</span><span class="n">top</span><span class="p">,</span> <span class="n">bottom</span><span class="p">)</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">7</span><span class="p">),</span> <span class="n">sharex</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">top</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">top</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"f(x)"</span><span class="p">)</span>
+<span class="n">bottom</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">slope</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">)</span>
+<span class="n">bottom</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">bottom</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"f'(x)"</span><span class="p">)</span>
+<span class="n">bottom</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">graph</span> <span class="ow">in</span> <span class="p">(</span><span class="n">top</span><span class="p">,</span> <span class="n">bottom</span><span class="p">):</span>
+    <span class="n">graph</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">)</span>      <span class="c1"># CHANGE: where the derivative is 0</span>
+    <span class="n">graph</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">)</span>       <span class="c1"># CHANGE: where the derivative is 0</span>
+    <span class="n">graph</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="n">alpha</span><span class="o">=</span><span class="mf">0.3</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<p><img alt="Two Python graphs. The cubic function has a high point at x = -2 and a low point at x = 2. Its derivative is a parabola that crosses zero at the same two places" src="../_images/py_11_5_3.png" /></p>
+<p><em>Read it:</em> follow a dashed line from top to bottom. Where the graph of <span class="math notranslate nohighlight">\(f\)</span> is flat, the derivative is 0. Between the dashed lines, <span class="math notranslate nohighlight">\(f\)</span> falls and the derivative is negative.</p>
+<p><strong>Try it.</strong> In Python Example 2, change the cost to <code class="docutils literal notranslate"><span class="pre">x**2/100</span> <span class="pre">+</span> <span class="pre">8*x</span> <span class="pre">+</span> <span class="pre">500</span></code>. Each bag now costs $2 more. How many bags are best?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p>The marginal profit is now <span class="math notranslate nohighlight">\(-0.04x + 12\)</span>, and it is 0 at <span class="math notranslate nohighlight">\(x = 300\)</span>. When a bag costs more, it is best to roast fewer bags.</p>
+</div>
+</section>
+<section id="explore-real-data-how-fast-does-the-population-grow">
+<h2>11.5.8 Explore real data: how fast does the population grow?<a class="headerlink" href="#explore-real-data-how-fast-does-the-population-grow" title="Link to this heading">#</a></h2>
+<p>The table shows the population of the United States, in millions. Let <span class="math notranslate nohighlight">\(t\)</span> be the number of years after 1960.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Year</p></th>
+<th class="head"><p>1960</p></th>
+<th class="head"><p>1970</p></th>
+<th class="head"><p>1980</p></th>
+<th class="head"><p>1990</p></th>
+<th class="head"><p>2000</p></th>
+<th class="head"><p>2010</p></th>
+<th class="head"><p>2020</p></th>
+<th class="head"><p>2025</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(t\)</span></p></td>
+<td><p>0</p></td>
+<td><p>10</p></td>
+<td><p>20</p></td>
+<td><p>30</p></td>
+<td><p>40</p></td>
+<td><p>50</p></td>
+<td><p>60</p></td>
+<td><p>65</p></td>
+</tr>
+<tr class="row-odd"><td><p>Population (millions)</p></td>
+<td><p>180.8</p></td>
+<td><p>205.1</p></td>
+<td><p>227.7</p></td>
+<td><p>250.2</p></td>
+<td><p>282.4</p></td>
+<td><p>309.8</p></td>
+<td><p>331.8</p></td>
+<td><p>341.9</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Example 11.5.8 (A rate from a model).</strong> A computer fitted this model to all the yearly values from 1960 to 2025:</p>
+<div class="math notranslate nohighlight">
+\[N(t) = 0.0031t^2 + 2.36t + 180.5 \quad \text{million people.}\]</div>
+<p>Find <span class="math notranslate nohighlight">\(N'(t)\)</span>, and explain <span class="math notranslate nohighlight">\(N'(10)\)</span> and <span class="math notranslate nohighlight">\(N'(60)\)</span>.</p>
+<p><em>Solution.</em> Term by term, <span class="math notranslate nohighlight">\(N'(t) = 0.0062t + 2.36\)</span> million people per year.</p>
+<ul class="simple">
+<li><p><span class="math notranslate nohighlight">\(N'(10) = 0.062 + 2.36 \approx 2.42\)</span>. In 1970 the population was growing by about 2.42 million people per year.</p></li>
+<li><p><span class="math notranslate nohighlight">\(N'(60) = 0.372 + 2.36 \approx 2.73\)</span>. For 2020 the model says about 2.73 million people per year.</p></li>
+</ul>
+<p><strong>Test the model.</strong> From 2020 to 2025, the real average rate was</p>
+<div class="math notranslate nohighlight">
+\[\frac{341.9 - 331.8}{5} \approx 2.02 \text{ million people per year.}\]</div>
+<p>This is lower than the model says. The model fits the <em>population</em> well over 65 years, but it does not show that the <em>growth</em> was slower in recent years. A model can be good for a value and weaker for a rate.</p>
+<p><strong>Python Example 4 (Model the population and its growth).</strong> This block fits the model and compares its derivative with the real yearly changes.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># U.S. population, thousands of people, each year from 1960 to 2025 (B230RC0A052NBEA, FRED)</span>
+<span class="n">people</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="mi">180760</span><span class="p">,</span> <span class="mi">183742</span><span class="p">,</span> <span class="mi">186590</span><span class="p">,</span> <span class="mi">189300</span><span class="p">,</span> <span class="mi">191927</span><span class="p">,</span> <span class="mi">194347</span><span class="p">,</span> <span class="mi">196599</span><span class="p">,</span> <span class="mi">198752</span><span class="p">,</span> <span class="mi">200745</span><span class="p">,</span> <span class="mi">202736</span><span class="p">,</span> <span class="mi">205089</span><span class="p">,</span>
+    <span class="mi">207692</span><span class="p">,</span> <span class="mi">209924</span><span class="p">,</span> <span class="mi">211939</span><span class="p">,</span> <span class="mi">213898</span><span class="p">,</span> <span class="mi">215981</span><span class="p">,</span> <span class="mi">218086</span><span class="p">,</span> <span class="mi">220289</span><span class="p">,</span> <span class="mi">222629</span><span class="p">,</span> <span class="mi">225106</span><span class="p">,</span> <span class="mi">227726</span><span class="p">,</span> <span class="mi">230008</span><span class="p">,</span>
+    <span class="mi">232218</span><span class="p">,</span> <span class="mi">234333</span><span class="p">,</span> <span class="mi">236394</span><span class="p">,</span> <span class="mi">238506</span><span class="p">,</span> <span class="mi">240683</span><span class="p">,</span> <span class="mi">242843</span><span class="p">,</span> <span class="mi">245061</span><span class="p">,</span> <span class="mi">247387</span><span class="p">,</span> <span class="mi">250181</span><span class="p">,</span> <span class="mi">253530</span><span class="p">,</span> <span class="mi">256922</span><span class="p">,</span>
+    <span class="mi">260282</span><span class="p">,</span> <span class="mi">263455</span><span class="p">,</span> <span class="mi">266588</span><span class="p">,</span> <span class="mi">269714</span><span class="p">,</span> <span class="mi">272958</span><span class="p">,</span> <span class="mi">276154</span><span class="p">,</span> <span class="mi">279328</span><span class="p">,</span> <span class="mi">282398</span><span class="p">,</span> <span class="mi">285225</span><span class="p">,</span> <span class="mi">287955</span><span class="p">,</span> <span class="mi">290626</span><span class="p">,</span>
+    <span class="mi">293262</span><span class="p">,</span> <span class="mi">295993</span><span class="p">,</span> <span class="mi">298818</span><span class="p">,</span> <span class="mi">301696</span><span class="p">,</span> <span class="mi">304543</span><span class="p">,</span> <span class="mi">307240</span><span class="p">,</span> <span class="mi">309839</span><span class="p">,</span> <span class="mi">312295</span><span class="p">,</span> <span class="mi">314725</span><span class="p">,</span> <span class="mi">317099</span><span class="p">,</span> <span class="mi">319601</span><span class="p">,</span>
+    <span class="mi">322113</span><span class="p">,</span> <span class="mi">324609</span><span class="p">,</span> <span class="mi">326860</span><span class="p">,</span> <span class="mi">328794</span><span class="p">,</span> <span class="mi">330513</span><span class="p">,</span> <span class="mi">331840</span><span class="p">,</span> <span class="mi">332503</span><span class="p">,</span> <span class="mi">334350</span><span class="p">,</span> <span class="mi">337087</span><span class="p">,</span> <span class="mi">340095</span><span class="p">,</span> <span class="mi">341944</span>
+<span class="p">]</span>
+<span class="n">N</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">people</span><span class="p">)</span> <span class="o">/</span> <span class="mi">1000</span>              <span class="c1"># millions</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">N</span><span class="p">))</span>                    <span class="c1"># 0 = 1960</span>
+
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">N</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"N(t)  = </span><span class="si">{</span><span class="n">a</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> t^2 + </span><span class="si">{</span><span class="n">b</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> t + </span><span class="si">{</span><span class="n">c</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"N'(t) = </span><span class="si">{</span><span class="mi">2</span><span class="o">*</span><span class="n">a</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> t + </span><span class="si">{</span><span class="n">b</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">change</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">N</span><span class="p">)</span>                      <span class="c1"># the real change from one year to the next</span>
+<span class="n">year</span> <span class="o">=</span> <span class="mi">1970</span>                              <span class="c1"># CHANGE the year</span>
+<span class="n">k</span> <span class="o">=</span> <span class="n">year</span> <span class="o">-</span> <span class="mi">1960</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">year</span><span class="si">}</span><span class="s2">: model </span><span class="si">{</span><span class="mi">2</span><span class="o">*</span><span class="n">a</span><span class="o">*</span><span class="n">k</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">b</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">, real change in the next year </span><span class="si">{</span><span class="n">change</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> (million people per year)"</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="mi">1960</span> <span class="o">+</span> <span class="n">t</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">change</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"lightsteelblue"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"real change in one year"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">1960</span> <span class="o">+</span> <span class="n">t</span><span class="p">,</span> <span class="mi">2</span><span class="o">*</span><span class="n">a</span><span class="o">*</span><span class="n">t</span> <span class="o">+</span> <span class="n">b</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"derivative of the model"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"year"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"million people per year"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>N(t)  = 0.0031 t^2 + 2.36 t + 180.5
+N'(t) = 0.0062 t + 2.36
+1970: model 2.42, real change in the next year 2.60 (million people per year)
+</pre></div>
+</div>
+<p><img alt="Python graph. Blue bars show the change in population for each year. A red line, the derivative of the model, rises slowly through the bars" src="../_images/py_11_5_4.png" /></p>
+<p><em>Read it:</em> the red line shows the general growth, and the bars show each year. The bars go up and down, and the shortest bar is for the change from 2020 to 2021.</p>
+<p><em>Data source:</em> U.S. Bureau of Economic Analysis, Population (B230RC0A052NBEA), yearly, from <a class="reference external" href="https://fred.stlouisfed.org/series/B230RC0A052NBEA">FRED, Federal Reserve Bank of St. Louis</a>, accessed December 28, 2026. The table is rounded to 0.1 million. The model is our own.</p>
+</section>
+<section id="exercises">
+<h2>11.5.9 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>What is the derivative of <span class="math notranslate nohighlight">\(f(x) = 12\)</span>?</p></li>
+<li><p>True or false: the derivative of <span class="math notranslate nohighlight">\(x^{-2}\)</span> is <span class="math notranslate nohighlight">\(-2x^{-1}\)</span>.</p></li>
+<li><p>The marginal cost at 100 items is $8 per item. About how much does item number 101 cost?</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>Find the derivative.</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(f(x) = 7x^3 - 4x^2 + x - 6\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = \dfrac{x^4}{2} + 3x\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = \dfrac{9}{x^2}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = 10\sqrt x - x\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^{5/2} + 2x^{-1}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = (x + 3)(x - 5)\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = \dfrac{2x^3 - 8x^2}{x}\)</span></p></li>
+<li><p>Find the tangent line to <span class="math notranslate nohighlight">\(f(x) = x^2 + \dfrac4x\)</span> at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p></li>
+<li><p>Where does <span class="math notranslate nohighlight">\(f(x) = 2x^3 - 9x^2 + 12x\)</span> have a horizontal tangent line? Give the values of <span class="math notranslate nohighlight">\(x\)</span>.</p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 13 to 16 are made up.</em></p>
+<ol class="arabic simple" start="13">
+<li><p><strong>Marginal cost.</strong> The cost of <span class="math notranslate nohighlight">\(x\)</span> bicycles is <span class="math notranslate nohighlight">\(C(x) = 2000 + 150x - 0.3x^2\)</span> dollars, for <span class="math notranslate nohighlight">\(0 \le x \le 200\)</span>. Find <span class="math notranslate nohighlight">\(C'(100)\)</span> and explain it. Compare it with the exact cost of bicycle number 101.</p></li>
+<li><p><strong>Marginal profit.</strong> A phone case sells at the price <span class="math notranslate nohighlight">\(p = 25 - 0.02x\)</span> dollars. The cost is <span class="math notranslate nohighlight">\(C(x) = 5x + 1500\)</span> dollars. Find <span class="math notranslate nohighlight">\(P(x)\)</span>, <span class="math notranslate nohighlight">\(P'(300)\)</span>, and the number <span class="math notranslate nohighlight">\(x\)</span> where <span class="math notranslate nohighlight">\(P'(x) = 0\)</span>.</p></li>
+<li><p><strong>Advertising.</strong> With <span class="math notranslate nohighlight">\(x\)</span> thousand dollars of advertising, a shop sells <span class="math notranslate nohighlight">\(S(x) = 40\sqrt x + 100\)</span> items per week. Find <span class="math notranslate nohighlight">\(S'(4)\)</span> and <span class="math notranslate nohighlight">\(S'(25)\)</span>. What do the two numbers say about more advertising?</p></li>
+<li><p><strong>A reservoir.</strong> The water in a small reservoir after <span class="math notranslate nohighlight">\(t\)</span> hours is <span class="math notranslate nohighlight">\(V(t) = 900 - 60t + t^2\)</span> thousand gallons, for <span class="math notranslate nohighlight">\(0 \le t \le 30\)</span>. How fast is the water changing at <span class="math notranslate nohighlight">\(t = 10\)</span>?</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="17">
+<li><p>Two companies have the cost functions <span class="math notranslate nohighlight">\(C(x) = 5x + 100\)</span> and <span class="math notranslate nohighlight">\(K(x) = 5x + 9000\)</span>. What can you say about their marginal costs? Why?</p></li>
+<li><p>A classmate says: “The derivative of <span class="math notranslate nohighlight">\(\dfrac{1}{x^4}\)</span> is <span class="math notranslate nohighlight">\(\dfrac{1}{4x^3}\)</span>.” Find the mistake, and give the correct derivative.</p></li>
+<li><p>The marginal revenue is $12 per item and the marginal cost is $15 per item. Is it a good idea to make one more item? Explain.</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="20">
+<li><p><strong>Table.</strong> For the coffee company, complete the table. For which <span class="math notranslate nohighlight">\(x\)</span> is the change from one more bag closest to <span class="math notranslate nohighlight">\(P'(x)\)</span>?</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span> (bags)</p></th>
+<th class="head"><p>100</p></th>
+<th class="head"><p>200</p></th>
+<th class="head"><p>300</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(P'(x)\)</span></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(P(x + 1) - P(x)\)</span></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> Use the right side of Figure 11.16. Is the marginal profit positive or negative at 400 bags? What does it mean for the company?</p></li>
+<li><p><strong>Real data.</strong> Use <span class="math notranslate nohighlight">\(N'(t)\)</span> from Example 11.5.8 for the year 2000. Compare it with the real average rate from 1995 (266.6 million people) to 2005 (296.0 million people).</p></li>
+<li><p><strong>Match.</strong> Here are three functions: <span class="math notranslate nohighlight">\(f(x) = x^2\)</span>, <span class="math notranslate nohighlight">\(g(x) = x^3\)</span> and <span class="math notranslate nohighlight">\(k(x) = \sqrt x\)</span>. Which one has a derivative that is never negative, and equal to 0 only at <span class="math notranslate nohighlight">\(x = 0\)</span>?</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="24">
+<li><p>Find <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span> so that the parabola <span class="math notranslate nohighlight">\(y = ax^2 + bx\)</span> goes through the point <span class="math notranslate nohighlight">\((1, 5)\)</span> with slope 8 at that point.</p></li>
+<li><p>The coffee company of Example 11.5.7 rents a larger room, and its fixed cost rises from $500 to $800. Does the best number of bags change? Explain with the derivative.</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> 0.</p>
+<p><strong>2.</strong> False. <span class="math notranslate nohighlight">\(-2 - 1 = -3\)</span>, so the derivative is <span class="math notranslate nohighlight">\(-2x^{-3}\)</span>.</p>
+<p><strong>3.</strong> About $8.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(f'(x) = 21x^2 - 8x + 1\)</span></p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(f'(x) = 2x^3 + 3\)</span></p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(y = 9x^{-2}\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = -18x^{-3} = -\dfrac{18}{x^3}\)</span></p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(y = 10x^{1/2} - x\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = 5x^{-1/2} - 1 = \dfrac{5}{\sqrt x} - 1\)</span></p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(f'(x) = \dfrac52 x^{3/2} - 2x^{-2} = \dfrac52 x^{3/2} - \dfrac{2}{x^2}\)</span></p>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(f(x) = x^2 - 2x - 15\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = 2x - 2\)</span></p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(f(x) = 2x^2 - 8x\)</span> for <span class="math notranslate nohighlight">\(x \neq 0\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = 4x - 8\)</span></p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(f(2) = 4 + 2 = 6\)</span>. <span class="math notranslate nohighlight">\(f'(x) = 2x - \dfrac{4}{x^2}\)</span>, so <span class="math notranslate nohighlight">\(f'(2) = 4 - 1 = 3\)</span>. The line is <span class="math notranslate nohighlight">\(y = 6 + 3(x - 2) = 3x\)</span>.</p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(f'(x) = 6x^2 - 18x + 12 = 6(x - 1)(x - 2)\)</span>. The tangent line is horizontal at <span class="math notranslate nohighlight">\(x = 1\)</span> and at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (13 to 16)</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(C'(x) = 150 - 0.6x\)</span>, so <span class="math notranslate nohighlight">\(C'(100) = 90\)</span> dollars per bicycle. At 100 bicycles, one more costs about $90. The exact cost is <span class="math notranslate nohighlight">\(C(101) - C(100) = 14{,}089.70 - 14{,}000 = 89.70\)</span> dollars.</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(P(x) = 25x - 0.02x^2 - 5x - 1500 = -0.02x^2 + 20x - 1500\)</span>. <span class="math notranslate nohighlight">\(P'(x) = -0.04x + 20\)</span>, so <span class="math notranslate nohighlight">\(P'(300) = 8\)</span> dollars per case. <span class="math notranslate nohighlight">\(P'(x) = 0\)</span> at <span class="math notranslate nohighlight">\(x = 500\)</span> cases.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(S'(x) = \dfrac{20}{\sqrt x}\)</span>, so <span class="math notranslate nohighlight">\(S'(4) = 10\)</span> and <span class="math notranslate nohighlight">\(S'(25) = 4\)</span> items per week for each additional thousand dollars. More advertising still helps, but each additional thousand dollars helps less.</p>
+<p><strong>16.</strong> <span class="math notranslate nohighlight">\(V'(t) = -60 + 2t\)</span>, so <span class="math notranslate nohighlight">\(V'(10) = -40\)</span>. The water is falling by 40 thousand gallons per hour.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
+<p><strong>17.</strong> Both are $5 per item. The fixed cost is a constant, and its derivative is 0.</p>
+<p><strong>18.</strong> The classmate used the power rule on the denominator only. Write <span class="math notranslate nohighlight">\(x^{-4}\)</span> first. The derivative is <span class="math notranslate nohighlight">\(-4x^{-5} = -\dfrac{4}{x^5}\)</span>.</p>
+<p><strong>19.</strong> No. The marginal profit is <span class="math notranslate nohighlight">\(12 - 15 = -3\)</span> dollars per item, so one more item lowers the profit by about $3.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
+<p><strong>20.</strong> <span class="math notranslate nohighlight">\(P'(x)\)</span>: 10, 6, 2. <span class="math notranslate nohighlight">\(P(x + 1) - P(x)\)</span>: 9.98, 5.98, 1.98. The difference is 2 cents every time, so all three are equally close.</p>
+<p><strong>21.</strong> Negative: <span class="math notranslate nohighlight">\(P'(400) = -2\)</span>. At 400 bags, one more bag lowers the profit by about $2. The company should make fewer.</p>
+<p><strong>22.</strong> <span class="math notranslate nohighlight">\(N'(40) = 0.248 + 2.36 \approx 2.61\)</span> million people per year. The real average rate was <span class="math notranslate nohighlight">\(\frac{296.0 - 266.6}{10} = 2.94\)</span> million people per year, so the model is too low there.</p>
+<p><strong>23.</strong> <span class="math notranslate nohighlight">\(g(x) = x^3\)</span>. Its derivative <span class="math notranslate nohighlight">\(3x^2\)</span> is 0 only at <span class="math notranslate nohighlight">\(x = 0\)</span> and positive everywhere else.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (24 and 25)</p>
+<p><strong>24.</strong> The point gives <span class="math notranslate nohighlight">\(a + b = 5\)</span>. The slope gives <span class="math notranslate nohighlight">\(2a + b = 8\)</span>. Subtract: <span class="math notranslate nohighlight">\(a = 3\)</span>, and then <span class="math notranslate nohighlight">\(b = 2\)</span>.</p>
+<p><strong>25.</strong> No. The profit becomes <span class="math notranslate nohighlight">\(-0.02x^2 + 14x - 800\)</span>, and its derivative is still <span class="math notranslate nohighlight">\(-0.04x + 14\)</span>. The best number is still 350 bags. The company earns $300 less, but a constant does not change the derivative.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>11.5.10 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>To find derivatives quickly, first write every term as a <strong>power</strong> of <span class="math notranslate nohighlight">\(x\)</span>. Then use the <strong>power rule</strong>: <span class="math notranslate nohighlight">\(\frac{d}{dx}(x^n) = nx^{n-1}\)</span>. A number in front stays in front, a constant term disappears, and a sum is differentiated term by term. Products and quotients must be simplified first, or wait for Section 11.6. In business, the derivative is called <strong>marginal</strong>: marginal cost <span class="math notranslate nohighlight">\(C'(x)\)</span>, marginal revenue <span class="math notranslate nohighlight">\(R'(x)\)</span> and marginal profit <span class="math notranslate nohighlight">\(P'(x)\)</span>. Each one estimates the effect of one more item, in dollars per item.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for the coffee company: <em>You should roast more than 200 bags per week, but not more than 350.</em> Use the words <strong>one more bag</strong>, <strong>marginal profit</strong> and <strong>zero</strong>.</p>
+</div>
+<p><strong>Looking ahead.</strong> Revenue is a price times a number of items. What if both change at the same time? Section 11.6 gives the rules for products and quotients.</p>
+<p><em>Parallel reading:</em> E-text, Section 11.5 (Techniques for Finding Derivatives).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch11"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="04-tangent-lines-and-derivatives.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">11.4 Tangent Lines and Derivatives</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="06-derivatives-of-products-and-quotients.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">11.6 Derivatives of Products and Quotients</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#algebra-you-need-write-it-as-a-power">11.5.1 Algebra you need: write it as a power</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-constant-rule-and-the-power-rule">11.5.2 The constant rule and the power rule</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-number-times-a-function">11.5.3 A number times a function</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sums-and-differences">11.5.4 Sums and differences</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#marginal-cost-revenue-and-profit">11.5.5 Marginal cost, revenue and profit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">11.5.6 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-a-derivative-with-the-ti-84">Check a derivative with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">11.5.7 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-how-fast-does-the-population-grow">11.5.8 Explore real data: how fast does the population grow?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">11.5.9 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">11.5.10 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

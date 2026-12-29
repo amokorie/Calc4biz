@@ -1,0 +1,1292 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>11.7 The Chain Rule &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch11/07-chain-rule';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="11.8 Derivatives of Exponential and Logarithmic Functions" href="08-exponential-and-logarithmic-functions.html" />
+    <link rel="prev" title="11.6 Derivatives of Products and Quotients" href="06-derivatives-of-products-and-quotients.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch11/07-chain-rule.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>11.7 The Chain Rule</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rates-in-a-chain">11.7.1 Rates in a chain</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-function-inside-a-function">11.7.2 A function inside a function</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">11.7.3 The chain rule</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-generalized-power-rule">11.7.4 The generalized power rule</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-chain-rule-with-products-and-quotients">11.7.5 The chain rule with products and quotients</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#chains-in-business">11.7.6 Chains in business</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">11.7.7 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-a-chain-with-the-ti-84">Check a chain with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">11.7.8 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-people-and-driving">11.7.9 Explore real data: people and driving</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">11.7.10 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">11.7.11 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="the-chain-rule">
+<h1>11.7 The Chain Rule<a class="headerlink" href="#the-chain-rule" title="Link to this heading">#</a></h1>
+<p>A city grows. More people means more cars, and more cars means more pollution. The city council knows how fast the population grows. It wants to know how fast the pollution grows.</p>
+<p>Nobody measures “pollution per year” directly here. The council knows only the links of a chain: people per year, cars per person, and pollution per car. This section shows how to go from the first link to the last one. The rule is short: <strong>the rates multiply</strong>.</p>
+<!-- photo -->
+<figure class="align-default" id="id2">
+<img alt="Several lanes of cars and trucks move slowly on a wet highway in the evening, with their lights on" src="../_images/traffic-jam.jpg" />
+<figcaption>
+<p><span class="caption-number">Fig. 7 </span><span class="caption-text">Rush hour on a wet highway. Photo: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Driving_Cars_in_a_Traffic_Jam.jpg">epSos.de</a>, <a class="reference external" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</span><a class="headerlink" href="#id2" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<!-- /photo -->
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>11.7.1 Rates in a chain</p></li>
+<li><p>11.7.2 A function inside a function</p></li>
+<li><p>11.7.3 The chain rule</p></li>
+<li><p>11.7.4 The generalized power rule</p></li>
+<li><p>11.7.5 The chain rule with products and quotients</p></li>
+<li><p>11.7.6 Chains in business</p></li>
+<li><p>11.7.7 Step-by-step calculations</p></li>
+<li><p>11.7.8 Use Python</p></li>
+<li><p>11.7.9 Explore real data: people and driving</p></li>
+<li><p>11.7.10 Exercises</p></li>
+<li><p>11.7.11 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>why the rates in a chain multiply;</p></li>
+<li><p>what the inside and the outside of a composite function are;</p></li>
+<li><p>why the derivative of the inside must not be forgotten.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>write a function as an outside and an inside function;</p></li>
+<li><p>use the chain rule and the generalized power rule;</p></li>
+<li><p>combine the chain rule with the product and quotient rules;</p></li>
+<li><p>find and explain a rate of change that goes through several steps.</p></li>
+</ul>
+</div>
+<section id="rates-in-a-chain">
+<h2>11.7.1 Rates in a chain<a class="headerlink" href="#rates-in-a-chain" title="Link to this heading">#</a></h2>
+<p>Suppose that the city has these numbers (made up):</p>
+<ul class="simple">
+<li><p>The population grows by 3 thousand people per year.</p></li>
+<li><p>Each additional thousand people brings 0.6 thousand cars.</p></li>
+<li><p>Each additional thousand cars produces 12 tons of carbon dioxide (CO₂) per day.</p></li>
+</ul>
+<p><img alt="Four boxes in a row, year, people, cars and CO2, joined by arrows. The arrows carry the rates 3, 0.6 and 12. The product under the boxes is 21.6" src="../_images/fig_11_19_chain.png" /></p>
+<p><em>Figure 11.19. Each arrow is a rate. The rate for the whole chain is the product.</em></p>
+<p>In one year the city gets 3 thousand people. They bring <span class="math notranslate nohighlight">\(3 \cdot 0.6 = 1.8\)</span> thousand cars. These cars produce <span class="math notranslate nohighlight">\(1.8 \cdot 12 = 21.6\)</span> tons of CO₂ per day. So</p>
+<div class="math notranslate nohighlight">
+\[3 \cdot 0.6 \cdot 12 = 21.6.\]</div>
+<p>Each year, the daily CO₂ rises by 21.6 tons.</p>
+<p><strong>The units show that multiplying is right.</strong> “Thousand people” and “thousand cars” cancel, and only “tons per day, each year” is left:</p>
+<div class="math notranslate nohighlight">
+\[\frac{\text{thousand people}}{\text{year}} \cdot \frac{\text{thousand cars}}{\text{thousand people}} \cdot \frac{\text{tons per day}}{\text{thousand cars}} = \frac{\text{tons per day}}{\text{year}}\]</div>
+</section>
+<section id="a-function-inside-a-function">
+<h2>11.7.2 A function inside a function<a class="headerlink" href="#a-function-inside-a-function" title="Link to this heading">#</a></h2>
+<p>In a chain, the result of one function goes into the next function.</p>
+<div class="admonition-definition-11-7-1-composite-function admonition">
+<p class="admonition-title">Definition 11.7.1 (Composite function)</p>
+<p>If <span class="math notranslate nohighlight">\(f\)</span> and <span class="math notranslate nohighlight">\(g\)</span> are functions, the <strong>composite function</strong> <span class="math notranslate nohighlight">\(f(g(x))\)</span> means: first find <span class="math notranslate nohighlight">\(g(x)\)</span>, and then put the result into <span class="math notranslate nohighlight">\(f\)</span>. The function <span class="math notranslate nohighlight">\(g\)</span> is the <strong>inside</strong>, and <span class="math notranslate nohighlight">\(f\)</span> is the <strong>outside</strong>.</p>
+</div>
+<p><strong>Example 11.7.1.</strong> Let <span class="math notranslate nohighlight">\(f(x) = 2x + 1\)</span> and <span class="math notranslate nohighlight">\(g(x) = x^2 + 3\)</span>. Find <span class="math notranslate nohighlight">\(f(g(2))\)</span> and <span class="math notranslate nohighlight">\(g(f(2))\)</span>.</p>
+<p><em>Solution.</em> Always start with the inside.</p>
+<ul class="simple">
+<li><p><span class="math notranslate nohighlight">\(g(2) = 7\)</span>, so <span class="math notranslate nohighlight">\(f(g(2)) = f(7) = 15\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(f(2) = 5\)</span>, so <span class="math notranslate nohighlight">\(g(f(2)) = g(5) = 28\)</span>.</p></li>
+</ul>
+<p>The order matters.</p>
+<p>To differentiate a composite function, first name its two parts. We <strong>circle the inside</strong> and <strong>box the outside</strong>.</p>
+<p><strong>Example 11.7.2 (Find the parts).</strong> Write each function as an outside and an inside.</p>
+<p><em>Solution.</em> Ask: <em>what would I calculate last?</em> That is the outside.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Function</p></th>
+<th class="head"><p>Inside <span class="math notranslate nohighlight">\(u\)</span></p></th>
+<th class="head"><p>Outside</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(y = \enclose{box}{\big(\;\enclose{circle}{\;3x + 5\;}\;\big)^4}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(u = 3x + 5\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(y = u^4\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(y = \enclose{box}{\sqrt{\;\enclose{circle}{\;x^2 + 9\;}\;}}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(u = x^2 + 9\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(y = \sqrt u = u^{1/2}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(y = \enclose{box}{\dfrac{6}{\big(\;\enclose{circle}{\;2x - 7\;}\;\big)^3}}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(u = 2x - 7\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(y = 6u^{-3}\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Quick Check 1.</strong> What are the inside and the outside of <span class="math notranslate nohighlight">\(y = (x^2 - 4x)^5\)</span>?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p>The inside is <span class="math notranslate nohighlight">\(u = x^2 - 4x\)</span>. The outside is <span class="math notranslate nohighlight">\(y = u^5\)</span>.</p>
+</div>
+</section>
+<section id="id1">
+<h2>11.7.3 The chain rule<a class="headerlink" href="#id1" title="Link to this heading">#</a></h2>
+<div class="admonition-rule-11-7-2-chain-rule admonition">
+<p class="admonition-title">Rule 11.7.2 (Chain rule)</p>
+<p>If <span class="math notranslate nohighlight">\(y = f(u)\)</span> and <span class="math notranslate nohighlight">\(u = g(x)\)</span>, and both derivatives exist, then</p>
+<div class="math notranslate nohighlight">
+\[\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}.\]</div>
+<p>With the other notation: if <span class="math notranslate nohighlight">\(y = f(g(x))\)</span>, then <span class="math notranslate nohighlight">\(y' = f'(g(x)) \cdot g'(x)\)</span>.</p>
+</div>
+<p>In words: <em>derivative of the outside, with the inside unchanged, times derivative of the inside.</em></p>
+<p><strong>Example 11.7.3.</strong> Find <span class="math notranslate nohighlight">\(\dfrac{dy}{dx}\)</span> for <span class="math notranslate nohighlight">\(y = (3x + 5)^4\)</span>.</p>
+<p><em>Solution.</em> The inside is <span class="math notranslate nohighlight">\(u = 3x + 5\)</span>, and the outside is <span class="math notranslate nohighlight">\(y = u^4\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[\frac{dy}{du} = 4u^3 \qquad \text{and} \qquad \frac{du}{dx} = 3\]</div>
+<div class="math notranslate nohighlight">
+\[\frac{dy}{dx} = 4u^3 \cdot 3 = 12u^3 = 12(3x + 5)^3\]</div>
+<p>At the end, put the inside back, so that the answer has only <span class="math notranslate nohighlight">\(x\)</span>.</p>
+<p><strong>Example 11.7.4 (Check with an old method).</strong> Find <span class="math notranslate nohighlight">\(f'(x)\)</span> for <span class="math notranslate nohighlight">\(f(x) = (x^2 + 1)^2\)</span> with the chain rule. Then multiply first and compare.</p>
+<p><em>Solution.</em> <strong>Chain rule.</strong> <span class="math notranslate nohighlight">\(f'(x) = 2(x^2 + 1) \cdot 2x = 4x^3 + 4x\)</span>.</p>
+<p><strong>Multiply first.</strong> <span class="math notranslate nohighlight">\(f(x) = x^4 + 2x^2 + 1\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = 4x^3 + 4x\)</span>. Both ways agree. For a power like <span class="math notranslate nohighlight">\((x^2 + 1)^{20}\)</span>, only the chain rule is practical.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Forgetting the inside.</strong> The derivative of <span class="math notranslate nohighlight">\((3x + 5)^4\)</span> is not <span class="math notranslate nohighlight">\(4(3x + 5)^3\)</span>. The factor <span class="math notranslate nohighlight">\(3\)</span> is missing.</p>
+<p><strong>Changing the inside too early.</strong> The derivative of <span class="math notranslate nohighlight">\((x^2 + 1)^3\)</span> is not <span class="math notranslate nohighlight">\(3(2x)^2\)</span>. In the first factor the inside stays <span class="math notranslate nohighlight">\(x^2 + 1\)</span>.</p>
+</div>
+</section>
+<section id="the-generalized-power-rule">
+<h2>11.7.4 The generalized power rule<a class="headerlink" href="#the-generalized-power-rule" title="Link to this heading">#</a></h2>
+<p>Most chains in this course are powers. Then the chain rule has a simple form.</p>
+<div class="admonition-rule-11-7-3-generalized-power-rule admonition">
+<p class="admonition-title">Rule 11.7.3 (Generalized power rule)</p>
+<p>For any real number <span class="math notranslate nohighlight">\(n\)</span>, where the derivatives exist,</p>
+<div class="math notranslate nohighlight">
+\[\frac{d}{dx}\Big(\enclose{box}{\big(\;\enclose{circle}{\;g(x)\;}\;\big)^n}\Big) = n \cdot \big(\;\enclose{circle}{\;g(x)\;}\;\big)^{n - 1} \cdot g'(x).\]</div>
+</div>
+<p>It is the power rule of Section 11.5 with one additional factor: the derivative of the inside.</p>
+<p><strong>Example 11.7.5 (A root).</strong> Find <span class="math notranslate nohighlight">\(f'(x)\)</span> for <span class="math notranslate nohighlight">\(f(x) = \sqrt{x^2 + 9}\)</span>, and then <span class="math notranslate nohighlight">\(f'(4)\)</span>.</p>
+<p><em>Solution.</em> Write the root as a power: <span class="math notranslate nohighlight">\(f(x) = (x^2 + 9)^{1/2}\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[f'(x) = \frac12 (x^2 + 9)^{-1/2} \cdot 2x = \frac{x}{\sqrt{x^2 + 9}}\]</div>
+<div class="math notranslate nohighlight">
+\[f'(4) = \frac{4}{\sqrt{25}} = \frac45 = 0.8\]</div>
+<p><strong>Example 11.7.6 (A power in the denominator).</strong> Find <span class="math notranslate nohighlight">\(\dfrac{dy}{dx}\)</span> for <span class="math notranslate nohighlight">\(y = \dfrac{6}{(2x - 7)^3}\)</span>.</p>
+<p><em>Solution.</em> The top is a constant, so use a negative exponent: <span class="math notranslate nohighlight">\(y = 6(2x - 7)^{-3}\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[\frac{dy}{dx} = 6 \cdot (-3)(2x - 7)^{-4} \cdot 2 = -36(2x - 7)^{-4} = \frac{-36}{(2x - 7)^4}\]</div>
+<p><strong>Quick Check 2.</strong> Find <span class="math notranslate nohighlight">\(\dfrac{dy}{dx}\)</span> for <span class="math notranslate nohighlight">\(y = (x^2 - 4x)^5\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p><span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = 5(x^2 - 4x)^4 (2x - 4)\)</span>.</p>
+</div>
+</section>
+<section id="the-chain-rule-with-products-and-quotients">
+<h2>11.7.5 The chain rule with products and quotients<a class="headerlink" href="#the-chain-rule-with-products-and-quotients" title="Link to this heading">#</a></h2>
+<p>Look at the <em>whole</em> function first. If its last step is a multiplication, start with the product rule. Use the chain rule inside it.</p>
+<p><strong>Example 11.7.7 (Product and chain).</strong> Find <span class="math notranslate nohighlight">\(f'(x)\)</span> for <span class="math notranslate nohighlight">\(f(x) = x^2(3x - 2)^4\)</span>, and write it as a product.</p>
+<p><em>Solution.</em> The factors are <span class="math notranslate nohighlight">\(u = x^2\)</span> and <span class="math notranslate nohighlight">\(v = (3x - 2)^4\)</span>. Their derivatives are <span class="math notranslate nohighlight">\(u' = 2x\)</span> and <span class="math notranslate nohighlight">\(v' = 4(3x - 2)^3 \cdot 3 = 12(3x - 2)^3\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[f'(x) = x^2 \cdot 12(3x - 2)^3 + (3x - 2)^4 \cdot 2x\]</div>
+<p><em>Algebra you need: take out the common factor.</em> Both parts have the factor <span class="math notranslate nohighlight">\(2x(3x - 2)^3\)</span>. Take the <em>lower</em> power of <span class="math notranslate nohighlight">\((3x - 2)\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\begin{aligned} f'(x) &amp;= \enclose{box}{2x(3x - 2)^3} \cdot 6x + \enclose{box}{2x(3x - 2)^3} \cdot (3x - 2) \\ &amp;= 2x(3x - 2)^3 (6x + 3x - 2) \\ &amp;= 2x(3x - 2)^3 (9x - 2) \end{aligned}\end{split}\]</div>
+<p>The product form is useful. We see at once that <span class="math notranslate nohighlight">\(f'(x) = 0\)</span> at <span class="math notranslate nohighlight">\(x = 0\)</span>, <span class="math notranslate nohighlight">\(x = \frac23\)</span> and <span class="math notranslate nohighlight">\(x = \frac29\)</span>. We will need this in Chapter 12.</p>
+<p><strong>Example 11.7.8 (Quotient inside a power).</strong> Find <span class="math notranslate nohighlight">\(f'(x)\)</span> for <span class="math notranslate nohighlight">\(f(x) = \left(\dfrac{x + 1}{x + 4}\right)^2\)</span>.</p>
+<p><em>Solution.</em> The last step is the square, so start with the chain rule. The inside needs the quotient rule: its derivative is <span class="math notranslate nohighlight">\(\dfrac{(x + 4)(1) - (x + 1)(1)}{(x + 4)^2} = \dfrac{3}{(x + 4)^2}\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[f'(x) = 2 \cdot \frac{x + 1}{x + 4} \cdot \frac{3}{(x + 4)^2} = \frac{6(x + 1)}{(x + 4)^3}\]</div>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>The last step in <span class="math notranslate nohighlight">\(f(x)\)</span></p></th>
+<th class="head"><p>Start with</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>A power or a root of a whole expression</p></td>
+<td><p>Chain rule</p></td>
+</tr>
+<tr class="row-odd"><td><p>A multiplication</p></td>
+<td><p>Product rule</p></td>
+</tr>
+<tr class="row-even"><td><p>A division</p></td>
+<td><p>Quotient rule</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="chains-in-business">
+<h2>11.7.6 Chains in business<a class="headerlink" href="#chains-in-business" title="Link to this heading">#</a></h2>
+<p><strong>Example 11.7.9 (A price that changes).</strong> At a price of <span class="math notranslate nohighlight">\(p\)</span> dollars, a coffee stand sells <span class="math notranslate nohighlight">\(q(p) = \dfrac{3000}{(p + 1)^2}\)</span> cups per week. The price is $4 now, and it rises by $0.05 per week. (The numbers are made up.) How fast do the sales change now?</p>
+<p><em>Solution.</em> The chain is: week → price → cups. So <span class="math notranslate nohighlight">\(\dfrac{dq}{dt} = \dfrac{dq}{dp} \cdot \dfrac{dp}{dt}\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[\frac{dq}{dp} = 3000 \cdot (-2)(p + 1)^{-3} \cdot 1 = \frac{-6000}{(p + 1)^3}\]</div>
+<p>At <span class="math notranslate nohighlight">\(p = 4\)</span>: <span class="math notranslate nohighlight">\(\dfrac{dq}{dp} = \dfrac{-6000}{125} = -48\)</span> cups per dollar. With <span class="math notranslate nohighlight">\(\dfrac{dp}{dt} = 0.05\)</span> dollars per week,</p>
+<div class="math notranslate nohighlight">
+\[\frac{dq}{dt} = -48 \cdot 0.05 = -2.4 \text{ cups per week, each week.}\]</div>
+<p>The stand loses about 2.4 cups of weekly sales with each week that goes by.</p>
+<p><strong>One more worker.</strong> A business does not only ask about one more item. It also asks about one more worker.</p>
+<div class="admonition-definition-11-7-4-marginal-revenue-product admonition">
+<p class="admonition-title">Definition 11.7.4 (Marginal revenue product)</p>
+<p>If <span class="math notranslate nohighlight">\(n\)</span> workers make <span class="math notranslate nohighlight">\(x\)</span> items, and <span class="math notranslate nohighlight">\(x\)</span> items bring in the revenue <span class="math notranslate nohighlight">\(R\)</span>, the <strong>marginal revenue product</strong> is</p>
+<div class="math notranslate nohighlight">
+\[\frac{dR}{dn} = \frac{dR}{dx} \cdot \frac{dx}{dn}.\]</div>
+<p>It estimates the revenue from one more worker, in dollars per worker.</p>
+</div>
+<p><strong>Example 11.7.10 (Should the bakery hire?).</strong> Each worker in a bakery makes 30 cakes per day, so <span class="math notranslate nohighlight">\(x = 30n\)</span>. The daily revenue from <span class="math notranslate nohighlight">\(x\)</span> cakes is <span class="math notranslate nohighlight">\(R(x) = 60x - 0.1x^2\)</span> dollars. The bakery has 5 workers, and a worker is paid $160 per day. (The numbers are made up.) Find <span class="math notranslate nohighlight">\(\dfrac{dR}{dn}\)</span>. Should the bakery hire one more worker?</p>
+<p><em>Solution.</em> The derivatives are <span class="math notranslate nohighlight">\(\dfrac{dR}{dx} = 60 - 0.2x\)</span> and <span class="math notranslate nohighlight">\(\dfrac{dx}{dn} = 30\)</span>. With 5 workers, <span class="math notranslate nohighlight">\(x = 150\)</span> cakes.</p>
+<div class="math notranslate nohighlight">
+\[\frac{dR}{dn} = (60 - 0.2 \cdot 150) \cdot 30 = 30 \cdot 30 = 900\]</div>
+<p>One more worker adds about $900 of revenue per day. This is more than the pay of $160. The bakery must also pay for flour and other materials, but if these cost less than $740 per day, it should hire.</p>
+<p><img alt="A line that falls from 1800 at n = 0 to 0 at n = 10, and a horizontal line at 160. The lines cross near n = 9.1" src="../_images/fig_11_20_workers.png" /></p>
+<p><em>Figure 11.20. Each additional worker adds less revenue. After 9 workers, one more adds less than the pay.</em></p>
+<p><strong>Quick Check 3.</strong> A machine makes 20 parts per hour, and at this level each additional part costs $1.50. How fast does the cost grow, in dollars per hour?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p><span class="math notranslate nohighlight">\(\dfrac{dC}{dt} = \dfrac{dC}{dx} \cdot \dfrac{dx}{dt} = 1.50 \cdot 20 = 30\)</span> dollars per hour.</p>
+</div>
+</section>
+<section id="step-by-step-calculations">
+<h2>11.7.7 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (A power).</strong> Find <span class="math notranslate nohighlight">\(\dfrac{dy}{dx}\)</span> for <span class="math notranslate nohighlight">\(y = (4x^2 - 3x)^6\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Name the inside.</p></td>
+<td><p><span class="math notranslate nohighlight">\(u = 4x^2 - 3x\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Name the outside.</p></td>
+<td><p><span class="math notranslate nohighlight">\(y = u^6\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Differentiate the outside.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{dy}{du} = 6u^5\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Differentiate the inside.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{du}{dx} = 8x - 3\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Multiply, and put the inside back.</p></td>
+<td><p><span class="math notranslate nohighlight">\(6(4x^2 - 3x)^5 (8x - 3)\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Derivative</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = 6(4x^2 - 3x)^5 (8x - 3)\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (A root, and a value).</strong> Find <span class="math notranslate nohighlight">\(f'(2)\)</span> for <span class="math notranslate nohighlight">\(f(x) = \sqrt{5x + 6}\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Write a power.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f(x) = (5x + 6)^{1/2}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Differentiate the outside.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac12 (5x + 6)^{-1/2}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Multiply by the derivative of the inside.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac12 (5x + 6)^{-1/2} \cdot 5\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Write a root again.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = \dfrac{5}{2\sqrt{5x + 6}}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Put <span class="math notranslate nohighlight">\(x = 2\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{5}{2\sqrt{16}} = \dfrac58\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Value</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(2) = 0.625\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (Product and chain).</strong> Find <span class="math notranslate nohighlight">\(f'(x)\)</span> for <span class="math notranslate nohighlight">\(f(x) = x(2x + 1)^3\)</span>, and write it as a product.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. The last step is a multiplication.</p></td>
+<td><p><span class="math notranslate nohighlight">\(u = x\)</span>, <span class="math notranslate nohighlight">\(v = (2x + 1)^3\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Differentiate each factor.</p></td>
+<td><p><span class="math notranslate nohighlight">\(u' = 1\)</span>, <span class="math notranslate nohighlight">\(v' = 3(2x + 1)^2 \cdot 2 = 6(2x + 1)^2\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Write <span class="math notranslate nohighlight">\(u v' + v u'\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(6x(2x + 1)^2 + (2x + 1)^3\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Take out the common factor.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\enclose{box}{(2x + 1)^2}\,(6x + 2x + 1)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Derivative</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = (2x + 1)^2 (8x + 1)\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 4 (A rate in time).</strong> A shop makes <span class="math notranslate nohighlight">\(x = 30t\)</span> chairs in <span class="math notranslate nohighlight">\(t\)</span> hours. The cost is <span class="math notranslate nohighlight">\(C(x) = 0.02x^2 + 15x + 400\)</span> dollars (made up). How fast does the cost grow after 4 hours?</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Write the chain.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{dC}{dt} = \dfrac{dC}{dx} \cdot \dfrac{dx}{dt}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Find both rates.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{dC}{dx} = 0.04x + 15\)</span>, <span class="math notranslate nohighlight">\(\dfrac{dx}{dt} = 30\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Find <span class="math notranslate nohighlight">\(x\)</span> at <span class="math notranslate nohighlight">\(t = 4\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x = 120\)</span> chairs</p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Put it into the first rate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(0.04(120) + 15 = 19.80\)</span> dollars per chair</p></td>
+</tr>
+<tr class="row-even"><td><p>5. Multiply.</p></td>
+<td><p><span class="math notranslate nohighlight">\(19.80 \cdot 30 = 594\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Meaning</strong></p></td>
+<td><p>After 4 hours, the cost grows by about $594 per hour</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="check-a-chain-with-the-ti-84">
+<h3>Check a chain with the TI-84<a class="headerlink" href="#check-a-chain-with-the-ti-84" title="Link to this heading">#</a></h3>
+<p>Check Step-by-step 2.</p>
+<ol class="arabic simple">
+<li><p>Press <kbd>math</kbd> <kbd>8</kbd>.</p></li>
+<li><p>Fill in <code class="docutils literal notranslate"><span class="pre">nDeriv(√(5X+6),X,2)</span></code> and press <kbd>enter</kbd>. The result is about 0.625.</p></li>
+</ol>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>About 0.7906</p></td>
+<td><p>The root ends too early: <code class="docutils literal notranslate"><span class="pre">√(5X)+6</span></code></p></td>
+<td><p>Put the whole inside under the root: <code class="docutils literal notranslate"><span class="pre">√(5X+6)</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>5</p></td>
+<td><p>The exponent belongs only to the 6: <code class="docutils literal notranslate"><span class="pre">5X+6^(1/2)</span></code></p></td>
+<td><p>Put the inside in parentheses: <code class="docutils literal notranslate"><span class="pre">(5X+6)^(1/2)</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Your own answer is 0.125, and the calculator says 0.625</p></td>
+<td><p>You forgot the derivative of the inside, 5</p></td>
+<td><p>Multiply by <span class="math notranslate nohighlight">\(g'(x)\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR:</span> <span class="pre">NONREAL</span> <span class="pre">ANSWERS</span></code></p></td>
+<td><p>The inside is negative at this <span class="math notranslate nohighlight">\(x\)</span></p></td>
+<td><p>Choose an <span class="math notranslate nohighlight">\(x\)</span> in the domain</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>11.7.8 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/be8a490f081c395cb7c1d909331ef08c/Section_11.7_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_11.7_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (The parts of the chain rule).</strong> This block shows every part for Step-by-step 1.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">diff</span><span class="p">,</span> <span class="n">simplify</span>
+
+<span class="n">x</span><span class="p">,</span> <span class="n">u</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x u"</span><span class="p">)</span>
+
+<span class="n">inside</span> <span class="o">=</span> <span class="mi">4</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">3</span><span class="o">*</span><span class="n">x</span>                    <span class="c1"># CHANGE the inside</span>
+<span class="n">outside</span> <span class="o">=</span> <span class="n">u</span><span class="o">**</span><span class="mi">6</span>                           <span class="c1"># CHANGE the outside (use u)</span>
+
+<span class="n">dy_du</span> <span class="o">=</span> <span class="n">diff</span><span class="p">(</span><span class="n">outside</span><span class="p">,</span> <span class="n">u</span><span class="p">)</span>
+<span class="n">du_dx</span> <span class="o">=</span> <span class="n">diff</span><span class="p">(</span><span class="n">inside</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"dy/du ="</span><span class="p">,</span> <span class="n">dy_du</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"du/dx ="</span><span class="p">,</span> <span class="n">du_dx</span><span class="p">)</span>
+
+<span class="n">answer</span> <span class="o">=</span> <span class="n">dy_du</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">u</span><span class="p">,</span> <span class="n">inside</span><span class="p">)</span> <span class="o">*</span> <span class="n">du_dx</span>   <span class="c1"># put the inside back and multiply</span>
+<span class="n">y</span> <span class="o">=</span> <span class="n">outside</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">u</span><span class="p">,</span> <span class="n">inside</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"dy/dx ="</span><span class="p">,</span> <span class="n">answer</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Difference from Python's own answer:"</span><span class="p">,</span> <span class="n">simplify</span><span class="p">(</span><span class="n">answer</span> <span class="o">-</span> <span class="n">diff</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">x</span><span class="p">)))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>dy/du = 6*u**5
+du/dx = 8*x - 3
+dy/dx = 6*(8*x - 3)*(4*x**2 - 3*x)**5
+Difference from Python's own answer: 0
+</pre></div>
+</div>
+<p><em>Read it:</em> the third line is the product of the first two lines, with the inside put back for <code class="docutils literal notranslate"><span class="pre">u</span></code>. A difference of 0 means that it is correct.</p>
+<p><strong>Python Example 2 (What if you forget the inside?).</strong> This block compares two answers for <span class="math notranslate nohighlight">\(y = (3x + 5)^4\)</span> with a slope measured from two close points.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">y</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="p">(</span><span class="mi">3</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">5</span><span class="p">)</span><span class="o">**</span><span class="mi">4</span>                  <span class="c1"># the function</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">right</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">12</span> <span class="o">*</span> <span class="p">(</span><span class="mi">3</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">5</span><span class="p">)</span><span class="o">**</span><span class="mi">3</span>             <span class="c1"># with the derivative of the inside</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">wrong</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">4</span> <span class="o">*</span> <span class="p">(</span><span class="mi">3</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">5</span><span class="p">)</span><span class="o">**</span><span class="mi">3</span>              <span class="c1"># the inside was forgotten</span>
+
+<span class="n">h</span> <span class="o">=</span> <span class="mf">0.00001</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"   x    measured       right       wrong"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="p">[</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]:</span>                 <span class="c1"># CHANGE the values of x</span>
+    <span class="n">measured</span> <span class="o">=</span> <span class="p">(</span><span class="n">y</span><span class="p">(</span><span class="n">x</span> <span class="o">+</span> <span class="n">h</span><span class="p">)</span> <span class="o">-</span> <span class="n">y</span><span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">h</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">h</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">4d</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">measured</span><span class="si">:</span><span class="s2">11.2f</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">right</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">:</span><span class="s2">11.2f</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">wrong</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">:</span><span class="s2">11.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>   x    measured       right       wrong
+  -2      -12.00      -12.00       -4.00
+  -1       96.00       96.00       32.00
+   0     1500.00     1500.00      500.00
+   1     6144.00     6144.00     2048.00
+</pre></div>
+</div>
+<p><em>Read it:</em> the measured slope agrees with the chain rule. The wrong answer is 3 times too small every time, because the factor 3 is missing.</p>
+<p><strong>Python Example 3 (How many workers?).</strong> This block makes a table for the bakery of Example 11.7.10.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="n">pay</span> <span class="o">=</span> <span class="mi">160</span>                                <span class="c1"># CHANGE the pay per day</span>
+<span class="n">table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"workers"</span><span class="p">:</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">11</span><span class="p">)})</span>
+<span class="n">table</span><span class="p">[</span><span class="s2">"cakes"</span><span class="p">]</span> <span class="o">=</span> <span class="mi">30</span> <span class="o">*</span> <span class="n">table</span><span class="p">[</span><span class="s2">"workers"</span><span class="p">]</span>
+<span class="n">table</span><span class="p">[</span><span class="s2">"dR/dx"</span><span class="p">]</span> <span class="o">=</span> <span class="mi">60</span> <span class="o">-</span> <span class="mf">0.2</span> <span class="o">*</span> <span class="n">table</span><span class="p">[</span><span class="s2">"cakes"</span><span class="p">]</span>           <span class="c1"># dollars per cake</span>
+<span class="n">table</span><span class="p">[</span><span class="s2">"dR/dn"</span><span class="p">]</span> <span class="o">=</span> <span class="n">table</span><span class="p">[</span><span class="s2">"dR/dx"</span><span class="p">]</span> <span class="o">*</span> <span class="mi">30</span>                 <span class="c1"># dollars per worker</span>
+<span class="n">table</span><span class="p">[</span><span class="s2">"more than the pay?"</span><span class="p">]</span> <span class="o">=</span> <span class="n">table</span><span class="p">[</span><span class="s2">"dR/dn"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">pay</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">table</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span> workers  cakes  dR/dx  dR/dn  more than the pay?
+       1     30   54.0 1620.0                True
+       2     60   48.0 1440.0                True
+       3     90   42.0 1260.0                True
+       4    120   36.0 1080.0                True
+       5    150   30.0  900.0                True
+       6    180   24.0  720.0                True
+       7    210   18.0  540.0                True
+       8    240   12.0  360.0                True
+       9    270    6.0  180.0                True
+      10    300    0.0    0.0               False
+</pre></div>
+</div>
+<p><em>Read it:</em> the column <code class="docutils literal notranslate"><span class="pre">dR/dn</span></code> is the chain rule. It falls by 180 dollars with each worker. At 9 workers it is still more than the pay, and at 10 it is not.</p>
+<p><strong>Try it.</strong> In Python Example 3, the pay rises to $400 per day. What is the last line with “True”?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p>7 workers. There <span class="math notranslate nohighlight">\(\frac{dR}{dn} = 540\)</span> dollars. At 8 workers it is 360 dollars, less than the pay.</p>
+</div>
+</section>
+<section id="explore-real-data-people-and-driving">
+<h2>11.7.9 Explore real data: people and driving<a class="headerlink" href="#explore-real-data-people-and-driving" title="Link to this heading">#</a></h2>
+<p>Do more people mean more driving? The table shows the U.S. population and the distance that all vehicles drove in one year.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Year</p></th>
+<th class="head"><p>2000</p></th>
+<th class="head"><p>2005</p></th>
+<th class="head"><p>2010</p></th>
+<th class="head"><p>2015</p></th>
+<th class="head"><p>2020</p></th>
+<th class="head"><p>2025</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(t\)</span></p></td>
+<td><p>0</p></td>
+<td><p>5</p></td>
+<td><p>10</p></td>
+<td><p>15</p></td>
+<td><p>20</p></td>
+<td><p>25</p></td>
+</tr>
+<tr class="row-odd"><td><p>Population <span class="math notranslate nohighlight">\(N\)</span> (millions)</p></td>
+<td><p>282.4</p></td>
+<td><p>296.0</p></td>
+<td><p>309.8</p></td>
+<td><p>322.1</p></td>
+<td><p>331.8</p></td>
+<td><p>341.9</p></td>
+</tr>
+<tr class="row-even"><td><p>Distance <span class="math notranslate nohighlight">\(V\)</span> (trillion miles)</p></td>
+<td><p>2.747</p></td>
+<td><p>2.989</p></td>
+<td><p>2.967</p></td>
+<td><p>3.095</p></td>
+<td><p>2.904</p></td>
+<td><p>3.324</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Example 11.7.11 (A chain from data).</strong> A computer fitted two models to all the years from 2000 to 2025:</p>
+<div class="math notranslate nohighlight">
+\[N(t) = 2.37t + 284.7 \quad \text{and} \quad V(N) = 0.0388N^{0.759}.\]</div>
+<p>How fast does the distance grow in 2025?</p>
+<p><em>Solution.</em> The chain is: year → people → miles. At <span class="math notranslate nohighlight">\(t = 25\)</span>, <span class="math notranslate nohighlight">\(N = 2.37(25) + 284.7 = 343.95\)</span> million.</p>
+<div class="math notranslate nohighlight">
+\[\frac{dV}{dN} = 0.0388 \cdot 0.759 \, N^{-0.241} \approx 0.0072 \text{ trillion miles per million people}\]</div>
+<div class="math notranslate nohighlight">
+\[\frac{dV}{dt} = \frac{dV}{dN} \cdot \frac{dN}{dt} \approx 0.0072 \cdot 2.37 \approx 0.017 \text{ trillion miles per year}\]</div>
+<p>The model says that the distance grows by about 17 billion miles per year.</p>
+<p><strong>What the model does and does not say.</strong> From 2015 to 2025 the real average rate was <span class="math notranslate nohighlight">\(\dfrac{3.324 - 3.095}{10} \approx 0.023\)</span> trillion miles per year, more than the model says. In 2020 the distance fell sharply, although the population grew. The number of people is only one cause of driving. Work from home, fuel prices and the economy also matter.</p>
+<p><strong>Python Example 4 (Fit the chain).</strong> This block fits both models and multiplies the two rates.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># U.S. population, thousands (B230RC0A052NBEA, FRED), 2000 to 2025</span>
+<span class="n">people</span> <span class="o">=</span> <span class="p">[</span><span class="mi">282398</span><span class="p">,</span> <span class="mi">285225</span><span class="p">,</span> <span class="mi">287955</span><span class="p">,</span> <span class="mi">290626</span><span class="p">,</span> <span class="mi">293262</span><span class="p">,</span> <span class="mi">295993</span><span class="p">,</span> <span class="mi">298818</span><span class="p">,</span> <span class="mi">301696</span><span class="p">,</span> <span class="mi">304543</span><span class="p">,</span>
+          <span class="mi">307240</span><span class="p">,</span> <span class="mi">309839</span><span class="p">,</span> <span class="mi">312295</span><span class="p">,</span> <span class="mi">314725</span><span class="p">,</span> <span class="mi">317099</span><span class="p">,</span> <span class="mi">319601</span><span class="p">,</span> <span class="mi">322113</span><span class="p">,</span> <span class="mi">324609</span><span class="p">,</span> <span class="mi">326860</span><span class="p">,</span>
+          <span class="mi">328794</span><span class="p">,</span> <span class="mi">330513</span><span class="p">,</span> <span class="mi">331840</span><span class="p">,</span> <span class="mi">332503</span><span class="p">,</span> <span class="mi">334350</span><span class="p">,</span> <span class="mi">337087</span><span class="p">,</span> <span class="mi">340095</span><span class="p">,</span> <span class="mi">341944</span><span class="p">]</span>
+<span class="c1"># Vehicle miles in the year, millions (M12MTVUSM227NFWA, December, FRED)</span>
+<span class="n">miles</span> <span class="o">=</span> <span class="p">[</span><span class="mi">2746926</span><span class="p">,</span> <span class="mi">2795610</span><span class="p">,</span> <span class="mi">2855509</span><span class="p">,</span> <span class="mi">2890221</span><span class="p">,</span> <span class="mi">2964789</span><span class="p">,</span> <span class="mi">2989428</span><span class="p">,</span> <span class="mi">3014116</span><span class="p">,</span> <span class="mi">3029821</span><span class="p">,</span> <span class="mi">2973508</span><span class="p">,</span>
+         <span class="mi">2956763</span><span class="p">,</span> <span class="mi">2967266</span><span class="p">,</span> <span class="mi">2950402</span><span class="p">,</span> <span class="mi">2968567</span><span class="p">,</span> <span class="mi">2988281</span><span class="p">,</span> <span class="mi">3025656</span><span class="p">,</span> <span class="mi">3095372</span><span class="p">,</span> <span class="mi">3174407</span><span class="p">,</span> <span class="mi">3212346</span><span class="p">,</span>
+         <span class="mi">3240325</span><span class="p">,</span> <span class="mi">3261771</span><span class="p">,</span> <span class="mi">2903621</span><span class="p">,</span> <span class="mi">3140088</span><span class="p">,</span> <span class="mi">3196191</span><span class="p">,</span> <span class="mi">3246816</span><span class="p">,</span> <span class="mi">3294031</span><span class="p">,</span> <span class="mi">3323950</span><span class="p">]</span>
+<span class="n">N</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">people</span><span class="p">)</span> <span class="o">/</span> <span class="mi">1000</span>              <span class="c1"># millions of people</span>
+<span class="n">V</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">miles</span><span class="p">)</span> <span class="o">/</span> <span class="mi">1000000</span>            <span class="c1"># trillions of miles</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">26</span><span class="p">)</span>                        <span class="c1"># 0 = 2000</span>
+
+<span class="n">m</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">N</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>               <span class="c1"># a line for the population</span>
+<span class="n">k</span><span class="p">,</span> <span class="n">c</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">N</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">V</span><span class="p">),</span> <span class="mi">1</span><span class="p">)</span>      <span class="c1"># a power model for the distance</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">c</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"N(t) = </span><span class="si">{</span><span class="n">m</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> t + </span><span class="si">{</span><span class="n">b</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"V(N) = </span><span class="si">{</span><span class="n">a</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> N^</span><span class="si">{</span><span class="n">k</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">year</span> <span class="o">=</span> <span class="mi">2025</span>                              <span class="c1"># CHANGE the year</span>
+<span class="n">n</span> <span class="o">=</span> <span class="n">m</span> <span class="o">*</span> <span class="p">(</span><span class="n">year</span> <span class="o">-</span> <span class="mi">2000</span><span class="p">)</span> <span class="o">+</span> <span class="n">b</span>
+<span class="n">dV_dN</span> <span class="o">=</span> <span class="n">a</span> <span class="o">*</span> <span class="n">k</span> <span class="o">*</span> <span class="n">n</span><span class="o">**</span><span class="p">(</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">year</span><span class="si">}</span><span class="s2">: dV/dN = </span><span class="si">{</span><span class="n">dV_dN</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">, dN/dt = </span><span class="si">{</span><span class="n">m</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">year</span><span class="si">}</span><span class="s2">: dV/dt = </span><span class="si">{</span><span class="n">dV_dN</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">m</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> trillion miles per year"</span><span class="p">)</span>
+
+<span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="n">N</span><span class="o">.</span><span class="n">min</span><span class="p">(),</span> <span class="n">N</span><span class="o">.</span><span class="n">max</span><span class="p">(),</span> <span class="mi">100</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">N</span><span class="p">,</span> <span class="n">V</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"data, one dot per year"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">a</span> <span class="o">*</span> <span class="n">s</span><span class="o">**</span><span class="n">k</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"power model"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"population (millions)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"distance (trillion miles)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>N(t) = 2.37 t + 284.7
+V(N) = 0.0388 N^0.759
+2025: dV/dN = 0.0072, dN/dt = 2.37
+2025: dV/dt = 0.0171 trillion miles per year
+</pre></div>
+</div>
+<p><img alt="Python graph of 26 dots for the years 2000 to 2025 and a rising curve. One dot, for 2020, is far below the curve" src="../_images/py_11_7_4.png" /></p>
+<p><em>Read it:</em> the dots follow the curve only roughly. The dot far below it is 2020, the first year of the COVID-19 pandemic.</p>
+<p><em>Data sources:</em> U.S. Bureau of Economic Analysis, <a class="reference external" href="https://fred.stlouisfed.org/series/B230RC0A052NBEA">Population (B230RC0A052NBEA)</a>, and U.S. Federal Highway Administration, <a class="reference external" href="https://fred.stlouisfed.org/series/M12MTVUSM227NFWA">Moving 12-Month Total Vehicle Miles Traveled (M12MTVUSM227NFWA)</a>, December values, from FRED, Federal Reserve Bank of St. Louis, accessed December 28, 2026. The table is rounded. The models are our own.</p>
+</section>
+<section id="exercises">
+<h2>11.7.10 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>What is the inside function of <span class="math notranslate nohighlight">\(y = (7 - 2x)^9\)</span>?</p></li>
+<li><p>True or false: the derivative of <span class="math notranslate nohighlight">\((x^2 + 1)^5\)</span> is <span class="math notranslate nohighlight">\(5(x^2 + 1)^4\)</span>.</p></li>
+<li><p>If <span class="math notranslate nohighlight">\(\dfrac{dy}{du} = 2\)</span> and <span class="math notranslate nohighlight">\(\dfrac{du}{dx} = 3\)</span>, what is <span class="math notranslate nohighlight">\(\dfrac{dy}{dx}\)</span>?</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>Find the derivative.</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(y = (5x - 2)^3\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = (x^2 + 3x)^4\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = \sqrt{8x + 1}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = \dfrac{4}{(x^2 + 1)^2}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = (x^3 + 2)^{2/3}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x(x - 5)^4\)</span>. Write the answer as a product.</p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = \dfrac{x}{\sqrt{x^2 + 1}}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = \left(\dfrac{2x}{x + 3}\right)^2\)</span></p></li>
+<li><p>Find the tangent line to <span class="math notranslate nohighlight">\(f(x) = \sqrt{2x + 7}\)</span> at <span class="math notranslate nohighlight">\(x = 1\)</span>.</p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 13 to 16 are made up.</em></p>
+<ol class="arabic simple" start="13">
+<li><p><strong>Cost per hour.</strong> The cost of <span class="math notranslate nohighlight">\(x\)</span> boxes is <span class="math notranslate nohighlight">\(C(x) = 500 + 12x - 0.01x^2\)</span> dollars. A machine makes <span class="math notranslate nohighlight">\(x = 50t\)</span> boxes in <span class="math notranslate nohighlight">\(t\)</span> hours. How fast does the cost grow at <span class="math notranslate nohighlight">\(t = 2\)</span>?</p></li>
+<li><p><strong>One more worker.</strong> With <span class="math notranslate nohighlight">\(n\)</span> workers, a company makes <span class="math notranslate nohighlight">\(x = 4n\)</span> bicycles per day. The daily revenue is <span class="math notranslate nohighlight">\(R(x) = 90x - 0.5x^2\)</span> dollars. Find and explain <span class="math notranslate nohighlight">\(\dfrac{dR}{dn}\)</span> for 10 workers.</p></li>
+<li><p><strong>A rising price.</strong> At a price of <span class="math notranslate nohighlight">\(p\)</span> dollars, a shop sells <span class="math notranslate nohighlight">\(q(p) = \dfrac{2400}{\sqrt{p + 5}}\)</span> pens per month. The price is $4, and it rises by $0.10 per month. How fast do the monthly sales change?</p></li>
+<li><p><strong>Oil on water.</strong> An oil spill has the shape of a circle. Its radius is 30 feet and grows by 2 feet per minute. How fast does the area <span class="math notranslate nohighlight">\(A = \pi r^2\)</span> grow?</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="17">
+<li><p>A classmate says that the derivative of <span class="math notranslate nohighlight">\((x^2 + 1)^3\)</span> is <span class="math notranslate nohighlight">\(3(2x)^2\)</span>. What is wrong, and what is the correct answer?</p></li>
+<li><p>A car uses 0.04 gallons per mile and drives 60 miles per hour. Find the gallons per hour, and use the units to explain why you multiply.</p></li>
+<li><p>Find the derivative of <span class="math notranslate nohighlight">\((3x + 1)^2\)</span> in two ways. When is the chain rule the better way?</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="20">
+<li><p><strong>Table.</strong> The table gives values of <span class="math notranslate nohighlight">\(f\)</span>, <span class="math notranslate nohighlight">\(g\)</span> and their derivatives. Let <span class="math notranslate nohighlight">\(h(x) = f(g(x))\)</span>. Find <span class="math notranslate nohighlight">\(h'(1)\)</span>, <span class="math notranslate nohighlight">\(h'(2)\)</span> and <span class="math notranslate nohighlight">\(h'(3)\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(f(x)\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(f'(x)\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(g(x)\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(g'(x)\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>3</p></td>
+<td><p>4</p></td>
+<td><p>2</p></td>
+<td><p>6</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>1</p></td>
+<td><p><span class="math notranslate nohighlight">\(-1\)</span></p></td>
+<td><p>3</p></td>
+<td><p>0.5</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>2</p></td>
+<td><p>5</p></td>
+<td><p>1</p></td>
+<td><p><span class="math notranslate nohighlight">\(-2\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> Use Figure 11.20. With 8 workers, does one more worker bring in more than the pay? Read the two heights.</p></li>
+<li><p><strong>Real data.</strong> Use the models of Example 11.7.11 for the year 2010. Find <span class="math notranslate nohighlight">\(N\)</span>, <span class="math notranslate nohighlight">\(\dfrac{dV}{dN}\)</span> and <span class="math notranslate nohighlight">\(\dfrac{dV}{dt}\)</span>, and compare with the average rate from 2005 to 2015 in the table.</p></li>
+<li><p><strong>Decide.</strong> Which rule comes first? (a) <span class="math notranslate nohighlight">\(x^3(x + 1)^5\)</span> (b) <span class="math notranslate nohighlight">\(\left(x^3 + x\right)^5\)</span> (c) <span class="math notranslate nohighlight">\(\dfrac{(x + 1)^5}{x^3}\)</span> (d) <span class="math notranslate nohighlight">\(\sqrt{\dfrac{x}{x + 1}}\)</span></p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="24">
+<li><p>Write <span class="math notranslate nohighlight">\(\dfrac{u(x)}{v(x)}\)</span> as <span class="math notranslate nohighlight">\(u(x) \cdot \left(v(x)\right)^{-1}\)</span>. Use the product rule and the chain rule to find the quotient rule.</p></li>
+<li><p>Three layers: find the derivative of <span class="math notranslate nohighlight">\(f(x) = \sqrt{1 + (2x + 1)^3}\)</span>.</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> <span class="math notranslate nohighlight">\(u = 7 - 2x\)</span>.</p>
+<p><strong>2.</strong> False. The derivative of the inside, <span class="math notranslate nohighlight">\(2x\)</span>, is missing. The answer is <span class="math notranslate nohighlight">\(10x(x^2 + 1)^4\)</span>.</p>
+<p><strong>3.</strong> <span class="math notranslate nohighlight">\(2 \cdot 3 = 6\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = 3(5x - 2)^2 \cdot 5 = 15(5x - 2)^2\)</span></p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = 4(x^2 + 3x)^3 (2x + 3)\)</span></p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(f'(x) = \frac12 (8x + 1)^{-1/2} \cdot 8 = \dfrac{4}{\sqrt{8x + 1}}\)</span></p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(f(x) = 4(x^2 + 1)^{-2}\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = -8(x^2 + 1)^{-3} \cdot 2x = \dfrac{-16x}{(x^2 + 1)^3}\)</span></p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \frac23 (x^3 + 2)^{-1/3} \cdot 3x^2 = \dfrac{2x^2}{(x^3 + 2)^{1/3}}\)</span></p>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(f'(x) = x \cdot 4(x - 5)^3 + (x - 5)^4 = (x - 5)^3 (4x + x - 5) = 5(x - 1)(x - 5)^3\)</span></p>
+<p><strong>10.</strong> Quotient rule first. The derivative of <span class="math notranslate nohighlight">\(\sqrt{x^2 + 1}\)</span> is <span class="math notranslate nohighlight">\(\dfrac{x}{\sqrt{x^2 + 1}}\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[f'(x) = \frac{\sqrt{x^2 + 1} - x \cdot \frac{x}{\sqrt{x^2 + 1}}}{x^2 + 1} = \frac{(x^2 + 1) - x^2}{(x^2 + 1)\sqrt{x^2 + 1}} = \frac{1}{(x^2 + 1)^{3/2}}\]</div>
+<p><strong>11.</strong> The derivative of the inside is <span class="math notranslate nohighlight">\(\dfrac{(x + 3)(2) - 2x(1)}{(x + 3)^2} = \dfrac{6}{(x + 3)^2}\)</span>. So <span class="math notranslate nohighlight">\(f'(x) = 2 \cdot \dfrac{2x}{x + 3} \cdot \dfrac{6}{(x + 3)^2} = \dfrac{24x}{(x + 3)^3}\)</span></p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(f(1) = 3\)</span>. <span class="math notranslate nohighlight">\(f'(x) = \dfrac{1}{\sqrt{2x + 7}}\)</span>, so <span class="math notranslate nohighlight">\(f'(1) = \frac13\)</span>. The line is <span class="math notranslate nohighlight">\(y = 3 + \frac13(x - 1) = \frac13 x + \frac83\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (13 to 16)</p>
+<p><strong>13.</strong> At <span class="math notranslate nohighlight">\(t = 2\)</span>, <span class="math notranslate nohighlight">\(x = 100\)</span>. <span class="math notranslate nohighlight">\(\dfrac{dC}{dx} = 12 - 0.02x = 10\)</span> dollars per box, and <span class="math notranslate nohighlight">\(\dfrac{dx}{dt} = 50\)</span> boxes per hour. The cost grows by <span class="math notranslate nohighlight">\(10 \cdot 50 = 500\)</span> dollars per hour.</p>
+<p><strong>14.</strong> With 10 workers, <span class="math notranslate nohighlight">\(x = 40\)</span>. <span class="math notranslate nohighlight">\(\dfrac{dR}{dn} = (90 - x) \cdot 4 = 50 \cdot 4 = 200\)</span>. One more worker adds about $200 of revenue per day.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(\dfrac{dq}{dp} = 2400 \cdot \left(-\frac12\right)(p + 5)^{-3/2} = \dfrac{-1200}{(p + 5)^{3/2}}\)</span>. At <span class="math notranslate nohighlight">\(p = 4\)</span>: <span class="math notranslate nohighlight">\(\dfrac{-1200}{27} \approx -44.4\)</span> pens per dollar. Times 0.10 dollars per month: the monthly sales fall by about 4.4 pens each month.</p>
+<p><strong>16.</strong> <span class="math notranslate nohighlight">\(\dfrac{dA}{dt} = 2\pi r \cdot \dfrac{dr}{dt} = 2\pi (30)(2) = 120\pi \approx 377\)</span> square feet per minute.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
+<p><strong>17.</strong> The classmate put the derivative of the inside <em>into</em> the power. The inside must stay, and its derivative is an additional factor: <span class="math notranslate nohighlight">\(3(x^2 + 1)^2 \cdot 2x = 6x(x^2 + 1)^2\)</span>.</p>
+<p><strong>18.</strong> <span class="math notranslate nohighlight">\(\dfrac{0.04 \text{ gallons}}{\text{mile}} \cdot \dfrac{60 \text{ miles}}{\text{hour}} = 2.4\)</span> gallons per hour. The miles cancel only if you multiply.</p>
+<p><strong>19.</strong> Chain rule: <span class="math notranslate nohighlight">\(2(3x + 1) \cdot 3 = 18x + 6\)</span>. Multiply first: <span class="math notranslate nohighlight">\(9x^2 + 6x + 1\)</span>, and the derivative is <span class="math notranslate nohighlight">\(18x + 6\)</span>. The chain rule is better for high powers, roots and negative powers.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
+<p><strong>20.</strong> <span class="math notranslate nohighlight">\(h'(x) = f'(g(x)) \cdot g'(x)\)</span>. <span class="math notranslate nohighlight">\(h'(1) = f'(2) \cdot 6 = -6\)</span>. <span class="math notranslate nohighlight">\(h'(2) = f'(3) \cdot 0.5 = 2.5\)</span>. <span class="math notranslate nohighlight">\(h'(3) = f'(1) \cdot (-2) = -8\)</span>.</p>
+<p><strong>21.</strong> Yes. The line is at $360 for 8 workers, and the pay is $160.</p>
+<p><strong>22.</strong> <span class="math notranslate nohighlight">\(N = 2.37(10) + 284.7 = 308.4\)</span> million. <span class="math notranslate nohighlight">\(\dfrac{dV}{dN} \approx 0.0074\)</span> and <span class="math notranslate nohighlight">\(\dfrac{dV}{dt} \approx 0.0175\)</span> trillion miles per year. The real average rate was <span class="math notranslate nohighlight">\(\dfrac{3.095 - 2.989}{10} \approx 0.0106\)</span>, so the model is too high for these years.</p>
+<p><strong>23.</strong> (a) Product rule. (b) Chain rule. (c) Quotient rule. (d) Chain rule.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (24 and 25)</p>
+<p><strong>24.</strong> The derivative of <span class="math notranslate nohighlight">\(v^{-1}\)</span> is <span class="math notranslate nohighlight">\(-v^{-2} \cdot v'\)</span>. By the product rule, the derivative of <span class="math notranslate nohighlight">\(u \cdot v^{-1}\)</span> is <span class="math notranslate nohighlight">\(u \cdot (-v^{-2} v') + v^{-1} u' = \dfrac{-u v'}{v^2} + \dfrac{u'}{v} = \dfrac{v u' - u v'}{v^2}\)</span>.</p>
+<p><strong>25.</strong> <span class="math notranslate nohighlight">\(f'(x) = \frac12 \left(1 + (2x + 1)^3\right)^{-1/2} \cdot 3(2x + 1)^2 \cdot 2 = \dfrac{3(2x + 1)^2}{\sqrt{1 + (2x + 1)^3}}\)</span>.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>11.7.11 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>A <strong>composite function</strong> <span class="math notranslate nohighlight">\(f(g(x))\)</span> has an inside and an outside. The <strong>chain rule</strong> says <span class="math notranslate nohighlight">\(\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}\)</span>: the derivative of the outside, with the inside unchanged, times the derivative of the inside. For powers it becomes the <strong>generalized power rule</strong>, <span class="math notranslate nohighlight">\(n\,(g(x))^{n - 1} \cdot g'(x)\)</span>. If the last step of a function is a multiplication or a division, start with the product or the quotient rule. In business, rates in a chain multiply, and the units show it. The <strong>marginal revenue product</strong> <span class="math notranslate nohighlight">\(\frac{dR}{dn}\)</span> is the revenue from one more worker.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for the city council: <em>How can we find the growth of pollution if we only know the growth of the population?</em> Use the words <strong>chain</strong>, <strong>rate</strong> and <strong>multiply</strong>.</p>
+</div>
+<p><strong>Looking ahead.</strong> Savings, debts and populations often grow by a percent, not by a fixed amount. Section 11.8 finds the derivatives of exponential and logarithmic functions, and it needs the chain rule.</p>
+<p><em>Parallel reading:</em> E-text, Section 11.7 (The Chain Rule).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch11"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="06-derivatives-of-products-and-quotients.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">11.6 Derivatives of Products and Quotients</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="08-exponential-and-logarithmic-functions.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">11.8 Derivatives of Exponential and Logarithmic Functions</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rates-in-a-chain">11.7.1 Rates in a chain</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-function-inside-a-function">11.7.2 A function inside a function</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">11.7.3 The chain rule</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-generalized-power-rule">11.7.4 The generalized power rule</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-chain-rule-with-products-and-quotients">11.7.5 The chain rule with products and quotients</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#chains-in-business">11.7.6 Chains in business</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">11.7.7 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-a-chain-with-the-ti-84">Check a chain with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">11.7.8 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-people-and-driving">11.7.9 Explore real data: people and driving</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">11.7.10 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">11.7.11 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

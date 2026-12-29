@@ -1,0 +1,1300 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>11.9 Continuity and Differentiability &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch11/09-continuity-and-differentiability';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="12.1 Local Extrema" href="../ch12/01-local-extrema.html" />
+    <link rel="prev" title="11.8 Derivatives of Exponential and Logarithmic Functions" href="08-exponential-and-logarithmic-functions.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch11/09-continuity-and-differentiability.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>11.9 Continuity and Differentiability</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#does-a-raise-cost-you-money">11.9.1 Does a raise cost you money?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#continuity-at-a-point">11.9.2 Continuity at a point</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#holes-jumps-and-vertical-asymptotes">11.9.3 Holes, jumps and vertical asymptotes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#where-is-a-function-continuous">11.9.4 Where is a function continuous?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#where-a-derivative-does-not-exist">11.9.5 Where a derivative does not exist</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#which-property-is-stronger">11.9.6 Which property is stronger?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">11.9.7 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#a-trap-in-the-ti-84">A trap in the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">11.9.8 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-the-minimum-wage">11.9.9 Explore real data: the minimum wage</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">11.9.10 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">11.9.11 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="continuity-and-differentiability">
+<h1>11.9 Continuity and Differentiability<a class="headerlink" href="#continuity-and-differentiability" title="Link to this heading">#</a></h1>
+<p>A friend says: “I do not want a raise this year. It would put me in a higher tax bracket, and then I would take home less money.” Many people believe this. Is it true?</p>
+<p>The question is about a graph. Does the tax <em>jump</em> when the income passes the limit of a bracket? Or does the graph only become <em>steeper</em>? A jump would make your friend right. This section gives the words and the tests for both cases: <strong>continuity</strong> (no jump) and <strong>differentiability</strong> (no sudden change of the slope).</p>
+<!-- photo -->
+<figure class="align-default" id="id1">
+<img alt="The top half of a yellowed U.S. income tax form for the year 1941, with two amounts written in pencil" src="../_images/tax-form.jpg" />
+<figcaption>
+<p><span class="caption-number">Fig. 9 </span><span class="caption-text">The top of a U.S. income tax form for 1941. Image: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Form_1040,_1941.jpg">U.S. Internal Revenue Service</a>, public domain.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<!-- /photo -->
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>11.9.1 Does a raise cost you money?</p></li>
+<li><p>11.9.2 Continuity at a point</p></li>
+<li><p>11.9.3 Holes, jumps and vertical asymptotes</p></li>
+<li><p>11.9.4 Where is a function continuous?</p></li>
+<li><p>11.9.5 Where a derivative does not exist</p></li>
+<li><p>11.9.6 Which property is stronger?</p></li>
+<li><p>11.9.7 Step-by-step calculations</p></li>
+<li><p>11.9.8 Use Python</p></li>
+<li><p>11.9.9 Explore real data: the minimum wage</p></li>
+<li><p>11.9.10 Exercises</p></li>
+<li><p>11.9.11 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>what continuity means in a graph and in a real situation;</p></li>
+<li><p>three ways in which a derivative can fail at a point where the function is continuous;</p></li>
+<li><p>why every differentiable function is continuous, but not the other way.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>test continuity at a point with three conditions;</p></li>
+<li><p>find the constant that makes a function continuous;</p></li>
+<li><p>find the points where a derivative does not exist.</p></li>
+</ul>
+</div>
+<section id="does-a-raise-cost-you-money">
+<h2>11.9.1 Does a raise cost you money?<a class="headerlink" href="#does-a-raise-cost-you-money" title="Link to this heading">#</a></h2>
+<p>These are the first three federal income tax brackets for a single person in tax year 2026. The <em>taxable income</em> <span class="math notranslate nohighlight">\(x\)</span> is the income after deductions.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Taxable income</p></th>
+<th class="head"><p>Rate on this part</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>$0 to $12,400</p></td>
+<td><p>10%</p></td>
+</tr>
+<tr class="row-odd"><td><p>$12,400 to $50,400</p></td>
+<td><p>12%</p></td>
+</tr>
+<tr class="row-even"><td><p>$50,400 to $105,700</p></td>
+<td><p>22%</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A higher rate is used only for the part of the income <em>above</em> the limit. So the tax <span class="math notranslate nohighlight">\(T(x)\)</span>, in dollars, is a piecewise function:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}T(x) = \begin{cases} 0.10x &amp; \text{if } 0 \le x \le 12{,}400 \\ 1240 + 0.12(x - 12{,}400) &amp; \text{if } 12{,}400 &lt; x \le 50{,}400 \\ 5800 + 0.22(x - 50{,}400) &amp; \text{if } 50{,}400 &lt; x \le 105{,}700 \end{cases}\end{split}\]</div>
+<p><img alt="Two graphs. On top, the tax rises without a jump and becomes steeper at 12400 and at 50400 dollars. Below, the tax rate jumps from 0.10 to 0.12 and to 0.22" src="../_images/fig_11_23_tax.png" /></p>
+<p><em>Figure 11.23. The tax has no jump. Its derivative, the marginal tax rate, jumps at each limit.</em></p>
+<p><strong>Example 11.9.1 (The raise).</strong> Your friend has a taxable income of $50,000 and gets a raise of $1,000. How much more tax does the friend pay?</p>
+<p><em>Solution.</em></p>
+<ul class="simple">
+<li><p>Before: <span class="math notranslate nohighlight">\(T(50{,}000) = 1240 + 0.12(37{,}600) = 5752\)</span> dollars.</p></li>
+<li><p>After: <span class="math notranslate nohighlight">\(T(51{,}000) = 5800 + 0.22(600) = 5932\)</span> dollars.</p></li>
+</ul>
+<p>The tax rises by <span class="math notranslate nohighlight">\(5932 - 5752 = 180\)</span> dollars, and the friend keeps $820 of the raise. The friend is wrong. Only the last $600 is taxed at 22%.</p>
+</section>
+<section id="continuity-at-a-point">
+<h2>11.9.2 Continuity at a point<a class="headerlink" href="#continuity-at-a-point" title="Link to this heading">#</a></h2>
+<p>A graph is continuous at a point if you can draw it through this point without lifting your pen. For a test, we need a definition with limits.</p>
+<div class="admonition-definition-11-9-1-continuity-at-x-c admonition">
+<p class="admonition-title">Definition 11.9.1 (Continuity at <span class="math notranslate nohighlight">\(x = c\)</span>)</p>
+<p>A function <span class="math notranslate nohighlight">\(f\)</span> is <strong>continuous</strong> at <span class="math notranslate nohighlight">\(x = c\)</span> if all three conditions are true:</p>
+<ol class="arabic simple">
+<li><p><span class="math notranslate nohighlight">\(f(c)\)</span> is defined.</p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to c} f(x)\)</span> exists.</p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to c} f(x) = f(c)\)</span>.</p></li>
+</ol>
+<p>If one of them fails, <span class="math notranslate nohighlight">\(f\)</span> is <strong>discontinuous</strong> at <span class="math notranslate nohighlight">\(c\)</span>.</p>
+</div>
+<p><strong>Example 11.9.2 (The tax at a limit).</strong> Is <span class="math notranslate nohighlight">\(T(x)\)</span> continuous at <span class="math notranslate nohighlight">\(x = 50{,}400\)</span>?</p>
+<p><em>Solution.</em></p>
+<ol class="arabic simple">
+<li><p><span class="math notranslate nohighlight">\(T(50{,}400) = 1240 + 0.12(38{,}000) = 5800\)</span>. It is defined.</p></li>
+<li><p>From the left, the limit is <span class="math notranslate nohighlight">\(1240 + 0.12(38{,}000) = 5800\)</span>. From the right, it is <span class="math notranslate nohighlight">\(5800 + 0.22(0) = 5800\)</span>. Both sides agree, so the limit exists.</p></li>
+<li><p>The limit and the value are both 5800.</p></li>
+</ol>
+<p>Yes, <span class="math notranslate nohighlight">\(T\)</span> is continuous there. One more dollar of income changes the tax only a little.</p>
+</section>
+<section id="holes-jumps-and-vertical-asymptotes">
+<h2>11.9.3 Holes, jumps and vertical asymptotes<a class="headerlink" href="#holes-jumps-and-vertical-asymptotes" title="Link to this heading">#</a></h2>
+<p>Each condition can fail in its own way.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Kind</p></th>
+<th class="head"><p>What happens</p></th>
+<th class="head"><p>Example</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Hole</p></td>
+<td><p>The limit exists, but <span class="math notranslate nohighlight">\(f(c)\)</span> is missing or different</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{x^2 - 4}{x - 2}\)</span> at <span class="math notranslate nohighlight">\(x = 2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Jump</p></td>
+<td><p>The left and right limits are different numbers</p></td>
+<td><p>A shipping price that changes at 2 pounds</p></td>
+</tr>
+<tr class="row-even"><td><p>Vertical asymptote</p></td>
+<td><p>The values grow without limit</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{1}{x - 3}\)</span> at <span class="math notranslate nohighlight">\(x = 3\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Example 11.9.3 (A hole).</strong> Show that <span class="math notranslate nohighlight">\(f(x) = \dfrac{x^2 - 4}{x - 2}\)</span> is discontinuous at <span class="math notranslate nohighlight">\(x = 2\)</span>. Which value would fill the hole?</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(f(2)\)</span> is not defined, so condition 1 fails. The limit exists:</p>
+<div class="math notranslate nohighlight">
+\[\lim_{x \to 2} \frac{x^2 - 4}{x - 2} = \lim_{x \to 2} \frac{\enclose{box}{(x - 2)}(x + 2)}{\enclose{box}{(x - 2)}} = \lim_{x \to 2} (x + 2) = 4\]</div>
+<p>If we also define <span class="math notranslate nohighlight">\(f(2) = 4\)</span>, the function is continuous.</p>
+<p><strong>Example 11.9.4 (A jump).</strong> A shop charges $6 to ship a package of up to 2 pounds, and $9 for a heavier one (made up). Let <span class="math notranslate nohighlight">\(S(w)\)</span> be the price for <span class="math notranslate nohighlight">\(w\)</span> pounds. Is <span class="math notranslate nohighlight">\(S\)</span> continuous at <span class="math notranslate nohighlight">\(w = 2\)</span>?</p>
+<p><em>Solution.</em> From the left, the limit is 6. From the right, it is 9. The limit does not exist, so condition 2 fails. <span class="math notranslate nohighlight">\(S\)</span> jumps by $3 at 2 pounds. Here a very small change of the weight <em>does</em> cost more money.</p>
+<p><strong>Example 11.9.5 (Choose the constant).</strong> Find <span class="math notranslate nohighlight">\(k\)</span> so that <span class="math notranslate nohighlight">\(f\)</span> is continuous at <span class="math notranslate nohighlight">\(x = 3\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}f(x) = \begin{cases} kx + 1 &amp; \text{if } x \le 3 \\ x^2 - 2 &amp; \text{if } x &gt; 3 \end{cases}\end{split}\]</div>
+<p><em>Solution.</em> The two sides must meet. From the left the limit is <span class="math notranslate nohighlight">\(3k + 1\)</span>, and from the right it is <span class="math notranslate nohighlight">\(3^2 - 2 = 7\)</span>. So <span class="math notranslate nohighlight">\(3k + 1 = 7\)</span>, and <span class="math notranslate nohighlight">\(k = 2\)</span>.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Testing only <span class="math notranslate nohighlight">\(f(c)\)</span>.</strong> A value can exist at a jump: <span class="math notranslate nohighlight">\(S(2) = 6\)</span>, but <span class="math notranslate nohighlight">\(S\)</span> is discontinuous at 2. Always test the limit from both sides.</p>
+<p><strong>Canceling and forgetting.</strong> <span class="math notranslate nohighlight">\(\dfrac{x^2 - 4}{x - 2}\)</span> and <span class="math notranslate nohighlight">\(x + 2\)</span> are not the same function. The first one has a hole at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+</div>
+<p><strong>Quick Check 1.</strong> Let</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}f(x) = \begin{cases} x + 5 &amp; \text{if } x &lt; 1 \\ 8 - 2x &amp; \text{if } x \ge 1 \end{cases}.\end{split}\]</div>
+<p>Is <span class="math notranslate nohighlight">\(f\)</span> continuous at <span class="math notranslate nohighlight">\(x = 1\)</span>?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p>Yes. The value is <span class="math notranslate nohighlight">\(f(1) = 6\)</span>. From the left the limit is <span class="math notranslate nohighlight">\(1 + 5 = 6\)</span>, and from the right it is <span class="math notranslate nohighlight">\(8 - 2 = 6\)</span>.</p>
+</div>
+</section>
+<section id="where-is-a-function-continuous">
+<h2>11.9.4 Where is a function continuous?<a class="headerlink" href="#where-is-a-function-continuous" title="Link to this heading">#</a></h2>
+<p>You do not need to test every point. Most functions of this course are continuous on their whole domain.</p>
+<div class="admonition-rule-11-9-2-continuous-functions admonition">
+<p class="admonition-title">Rule 11.9.2 (Continuous functions)</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Function</p></th>
+<th class="head"><p>Continuous</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Polynomial</p></td>
+<td><p>Everywhere</p></td>
+</tr>
+<tr class="row-odd"><td><p>Rational function <span class="math notranslate nohighlight">\(\frac{p(x)}{q(x)}\)</span></p></td>
+<td><p>Everywhere, except where <span class="math notranslate nohighlight">\(q(x) = 0\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Even root <span class="math notranslate nohighlight">\(\sqrt{g(x)}\)</span></p></td>
+<td><p>Where <span class="math notranslate nohighlight">\(g(x) \ge 0\)</span> (at an end point, from one side)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Exponential function <span class="math notranslate nohighlight">\(a^x\)</span></p></td>
+<td><p>Everywhere</p></td>
+</tr>
+<tr class="row-even"><td><p>Logarithm <span class="math notranslate nohighlight">\(\ln g(x)\)</span></p></td>
+<td><p>Where <span class="math notranslate nohighlight">\(g(x) &gt; 0\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>In this table, <span class="math notranslate nohighlight">\(g\)</span> is a polynomial.</p>
+</div>
+<p>So test only the points where a denominator is 0, or where a piecewise function changes its formula.</p>
+<p><strong>Example 11.9.6.</strong> Where is each function continuous? (a) <span class="math notranslate nohighlight">\(\dfrac{x + 1}{x^2 - 9}\)</span> (b) <span class="math notranslate nohighlight">\(\sqrt{x - 5}\)</span> (c) <span class="math notranslate nohighlight">\(\ln(2x - 6)\)</span></p>
+<p><em>Solution.</em></p>
+<p>(a) <span class="math notranslate nohighlight">\(x^2 - 9 = (x - 3)(x + 3) = 0\)</span> at <span class="math notranslate nohighlight">\(x = 3\)</span> and <span class="math notranslate nohighlight">\(x = -3\)</span>. The function is continuous everywhere, except at <span class="math notranslate nohighlight">\(3\)</span> and <span class="math notranslate nohighlight">\(-3\)</span>.</p>
+<p>(b) <span class="math notranslate nohighlight">\(x - 5 \ge 0\)</span> gives <span class="math notranslate nohighlight">\(x \ge 5\)</span>.</p>
+<p>(c) <span class="math notranslate nohighlight">\(2x - 6 &gt; 0\)</span> gives <span class="math notranslate nohighlight">\(x &gt; 3\)</span>.</p>
+</section>
+<section id="where-a-derivative-does-not-exist">
+<h2>11.9.5 Where a derivative does not exist<a class="headerlink" href="#where-a-derivative-does-not-exist" title="Link to this heading">#</a></h2>
+<p>The derivative <span class="math notranslate nohighlight">\(f'(c)\)</span> is a limit of slopes. When this limit does not exist, the function has no derivative at <span class="math notranslate nohighlight">\(c\)</span>. The word for “has a derivative” is <strong>differentiable</strong>.</p>
+<div class="admonition-rule-11-9-3-no-derivative admonition">
+<p class="admonition-title">Rule 11.9.3 (No derivative)</p>
+<p>The derivative <span class="math notranslate nohighlight">\(f'(c)\)</span> does not exist if</p>
+<ol class="arabic simple">
+<li><p><span class="math notranslate nohighlight">\(f\)</span> is discontinuous at <span class="math notranslate nohighlight">\(c\)</span>; or</p></li>
+<li><p>the graph has a <strong>corner</strong> at <span class="math notranslate nohighlight">\(c\)</span>: the slopes on the two sides are different numbers; or</p></li>
+<li><p>the graph has a <strong>cusp</strong> at <span class="math notranslate nohighlight">\(c\)</span>: a sharp point, with slopes that go to <span class="math notranslate nohighlight">\(\infty\)</span> on one side and to <span class="math notranslate nohighlight">\(-\infty\)</span> on the other; or</p></li>
+<li><p>the graph has a <strong>vertical tangent</strong> at <span class="math notranslate nohighlight">\(c\)</span>: the slopes go to <span class="math notranslate nohighlight">\(\infty\)</span>, or to <span class="math notranslate nohighlight">\(-\infty\)</span>, on both sides.</p></li>
+</ol>
+</div>
+<p><img alt="Four small graphs. A jump, a corner like the letter V, a cusp with a sharp point at the bottom, and a curve that is vertical at one point" src="../_images/fig_11_24_fail.png" /></p>
+<p><em>Figure 11.24. Four ways to have no derivative at <span class="math notranslate nohighlight">\(x = 0\)</span>. Only the first graph is discontinuous.</em></p>
+<p><strong>Example 11.9.7 (Find the kind).</strong> Show that each function has no derivative at the given point.</p>
+<p>(a) <span class="math notranslate nohighlight">\(f(x) = |x - 3|\)</span> at <span class="math notranslate nohighlight">\(x = 3\)</span></p>
+<p>(b) <span class="math notranslate nohighlight">\(f(x) = x^{2/3}\)</span> at <span class="math notranslate nohighlight">\(x = 0\)</span></p>
+<p>(c) <span class="math notranslate nohighlight">\(f(x) = \sqrt[3]{x}\)</span> at <span class="math notranslate nohighlight">\(x = 0\)</span></p>
+<p><em>Solution.</em></p>
+<p>(a) For <span class="math notranslate nohighlight">\(x &gt; 3\)</span>, <span class="math notranslate nohighlight">\(f(x) = x - 3\)</span> and the slope is 1. For <span class="math notranslate nohighlight">\(x &lt; 3\)</span>, <span class="math notranslate nohighlight">\(f(x) = 3 - x\)</span> and the slope is <span class="math notranslate nohighlight">\(-1\)</span>. The slopes are different, so there is a corner.</p>
+<p>(b) <span class="math notranslate nohighlight">\(f'(x) = \frac23 x^{-1/3} = \dfrac{2}{3\sqrt[3]{x}}\)</span>. As <span class="math notranslate nohighlight">\(x \to 0^+\)</span> it goes to <span class="math notranslate nohighlight">\(\infty\)</span>, and as <span class="math notranslate nohighlight">\(x \to 0^-\)</span> it goes to <span class="math notranslate nohighlight">\(-\infty\)</span>. This is a cusp.</p>
+<p>(c) <span class="math notranslate nohighlight">\(f'(x) = \frac13 x^{-2/3} = \dfrac{1}{3\sqrt[3]{x^2}}\)</span>. It goes to <span class="math notranslate nohighlight">\(\infty\)</span> on both sides. This is a vertical tangent.</p>
+<p><strong>Example 11.9.8 (The marginal tax rate).</strong> Does <span class="math notranslate nohighlight">\(T'(50{,}400)\)</span> exist?</p>
+<p><em>Solution.</em> On the left the slope is 0.12, and on the right it is 0.22. The slopes are different, so <span class="math notranslate nohighlight">\(T'(50{,}400)\)</span> does not exist. The graph has a corner. The tax does not jump, but the <strong>marginal tax rate</strong> <span class="math notranslate nohighlight">\(T'(x)\)</span> does.</p>
+<p><strong>Quick Check 2.</strong> Where does <span class="math notranslate nohighlight">\(f(x) = |2x + 6|\)</span> have no derivative? What kind of point is it?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p>At <span class="math notranslate nohighlight">\(x = -3\)</span>, where <span class="math notranslate nohighlight">\(2x + 6 = 0\)</span>. The slopes are <span class="math notranslate nohighlight">\(-2\)</span> and <span class="math notranslate nohighlight">\(2\)</span>, so it is a corner.</p>
+</div>
+</section>
+<section id="which-property-is-stronger">
+<h2>11.9.6 Which property is stronger?<a class="headerlink" href="#which-property-is-stronger" title="Link to this heading">#</a></h2>
+<div class="admonition-rule-11-9-4-differentiable-means-continuous admonition">
+<p class="admonition-title">Rule 11.9.4 (Differentiable means continuous)</p>
+<p>If <span class="math notranslate nohighlight">\(f\)</span> is differentiable at <span class="math notranslate nohighlight">\(c\)</span>, then <span class="math notranslate nohighlight">\(f\)</span> is continuous at <span class="math notranslate nohighlight">\(c\)</span>.</p>
+</div>
+<p>The other direction is false. The tax function is continuous at $50,400, but it is not differentiable there.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>At <span class="math notranslate nohighlight">\(x = c\)</span></p></th>
+<th class="head"><p>Continuous?</p></th>
+<th class="head"><p>Differentiable?</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Smooth curve</p></td>
+<td><p>Yes</p></td>
+<td><p>Yes</p></td>
+</tr>
+<tr class="row-odd"><td><p>Corner, cusp, vertical tangent</p></td>
+<td><p>Yes</p></td>
+<td><p>No</p></td>
+</tr>
+<tr class="row-even"><td><p>Hole, jump, vertical asymptote</p></td>
+<td><p>No</p></td>
+<td><p>No</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Why does this matter?</strong> In Chapter 12 we look for the highest profit and the lowest cost. They can occur where the derivative is 0, <em>or where it does not exist</em>. A corner can be the best point.</p>
+<p><strong>Quick Check 3.</strong> A function has <span class="math notranslate nohighlight">\(f'(4) = 7\)</span>. Is it continuous at <span class="math notranslate nohighlight">\(x = 4\)</span>?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p>Yes. The derivative exists at 4, so by Rule 11.9.4 the function is continuous there.</p>
+</div>
+</section>
+<section id="step-by-step-calculations">
+<h2>11.9.7 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (Test continuity).</strong> Let</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}g(x) = \begin{cases} x^2 + 1 &amp; \text{if } x &lt; 2 \\ 4 &amp; \text{if } x = 2 \\ 3x - 1 &amp; \text{if } x &gt; 2 \end{cases}.\end{split}\]</div>
+<p>Is <span class="math notranslate nohighlight">\(g\)</span> continuous at <span class="math notranslate nohighlight">\(x = 2\)</span>?</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. The value.</p></td>
+<td><p><span class="math notranslate nohighlight">\(g(2) = 4\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. The limit from the left.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2^2 + 1 = 5\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. The limit from the right.</p></td>
+<td><p><span class="math notranslate nohighlight">\(3(2) - 1 = 5\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Does the limit exist?</p></td>
+<td><p>Yes, <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} g(x) = 5\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Compare the limit and the value.</p></td>
+<td><p><span class="math notranslate nohighlight">\(5 \neq 4\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(g\)</span> is discontinuous at 2. There is a hole at height 5</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (Find the constant).</strong> Let</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}f(x) = \begin{cases} 2x + k &amp; \text{if } x &lt; 1 \\ 5x^2 &amp; \text{if } x \ge 1 \end{cases}.\end{split}\]</div>
+<p>Find <span class="math notranslate nohighlight">\(k\)</span> so that <span class="math notranslate nohighlight">\(f\)</span> is continuous at 1. Is <span class="math notranslate nohighlight">\(f\)</span> then differentiable at 1?</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. The limit from the left.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2 + k\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. The limit from the right, and the value.</p></td>
+<td><p><span class="math notranslate nohighlight">\(5\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Make them equal.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2 + k = 5\)</span>, so <span class="math notranslate nohighlight">\(k = 3\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. The slope from the left.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. The slope from the right.</p></td>
+<td><p><span class="math notranslate nohighlight">\(10x\)</span> at <span class="math notranslate nohighlight">\(x = 1\)</span> is <span class="math notranslate nohighlight">\(10\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(k = 3\)</span>. The slopes are different, so <span class="math notranslate nohighlight">\(f\)</span> is not differentiable at 1</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (Overtime pay).</strong> A worker earns $18 per hour, and $27 for each hour above 40 (made up). Write the weekly pay <span class="math notranslate nohighlight">\(W(h)\)</span>, and test it at <span class="math notranslate nohighlight">\(h = 40\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Pay for <span class="math notranslate nohighlight">\(h \le 40\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(W(h) = 18h\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Pay for <span class="math notranslate nohighlight">\(h &gt; 40\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(W(h) = 720 + 27(h - 40)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Both limits at 40.</p></td>
+<td><p><span class="math notranslate nohighlight">\(18(40) = 720\)</span> and <span class="math notranslate nohighlight">\(720 + 27(0) = 720\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. The slopes.</p></td>
+<td><p><span class="math notranslate nohighlight">\(18\)</span> on the left, <span class="math notranslate nohighlight">\(27\)</span> on the right</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(W\)</span> is continuous at 40, but it has a corner there</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 4 (Smooth join).</strong> Let</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}f(x) = \begin{cases} x^2 &amp; \text{if } x \le 1 \\ ax + b &amp; \text{if } x &gt; 1 \end{cases}.\end{split}\]</div>
+<p>Find <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span> so that <span class="math notranslate nohighlight">\(f\)</span> is differentiable at 1.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. The slopes must be equal.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2x\)</span> at <span class="math notranslate nohighlight">\(x = 1\)</span> is <span class="math notranslate nohighlight">\(2\)</span>, so <span class="math notranslate nohighlight">\(a = 2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. The heights must be equal.</p></td>
+<td><p><span class="math notranslate nohighlight">\(1 = a + b\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Solve for <span class="math notranslate nohighlight">\(b\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(b = 1 - 2 = -1\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(f(x) = 2x - 1\)</span> for <span class="math notranslate nohighlight">\(x &gt; 1\)</span>. This is the tangent line of <span class="math notranslate nohighlight">\(x^2\)</span> at 1</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="a-trap-in-the-ti-84">
+<h3>A trap in the TI-84<a class="headerlink" href="#a-trap-in-the-ti-84" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">nDeriv</span></code> measures the slope between two points very near <span class="math notranslate nohighlight">\(c\)</span>, one on each side. It does not test if a derivative exists.</p>
+<ol class="arabic simple">
+<li><p>Press <kbd>math</kbd> <kbd>8</kbd>.</p></li>
+<li><p>Fill in <code class="docutils literal notranslate"><span class="pre">nDeriv(abs(X),X,0)</span></code> and press <kbd>enter</kbd>. The result is 0.</p></li>
+</ol>
+<p>But <span class="math notranslate nohighlight">\(|x|\)</span> has a corner at 0, and <em>no</em> derivative there. The slopes <span class="math notranslate nohighlight">\(-1\)</span> and <span class="math notranslate nohighlight">\(1\)</span> cancel in the average.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>0 for <span class="math notranslate nohighlight">\(\lvert x \rvert\)</span> or for <span class="math notranslate nohighlight">\(x^{2/3}\)</span> at 0</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">nDeriv</span></code> takes the average of both sides at a corner or cusp</p></td>
+<td><p>Look at the graph, and find each side by hand</p></td>
+</tr>
+<tr class="row-odd"><td><p>100 for <span class="math notranslate nohighlight">\(\sqrt[3]{x}\)</span> at 0</p></td>
+<td><p>The tangent is vertical, and the points are not at 0</p></td>
+<td><p>A very large value is a warning. Find the limit</p></td>
+</tr>
+<tr class="row-even"><td><p>1 for <span class="math notranslate nohighlight">\(\frac{x^2 - 4}{x - 2}\)</span> at 2</p></td>
+<td><p>The calculator never tries <span class="math notranslate nohighlight">\(x = 2\)</span> itself</p></td>
+<td><p>Find <span class="math notranslate nohighlight">\(f(2)\)</span> first: <code class="docutils literal notranslate"><span class="pre">ERROR:</span> <span class="pre">DIVIDE</span> <span class="pre">BY</span> <span class="pre">0</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>A steep line at a jump</p></td>
+<td><p>Some calculators join the two sides</p></td>
+<td><p>Use the dot style, or read the formula</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>11.9.8 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/9976e6eab6b43fa23b98c209a10ea51c/Section_11.9_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_11.9_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (Come closer from both sides).</strong> This block tests the function <span class="math notranslate nohighlight">\(f\)</span> of Step-by-step 2, with <span class="math notranslate nohighlight">\(k = 3\)</span>, at <span class="math notranslate nohighlight">\(x = 1\)</span>.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">x</span> <span class="o">&lt;</span> <span class="mi">1</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mi">2</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">3</span>                   <span class="c1"># CHANGE the left formula</span>
+    <span class="k">return</span> <span class="mi">5</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span>                        <span class="c1"># CHANGE the right formula</span>
+
+<span class="n">c</span> <span class="o">=</span> <span class="mi">1</span>                                    <span class="c1"># the point that we test</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"     h   left value  right value  left slope  right slope"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">h</span> <span class="ow">in</span> <span class="p">[</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.001</span><span class="p">,</span> <span class="mf">0.0001</span><span class="p">]:</span>
+    <span class="n">left</span><span class="p">,</span> <span class="n">right</span> <span class="o">=</span> <span class="n">f</span><span class="p">(</span><span class="n">c</span> <span class="o">-</span> <span class="n">h</span><span class="p">),</span> <span class="n">f</span><span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">h</span><span class="p">)</span>
+    <span class="n">left_slope</span> <span class="o">=</span> <span class="p">(</span><span class="n">f</span><span class="p">(</span><span class="n">c</span><span class="p">)</span> <span class="o">-</span> <span class="n">left</span><span class="p">)</span> <span class="o">/</span> <span class="n">h</span>
+    <span class="n">right_slope</span> <span class="o">=</span> <span class="p">(</span><span class="n">right</span> <span class="o">-</span> <span class="n">f</span><span class="p">(</span><span class="n">c</span><span class="p">))</span> <span class="o">/</span> <span class="n">h</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">h</span><span class="si">:</span><span class="s2">6.4f</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">left</span><span class="si">:</span><span class="s2">12.4f</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">right</span><span class="si">:</span><span class="s2">12.4f</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">left_slope</span><span class="si">:</span><span class="s2">11.4f</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">right_slope</span><span class="si">:</span><span class="s2">12.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Value at c:"</span><span class="p">,</span> <span class="n">f</span><span class="p">(</span><span class="n">c</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>     h   left value  right value  left slope  right slope
+0.1000       4.8000       6.0500      2.0000      10.5000
+0.0100       4.9800       5.1005      2.0000      10.0500
+0.0010       4.9980       5.0100      2.0000      10.0050
+0.0001       4.9998       5.0010      2.0000      10.0005
+Value at c: 5
+</pre></div>
+</div>
+<p><em>Read it:</em> both values go to 5, and <span class="math notranslate nohighlight">\(f(1) = 5\)</span>, so the function is continuous. The slopes go to 2 and to 10, so there is a corner.</p>
+<p><strong>Python Example 2 (Exact limits).</strong> This block tests three functions of Figure 11.24 at 0. It finds the slope from the left and from the right.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">limit</span><span class="p">,</span> <span class="n">Abs</span><span class="p">,</span> <span class="n">cbrt</span>
+
+<span class="n">h</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"h"</span><span class="p">,</span> <span class="n">real</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="c1"># For each function f, the slope from 0 to h is (f(h) - f(0)) / h</span>
+<span class="n">slopes</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"|x|       "</span><span class="p">:</span> <span class="p">(</span><span class="n">Abs</span><span class="p">(</span><span class="n">h</span><span class="p">)</span> <span class="o">/</span> <span class="n">h</span><span class="p">,</span> <span class="n">Abs</span><span class="p">(</span><span class="n">h</span><span class="p">)</span> <span class="o">/</span> <span class="n">h</span><span class="p">),</span>
+    <span class="s2">"x^(2/3)   "</span><span class="p">:</span> <span class="p">(</span><span class="n">cbrt</span><span class="p">(</span><span class="n">h</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span> <span class="o">/</span> <span class="n">h</span><span class="p">,</span> <span class="n">cbrt</span><span class="p">(</span><span class="n">h</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span> <span class="o">/</span> <span class="n">h</span><span class="p">),</span>
+    <span class="s2">"cube root "</span><span class="p">:</span> <span class="p">(</span><span class="o">-</span><span class="n">cbrt</span><span class="p">(</span><span class="o">-</span><span class="n">h</span><span class="p">)</span> <span class="o">/</span> <span class="n">h</span><span class="p">,</span> <span class="n">cbrt</span><span class="p">(</span><span class="n">h</span><span class="p">)</span> <span class="o">/</span> <span class="n">h</span><span class="p">),</span>      <span class="c1"># the left side needs -cbrt(-h)</span>
+<span class="p">}</span>
+<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="p">(</span><span class="n">left</span><span class="p">,</span> <span class="n">right</span><span class="p">)</span> <span class="ow">in</span> <span class="n">slopes</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="s2">"left:"</span><span class="p">,</span> <span class="n">limit</span><span class="p">(</span><span class="n">left</span><span class="p">,</span> <span class="n">h</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"-"</span><span class="p">),</span> <span class="s2">"  right:"</span><span class="p">,</span> <span class="n">limit</span><span class="p">(</span><span class="n">right</span><span class="p">,</span> <span class="n">h</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"+"</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>|x|        left: -1   right: 1
+x^(2/3)    left: -oo   right: oo
+cube root  left: oo   right: oo
+</pre></div>
+</div>
+<p><em>Read it:</em> <code class="docutils literal notranslate"><span class="pre">oo</span></code> means <span class="math notranslate nohighlight">\(\infty\)</span>. Two different numbers show a corner, <span class="math notranslate nohighlight">\(-\infty\)</span> and <span class="math notranslate nohighlight">\(\infty\)</span> show a cusp, and <span class="math notranslate nohighlight">\(\infty\)</span> twice shows a vertical tangent.</p>
+<p><strong>Python Example 3 (The tax and the raise).</strong> This block finds the tax and draws the top graph of Figure 11.23.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># Tax year 2026, single person: start of each bracket, and its rate</span>
+<span class="n">starts</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">12400</span><span class="p">,</span> <span class="mi">50400</span><span class="p">]</span>
+<span class="n">rates</span> <span class="o">=</span> <span class="p">[</span><span class="mf">0.10</span><span class="p">,</span> <span class="mf">0.12</span><span class="p">,</span> <span class="mf">0.22</span><span class="p">]</span>
+<span class="n">last</span> <span class="o">=</span> <span class="mi">105700</span>                            <span class="c1"># the third bracket ends here</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">tax</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="n">total</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">):</span>
+        <span class="n">end</span> <span class="o">=</span> <span class="n">starts</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="k">if</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="mi">2</span> <span class="k">else</span> <span class="n">last</span>
+        <span class="n">part</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">starts</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="mi">0</span><span class="p">),</span> <span class="n">end</span> <span class="o">-</span> <span class="n">starts</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>      <span class="c1"># income in this bracket</span>
+        <span class="n">total</span> <span class="o">=</span> <span class="n">total</span> <span class="o">+</span> <span class="n">rates</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">*</span> <span class="n">part</span>
+    <span class="k">return</span> <span class="n">total</span>
+
+<span class="n">before</span><span class="p">,</span> <span class="n">after</span> <span class="o">=</span> <span class="mi">50000</span><span class="p">,</span> <span class="mi">51000</span>             <span class="c1"># CHANGE the two incomes (up to 105,700)</span>
+<span class="n">more_tax</span> <span class="o">=</span> <span class="n">tax</span><span class="p">(</span><span class="n">after</span><span class="p">)</span> <span class="o">-</span> <span class="n">tax</span><span class="p">(</span><span class="n">before</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Tax before:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">tax</span><span class="p">(</span><span class="n">before</span><span class="p">),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">" Tax after:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">tax</span><span class="p">(</span><span class="n">after</span><span class="p">),</span> <span class="mi">2</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"More tax:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">more_tax</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">" You keep:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">after</span> <span class="o">-</span> <span class="n">before</span> <span class="o">-</span> <span class="n">more_tax</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">105701</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="p">[</span><span class="n">tax</span><span class="p">(</span><span class="n">v</span><span class="p">)</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">x</span><span class="p">],</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"taxable income (dollars)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"tax (dollars)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Tax before: 5752.0  Tax after: 5932.0
+More tax: 180.0  You keep: 820.0
+</pre></div>
+</div>
+<p><img alt="Python graph of the tax. It rises without a jump and becomes steeper at 12400 and at 50400 dollars" src="../_images/py_11_9_3.png" /></p>
+<p><em>Read it:</em> the graph has corners but no jumps. A raise never lowers what you keep after this tax.</p>
+<p><strong>Try it.</strong> In Python Example 3, change the two incomes to 12,000 and 13,000. How much of the raise do you keep?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p>$888. The tax rises by <span class="math notranslate nohighlight">\(0.10(400) + 0.12(600) = 112\)</span> dollars.</p>
+</div>
+</section>
+<section id="explore-real-data-the-minimum-wage">
+<h2>11.9.9 Explore real data: the minimum wage<a class="headerlink" href="#explore-real-data-the-minimum-wage" title="Link to this heading">#</a></h2>
+<p>The federal minimum wage changes only when a new law changes it. Between two changes it is constant. Its graph is a <strong>step function</strong>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>New wage starts</p></th>
+<th class="head"><p>Oct 1996</p></th>
+<th class="head"><p>Sep 1997</p></th>
+<th class="head"><p>Jul 2007</p></th>
+<th class="head"><p>Jul 2008</p></th>
+<th class="head"><p>Jul 2009</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Dollars per hour</p></td>
+<td><p>4.75</p></td>
+<td><p>5.15</p></td>
+<td><p>5.85</p></td>
+<td><p>6.55</p></td>
+<td><p>7.25</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Example 11.9.9 (A function with jumps).</strong> Let <span class="math notranslate nohighlight">\(w(t)\)</span> be the wage at time <span class="math notranslate nohighlight">\(t\)</span>. Is <span class="math notranslate nohighlight">\(w\)</span> continuous in July 2009? What is <span class="math notranslate nohighlight">\(w'(t)\)</span> between the changes?</p>
+<p><em>Solution.</em> From the left, the limit is 6.55. From the right, it is 7.25. They are different, so <span class="math notranslate nohighlight">\(w\)</span> is discontinuous. The wage jumped by <span class="math notranslate nohighlight">\(7.25 - 6.55 = 0.70\)</span> dollars per hour.</p>
+<p>Between two changes <span class="math notranslate nohighlight">\(w\)</span> is constant, so <span class="math notranslate nohighlight">\(w'(t) = 0\)</span>. At a jump, <span class="math notranslate nohighlight">\(w'(t)\)</span> does not exist.</p>
+<p><strong>What the derivative does and does not say.</strong> A derivative of 0 since July 2009 says that the <em>number</em> did not change. It does not say that the wage buys the same amount. Prices rose in these years, so $7.25 buys less than in 2009. Also, many states have a higher minimum wage of their own.</p>
+<p><strong>Python Example 4 (Find the jumps).</strong> This block finds every jump and draws the steps.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># Federal minimum wage, dollars per hour: month of each change (FEDMINNFRWG, FRED)</span>
+<span class="n">wage</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span>
+    <span class="s2">"1995-01"</span><span class="p">:</span> <span class="mf">4.25</span><span class="p">,</span> <span class="s2">"1996-10"</span><span class="p">:</span> <span class="mf">4.75</span><span class="p">,</span> <span class="s2">"1997-09"</span><span class="p">:</span> <span class="mf">5.15</span><span class="p">,</span>
+    <span class="s2">"2007-07"</span><span class="p">:</span> <span class="mf">5.85</span><span class="p">,</span> <span class="s2">"2008-07"</span><span class="p">:</span> <span class="mf">6.55</span><span class="p">,</span> <span class="s2">"2009-07"</span><span class="p">:</span> <span class="mf">7.25</span><span class="p">,</span> <span class="s2">"2026-11"</span><span class="p">:</span> <span class="mf">7.25</span><span class="p">,</span>
+<span class="p">})</span>
+<span class="n">wage</span><span class="o">.</span><span class="n">index</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">wage</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">old</span><span class="p">,</span> <span class="n">new</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">wage</span><span class="o">.</span><span class="n">index</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">wage</span><span class="o">.</span><span class="n">index</span><span class="p">[</span><span class="mi">1</span><span class="p">:]):</span>
+    <span class="n">jump</span> <span class="o">=</span> <span class="n">wage</span><span class="p">[</span><span class="n">new</span><span class="p">]</span> <span class="o">-</span> <span class="n">wage</span><span class="p">[</span><span class="n">old</span><span class="p">]</span>
+    <span class="k">if</span> <span class="n">jump</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="n">percent</span> <span class="o">=</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">jump</span> <span class="o">/</span> <span class="n">wage</span><span class="p">[</span><span class="n">old</span><span class="p">]</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">new</span><span class="si">:</span><span class="s2">%b %Y</span><span class="si">}</span><span class="s2">: jump </span><span class="si">{</span><span class="n">jump</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> dollars, </span><span class="si">{</span><span class="n">percent</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> percent"</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">step</span><span class="p">(</span><span class="n">wage</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">wage</span><span class="p">,</span> <span class="n">where</span><span class="o">=</span><span class="s2">"post"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"dollars per hour"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylim</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">8</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Oct 1996: jump 0.50 dollars, 11.8 percent
+Sep 1997: jump 0.40 dollars, 8.4 percent
+Jul 2007: jump 0.70 dollars, 13.6 percent
+Jul 2008: jump 0.70 dollars, 12.0 percent
+Jul 2009: jump 0.70 dollars, 10.7 percent
+</pre></div>
+</div>
+<p><img alt="Python graph of steps. The wage rises in five jumps from 4.25 to 7.25 dollars and is flat after 2009" src="../_images/py_11_9_4.png" /></p>
+<p><em>Read it:</em> the graph is flat between the jumps. The vertical lines only show the jumps. They are not a part of the function.</p>
+<p><em>Data sources:</em> U.S. Department of Labor, <a class="reference external" href="https://fred.stlouisfed.org/series/FEDMINNFRWG">Federal Minimum Hourly Wage for Nonfarm Workers (FEDMINNFRWG)</a>, monthly, from FRED, Federal Reserve Bank of St. Louis. Tax brackets: Internal Revenue Service, <a class="reference external" href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill">tax inflation adjustments for tax year 2026</a>. Both accessed December 28, 2026. The tax examples show only how brackets work. They are not tax advice.</p>
+</section>
+<section id="exercises">
+<h2>11.9.10 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>Name the three conditions for continuity at <span class="math notranslate nohighlight">\(x = c\)</span>.</p></li>
+<li><p>True or false: every continuous function has a derivative at every point.</p></li>
+<li><p>True or false: if <span class="math notranslate nohighlight">\(f'(2) = 0\)</span>, then <span class="math notranslate nohighlight">\(f\)</span> is continuous at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>Where is the function continuous?</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(f(x) = \dfrac{x + 2}{x - 6}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = \dfrac{x^2 - 1}{x^2 + 3x + 2}\)</span>. Which point is a hole, and which one is a vertical asymptote?</p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = \sqrt{x - 4}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = \ln(x + 1)\)</span></p></li>
+</ol>
+<p>Test continuity and differentiability at the point where the formula changes.</p>
+<ol class="arabic" start="8">
+<li><p>Test this function:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}f(x) = \begin{cases} x + 3 &amp; \text{if } x &lt; 1 \\ 5 - x &amp; \text{if } x \ge 1 \end{cases}\end{split}\]</div>
+</li>
+<li><p>Test this function:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}f(x) = \begin{cases} 2x &amp; \text{if } x \le 3 \\ x + 4 &amp; \text{if } x &gt; 3 \end{cases}\end{split}\]</div>
+</li>
+</ol>
+<p>Solve.</p>
+<ol class="arabic" start="10">
+<li><p>Find <span class="math notranslate nohighlight">\(k\)</span> so that <span class="math notranslate nohighlight">\(f\)</span> is continuous:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}f(x) = \begin{cases} kx^2 &amp; \text{if } x \le 2 \\ x + 6 &amp; \text{if } x &gt; 2 \end{cases}.\end{split}\]</div>
+</li>
+<li><p>Where does <span class="math notranslate nohighlight">\(f(x) = |2x - 8|\)</span> have no derivative?</p></li>
+<li><p>Find <span class="math notranslate nohighlight">\(f'(x)\)</span> for <span class="math notranslate nohighlight">\(f(x) = \sqrt[3]{x - 1}\)</span>. Where does the derivative not exist, and what kind of point is it?</p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 13 to 15 are made up. Exercise 16 uses the 2026 brackets of Section 11.9.1.</em></p>
+<ol class="arabic simple" start="13">
+<li><p><strong>Parking.</strong> A garage charges $4 for the first hour or less, and $3 for each additional hour or part of an hour. Is the price continuous at 1 hour? What does this mean for a driver who comes back after 61 minutes?</p></li>
+<li><p><strong>Overtime.</strong> A nurse earns $40 per hour, and $60 for each hour above 40. Find the pay for 45 hours. Is the pay continuous at 40 hours? Does it have a derivative there?</p></li>
+<li><p><strong>A discount.</strong> A box costs $5. If you buy <em>more than</em> 100 boxes, <em>every</em> box costs $4. Let <span class="math notranslate nohighlight">\(C(x)\)</span> be the cost of <span class="math notranslate nohighlight">\(x\)</span> boxes. Is <span class="math notranslate nohighlight">\(C\)</span> continuous at <span class="math notranslate nohighlight">\(x = 100\)</span>? Compare the cost of 100 and 101 boxes.</p></li>
+<li><p><strong>Tax.</strong> Find the tax on a taxable income of $60,000. Then find the marginal rate and the average rate, <span class="math notranslate nohighlight">\(\dfrac{T(x)}{x}\)</span>. Why are they different?</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="17">
+<li><p>Explain to a coworker, without formulas, why a raise into a higher tax bracket does not lower the money that they keep after this tax.</p></li>
+<li><p>Give one real quantity that changes continuously and one that jumps.</p></li>
+<li><p>A calculator says that the derivative of <span class="math notranslate nohighlight">\(|x|\)</span> at 0 is 0. Explain why this is wrong.</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="20">
+<li><p><strong>Graph.</strong> Use Figure 11.24. Which of the four functions are continuous at <span class="math notranslate nohighlight">\(x = 0\)</span>?</p></li>
+<li><p><strong>Table.</strong> The table gives values of a function near <span class="math notranslate nohighlight">\(x = 2\)</span>. Does it look continuous there? Explain.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p>1.9</p></th>
+<th class="head"><p>1.99</p></th>
+<th class="head"><p>2</p></th>
+<th class="head"><p>2.01</p></th>
+<th class="head"><p>2.1</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(f(x)\)</span></p></td>
+<td><p>4.9</p></td>
+<td><p>4.99</p></td>
+<td><p>7</p></td>
+<td><p>5.01</p></td>
+<td><p>5.1</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Real data.</strong> The minimum wage jumped by 0.70 dollars in 2007, in 2008 and in 2009. Find each jump in percent. Why are the percents different?</p></li>
+<li><p><strong>Draw.</strong> Sketch a function that is continuous everywhere, but has no derivative at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="24">
+<li><p>Find <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span> so that <span class="math notranslate nohighlight">\(f\)</span> is differentiable at 2:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}f(x) = \begin{cases} x^2 + 1 &amp; \text{if } x \le 2 \\ ax + b &amp; \text{if } x &gt; 2 \end{cases}.\end{split}\]</div>
+</li>
+<li><p>Does <span class="math notranslate nohighlight">\(f(x) = x \cdot |x|\)</span> have a derivative at <span class="math notranslate nohighlight">\(x = 0\)</span>? Use the slope <span class="math notranslate nohighlight">\(\dfrac{f(h) - f(0)}{h}\)</span>.</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> <span class="math notranslate nohighlight">\(f(c)\)</span> is defined, the limit at <span class="math notranslate nohighlight">\(c\)</span> exists, and the limit is equal to <span class="math notranslate nohighlight">\(f(c)\)</span>.</p>
+<p><strong>2.</strong> False. A continuous function can have a corner, a cusp or a vertical tangent.</p>
+<p><strong>3.</strong> True. The derivative exists (it is 0), so the function is continuous.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
+<p><strong>4.</strong> Everywhere, except at <span class="math notranslate nohighlight">\(x = 6\)</span>.</p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(\dfrac{(x - 1)(x + 1)}{(x + 1)(x + 2)}\)</span> is continuous everywhere, except at <span class="math notranslate nohighlight">\(x = -1\)</span> (a hole, the limit is <span class="math notranslate nohighlight">\(-2\)</span>) and <span class="math notranslate nohighlight">\(x = -2\)</span> (a vertical asymptote).</p>
+<p><strong>6.</strong> For <span class="math notranslate nohighlight">\(x \ge 4\)</span>.</p>
+<p><strong>7.</strong> For <span class="math notranslate nohighlight">\(x &gt; -1\)</span>.</p>
+<p><strong>8.</strong> Both sides give 4, and <span class="math notranslate nohighlight">\(f(1) = 4\)</span>: continuous. The slopes are 1 and <span class="math notranslate nohighlight">\(-1\)</span>: not differentiable, a corner.</p>
+<p><strong>9.</strong> The left side gives 6 and the right side gives 7: a jump. <span class="math notranslate nohighlight">\(f\)</span> is discontinuous, so it is also not differentiable.</p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(4k = 8\)</span>, so <span class="math notranslate nohighlight">\(k = 2\)</span>.</p>
+<p><strong>11.</strong> At <span class="math notranslate nohighlight">\(x = 4\)</span>. The slopes are <span class="math notranslate nohighlight">\(-2\)</span> and <span class="math notranslate nohighlight">\(2\)</span>, a corner.</p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(f'(x) = \dfrac{1}{3\sqrt[3]{(x - 1)^2}}\)</span>. It does not exist at <span class="math notranslate nohighlight">\(x = 1\)</span>. It goes to <span class="math notranslate nohighlight">\(\infty\)</span> on both sides, so there is a vertical tangent.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (13 to 16)</p>
+<p><strong>13.</strong> No. The price is $4 up to 1 hour, and just after 1 hour it is $7. The driver pays $3 more for one minute.</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(40(40) + 60(5) = 1900\)</span> dollars. The pay is continuous at 40 hours: both sides give $1,600. It has no derivative there, because the slopes are 40 and 60.</p>
+<p><strong>15.</strong> No. From the left the limit is $500, and from the right it is $400. 100 boxes cost $500, and 101 boxes cost only $404. If you need 100 boxes, buy 101.</p>
+<p><strong>16.</strong> <span class="math notranslate nohighlight">\(T(60{,}000) = 5800 + 0.22(9600) = 7912\)</span> dollars. The marginal rate is 22%. The average rate is <span class="math notranslate nohighlight">\(\dfrac{7912}{60{,}000} \approx 0.132\)</span>, or 13.2%. The 22% is used only for the part above $50,400.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
+<p><strong>17.</strong> <em>Sample answer.</em> The higher rate is only for the new dollars above the limit. The dollars below it are taxed as before. From each new dollar you still keep a part, so you have more in total.</p>
+<p><strong>18.</strong> <em>Sample answer.</em> The water in a tank changes continuously. The price of a movie ticket jumps.</p>
+<p><strong>19.</strong> The calculator finds the slope between two points, one on each side of 0. The two sides cancel. The slope is <span class="math notranslate nohighlight">\(-1\)</span> on the left and <span class="math notranslate nohighlight">\(1\)</span> on the right, so the limit does not exist.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
+<p><strong>20.</strong> The corner, the cusp and the vertical tangent. Only the jump is discontinuous.</p>
+<p><strong>21.</strong> No. From both sides the values come close to 5, but <span class="math notranslate nohighlight">\(f(2) = 7\)</span>. The limit and the value are different.</p>
+<p><strong>22.</strong> 2007: <span class="math notranslate nohighlight">\(\dfrac{0.70}{5.15} \approx 13.6\%\)</span>. 2008: <span class="math notranslate nohighlight">\(\dfrac{0.70}{5.85} \approx 12.0\%\)</span>. 2009: <span class="math notranslate nohighlight">\(\dfrac{0.70}{6.55} \approx 10.7\%\)</span>. The jump is the same, but the wage before the jump is larger each time.</p>
+<p><strong>23.</strong> Answers vary. One example is a graph like the letter V with its corner at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (24 and 25)</p>
+<p><strong>24.</strong> The slopes: <span class="math notranslate nohighlight">\(2x\)</span> at 2 is 4, so <span class="math notranslate nohighlight">\(a = 4\)</span>. The heights: <span class="math notranslate nohighlight">\(2^2 + 1 = 5 = 4(2) + b\)</span>, so <span class="math notranslate nohighlight">\(b = -3\)</span>.</p>
+<p><strong>25.</strong> Yes. The slope is <span class="math notranslate nohighlight">\(\dfrac{h \cdot |h|}{h} = |h|\)</span>, and it goes to 0 from both sides. So <span class="math notranslate nohighlight">\(f'(0) = 0\)</span>. A formula with <span class="math notranslate nohighlight">\(|x|\)</span> does not always have a corner.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>11.9.11 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>A function is <strong>continuous</strong> at <span class="math notranslate nohighlight">\(c\)</span> if <span class="math notranslate nohighlight">\(f(c)\)</span> is defined, the limit exists, and both are equal. It fails at a hole, a jump or a vertical asymptote. Polynomials and exponential functions are continuous everywhere, so test only the points where a denominator is 0 or a formula changes. A function is <strong>differentiable</strong> at <span class="math notranslate nohighlight">\(c\)</span> if <span class="math notranslate nohighlight">\(f'(c)\)</span> exists. It fails at every discontinuity, and also at a <strong>corner</strong>, a <strong>cusp</strong> or a <strong>vertical tangent</strong>. Differentiable functions are always continuous, but continuous functions are not always differentiable. The income tax is continuous, and its marginal rate jumps.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second answer for the friend who does not want a raise: <em>You will not lose money in a higher bracket.</em> Use the words <strong>jump</strong>, <strong>steeper</strong> and <strong>only the part above</strong>.</p>
+</div>
+<p><strong>Looking ahead.</strong> Chapter 11 is complete: you can find the derivative of almost every function in this course. Chapter 12 uses derivatives to find where a function rises and falls, and where it has its highest and lowest values.</p>
+<p><em>Parallel reading:</em> E-text, Section 11.9 (Continuity and Differentiability).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch11"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="08-exponential-and-logarithmic-functions.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">11.8 Derivatives of Exponential and Logarithmic Functions</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../ch12/01-local-extrema.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">12.1 Local Extrema</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#does-a-raise-cost-you-money">11.9.1 Does a raise cost you money?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#continuity-at-a-point">11.9.2 Continuity at a point</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#holes-jumps-and-vertical-asymptotes">11.9.3 Holes, jumps and vertical asymptotes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#where-is-a-function-continuous">11.9.4 Where is a function continuous?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#where-a-derivative-does-not-exist">11.9.5 Where a derivative does not exist</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#which-property-is-stronger">11.9.6 Which property is stronger?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">11.9.7 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#a-trap-in-the-ti-84">A trap in the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">11.9.8 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-the-minimum-wage">11.9.9 Explore real data: the minimum wage</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">11.9.10 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">11.9.11 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

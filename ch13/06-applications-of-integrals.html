@@ -1,0 +1,1150 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>13.6 Applications of Integrals &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch13/06-applications-of-integrals';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="prev" title="13.5 The Fundamental Theorem of Calculus" href="05-fundamental-theorem.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">13.6 Applications of Integrals</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch13/06-applications-of-integrals.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>13.6 Applications of Integrals</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-area-between-two-curves">13.6.1 The area between two curves</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-the-curves-cross">13.6.2 When the curves cross</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-total-profit">13.6.3 The total profit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-buyers-save-consumers-surplus">13.6.4 What buyers save: consumers’ surplus</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-sellers-gain-producers-surplus">13.6.5 What sellers gain: producers’ surplus</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">13.6.6 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#areas-and-crossing-points-with-the-ti-84">Areas and crossing points with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">13.6.7 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-exports-and-imports">13.6.8 Explore real data: exports and imports</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">13.6.9 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">13.6.10 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="applications-of-integrals">
+<h1>13.6 Applications of Integrals<a class="headerlink" href="#applications-of-integrals" title="Link to this heading">#</a></h1>
+<p>Every year, the United States sells goods and services to other countries. These are its <strong>exports</strong>. It also buys from other countries. These are its <strong>imports</strong>. In 2025, the exports were about 3,341 billion dollars, and the imports were about 4,262 billion dollars.</p>
+<p>If you draw both amounts for many years, you get two curves, with a gap between them. The gap is the trade deficit. What is the total of all these gaps? It is the <em>area between the two curves</em>. In this section you will use such areas to measure trade, profit, and the money that buyers and sellers gain in a market.</p>
+<!-- photo -->
+<figure class="align-default" id="id1">
+<img alt="Tall cranes at the edge of the water at night, with a small ship in front of them" src="../_images/port.jpg" />
+<figcaption>
+<p><span class="caption-number">Fig. 18 </span><span class="caption-text">Cranes for loading ships at the Port of Oakland, California. Photo: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Port_of_Oakland_Cranes_(15389761152).jpg">Tony Webster</a>, <a class="reference external" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<!-- /photo -->
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>13.6.1 The area between two curves</p></li>
+<li><p>13.6.2 When the curves cross</p></li>
+<li><p>13.6.3 The total profit</p></li>
+<li><p>13.6.4 What buyers save: consumers’ surplus</p></li>
+<li><p>13.6.5 What sellers gain: producers’ surplus</p></li>
+<li><p>13.6.6 Step-by-step calculations</p></li>
+<li><p>13.6.7 Use Python</p></li>
+<li><p>13.6.8 Explore real data: exports and imports</p></li>
+<li><p>13.6.9 Exercises</p></li>
+<li><p>13.6.10 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>what the area between two rates means;</p></li>
+<li><p>why buyers and sellers both gain in a market.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>find the area between two curves, also when they cross;</p></li>
+<li><p>find the best time to stop, and the total profit until then;</p></li>
+<li><p>find the consumers’ surplus and the producers’ surplus.</p></li>
+</ul>
+</div>
+<section id="the-area-between-two-curves">
+<h2>13.6.1 The area between two curves<a class="headerlink" href="#the-area-between-two-curves" title="Link to this heading">#</a></h2>
+<p>Think of thin rectangles again. Between two curves, the height of a rectangle is the <em>top</em> value minus the <em>bottom</em> value.</p>
+<div class="admonition-rule-13-6-1-area-between-two-curves admonition">
+<p class="admonition-title">Rule 13.6.1 (Area between two curves)</p>
+<p>If <span class="math notranslate nohighlight">\(f(x) \ge g(x)\)</span> from <span class="math notranslate nohighlight">\(x = a\)</span> to <span class="math notranslate nohighlight">\(x = b\)</span>, then the area between the graphs is</p>
+<div class="math notranslate nohighlight">
+\[\int_a^b \big(f(x) - g(x)\big)\,dx = \int_a^b (\text{top} - \text{bottom})\,dx.\]</div>
+</div>
+<p>This also works below the <span class="math notranslate nohighlight">\(x\)</span>-axis. The height “top minus bottom” is never negative.</p>
+<p><strong>Example 13.6.1.</strong> Find the area between <span class="math notranslate nohighlight">\(f(x) = x + 2\)</span> and <span class="math notranslate nohighlight">\(g(x) = x^2\)</span>.</p>
+<p><img alt="A line and a parabola. The area between them from x = minus 1 to x = 2 is shaded, with one thin rectangle" src="../_images/fig_13_11_between.png" /></p>
+<p><em>Figure 13.11. The height of the thin rectangle is top minus bottom.</em></p>
+<p><em>Solution.</em> First find where the graphs meet: <span class="math notranslate nohighlight">\(x^2 = x + 2\)</span>, so <span class="math notranslate nohighlight">\(x^2 - x - 2 = (x - 2)(x + 1) = 0\)</span>. They meet at <span class="math notranslate nohighlight">\(x = -1\)</span> and <span class="math notranslate nohighlight">\(x = 2\)</span>. Between them the line is on top: at <span class="math notranslate nohighlight">\(x = 0\)</span> it has the height 2, and the parabola has 0.</p>
+<div class="math notranslate nohighlight">
+\[\int_{-1}^{2} (x + 2 - x^2)\,dx = \left[\frac{x^2}{2} + 2x - \frac{x^3}{3}\right]_{-1}^{2} = \frac{10}{3} - \left(-\frac76\right) = \frac92\]</div>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Bottom minus top.</strong> Then you get <span class="math notranslate nohighlight">\(-\frac92\)</span>. A negative area tells you that you exchanged the curves.</p>
+<p><strong>Forgetting parentheses.</strong> Top minus bottom is <span class="math notranslate nohighlight">\(x + 2 - (x^2)\)</span>. If the bottom has more than one term, the minus sign belongs to all of them.</p>
+<p><strong>Guessing the limits.</strong> If the question gives no limits, solve <span class="math notranslate nohighlight">\(f(x) = g(x)\)</span>.</p>
+</div>
+<p><strong>Quick Check 1.</strong> Find the area between <span class="math notranslate nohighlight">\(y = 4\)</span> and <span class="math notranslate nohighlight">\(y = x^2\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p>They meet at <span class="math notranslate nohighlight">\(x = -2\)</span> and <span class="math notranslate nohighlight">\(x = 2\)</span>: <span class="math notranslate nohighlight">\(\displaystyle\int_{-2}^{2} (4 - x^2)\,dx = \frac{32}{3} \approx 10.67\)</span>.</p>
+</div>
+</section>
+<section id="when-the-curves-cross">
+<h2>13.6.2 When the curves cross<a class="headerlink" href="#when-the-curves-cross" title="Link to this heading">#</a></h2>
+<p>If the curves cross, the top and the bottom are exchanged. So split the integral at each crossing point.</p>
+<p><strong>Example 13.6.2.</strong> Find the area between <span class="math notranslate nohighlight">\(y = 2x\)</span> and <span class="math notranslate nohighlight">\(y = x^2\)</span> from <span class="math notranslate nohighlight">\(x = 0\)</span> to <span class="math notranslate nohighlight">\(x = 3\)</span>.</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(x^2 = 2x\)</span> at <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(x = 2\)</span>. From 0 to 2 the line is on top. From 2 to 3 the parabola is on top.</p>
+<div class="math notranslate nohighlight">
+\[\int_0^2 (2x - x^2)\,dx + \int_2^3 (x^2 - 2x)\,dx = \frac43 + \frac43 = \frac83\]</div>
+</section>
+<section id="the-total-profit">
+<h2>13.6.3 The total profit<a class="headerlink" href="#the-total-profit" title="Link to this heading">#</a></h2>
+<p>If one curve is the rate at which money comes in, and the other is the rate at which money goes out, then the area between them is the total profit.</p>
+<p><strong>Example 13.6.3 (When to stop).</strong> After <span class="math notranslate nohighlight">\(t\)</span> years, a machine earns money at the rate <span class="math notranslate nohighlight">\(E(t) = 120 - 3t^2\)</span> thousand dollars per year. The repairs cost <span class="math notranslate nohighlight">\(K(t) = 20 + t^2\)</span> thousand dollars per year. (The numbers are made up.) When should the company stop using it? What is the total profit until then?</p>
+<p><img alt="A falling curve for earnings and a rising curve for repairs. They meet at t = 5, and the area between them is shaded" src="../_images/fig_13_12_machine.png" /></p>
+<p><em>Figure 13.12. The profit per year is the gap between the curves. After 5 years there is no gap left.</em></p>
+<p><em>Solution.</em> It is worth using the machine as long as it earns more than it costs. Stop when both rates are equal:</p>
+<div class="math notranslate nohighlight">
+\[120 - 3t^2 = 20 + t^2 \quad\Rightarrow\quad 100 = 4t^2 \quad\Rightarrow\quad t = 5 \text{ years.}\]</div>
+<div class="math notranslate nohighlight">
+\[\int_0^5 \big((120 - 3t^2) - (20 + t^2)\big)\,dt = \int_0^5 (100 - 4t^2)\,dt = \left[100t - \frac{4t^3}{3}\right]_0^5 = \frac{1000}{3} \approx 333.3\]</div>
+<p>The total profit is about $333,300.</p>
+<p>This is the rule from Section 12.3 in a new form: at the best point, <em>marginal revenue equals marginal cost</em>.</p>
+<p><strong>Quick Check 2.</strong> Why is it wrong to use the machine for 6 years, although it still earns money in year 6?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p>After <span class="math notranslate nohighlight">\(t = 5\)</span> the repairs cost more than the machine earns. Each extra day makes the total profit smaller.</p>
+</div>
+</section>
+<section id="what-buyers-save-consumers-surplus">
+<h2>13.6.4 What buyers save: consumers’ surplus<a class="headerlink" href="#what-buyers-save-consumers-surplus" title="Link to this heading">#</a></h2>
+<p>A concert ticket costs $64. One fan would pay $90 for it, and another one $70. The first fan “saves” $26, and the second one saves $6. If you add this for <em>all</em> buyers, you get the <strong>consumers’ surplus</strong>.</p>
+<p>The demand function <span class="math notranslate nohighlight">\(D(x)\)</span> gives the price at which <span class="math notranslate nohighlight">\(x\)</span> items sell. The supply function <span class="math notranslate nohighlight">\(S(x)\)</span> gives the price at which the sellers offer <span class="math notranslate nohighlight">\(x\)</span> items. The curves meet at the <strong>equilibrium</strong> <span class="math notranslate nohighlight">\((x_0, p_0)\)</span>. There, the buyers want exactly as many items as the sellers offer.</p>
+<div class="admonition-definition-13-6-2-surplus admonition">
+<p class="admonition-title">Definition 13.6.2 (Surplus)</p>
+<p>Let <span class="math notranslate nohighlight">\((x_0, p_0)\)</span> be the equilibrium.</p>
+<div class="math notranslate nohighlight">
+\[\text{Consumers' surplus} = \int_0^{x_0} \big(D(x) - p_0\big)\,dx\]</div>
+<div class="math notranslate nohighlight">
+\[\text{Producers' surplus} = \int_0^{x_0} \big(p_0 - S(x)\big)\,dx\]</div>
+</div>
+<p><img alt="A falling demand curve and a rising supply line. They meet at (6, 64). The area above the price line and below the demand is one color. The area below the price line and above the supply is another color" src="../_images/fig_13_13_surplus.png" /></p>
+<p><em>Figure 13.13. The market of Example 13.6.4. The buyers gain the upper area, and the sellers gain the lower one.</em></p>
+<p><strong>Example 13.6.4 (Consumers).</strong> For <span class="math notranslate nohighlight">\(x\)</span> thousand tickets, the demand is <span class="math notranslate nohighlight">\(D(x) = 100 - x^2\)</span> dollars, and the supply is <span class="math notranslate nohighlight">\(S(x) = 4x + 40\)</span> dollars. (The numbers are made up.) Find the equilibrium and the consumers’ surplus.</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(100 - x^2 = 4x + 40\)</span> gives <span class="math notranslate nohighlight">\(x^2 + 4x - 60 = (x - 6)(x + 10) = 0\)</span>. Only <span class="math notranslate nohighlight">\(x_0 = 6\)</span> makes sense. The price is <span class="math notranslate nohighlight">\(p_0 = 4(6) + 40 = 64\)</span> dollars.</p>
+<div class="math notranslate nohighlight">
+\[\int_0^6 (100 - x^2 - 64)\,dx = \left[36x - \frac{x^3}{3}\right]_0^6 = 216 - 72 = 144\]</div>
+<p><strong>The unit:</strong> the height is in dollars per ticket, and the width is in thousand tickets. So the consumers’ surplus is 144 thousand dollars.</p>
+</section>
+<section id="what-sellers-gain-producers-surplus">
+<h2>13.6.5 What sellers gain: producers’ surplus<a class="headerlink" href="#what-sellers-gain-producers-surplus" title="Link to this heading">#</a></h2>
+<p>Some sellers would offer a ticket for only $45. They get $64. This extra money is their gain.</p>
+<p><strong>Example 13.6.5 (Producers).</strong> Find the producers’ surplus in the market of Example 13.6.4.</p>
+<p><em>Solution.</em></p>
+<div class="math notranslate nohighlight">
+\[\int_0^6 \big(64 - (4x + 40)\big)\,dx = \int_0^6 (24 - 4x)\,dx = \Big[24x - 2x^2\Big]_0^6 = 144 - 72 = 72\]</div>
+<p>The sellers gain 72 thousand dollars more than the lowest prices they would accept.</p>
+<p><em>Check with geometry:</em> <span class="math notranslate nohighlight">\(S\)</span> is a line, so the area is a triangle: <span class="math notranslate nohighlight">\(\frac12 \cdot 6 \cdot 24 = 72\)</span>.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Integrating <span class="math notranslate nohighlight">\(D(x)\)</span> alone.</strong> <span class="math notranslate nohighlight">\(\int_0^{x_0} D(x)\,dx\)</span> is all the money the buyers <em>would</em> pay. Subtract what they really pay, <span class="math notranslate nohighlight">\(x_0 \cdot p_0\)</span>.</p>
+<p><strong>Using <span class="math notranslate nohighlight">\(p_0\)</span> as a limit.</strong> The limits are values of <span class="math notranslate nohighlight">\(x\)</span>: from 0 to <span class="math notranslate nohighlight">\(x_0\)</span>.</p>
+<p><strong>Mixing up the two.</strong> Consumers: demand minus price. Producers: price minus supply.</p>
+</div>
+<p><strong>Quick Check 3.</strong> The price in a market is above the equilibrium because of a new rule. Do the buyers gain more or less?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p>Less. The area between the demand curve and the price line gets smaller.</p>
+</div>
+</section>
+<section id="step-by-step-calculations">
+<h2>13.6.6 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (Area between curves).</strong> Find the area between <span class="math notranslate nohighlight">\(y = 6 - x^2\)</span> and <span class="math notranslate nohighlight">\(y = x\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Where do they meet?</p></td>
+<td><p><span class="math notranslate nohighlight">\(6 - x^2 = x\)</span>, so <span class="math notranslate nohighlight">\((x + 3)(x - 2) = 0\)</span>: <span class="math notranslate nohighlight">\(x = -3\)</span> and <span class="math notranslate nohighlight">\(x = 2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. What is on top?</p></td>
+<td><p>At <span class="math notranslate nohighlight">\(x = 0\)</span>: <span class="math notranslate nohighlight">\(6 &gt; 0\)</span>, so <span class="math notranslate nohighlight">\(y = 6 - x^2\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Integral.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle\int_{-3}^2 (6 - x^2 - x)\,dx = \left[6x - \frac{x^3}{3} - \frac{x^2}{2}\right]_{-3}^2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Limits.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{22}{3} - \left(-\dfrac{27}{2}\right)\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{125}{6} \approx 20.83\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (Consumers’ surplus).</strong> The demand is <span class="math notranslate nohighlight">\(D(x) = 80e^{-0.05x}\)</span> dollars, and 10 thousand items are sold (made up).</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Price.</p></td>
+<td><p><span class="math notranslate nohighlight">\(p_0 = 80e^{-0.5} \approx 48.52\)</span> dollars</p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Area under the demand.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\Big[-1600e^{-0.05x}\Big]_0^{10} = 1600 - 1600e^{-0.5} \approx 629.55\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. What the buyers pay.</p></td>
+<td><p><span class="math notranslate nohighlight">\(10 \cdot 80e^{-0.5} \approx 485.22\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Subtract.</p></td>
+<td><p><span class="math notranslate nohighlight">\(629.55 - 485.22\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p>About 144.33 thousand dollars</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (Producers’ surplus).</strong> The supply is <span class="math notranslate nohighlight">\(S(x) = 10 + 3\sqrt{x}\)</span> dollars, and 25 thousand items are sold (made up).</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Price.</p></td>
+<td><p><span class="math notranslate nohighlight">\(p_0 = 10 + 3\sqrt{25} = 25\)</span> dollars</p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Price minus supply.</p></td>
+<td><p><span class="math notranslate nohighlight">\(25 - (10 + 3\sqrt{x}) = 15 - 3\sqrt{x}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Integrate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\Big[15x - 2x^{3/2}\Big]_0^{25}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Limits.</p></td>
+<td><p><span class="math notranslate nohighlight">\(375 - 250\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p>125 thousand dollars</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 4 (Total profit).</strong> A shop’s revenue comes in at the rate <span class="math notranslate nohighlight">\(60 - 2t\)</span>, and its cost goes out at the rate <span class="math notranslate nohighlight">\(12 + 2t\)</span>, both in thousand dollars per month (made up). When should it close, and what is the profit until then?</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Equal rates.</p></td>
+<td><p><span class="math notranslate nohighlight">\(60 - 2t = 12 + 2t\)</span>, so <span class="math notranslate nohighlight">\(t = 12\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Top minus bottom.</p></td>
+<td><p><span class="math notranslate nohighlight">\(48 - 4t\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Integrate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\Big[48t - 2t^2\Big]_0^{12}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Limits.</p></td>
+<td><p><span class="math notranslate nohighlight">\(576 - 288\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p>Close after 12 months, with a profit of 288 thousand dollars</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="areas-and-crossing-points-with-the-ti-84">
+<h3>Areas and crossing points with the TI-84<a class="headerlink" href="#areas-and-crossing-points-with-the-ti-84" title="Link to this heading">#</a></h3>
+<p>Check Step-by-step 1.</p>
+<ol class="arabic simple">
+<li><p>Press <kbd>y=</kbd>. Enter <code class="docutils literal notranslate"><span class="pre">Y₁=6-X²</span></code> and <code class="docutils literal notranslate"><span class="pre">Y₂=X</span></code>. Press <kbd>zoom</kbd> <kbd>6</kbd>.</p></li>
+<li><p>Press <kbd>2nd</kbd> <kbd>trace</kbd> <kbd>5</kbd> (<code class="docutils literal notranslate"><span class="pre">intersect</span></code>). Press <kbd>enter</kbd> <kbd>enter</kbd>, move close to one crossing point, and press <kbd>enter</kbd>. Do it again for the other point.</p></li>
+<li><p>Go back to the home screen. Press <kbd>math</kbd> <kbd>9</kbd> and fill in <code class="docutils literal notranslate"><span class="pre">fnInt(6-X²-X,X,-3,2)</span></code>. The result is <code class="docutils literal notranslate"><span class="pre">20.83333333</span></code>.</p></li>
+</ol>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">-20.83333333</span></code></p></td>
+<td><p>Bottom minus top</p></td>
+<td><p>Exchange the functions</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">intersect</span></code> always gives the same point</p></td>
+<td><p>The cursor was close to that point</p></td>
+<td><p>Move it closer to the other one</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR:</span> <span class="pre">NO</span> <span class="pre">SIGN</span> <span class="pre">CHNG</span></code></p></td>
+<td><p>The curves do not meet in the window</p></td>
+<td><p>Change the window</p></td>
+</tr>
+<tr class="row-odd"><td><p>A result that is too small</p></td>
+<td><p>The curves cross between the limits</p></td>
+<td><p>Use <code class="docutils literal notranslate"><span class="pre">abs(</span></code> around the difference</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>13.6.7 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/a5ea4422485111bb1c995fd283fdb943/Section_13.6_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_13.6_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (Area between two curves).</strong> The block finds the crossing points, and then adds the areas between them.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">solve</span><span class="p">,</span> <span class="n">integrate</span><span class="p">,</span> <span class="n">Abs</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">real</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">f</span> <span class="o">=</span> <span class="mi">6</span> <span class="o">-</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span>                             <span class="c1"># CHANGE the first curve</span>
+<span class="n">g</span> <span class="o">=</span> <span class="n">x</span>                                    <span class="c1"># CHANGE the second curve</span>
+
+<span class="n">points</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">solve</span><span class="p">(</span><span class="n">f</span> <span class="o">-</span> <span class="n">g</span><span class="p">,</span> <span class="n">x</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"the curves meet at"</span><span class="p">,</span> <span class="n">points</span><span class="p">)</span>
+
+<span class="n">area</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="k">for</span> <span class="n">left</span><span class="p">,</span> <span class="n">right</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">points</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">points</span><span class="p">[</span><span class="mi">1</span><span class="p">:]):</span>
+    <span class="n">area</span> <span class="o">=</span> <span class="n">area</span> <span class="o">+</span> <span class="n">Abs</span><span class="p">(</span><span class="n">integrate</span><span class="p">(</span><span class="n">f</span> <span class="o">-</span> <span class="n">g</span><span class="p">,</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">left</span><span class="p">,</span> <span class="n">right</span><span class="p">)))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"area ="</span><span class="p">,</span> <span class="n">area</span><span class="p">,</span> <span class="s2">"="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">area</span><span class="p">),</span> <span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>the curves meet at [-3, 2]
+area = 125/6 = 20.833
+</pre></div>
+</div>
+<p><em>Read it:</em> <code class="docutils literal notranslate"><span class="pre">Abs</span></code> makes each part positive. So you do not need to know which curve is on top.</p>
+<p><strong>Python Example 2 (A market).</strong> This block finds the equilibrium and both kinds of surplus.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">solve</span><span class="p">,</span> <span class="n">integrate</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">positive</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>          <span class="c1"># only positive numbers of items</span>
+<span class="n">D</span> <span class="o">=</span> <span class="mi">100</span> <span class="o">-</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span>                           <span class="c1"># CHANGE the demand</span>
+<span class="n">S</span> <span class="o">=</span> <span class="mi">4</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">40</span>                             <span class="c1"># CHANGE the supply</span>
+
+<span class="n">x0</span> <span class="o">=</span> <span class="n">solve</span><span class="p">(</span><span class="n">D</span> <span class="o">-</span> <span class="n">S</span><span class="p">,</span> <span class="n">x</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+<span class="n">p0</span> <span class="o">=</span> <span class="n">D</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">x0</span><span class="p">)</span>
+<span class="n">consumers</span> <span class="o">=</span> <span class="n">integrate</span><span class="p">(</span><span class="n">D</span> <span class="o">-</span> <span class="n">p0</span><span class="p">,</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">x0</span><span class="p">))</span>
+<span class="n">producers</span> <span class="o">=</span> <span class="n">integrate</span><span class="p">(</span><span class="n">p0</span> <span class="o">-</span> <span class="n">S</span><span class="p">,</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">x0</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"equilibrium: x0 ="</span><span class="p">,</span> <span class="n">x0</span><span class="p">,</span> <span class="s2">" p0 ="</span><span class="p">,</span> <span class="n">p0</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"consumers' surplus:"</span><span class="p">,</span> <span class="n">consumers</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"producers' surplus:"</span><span class="p">,</span> <span class="n">producers</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>equilibrium: x0 = 6  p0 = 64
+consumers' surplus: 144
+producers' surplus: 72
+</pre></div>
+</div>
+<p><em>Read it:</em> the numbers agree with Examples 13.6.4 and 13.6.5. The unit is thousand dollars.</p>
+<p><strong>Python Example 3 (Draw the market).</strong> <code class="docutils literal notranslate"><span class="pre">fill_between</span></code> with two curves shades the area between them.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">D</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">100</span> <span class="o">-</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span>                    <span class="c1"># CHANGE the demand</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">S</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">4</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">40</span>                      <span class="c1"># CHANGE the supply</span>
+
+<span class="n">x0</span><span class="p">,</span> <span class="n">p0</span> <span class="o">=</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">64</span>                           <span class="c1"># CHANGE the equilibrium</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"demand and supply at x0:"</span><span class="p">,</span> <span class="n">D</span><span class="p">(</span><span class="n">x0</span><span class="p">),</span> <span class="n">S</span><span class="p">(</span><span class="n">x0</span><span class="p">))</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+<span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">x0</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">D</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"demand"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">S</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"supply"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">fill_between</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">D</span><span class="p">(</span><span class="n">s</span><span class="p">),</span> <span class="n">p0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"steelblue"</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"consumers' surplus"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">fill_between</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">p0</span><span class="p">,</span> <span class="n">S</span><span class="p">(</span><span class="n">s</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"salmon"</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"producers' surplus"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"tickets (thousands)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"price (dollars)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>demand and supply at x0: 64 64
+</pre></div>
+</div>
+<p><img alt="Python graph of a market. The area for the consumers is above the price line, and the area for the producers is below it" src="../_images/py_13_6_3.png" /></p>
+<p><em>Read it:</em> the first line of the result is a check. If the two numbers are not equal, your equilibrium is wrong.</p>
+<p><strong>Try it.</strong> In Python Example 2, change the supply to <code class="docutils literal notranslate"><span class="pre">4*x</span> <span class="pre">+</span> <span class="pre">28</span></code>. What happens to the price and to the consumers’ surplus?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p>The sellers now offer every ticket for $12 less. SymPy gives <span class="math notranslate nohighlight">\(x_0 = -2 + 2\sqrt{19} \approx 6.72\)</span>, and the price falls to about $54.87. The consumers’ surplus grows from 144 to about 202 thousand dollars.</p>
+</div>
+</section>
+<section id="explore-real-data-exports-and-imports">
+<h2>13.6.8 Explore real data: exports and imports<a class="headerlink" href="#explore-real-data-exports-and-imports" title="Link to this heading">#</a></h2>
+<p>The table shows the exports and imports of the United States, in billions of dollars per year.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Year</p></th>
+<th class="head"><p>2015</p></th>
+<th class="head"><p>2017</p></th>
+<th class="head"><p>2019</p></th>
+<th class="head"><p>2021</p></th>
+<th class="head"><p>2023</p></th>
+<th class="head"><p>2025</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Exports</p></td>
+<td><p>2271</p></td>
+<td><p>2388</p></td>
+<td><p>2539</p></td>
+<td><p>2569</p></td>
+<td><p>3078</p></td>
+<td><p>3341</p></td>
+</tr>
+<tr class="row-odd"><td><p>Imports</p></td>
+<td><p>2795</p></td>
+<td><p>2932</p></td>
+<td><p>3117</p></td>
+<td><p>3410</p></td>
+<td><p>3841</p></td>
+<td><p>4262</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Example 13.6.6 (The total gap).</strong> Let <span class="math notranslate nohighlight">\(t\)</span> be the number of years since the start of 2015. Two lines fitted to all the years from 2015 to 2025 give the rates</p>
+<div class="math notranslate nohighlight">
+\[M(t) = 2497 + 159t \;\text{ (imports)}, \qquad E(t) = 2052 + 113t \;\text{ (exports)}\]</div>
+<p>in billion dollars per year. Find the total trade deficit of the 11 years.</p>
+<p><em>Solution.</em> The imports are on top. The gap is <span class="math notranslate nohighlight">\(M(t) - E(t) = 445 + 46t\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[\int_0^{11} (445 + 46t)\,dt = \Big[445t + 23t^2\Big]_0^{11} = 4895 + 2783 = 7678 \text{ billion dollars}\]</div>
+<p>If you add the gaps of the 11 years in the data, you get about 7,685 billion dollars. That is almost 7.7 trillion dollars.</p>
+<p><strong>What the model does and does not say.</strong> The <em>total</em> fits very well. But single years do not. In 2020, during the COVID-19 pandemic, both lines are more than 500 billion dollars too high. When you subtract them, a large part of this mistake cancels. The gap also does not tell you if trade is good or bad for the country. The buyers of the imports got goods for their money, and they have a consumers’ surplus too. This is not in the graph.</p>
+<p><strong>Python Example 4 (Two rates and the area between them).</strong> The block fits both lines, integrates the gap, and compares it with the data.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># U.S. exports and imports, billions of dollars per year, 2015 to 2025 (EXPGS, IMPGS, FRED)</span>
+<span class="n">exports</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">2271</span><span class="p">,</span> <span class="mi">2236</span><span class="p">,</span> <span class="mi">2388</span><span class="p">,</span> <span class="mi">2538</span><span class="p">,</span> <span class="mi">2539</span><span class="p">,</span> <span class="mi">2164</span><span class="p">,</span> <span class="mi">2569</span><span class="p">,</span> <span class="mi">3037</span><span class="p">,</span> <span class="mi">3078</span><span class="p">,</span> <span class="mi">3219</span><span class="p">,</span> <span class="mi">3341</span><span class="p">])</span>
+<span class="n">imports</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">2795</span><span class="p">,</span> <span class="mi">2739</span><span class="p">,</span> <span class="mi">2932</span><span class="p">,</span> <span class="mi">3131</span><span class="p">,</span> <span class="mi">3117</span><span class="p">,</span> <span class="mi">2782</span><span class="p">,</span> <span class="mi">3410</span><span class="p">,</span> <span class="mi">3955</span><span class="p">,</span> <span class="mi">3841</span><span class="p">,</span> <span class="mi">4101</span><span class="p">,</span> <span class="mi">4262</span><span class="p">])</span>
+<span class="n">middle</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">11</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.5</span>             <span class="c1"># the middle of each year, 0 = start of 2015</span>
+
+<span class="n">E</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">poly1d</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">middle</span><span class="p">,</span> <span class="n">exports</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="n">M</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">poly1d</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">middle</span><span class="p">,</span> <span class="n">imports</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"exports: </span><span class="si">{</span><span class="n">E</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> + </span><span class="si">{</span><span class="n">E</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> t,  imports: </span><span class="si">{</span><span class="n">M</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> + </span><span class="si">{</span><span class="n">M</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> t"</span><span class="p">)</span>
+
+<span class="n">gap</span> <span class="o">=</span> <span class="p">(</span><span class="n">M</span> <span class="o">-</span> <span class="n">E</span><span class="p">)</span><span class="o">.</span><span class="n">integ</span><span class="p">()</span>                    <span class="c1"># antiderivative of the gap</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"total gap: model </span><span class="si">{</span><span class="n">gap</span><span class="p">(</span><span class="mi">11</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">gap</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">, data </span><span class="si">{</span><span class="p">(</span><span class="n">imports</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">exports</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">t</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2015</span> <span class="o">+</span> <span class="n">middle</span><span class="p">,</span> <span class="n">imports</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"imports"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2015</span> <span class="o">+</span> <span class="n">middle</span><span class="p">,</span> <span class="n">exports</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"exports"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">fill_between</span><span class="p">(</span><span class="mi">2015</span> <span class="o">+</span> <span class="n">t</span><span class="p">,</span> <span class="n">M</span><span class="p">(</span><span class="n">t</span><span class="p">),</span> <span class="n">E</span><span class="p">(</span><span class="n">t</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"lightsteelblue"</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.6</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"billion dollars per year"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>exports: 2052 + 113 t,  imports: 2497 + 159 t
+total gap: model 7685, data 7685
+</pre></div>
+</div>
+<p><img alt="Python graph with two rows of points, imports above exports. The area between the two fitted lines is shaded and gets wider" src="../_images/py_13_6_4.png" /></p>
+<p><em>Read it:</em> the shaded area gets wider, so the deficit per year is growing. With lines that are not rounded, the model and the data have the same total. This is always so when you fit a line with a constant term to data at equal steps, and integrate over all the years.</p>
+<p><em>Data sources:</em> U.S. Bureau of Economic Analysis, through FRED, Federal Reserve Bank of St. Louis, <a class="reference external" href="https://fred.stlouisfed.org/series/EXPGS">Exports of Goods and Services (EXPGS)</a> and <a class="reference external" href="https://fred.stlouisfed.org/series/IMPGS">Imports of Goods and Services (IMPGS)</a>, accessed December 28, 2026. Each number is the average of the four quarters of the year, rounded. The model is our own.</p>
+</section>
+<section id="exercises">
+<h2>13.6.9 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>The graph of <span class="math notranslate nohighlight">\(f\)</span> is above the graph of <span class="math notranslate nohighlight">\(g\)</span> from <span class="math notranslate nohighlight">\(a\)</span> to <span class="math notranslate nohighlight">\(b\)</span>. Which integral gives the area between them?</p></li>
+<li><p>What do the demand and the supply have in common at the equilibrium?</p></li>
+<li><p>Is the consumers’ surplus the area above or below the line <span class="math notranslate nohighlight">\(p = p_0\)</span>?</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>Find the area between the graphs.</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(y = x + 3\)</span> and <span class="math notranslate nohighlight">\(y = 1\)</span> from <span class="math notranslate nohighlight">\(x = 0\)</span> to <span class="math notranslate nohighlight">\(x = 4\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = x\)</span> and <span class="math notranslate nohighlight">\(y = x^2\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = e^x\)</span> and <span class="math notranslate nohighlight">\(y = 1\)</span> from <span class="math notranslate nohighlight">\(x = 0\)</span> to <span class="math notranslate nohighlight">\(x = 1\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = x\)</span> and <span class="math notranslate nohighlight">\(y = x^2 - 2x\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = \sqrt{x}\)</span> and <span class="math notranslate nohighlight">\(y = \dfrac{x}{2}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = 2 - x^2\)</span> and <span class="math notranslate nohighlight">\(y = x^2\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = 7 - x\)</span> and <span class="math notranslate nohighlight">\(y = \dfrac6x\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = x^3\)</span> and <span class="math notranslate nohighlight">\(y = x\)</span> from <span class="math notranslate nohighlight">\(x = -1\)</span> to <span class="math notranslate nohighlight">\(x = 1\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y = x^2\)</span> and <span class="math notranslate nohighlight">\(y = 1\)</span> from <span class="math notranslate nohighlight">\(x = 0\)</span> to <span class="math notranslate nohighlight">\(x = 2\)</span></p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 13 to 16 are made up.</em></p>
+<ol class="arabic simple" start="13">
+<li><p><strong>Consumers.</strong> The demand for <span class="math notranslate nohighlight">\(x\)</span> bikes is <span class="math notranslate nohighlight">\(D(x) = 600 - 2x\)</span> dollars. The price is $400. Find <span class="math notranslate nohighlight">\(x_0\)</span> and the consumers’ surplus.</p></li>
+<li><p><strong>Producers.</strong> The supply of <span class="math notranslate nohighlight">\(x\)</span> thousand lamps is <span class="math notranslate nohighlight">\(S(x) = 10 + 0.1x^2\)</span> dollars, and 10 thousand lamps are sold. Find <span class="math notranslate nohighlight">\(p_0\)</span> and the producers’ surplus.</p></li>
+<li><p><strong>A market.</strong> The demand for <span class="math notranslate nohighlight">\(x\)</span> thousand books is <span class="math notranslate nohighlight">\(D(x) = 75 - x^2\)</span> dollars, and the supply is <span class="math notranslate nohighlight">\(S(x) = 2x + 12\)</span> dollars. Find the equilibrium and both kinds of surplus.</p></li>
+<li><p><strong>A mine.</strong> After <span class="math notranslate nohighlight">\(t\)</span> years, a mine earns <span class="math notranslate nohighlight">\(80 - t^2\)</span> million dollars per year, and it costs <span class="math notranslate nohighlight">\(2t^2 + 5\)</span> million dollars per year. When should it close? What is the total profit until then?</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="17">
+<li><p>Both graphs are below the <span class="math notranslate nohighlight">\(x\)</span>-axis. Explain why “top minus bottom” still gives a positive area.</p></li>
+<li><p>A student finds the area <span class="math notranslate nohighlight">\(-4.5\)</span>. What probably happened, and what is the right area?</p></li>
+<li><p>The price in a market falls. What happens to the consumers’ surplus? Explain it with a picture.</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="20">
+<li><p><strong>Table.</strong> The table shows two rates, in thousand dollars per month. Estimate the total profit from <span class="math notranslate nohighlight">\(t = 0\)</span> to <span class="math notranslate nohighlight">\(t = 6\)</span> with the average of the left and the right sum.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(t\)</span> (months)</p></th>
+<th class="head"><p>0</p></th>
+<th class="head"><p>2</p></th>
+<th class="head"><p>4</p></th>
+<th class="head"><p>6</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Revenue</p></td>
+<td><p>10</p></td>
+<td><p>12</p></td>
+<td><p>14</p></td>
+<td><p>14</p></td>
+</tr>
+<tr class="row-odd"><td><p>Cost</p></td>
+<td><p>4</p></td>
+<td><p>5</p></td>
+<td><p>8</p></td>
+<td><p>10</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> Read the equilibrium from the graph. Find both kinds of surplus with geometry.</p>
+<p><img alt="A falling demand line from 14 and a rising supply line from 2. They meet at (4, 6)" src="../_images/fig_13_14_lines.png" /></p>
+<p><em>Figure 13.14. The market for Exercise 21. <span class="math notranslate nohighlight">\(x\)</span> is in thousands and the price is in dollars.</em></p>
+</li>
+<li><p><strong>Real data.</strong> Use <span class="math notranslate nohighlight">\(M(t) - E(t) = 445 + 46t\)</span> from Example 13.6.6 to find the total gap of the years 2023, 2024 and 2025. In the data, the gaps of these years are 763, 882 and 921 billion dollars. Compare.</p></li>
+<li><p><strong>Draw.</strong> Sketch the demand <span class="math notranslate nohighlight">\(D(x) = 10 - x\)</span> and the supply <span class="math notranslate nohighlight">\(S(x) = x\)</span>. Shade both kinds of surplus, and find them.</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="24">
+<li><p>The area between <span class="math notranslate nohighlight">\(y = x^2\)</span> and the line <span class="math notranslate nohighlight">\(y = c^2\)</span> is 36, with <span class="math notranslate nohighlight">\(c &gt; 0\)</span>. Find <span class="math notranslate nohighlight">\(c\)</span>.</p></li>
+<li><p><strong>A price limit.</strong> In Exercise 15, a new law says that a book may cost at most $22. Find the number of books the sellers now offer. Find both kinds of surplus for this number of books. How much do buyers and sellers lose together?</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> <span class="math notranslate nohighlight">\(\displaystyle\int_a^b \big(f(x) - g(x)\big)\,dx\)</span></p>
+<p><strong>2.</strong> The price is the same for the same number of items: <span class="math notranslate nohighlight">\(D(x_0) = S(x_0) = p_0\)</span>.</p>
+<p><strong>3.</strong> Above the line <span class="math notranslate nohighlight">\(p = p_0\)</span>, and below the demand curve.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(\int_0^4 (x + 2)\,dx = 8 + 8 = 16\)</span></p>
+<p><strong>5.</strong> They meet at 0 and 1: <span class="math notranslate nohighlight">\(\int_0^1 (x - x^2)\,dx = \frac16\)</span></p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(\int_0^1 (e^x - 1)\,dx = e - 2 \approx 0.72\)</span></p>
+<p><strong>7.</strong> They meet at 0 and 3: <span class="math notranslate nohighlight">\(\int_0^3 (3x - x^2)\,dx = 13.5 - 9 = 4.5\)</span></p>
+<p><strong>8.</strong> They meet at 0 and 4: <span class="math notranslate nohighlight">\(\left[\frac23x^{3/2} - \frac{x^2}{4}\right]_0^4 = \frac{16}{3} - 4 = \frac43\)</span></p>
+<p><strong>9.</strong> They meet at <span class="math notranslate nohighlight">\(-1\)</span> and 1: <span class="math notranslate nohighlight">\(\int_{-1}^1 (2 - 2x^2)\,dx = \frac83\)</span></p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(7 - x = \frac6x\)</span> gives <span class="math notranslate nohighlight">\(x^2 - 7x + 6 = 0\)</span>, so <span class="math notranslate nohighlight">\(x = 1\)</span> and <span class="math notranslate nohighlight">\(x = 6\)</span>: <span class="math notranslate nohighlight">\(\left[7x - \frac{x^2}{2} - 6\ln x\right]_1^6 = 17.5 - 6\ln 6 \approx 6.75\)</span></p>
+<p><strong>11.</strong> They cross at 0. Each part is <span class="math notranslate nohighlight">\(\frac14\)</span>: the area is <span class="math notranslate nohighlight">\(\frac12\)</span>.</p>
+<p><strong>12.</strong> They cross at 1: <span class="math notranslate nohighlight">\(\int_0^1 (1 - x^2)\,dx + \int_1^2 (x^2 - 1)\,dx = \frac23 + \frac43 = 2\)</span></p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (13 to 16)</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(600 - 2x = 400\)</span> gives <span class="math notranslate nohighlight">\(x_0 = 100\)</span>. <span class="math notranslate nohighlight">\(\int_0^{100} (200 - 2x)\,dx = 20{,}000 - 10{,}000 = 10{,}000\)</span> dollars.</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(p_0 = 10 + 0.1(100) = 20\)</span> dollars. <span class="math notranslate nohighlight">\(\int_0^{10} (10 - 0.1x^2)\,dx = 100 - \frac{100}{3} \approx 66.7\)</span> thousand dollars.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(75 - x^2 = 2x + 12\)</span> gives <span class="math notranslate nohighlight">\(x^2 + 2x - 63 = (x - 7)(x + 9) = 0\)</span>, so <span class="math notranslate nohighlight">\(x_0 = 7\)</span> and <span class="math notranslate nohighlight">\(p_0 = 26\)</span> dollars. Consumers: <span class="math notranslate nohighlight">\(\int_0^7 (49 - x^2)\,dx = 343 - \frac{343}{3} \approx 228.7\)</span> thousand dollars. Producers: <span class="math notranslate nohighlight">\(\int_0^7 (14 - 2x)\,dx = 98 - 49 = 49\)</span> thousand dollars.</p>
+<p><strong>16.</strong> <span class="math notranslate nohighlight">\(80 - t^2 = 2t^2 + 5\)</span> gives <span class="math notranslate nohighlight">\(t = 5\)</span> years. <span class="math notranslate nohighlight">\(\int_0^5 (75 - 3t^2)\,dt = 375 - 125 = 250\)</span> million dollars.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
+<p><strong>17.</strong> The top value is still larger than the bottom value. For example, <span class="math notranslate nohighlight">\(-2 - (-5) = 3\)</span>. The difference of the heights is positive.</p>
+<p><strong>18.</strong> The student probably used bottom minus top. If the curves do not cross between the limits, the area is <span class="math notranslate nohighlight">\(4.5\)</span>.</p>
+<p><strong>19.</strong> It grows. The price line moves down, so the area between the demand curve and the line gets higher and also wider. More people buy, and everyone pays less.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
+<p><strong>20.</strong> The gaps are 6, 7, 6 and 4. Left: <span class="math notranslate nohighlight">\((6 + 7 + 6) \cdot 2 = 38\)</span>. Right: <span class="math notranslate nohighlight">\((7 + 6 + 4) \cdot 2 = 34\)</span>. The average is 36 thousand dollars.</p>
+<p><strong>21.</strong> <span class="math notranslate nohighlight">\(x_0 = 4\)</span> and <span class="math notranslate nohighlight">\(p_0 = 6\)</span>. Consumers: <span class="math notranslate nohighlight">\(\frac12 \cdot 4 \cdot 8 = 16\)</span> thousand dollars. Producers: <span class="math notranslate nohighlight">\(\frac12 \cdot 4 \cdot 4 = 8\)</span> thousand dollars.</p>
+<p><strong>22.</strong> 2023 to 2025 go from <span class="math notranslate nohighlight">\(t = 8\)</span> to <span class="math notranslate nohighlight">\(t = 11\)</span>: <span class="math notranslate nohighlight">\(\big[445t + 23t^2\big]_8^{11} = 7678 - 5032 = 2646\)</span> billion dollars. The data give <span class="math notranslate nohighlight">\(763 + 882 + 921 = 2566\)</span> billion. The model is about 3% too high.</p>
+<p><strong>23.</strong> They meet at <span class="math notranslate nohighlight">\((5, 5)\)</span>. Both are triangles with area <span class="math notranslate nohighlight">\(\frac12 \cdot 5 \cdot 5 = 12.5\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (24 and 25)</p>
+<p><strong>24.</strong> <span class="math notranslate nohighlight">\(\displaystyle\int_{-c}^{c} (c^2 - x^2)\,dx = 2c^3 - \frac{2c^3}{3} = \frac{4c^3}{3} = 36\)</span>, so <span class="math notranslate nohighlight">\(c^3 = 27\)</span> and <span class="math notranslate nohighlight">\(c = 3\)</span>.</p>
+<p><strong>25.</strong> <span class="math notranslate nohighlight">\(2x + 12 = 22\)</span> gives <span class="math notranslate nohighlight">\(x = 5\)</span>, so 5 thousand books. Consumers: <span class="math notranslate nohighlight">\(\int_0^5 (75 - x^2 - 22)\,dx = 265 - \frac{125}{3} \approx 223.3\)</span>. Producers: <span class="math notranslate nohighlight">\(\int_0^5 (22 - 2x - 12)\,dx = 50 - 25 = 25\)</span>. Together about 248.3 thousand dollars. Before, it was <span class="math notranslate nohighlight">\(228.7 + 49 = 277.7\)</span>. So together they lose about 29.3 thousand dollars, because 2,000 useful sales do not happen.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>13.6.10 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>The area between two curves is <span class="math notranslate nohighlight">\(\int_a^b (\text{top} - \text{bottom})\,dx\)</span>. Find the limits by solving <span class="math notranslate nohighlight">\(f(x) = g(x)\)</span>, and split the integral if the curves cross. For a rate of income and a rate of cost, this area is the <strong>total profit</strong>. It is largest if you stop when the two rates are equal. In a market with the equilibrium <span class="math notranslate nohighlight">\((x_0, p_0)\)</span>, the <strong>consumers’ surplus</strong> is <span class="math notranslate nohighlight">\(\int_0^{x_0} (D(x) - p_0)\,dx\)</span>, and the <strong>producers’ surplus</strong> is <span class="math notranslate nohighlight">\(\int_0^{x_0} (p_0 - S(x))\,dx\)</span>. Always write the unit: height unit times width unit.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for a classmate: <em>You bought something for less than you were ready to pay. How can you see this in a graph?</em> Use the words <strong>demand</strong>, <strong>equilibrium</strong> and <strong>consumers’ surplus</strong>.</p>
+</div>
+<p><strong>Looking back.</strong> This is the last section of the course. You started with a limit. From the limit came the derivative, which tells you how fast something changes. From the derivative came the best price, the best size and the best time. And with the integral you went back again, from the rate to the total. You can use these ideas for every quantity that changes.</p>
+<p><em>Parallel reading:</em> E-text, Section 13.6 (Applications of Integrals).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch13"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="05-fundamental-theorem.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">13.5 The Fundamental Theorem of Calculus</p>
+      </div>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-area-between-two-curves">13.6.1 The area between two curves</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-the-curves-cross">13.6.2 When the curves cross</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-total-profit">13.6.3 The total profit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-buyers-save-consumers-surplus">13.6.4 What buyers save: consumers’ surplus</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-sellers-gain-producers-surplus">13.6.5 What sellers gain: producers’ surplus</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">13.6.6 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#areas-and-crossing-points-with-the-ti-84">Areas and crossing points with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">13.6.7 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-exports-and-imports">13.6.8 Explore real data: exports and imports</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">13.6.9 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">13.6.10 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

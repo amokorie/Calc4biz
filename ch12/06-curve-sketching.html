@@ -1,0 +1,1371 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>12.6 Curve Sketching &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch12/06-curve-sketching';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="13.1 Antiderivatives" href="../ch13/01-antiderivatives.html" />
+    <link rel="prev" title="12.3 Optimization Applications" href="03-optimization.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch12/06-curve-sketching.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>12.6 Curve Sketching</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-a-good-sketch-shows">12.6.1 What a good sketch shows</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#asymptotes">12.6.2 Asymptotes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-procedure">12.6.3 The procedure</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-polynomial">12.6.4 A polynomial</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-quotient">12.6.5 A quotient</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-exponential-function">12.6.6 An exponential function</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-average-cost">12.6.7 An average cost</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">12.6.8 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-a-sketch-with-the-ti-84">Check a sketch with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">12.6.9 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-inflation">12.6.10 Explore real data: inflation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">12.6.11 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">12.6.12 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="curve-sketching">
+<h1>12.6 Curve Sketching<a class="headerlink" href="#curve-sketching" title="Link to this heading">#</a></h1>
+<p>In January 2021, prices in the United States were 1.4% higher than one year before. In July 2022, they were 8.5% higher. Two years later the number was down to 2.9%. Shoppers saw the change on every shelf of the supermarket.</p>
+<p>A long table of numbers does not show this story well. One good picture does: a rise, a top, a fast fall, and then an almost flat line. This section shows how to draw such a picture from a formula. You need only a few important points and the signs of two derivatives.</p>
+<!-- photo -->
+<figure class="align-default" id="id1">
+<img alt="An aisle in a supermarket with full shelves of household products on both sides" src="../_images/supermarket.jpg" />
+<figcaption>
+<p><span class="caption-number">Fig. 13 </span><span class="caption-text">An aisle in a supermarket in New Orleans. Photo: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Langenstein%27s_Supermarket_Uptown_New_Orleans,_Center_aisle,_March_2021_01.jpg">Infrogmation of New Orleans</a>, <a class="reference external" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<!-- /photo -->
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>12.6.1 What a good sketch shows</p></li>
+<li><p>12.6.2 Asymptotes</p></li>
+<li><p>12.6.3 The procedure</p></li>
+<li><p>12.6.4 A polynomial</p></li>
+<li><p>12.6.5 A quotient</p></li>
+<li><p>12.6.6 An exponential function</p></li>
+<li><p>12.6.7 An average cost</p></li>
+<li><p>12.6.8 Step-by-step calculations</p></li>
+<li><p>12.6.9 Use Python</p></li>
+<li><p>12.6.10 Explore real data: inflation</p></li>
+<li><p>12.6.11 Exercises</p></li>
+<li><p>12.6.12 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>how the signs of <span class="math notranslate nohighlight">\(f'\)</span> and <span class="math notranslate nohighlight">\(f''\)</span> together give the shape of a graph;</p></li>
+<li><p>what an asymptote says about the long run.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>find intercepts and asymptotes;</p></li>
+<li><p>put the information about <span class="math notranslate nohighlight">\(f'\)</span> and <span class="math notranslate nohighlight">\(f''\)</span> into one table;</p></li>
+<li><p>sketch polynomials, quotients and exponential functions by hand;</p></li>
+<li><p>check a sketch with a calculator or with Python.</p></li>
+</ul>
+</div>
+<section id="what-a-good-sketch-shows">
+<h2>12.6.1 What a good sketch shows<a class="headerlink" href="#what-a-good-sketch-shows" title="Link to this heading">#</a></h2>
+<p>A sketch does not need many points. It needs the right ones: where the graph crosses the axes, where it turns, where its bend changes, and what it does far to the left and to the right. Between these points there are only four possible pieces.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(f'' &gt; 0\)</span> (concave up)</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(f'' &lt; 0\)</span> (concave down)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(f' &gt; 0\)</span> (rising)</p></td>
+<td><p>rises faster and faster</p></td>
+<td><p>rises more and more slowly</p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(f' &lt; 0\)</span> (falling)</p></td>
+<td><p>falls more and more slowly</p></td>
+<td><p>falls faster and faster</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Look at Figure 12.5 again. It shows these four pieces.</p>
+</section>
+<section id="asymptotes">
+<h2>12.6.2 Asymptotes<a class="headerlink" href="#asymptotes" title="Link to this heading">#</a></h2>
+<p>An <strong>asymptote</strong> is a line that the graph comes close to. You found these limits in Sections 11.1 and 11.2.</p>
+<div class="admonition-definition-12-6-1-asymptotes admonition">
+<p class="admonition-title">Definition 12.6.1 (Asymptotes)</p>
+<ul class="simple">
+<li><p>The line <span class="math notranslate nohighlight">\(x = a\)</span> is a <strong>vertical asymptote</strong> if <span class="math notranslate nohighlight">\(f(x)\)</span> grows without limit, up or down, as <span class="math notranslate nohighlight">\(x\)</span> approaches <span class="math notranslate nohighlight">\(a\)</span> from the left or from the right.</p></li>
+<li><p>The line <span class="math notranslate nohighlight">\(y = L\)</span> is a <strong>horizontal asymptote</strong> if <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to \infty} f(x) = L\)</span> or <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -\infty} f(x) = L\)</span>.</p></li>
+</ul>
+</div>
+<p><strong>How to find them.</strong> For a quotient, look for numbers where the bottom is 0 and the top is not 0. They give vertical asymptotes. For horizontal asymptotes, divide the top and the bottom by the highest power of <span class="math notranslate nohighlight">\(x\)</span> in the bottom.</p>
+<p><strong>Example 12.6.1.</strong> Find the asymptotes of <span class="math notranslate nohighlight">\(f(x) = \dfrac{2x}{x - 1}\)</span>.</p>
+<p><em>Solution.</em> The bottom is 0 at <span class="math notranslate nohighlight">\(x = 1\)</span>, and the top is 2 there. So <span class="math notranslate nohighlight">\(x = 1\)</span> is a vertical asymptote. For large <span class="math notranslate nohighlight">\(x\)</span>,</p>
+<div class="math notranslate nohighlight">
+\[\frac{2x}{x - 1} = \frac{2}{1 - \frac1x} \to \frac{2}{1 - 0} = 2.\]</div>
+<p>So <span class="math notranslate nohighlight">\(y = 2\)</span> is a horizontal asymptote, on both sides.</p>
+<p><strong>Quick Check 1.</strong> Find the asymptotes of <span class="math notranslate nohighlight">\(f(x) = \dfrac{5x + 1}{x + 3}\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p>Vertical: <span class="math notranslate nohighlight">\(x = -3\)</span> (the top is <span class="math notranslate nohighlight">\(-14\)</span> there). Horizontal: <span class="math notranslate nohighlight">\(y = 5\)</span>.</p>
+</div>
+</section>
+<section id="the-procedure">
+<h2>12.6.3 The procedure<a class="headerlink" href="#the-procedure" title="Link to this heading">#</a></h2>
+<div class="admonition-method-12-6-2-sketch-a-graph admonition">
+<p class="admonition-title">Method 12.6.2 (Sketch a graph)</p>
+<ol class="arabic simple">
+<li><p><strong>Domain and intercepts.</strong> Which <span class="math notranslate nohighlight">\(x\)</span> are allowed? Find <span class="math notranslate nohighlight">\(f(0)\)</span>, and solve <span class="math notranslate nohighlight">\(f(x) = 0\)</span> if it is easy.</p></li>
+<li><p><strong>Asymptotes</strong> and the behavior far to the left and right.</p></li>
+<li><p><strong>First derivative.</strong> Find the critical numbers.</p></li>
+<li><p><strong>Second derivative.</strong> Find where <span class="math notranslate nohighlight">\(f''(x) = 0\)</span> or does not exist.</p></li>
+<li><p><strong>One table.</strong> Put all these numbers in order. Between them, write the signs of <span class="math notranslate nohighlight">\(f'\)</span> and <span class="math notranslate nohighlight">\(f''\)</span> and the shape.</p></li>
+<li><p><strong>Plot and connect.</strong> Draw the asymptotes and the important points. Then connect them with the shapes from the table.</p></li>
+</ol>
+</div>
+</section>
+<section id="a-polynomial">
+<h2>12.6.4 A polynomial<a class="headerlink" href="#a-polynomial" title="Link to this heading">#</a></h2>
+<p><strong>Example 12.6.2.</strong> Sketch <span class="math notranslate nohighlight">\(f(x) = x^4 - 4x^3\)</span>.</p>
+<p><em>Solution.</em></p>
+<ol class="arabic simple">
+<li><p>All <span class="math notranslate nohighlight">\(x\)</span> are allowed. <span class="math notranslate nohighlight">\(f(0) = 0\)</span>. From <span class="math notranslate nohighlight">\(x^3(x - 4) = 0\)</span>, the graph crosses the <span class="math notranslate nohighlight">\(x\)</span>-axis at 0 and 4.</p></li>
+<li><p>A polynomial has no asymptotes. For large <span class="math notranslate nohighlight">\(x\)</span> to the left and to the right, <span class="math notranslate nohighlight">\(x^4\)</span> is the largest part, so the graph goes up on both sides.</p></li>
+<li><p><span class="math notranslate nohighlight">\(f'(x) = 4x^3 - 12x^2 = 4x^2(x - 3)\)</span>. Critical numbers: 0 and 3.</p></li>
+<li><p><span class="math notranslate nohighlight">\(f''(x) = 12x^2 - 24x = 12x(x - 2)\)</span>. It is 0 at 0 and 2.</p></li>
+<li><p>The numbers 0, 2 and 3 give four intervals.</p></li>
+</ol>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Interval</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &lt; 0\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0 &lt; x &lt; 2\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(2 &lt; x &lt; 3\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &gt; 3\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Sign of <span class="math notranslate nohighlight">\(f'\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Sign of <span class="math notranslate nohighlight">\(f''\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Shape</p></td>
+<td><p>falling, concave up</p></td>
+<td><p>falling, concave down</p></td>
+<td><p>falling, concave up</p></td>
+<td><p>rising, concave up</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ol class="arabic simple" start="6">
+<li><p>The points: <span class="math notranslate nohighlight">\(f(0) = 0\)</span> is an inflection point with a horizontal tangent. <span class="math notranslate nohighlight">\(f(2) = 16 - 32 = -16\)</span> is an inflection point. <span class="math notranslate nohighlight">\(f(3) = 81 - 108 = -27\)</span> is a local minimum.</p></li>
+</ol>
+<p><img alt="The graph of x to the fourth minus 4 x cubed. It falls, is flat at the origin, falls to its lowest point at (3, -27), and rises through (4, 0)" src="../_images/fig_12_10_polynomial.png" /></p>
+<p><em>Figure 12.10. The sketch of <span class="math notranslate nohighlight">\(f(x) = x^4 - 4x^3\)</span>. Each color is one column of the table. The white points are the inflection points.</em></p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Drawing a turn at every critical number.</strong> At <span class="math notranslate nohighlight">\(x = 0\)</span> the graph is flat, but it goes on falling.</p>
+<p><strong>Mixing up the two sign rows.</strong> The first row says up or down. The second row says the bend.</p>
+<p><strong>Forgetting the scale.</strong> The <span class="math notranslate nohighlight">\(y\)</span>-axis of this graph needs to go down to <span class="math notranslate nohighlight">\(-27\)</span>. Find the heights before you draw the axes.</p>
+</div>
+</section>
+<section id="a-quotient">
+<h2>12.6.5 A quotient<a class="headerlink" href="#a-quotient" title="Link to this heading">#</a></h2>
+<p><strong>Example 12.6.3.</strong> Sketch <span class="math notranslate nohighlight">\(f(x) = \dfrac{2x}{x - 1}\)</span>.</p>
+<p><em>Solution.</em></p>
+<ol class="arabic">
+<li><p>All <span class="math notranslate nohighlight">\(x\)</span> except 1. <span class="math notranslate nohighlight">\(f(0) = 0\)</span>, and this is the only intercept.</p></li>
+<li><p>By Example 12.6.1, the asymptotes are <span class="math notranslate nohighlight">\(x = 1\)</span> and <span class="math notranslate nohighlight">\(y = 2\)</span>.</p></li>
+<li><p>By the quotient rule,</p>
+<div class="math notranslate nohighlight">
+\[f'(x) = \frac{(x - 1) \cdot 2 - 2x \cdot 1}{(x - 1)^2} = \frac{-2}{(x - 1)^2}.\]</div>
+<p>It is never 0, and it is always negative.</p>
+</li>
+<li><p><span class="math notranslate nohighlight">\(f'(x) = -2(x - 1)^{-2}\)</span>, so <span class="math notranslate nohighlight">\(f''(x) = 4(x - 1)^{-3} = \dfrac{4}{(x - 1)^3}\)</span>. It is never 0.</p></li>
+<li><p>The number 1 is not in the domain, but it belongs in the table.</p></li>
+</ol>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Interval</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &lt; 1\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &gt; 1\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Sign of <span class="math notranslate nohighlight">\(f'\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Sign of <span class="math notranslate nohighlight">\(f''\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Shape</p></td>
+<td><p>falling, concave down</p></td>
+<td><p>falling, concave up</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ol class="arabic simple" start="6">
+<li><p>There are no turning points and no inflection points. Two more points help: <span class="math notranslate nohighlight">\(f(2) = 4\)</span> and <span class="math notranslate nohighlight">\(f(3) = 3\)</span>.</p></li>
+</ol>
+<p><img alt="The graph of the quotient has two branches. The left branch falls from the line y = 2 through the origin and down along x = 1. The right branch falls from high up along x = 1 to the line y = 2" src="../_images/fig_12_11_quotient.png" /></p>
+<p><em>Figure 12.11. The sketch of <span class="math notranslate nohighlight">\(f(x) = \dfrac{2x}{x - 1}\)</span> with its asymptotes.</em></p>
+<p>The concavity changes at <span class="math notranslate nohighlight">\(x = 1\)</span>. But this is not an inflection point, because there is no point of the graph at <span class="math notranslate nohighlight">\(x = 1\)</span>.</p>
+<p><strong>Quick Check 2.</strong> A graph has <span class="math notranslate nohighlight">\(f' &lt; 0\)</span> and <span class="math notranslate nohighlight">\(f'' &gt; 0\)</span> for all <span class="math notranslate nohighlight">\(x &gt; 5\)</span>. Describe its shape there.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p>It falls, but more and more slowly.</p>
+</div>
+</section>
+<section id="an-exponential-function">
+<h2>12.6.6 An exponential function<a class="headerlink" href="#an-exponential-function" title="Link to this heading">#</a></h2>
+<p><strong>Example 12.6.4.</strong> Sketch <span class="math notranslate nohighlight">\(f(x) = x^2 e^{-x}\)</span>.</p>
+<p><em>Solution.</em></p>
+<ol class="arabic simple">
+<li><p>All <span class="math notranslate nohighlight">\(x\)</span> are allowed. <span class="math notranslate nohighlight">\(f(0) = 0\)</span> is the only intercept, because <span class="math notranslate nohighlight">\(e^{-x}\)</span> is never 0. All other values are positive.</p></li>
+<li><p>For large <span class="math notranslate nohighlight">\(x\)</span> to the right, <span class="math notranslate nohighlight">\(e^{-x}\)</span> goes to 0 faster than <span class="math notranslate nohighlight">\(x^2\)</span> grows. So <span class="math notranslate nohighlight">\(y = 0\)</span> is a horizontal asymptote on the right. To the left, the graph goes up without limit.</p></li>
+<li><p><span class="math notranslate nohighlight">\(f'(x) = 2x e^{-x} - x^2 e^{-x} = x(2 - x)e^{-x}\)</span>. Critical numbers: 0 and 2.</p></li>
+<li><p><span class="math notranslate nohighlight">\(f''(x) = (x^2 - 4x + 2)e^{-x}\)</span>. By the quadratic formula it is 0 at <span class="math notranslate nohighlight">\(x = 2 \pm \sqrt2\)</span>, about 0.59 and 3.41.</p></li>
+<li><p>Four numbers give five intervals.</p></li>
+</ol>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Interval</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &lt; 0\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0\)</span> to <span class="math notranslate nohighlight">\(0.59\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0.59\)</span> to <span class="math notranslate nohighlight">\(2\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(2\)</span> to <span class="math notranslate nohighlight">\(3.41\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &gt; 3.41\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Sign of <span class="math notranslate nohighlight">\(f'\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Sign of <span class="math notranslate nohighlight">\(f''\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ol class="arabic simple" start="6">
+<li><p>Local minimum <span class="math notranslate nohighlight">\((0, 0)\)</span>, local maximum <span class="math notranslate nohighlight">\((2, 4e^{-2})\)</span>, about <span class="math notranslate nohighlight">\((2, 0.54)\)</span>. The inflection points are about <span class="math notranslate nohighlight">\((0.59, 0.19)\)</span> and <span class="math notranslate nohighlight">\((3.41, 0.38)\)</span>.</p></li>
+</ol>
+<p><img alt="The graph falls to the origin, rises to a top at x = 2, and falls slowly toward the x-axis. Two inflection points are marked" src="../_images/fig_12_12_exponential.png" /></p>
+<p><em>Figure 12.12. The sketch of <span class="math notranslate nohighlight">\(f(x) = x^2 e^{-x}\)</span>. The white points are the inflection points.</em></p>
+<p>This shape, a fast rise and then a slow fall toward a line, is common in real data: the medicine in the blood, the sales of a new song, or the inflation in Section 12.6.10.</p>
+</section>
+<section id="an-average-cost">
+<h2>12.6.7 An average cost<a class="headerlink" href="#an-average-cost" title="Link to this heading">#</a></h2>
+<p><strong>Example 12.6.5.</strong> The cost of <span class="math notranslate nohighlight">\(x\)</span> chairs is <span class="math notranslate nohighlight">\(C(x) = 0.1x^2 + 5x + 90\)</span> dollars. (The numbers are made up.) Sketch the average cost for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>.</p>
+<p><em>Solution.</em></p>
+<ol class="arabic simple">
+<li><p><span class="math notranslate nohighlight">\(\bar C(x) = \dfrac{C(x)}{x} = 0.1x + 5 + \dfrac{90}{x}\)</span>, for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>. All values are positive, so there are no intercepts.</p></li>
+<li><p>Near <span class="math notranslate nohighlight">\(x = 0\)</span>, <span class="math notranslate nohighlight">\(\dfrac{90}{x}\)</span> grows without limit: <span class="math notranslate nohighlight">\(x = 0\)</span> is a vertical asymptote. For large <span class="math notranslate nohighlight">\(x\)</span>, <span class="math notranslate nohighlight">\(\dfrac{90}{x}\)</span> is almost 0. So the graph comes close to the line <span class="math notranslate nohighlight">\(y = 0.1x + 5\)</span>. A line like this one is called an <strong>oblique asymptote</strong>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(\bar C'(x) = 0.1 - \dfrac{90}{x^2}\)</span> is 0 when <span class="math notranslate nohighlight">\(x^2 = 900\)</span>, so <span class="math notranslate nohighlight">\(x = 30\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(\bar C''(x) = \dfrac{180}{x^3}\)</span> is always positive for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>.</p></li>
+<li><p>The graph falls until 30 and rises after it. It is always concave up.</p></li>
+<li><p>The lowest point is <span class="math notranslate nohighlight">\(\bar C(30) = 3 + 5 + 3 = 11\)</span> dollars per chair.</p></li>
+</ol>
+<p><img alt="The average cost falls steeply, has its lowest point at (30, 11), and rises slowly toward a slanted dashed line" src="../_images/fig_12_13_average.png" /></p>
+<p><em>Figure 12.13. The average cost per chair. The dashed line is <span class="math notranslate nohighlight">\(y = 0.1x + 5\)</span>.</em></p>
+<p><strong>What it says.</strong> For a few chairs, the fixed cost of $90 makes each chair expensive. For many chairs, the fixed cost hardly matters, but the additional cost of each chair grows.</p>
+<p><strong>Quick Check 3.</strong> What is the horizontal asymptote of <span class="math notranslate nohighlight">\(\bar C(x) = 8 + \dfrac{400}{x}\)</span>? What does it mean?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p><span class="math notranslate nohighlight">\(y = 8\)</span>. If the company makes very many items, the average cost comes close to $8 per item.</p>
+</div>
+</section>
+<section id="step-by-step-calculations">
+<h2>12.6.8 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (Polynomial).</strong> Find what you need to sketch <span class="math notranslate nohighlight">\(f(x) = 3x^2 - x^3\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Intercepts.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x^2(3 - x) = 0\)</span>: <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(x = 3\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Far away.</p></td>
+<td><p>Up on the left, down on the right</p></td>
+</tr>
+<tr class="row-even"><td><p>3. First derivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = 6x - 3x^2 = 3x(2 - x)\)</span>, zero at 0 and 2</p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Second derivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f''(x) = 6 - 6x\)</span>, zero at 1</p></td>
+</tr>
+<tr class="row-even"><td><p>5. Signs of <span class="math notranslate nohighlight">\(f'\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span> before 0, <span class="math notranslate nohighlight">\(+\)</span> between, <span class="math notranslate nohighlight">\(-\)</span> after 2</p></td>
+</tr>
+<tr class="row-odd"><td><p>6. Signs of <span class="math notranslate nohighlight">\(f''\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span> before 1, <span class="math notranslate nohighlight">\(-\)</span> after 1</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Points</strong></p></td>
+<td><p>Minimum <span class="math notranslate nohighlight">\((0, 0)\)</span>, inflection point <span class="math notranslate nohighlight">\((1, 2)\)</span>, maximum <span class="math notranslate nohighlight">\((2, 4)\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (Quotient).</strong> Find what you need to sketch <span class="math notranslate nohighlight">\(f(x) = \dfrac{3x}{x + 2}\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Domain and intercept.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x \neq -2\)</span>, intercept <span class="math notranslate nohighlight">\((0, 0)\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Asymptotes.</p></td>
+<td><p><span class="math notranslate nohighlight">\(x = -2\)</span> and <span class="math notranslate nohighlight">\(y = 3\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. First derivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = \dfrac{6}{(x + 2)^2}\)</span>, always positive</p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Second derivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f''(x) = -\dfrac{12}{(x + 2)^3}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>5. Signs of <span class="math notranslate nohighlight">\(f''\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span> for <span class="math notranslate nohighlight">\(x &lt; -2\)</span>, <span class="math notranslate nohighlight">\(-\)</span> for <span class="math notranslate nohighlight">\(x &gt; -2\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Shape</strong></p></td>
+<td><p>Left of <span class="math notranslate nohighlight">\(-2\)</span>: rising, concave up. Right of <span class="math notranslate nohighlight">\(-2\)</span>: rising, concave down</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (Exponential).</strong> Find what you need to sketch <span class="math notranslate nohighlight">\(f(x) = x e^{-0.5x}\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Intercept.</p></td>
+<td><p><span class="math notranslate nohighlight">\((0, 0)\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Asymptote.</p></td>
+<td><p><span class="math notranslate nohighlight">\(y = 0\)</span> on the right</p></td>
+</tr>
+<tr class="row-even"><td><p>3. First derivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = (1 - 0.5x)e^{-0.5x}\)</span>, zero at 2</p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Second derivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f''(x) = (0.25x - 1)e^{-0.5x}\)</span>, zero at 4</p></td>
+</tr>
+<tr class="row-even"><td><p>5. Signs.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'\)</span>: <span class="math notranslate nohighlight">\(+\)</span> then <span class="math notranslate nohighlight">\(-\)</span>. <span class="math notranslate nohighlight">\(f''\)</span>: <span class="math notranslate nohighlight">\(-\)</span> then <span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Points</strong></p></td>
+<td><p>Maximum <span class="math notranslate nohighlight">\((2, 2e^{-1})\)</span>, about <span class="math notranslate nohighlight">\((2, 0.74)\)</span>. Inflection point <span class="math notranslate nohighlight">\((4, 4e^{-2})\)</span>, about <span class="math notranslate nohighlight">\((4, 0.54)\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 4 (A bell shape).</strong> Find what you need to sketch <span class="math notranslate nohighlight">\(f(x) = \dfrac{12}{x^2 + 3}\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Domain and intercept.</p></td>
+<td><p>All <span class="math notranslate nohighlight">\(x\)</span>, because <span class="math notranslate nohighlight">\(x^2 + 3 &gt; 0\)</span>. <span class="math notranslate nohighlight">\(f(0) = 4\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Asymptote.</p></td>
+<td><p><span class="math notranslate nohighlight">\(y = 0\)</span> on both sides</p></td>
+</tr>
+<tr class="row-even"><td><p>3. First derivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'(x) = \dfrac{-24x}{(x^2 + 3)^2}\)</span>, zero at 0</p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Second derivative.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f''(x) = \dfrac{72(x^2 - 1)}{(x^2 + 3)^3}\)</span>, zero at <span class="math notranslate nohighlight">\(-1\)</span> and 1</p></td>
+</tr>
+<tr class="row-even"><td><p>5. Signs.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f'\)</span>: <span class="math notranslate nohighlight">\(+\)</span> then <span class="math notranslate nohighlight">\(-\)</span>. <span class="math notranslate nohighlight">\(f''\)</span>: <span class="math notranslate nohighlight">\(+\)</span>, <span class="math notranslate nohighlight">\(-\)</span>, <span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Points</strong></p></td>
+<td><p>Maximum <span class="math notranslate nohighlight">\((0, 4)\)</span>, inflection points <span class="math notranslate nohighlight">\((-1, 3)\)</span> and <span class="math notranslate nohighlight">\((1, 3)\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="check-a-sketch-with-the-ti-84">
+<h3>Check a sketch with the TI-84<a class="headerlink" href="#check-a-sketch-with-the-ti-84" title="Link to this heading">#</a></h3>
+<p>Check Step-by-step 1.</p>
+<ol class="arabic simple">
+<li><p>Press <kbd>y=</kbd> and enter <code class="docutils literal notranslate"><span class="pre">3X²-X³</span></code> in <code class="docutils literal notranslate"><span class="pre">Y1</span></code>.</p></li>
+<li><p>Press <kbd>window</kbd>. Set <code class="docutils literal notranslate"><span class="pre">Xmin=-2</span></code>, <code class="docutils literal notranslate"><span class="pre">Xmax=4</span></code>, <code class="docutils literal notranslate"><span class="pre">Ymin=-10</span></code>, <code class="docutils literal notranslate"><span class="pre">Ymax=10</span></code>. Your important points must fit in the window.</p></li>
+<li><p>Press <kbd>graph</kbd> and compare the shape with your sketch.</p></li>
+<li><p>Press <kbd>2nd</kbd> <kbd>graph</kbd> for a table of values. Check the heights 0, 2 and 4.</p></li>
+</ol>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Only a piece of the graph</p></td>
+<td><p>The window does not fit</p></td>
+<td><p>Choose the window from your important points</p></td>
+</tr>
+<tr class="row-odd"><td><p>A vertical line at an asymptote</p></td>
+<td><p>The calculator connects the two branches</p></td>
+<td><p>It is not part of the graph. Draw the asymptote as a dashed line</p></td>
+</tr>
+<tr class="row-even"><td><p>A wrong curve for a quotient</p></td>
+<td><p>Parentheses are missing: <code class="docutils literal notranslate"><span class="pre">2X/X-1</span></code></p></td>
+<td><p>Enter <code class="docutils literal notranslate"><span class="pre">2X/(X-1)</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR</span></code> in the table</p></td>
+<td><p>The number is not in the domain</p></td>
+<td><p>This is right. Leave a gap in your sketch</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>12.6.9 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/df3eac5e59c31c6f51ad1c7c6ef4e187/Section_12.6_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_12.6_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (All the important numbers).</strong> This block collects the information for Example 12.6.2.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">diff</span><span class="p">,</span> <span class="n">factor</span><span class="p">,</span> <span class="n">solve</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">real</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">f</span> <span class="o">=</span> <span class="n">x</span><span class="o">**</span><span class="mi">4</span> <span class="o">-</span> <span class="mi">4</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">3</span>                        <span class="c1"># CHANGE the function</span>
+
+<span class="n">first</span><span class="p">,</span> <span class="n">second</span> <span class="o">=</span> <span class="n">factor</span><span class="p">(</span><span class="n">diff</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">)),</span> <span class="n">factor</span><span class="p">(</span><span class="n">diff</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"f'(x)  ="</span><span class="p">,</span> <span class="n">first</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"f''(x) ="</span><span class="p">,</span> <span class="n">second</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"crosses the x-axis at"</span><span class="p">,</span> <span class="n">solve</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">))</span>
+<span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">solve</span><span class="p">(</span><span class="n">first</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"flat point:          (</span><span class="si">{</span><span class="n">c</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="n">f</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">)</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">solve</span><span class="p">(</span><span class="n">second</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"f'' = 0, check sign: (</span><span class="si">{</span><span class="n">c</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="n">f</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">)</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>f'(x)  = 4*x**2*(x - 3)
+f''(x) = 12*x*(x - 2)
+crosses the x-axis at [0, 4]
+flat point:          (0, 0)
+flat point:          (3, -27)
+f'' = 0, check sign: (0, 0)
+f'' = 0, check sign: (2, -16)
+</pre></div>
+</div>
+<p><em>Read it:</em> these are steps 1, 3 and 4 of the procedure. The signs between the numbers are still your work, or the work of the next block.</p>
+<p><strong>Python Example 2 (The table of signs).</strong> This block does step 5 for any list of important numbers.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">diff</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">real</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">f</span> <span class="o">=</span> <span class="n">x</span><span class="o">**</span><span class="mi">4</span> <span class="o">-</span> <span class="mi">4</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">3</span>                        <span class="c1"># CHANGE the function</span>
+<span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span>                      <span class="c1"># CHANGE the important numbers, in order</span>
+
+<span class="n">first</span><span class="p">,</span> <span class="n">second</span> <span class="o">=</span> <span class="n">diff</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">),</span> <span class="n">diff</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="n">tests</span> <span class="o">=</span> <span class="p">[</span><span class="n">numbers</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="p">[(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">numbers</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">numbers</span><span class="p">[</span><span class="mi">1</span><span class="p">:])]</span>
+<span class="n">tests</span> <span class="o">=</span> <span class="n">tests</span> <span class="o">+</span> <span class="p">[</span><span class="n">numbers</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span>        <span class="c1"># one test number for each interval</span>
+<span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">tests</span><span class="p">:</span>
+    <span class="n">s1</span> <span class="o">=</span> <span class="s2">"rising "</span> <span class="k">if</span> <span class="n">first</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">t</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="s2">"falling"</span>
+    <span class="n">s2</span> <span class="o">=</span> <span class="s2">"concave up"</span> <span class="k">if</span> <span class="n">second</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">t</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="s2">"concave down"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"near x = </span><span class="si">{</span><span class="n">t</span><span class="si">:</span><span class="s2">4.1f</span><span class="si">}</span><span class="s2">:  </span><span class="si">{</span><span class="n">s1</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">s2</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>near x = -1.0:  falling  concave up
+near x =  1.0:  falling  concave down
+near x =  2.5:  falling  concave up
+near x =  4.0:  rising   concave up
+</pre></div>
+</div>
+<p><em>Read it:</em> compare the four lines with the last row of the table in Example 12.6.2.</p>
+<p><strong>Python Example 3 (Draw with asymptotes).</strong> This block draws Example 12.6.3 and leaves a gap at the vertical asymptote.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="mi">2</span><span class="o">*</span><span class="n">x</span> <span class="o">/</span> <span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>                 <span class="c1"># CHANGE the function</span>
+
+<span class="n">gap</span> <span class="o">=</span> <span class="mi">1</span>                                  <span class="c1"># CHANGE the vertical asymptote</span>
+<span class="n">level</span> <span class="o">=</span> <span class="mi">2</span>                                <span class="c1"># CHANGE the horizontal asymptote</span>
+
+<span class="n">left</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="n">gap</span> <span class="o">-</span> <span class="mi">6</span><span class="p">,</span> <span class="n">gap</span> <span class="o">-</span> <span class="mf">0.05</span><span class="p">,</span> <span class="mi">400</span><span class="p">)</span>
+<span class="n">right</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="n">gap</span> <span class="o">+</span> <span class="mf">0.05</span><span class="p">,</span> <span class="n">gap</span> <span class="o">+</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">400</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">left</span><span class="p">,</span> <span class="n">f</span><span class="p">(</span><span class="n">left</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">right</span><span class="p">,</span> <span class="n">f</span><span class="p">(</span><span class="n">right</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span><span class="n">gap</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="n">level</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylim</span><span class="p">(</span><span class="o">-</span><span class="mi">10</span><span class="p">,</span> <span class="mi">14</span><span class="p">)</span>                        <span class="c1"># CHANGE the window</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"f(x)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<p><img alt="Python graph of the two branches of the quotient, with dashed lines at x = 1 and y = 2" src="../_images/py_12_6_3.png" /></p>
+<p><em>Read it:</em> the two branches are drawn separately. So Python does not connect them with a false line.</p>
+<p><strong>Try it.</strong> In Python Example 3, change the function to <code class="docutils literal notranslate"><span class="pre">3*x</span> <span class="pre">/</span> <span class="pre">(x</span> <span class="pre">+</span> <span class="pre">2)</span></code>. Which other two lines must change?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p><code class="docutils literal notranslate"><span class="pre">gap</span> <span class="pre">=</span> <span class="pre">-2</span></code> and <code class="docutils literal notranslate"><span class="pre">level</span> <span class="pre">=</span> <span class="pre">3</span></code>, the asymptotes from Step-by-step 2.</p>
+</div>
+</section>
+<section id="explore-real-data-inflation">
+<h2>12.6.10 Explore real data: inflation<a class="headerlink" href="#explore-real-data-inflation" title="Link to this heading">#</a></h2>
+<p><strong>Inflation</strong> is the rate at which prices rise. The table shows how much higher U.S. consumer prices were than one year before.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Month</p></th>
+<th class="head"><p>Jan 2021</p></th>
+<th class="head"><p>Jul 2021</p></th>
+<th class="head"><p>Jan 2022</p></th>
+<th class="head"><p>Jul 2022</p></th>
+<th class="head"><p>Jan 2023</p></th>
+<th class="head"><p>Jul 2023</p></th>
+<th class="head"><p>Jan 2024</p></th>
+<th class="head"><p>Jul 2024</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(t\)</span> (years)</p></td>
+<td><p>0</p></td>
+<td><p>0.5</p></td>
+<td><p>1</p></td>
+<td><p>1.5</p></td>
+<td><p>2</p></td>
+<td><p>2.5</p></td>
+<td><p>3</p></td>
+<td><p>3.5</p></td>
+</tr>
+<tr class="row-odd"><td><p>Inflation (%)</p></td>
+<td><p>1.4</p></td>
+<td><p>5.2</p></td>
+<td><p>7.6</p></td>
+<td><p>8.5</p></td>
+<td><p>6.3</p></td>
+<td><p>3.3</p></td>
+<td><p>3.1</p></td>
+<td><p>2.9</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The shape is like Figure 12.12: a fast rise, and then a slow fall toward a line. A computer fitted this model:</p>
+<div class="math notranslate nohighlight">
+\[I(t) = 1.62 + 35.9t^2 e^{-1.73t} \quad \text{percent, for } t \ge 0.\]</div>
+<p><strong>Example 12.6.6 (Sketch the inflation).</strong> Find what you need to sketch <span class="math notranslate nohighlight">\(I(t)\)</span>, and explain it.</p>
+<p><em>Solution.</em></p>
+<ol class="arabic simple">
+<li><p><span class="math notranslate nohighlight">\(I(0) = 1.62\)</span>.</p></li>
+<li><p>For large <span class="math notranslate nohighlight">\(t\)</span>, the second part goes to 0. So <span class="math notranslate nohighlight">\(y = 1.62\)</span> is a horizontal asymptote.</p></li>
+<li><p>By the product rule, <span class="math notranslate nohighlight">\(I'(t) = 35.9t e^{-1.73t}(2 - 1.73t)\)</span>. It is 0 at <span class="math notranslate nohighlight">\(t = 0\)</span> and at <span class="math notranslate nohighlight">\(t = \dfrac{2}{1.73} \approx 1.16\)</span>. The sign changes from <span class="math notranslate nohighlight">\(+\)</span> to <span class="math notranslate nohighlight">\(-\)</span>: a local maximum. <span class="math notranslate nohighlight">\(I(1.16) \approx 8.1\)</span> percent, near March 2022.</p></li>
+<li><p><span class="math notranslate nohighlight">\(I''(t) = 35.9e^{-1.73t}(2.9929t^2 - 6.92t + 2)\)</span>. By the quadratic formula it is 0 at <span class="math notranslate nohighlight">\(t \approx 0.34\)</span> and <span class="math notranslate nohighlight">\(t \approx 1.97\)</span>.</p></li>
+</ol>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Interval</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0\)</span> to <span class="math notranslate nohighlight">\(0.34\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0.34\)</span> to <span class="math notranslate nohighlight">\(1.16\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(1.16\)</span> to <span class="math notranslate nohighlight">\(1.97\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(t &gt; 1.97\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Sign of <span class="math notranslate nohighlight">\(I'\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Sign of <span class="math notranslate nohighlight">\(I''\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>Inflation is</p></td>
+<td><p>rising faster and faster</p></td>
+<td><p>rising more slowly</p></td>
+<td><p>falling faster and faster</p></td>
+<td><p>falling more slowly</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Inflation rose fastest around May 2021, and it fell fastest around the end of 2022.</p>
+<p><strong>What the model does and does not say.</strong> The model shows the shape, but it is up to about 1.3 percentage points away from the data. Its top is a little too early and too low: in the monthly data, the highest value is 9.0% in June 2022. It also says that inflation goes back to 1.62% and stays there. No formula can promise this.</p>
+<p><strong>A common mistake in the news.</strong> After 2022, <em>inflation</em> fell. But <em>prices</em> did not fall. Inflation is the rate of change of prices, and it was still positive. So prices went on rising, only more slowly.</p>
+<p><strong>Python Example 4 (Fit and sketch).</strong> This block fits the model and marks the important points.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.optimize</span><span class="w"> </span><span class="kn">import</span> <span class="n">curve_fit</span>
+
+<span class="c1"># U.S. inflation in percent: January, April, July, October, 2021 to 2024 (CPIAUCSL, FRED)</span>
+<span class="n">inflation</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">1.4</span><span class="p">,</span> <span class="mf">4.1</span><span class="p">,</span> <span class="mf">5.2</span><span class="p">,</span> <span class="mf">6.2</span><span class="p">,</span> <span class="mf">7.6</span><span class="p">,</span> <span class="mf">8.2</span><span class="p">,</span> <span class="mf">8.5</span><span class="p">,</span> <span class="mf">7.8</span><span class="p">,</span>
+                      <span class="mf">6.3</span><span class="p">,</span> <span class="mf">5.0</span><span class="p">,</span> <span class="mf">3.3</span><span class="p">,</span> <span class="mf">3.3</span><span class="p">,</span> <span class="mf">3.1</span><span class="p">,</span> <span class="mf">3.4</span><span class="p">,</span> <span class="mf">2.9</span><span class="p">,</span> <span class="mf">2.6</span><span class="p">])</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">16</span><span class="p">)</span> <span class="o">/</span> <span class="mi">4</span>                    <span class="c1"># years after January 2021</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">model</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">A</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">c</span> <span class="o">+</span> <span class="n">A</span> <span class="o">*</span> <span class="n">t</span><span class="o">**</span><span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">k</span> <span class="o">*</span> <span class="n">t</span><span class="p">)</span>
+
+<span class="p">(</span><span class="n">c</span><span class="p">,</span> <span class="n">A</span><span class="p">,</span> <span class="n">k</span><span class="p">),</span> <span class="n">_</span> <span class="o">=</span> <span class="n">curve_fit</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">t</span><span class="p">,</span> <span class="n">inflation</span><span class="p">,</span> <span class="n">p0</span><span class="o">=</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mf">1.5</span><span class="p">))</span>      <span class="c1"># p0 = first guess</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"I(t) = </span><span class="si">{</span><span class="n">c</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> + </span><span class="si">{</span><span class="n">A</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> t^2 e^(-</span><span class="si">{</span><span class="n">k</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> t)"</span><span class="p">)</span>
+<span class="n">top</span> <span class="o">=</span> <span class="mi">2</span> <span class="o">/</span> <span class="n">k</span>
+<span class="n">bends</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">2</span><span class="o">**</span><span class="mf">0.5</span><span class="p">)</span> <span class="o">/</span> <span class="n">k</span><span class="p">,</span> <span class="p">(</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">2</span><span class="o">**</span><span class="mf">0.5</span><span class="p">)</span> <span class="o">/</span> <span class="n">k</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"maximum at t = </span><span class="si">{</span><span class="n">top</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">, about </span><span class="si">{</span><span class="n">model</span><span class="p">(</span><span class="n">top</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">,</span><span class="w"> </span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="n">k</span><span class="p">)</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> percent"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"inflection points at t = </span><span class="si">{</span><span class="n">bends</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> and t = </span><span class="si">{</span><span class="n">bends</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">300</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2021</span> <span class="o">+</span> <span class="n">t</span><span class="p">,</span> <span class="n">inflation</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"data"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2021</span> <span class="o">+</span> <span class="n">s</span><span class="p">,</span> <span class="n">model</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">A</span><span class="p">,</span> <span class="n">k</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"model"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2021</span> <span class="o">+</span> <span class="n">top</span><span class="p">,</span> <span class="n">model</span><span class="p">(</span><span class="n">top</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">A</span><span class="p">,</span> <span class="n">k</span><span class="p">),</span> <span class="s2">"s"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"maximum"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">bends</span><span class="p">:</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2021</span> <span class="o">+</span> <span class="n">b</span><span class="p">,</span> <span class="n">model</span><span class="p">(</span><span class="n">b</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">A</span><span class="p">,</span> <span class="n">k</span><span class="p">),</span> <span class="s2">"^"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"seagreen"</span><span class="p">,</span> <span class="n">markersize</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="n">c</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"inflation (percent)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>I(t) = 1.62 + 35.9 t^2 e^(-1.73 t)
+maximum at t = 1.15, about 8.1 percent
+inflection points at t = 0.34 and t = 1.97
+</pre></div>
+</div>
+<p><img alt="Python graph of the inflation data and the model. The curve rises to a top in 2022 and falls toward a dashed line. Two green triangles mark the inflection points" src="../_images/py_12_6_4.png" /></p>
+<p><em>Read it:</em> the maximum is at 1.15 here and at 1.16 in Example 12.6.6, because we worked with the rounded number 1.73. The triangles are the inflection points. Between them the curve is concave down. The dashed line is the asymptote.</p>
+<p><em>Data source:</em> U.S. Bureau of Labor Statistics, <a class="reference external" href="https://fred.stlouisfed.org/series/CPIAUCSL">Consumer Price Index for All Urban Consumers, seasonally adjusted (CPIAUCSL)</a>, from FRED, Federal Reserve Bank of St. Louis, accessed December 28, 2026. We calculated the change from one year before. The numbers in the news use prices without the seasonal adjustment and can be slightly different. The model is our own.</p>
+</section>
+<section id="exercises">
+<h2>12.6.11 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>On an interval, <span class="math notranslate nohighlight">\(f' &gt; 0\)</span> and <span class="math notranslate nohighlight">\(f'' &lt; 0\)</span>. Describe the shape of the graph.</p></li>
+<li><p>Find the vertical and the horizontal asymptote of <span class="math notranslate nohighlight">\(f(x) = \dfrac{4x}{x - 7}\)</span>.</p></li>
+<li><p>True or false: a graph can never cross its horizontal asymptote.</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>For Exercises 4 to 9, find the intercepts, asymptotes, local extrema and inflection points. Then sketch the graph.</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^2 - 6x + 5\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^3 - 3x\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^3 - 6x^2 + 12x\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x^4 - 2x^2\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = \dfrac{x}{x + 1}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = x e^{-x}\)</span></p></li>
+</ol>
+<p>Find the asymptotes.</p>
+<ol class="arabic simple" start="10">
+<li><p><span class="math notranslate nohighlight">\(f(x) = \dfrac{6x - 5}{2x + 8}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = \dfrac{x}{x^2 - 9}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f(x) = 3 + 5e^{-x}\)</span></p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 13 to 16 are made up.</em></p>
+<ol class="arabic simple" start="13">
+<li><p><strong>Average cost.</strong> The average cost of <span class="math notranslate nohighlight">\(x\)</span> bags is <span class="math notranslate nohighlight">\(\bar C(x) = 0.2x + 4 + \dfrac{80}{x}\)</span> dollars per bag, for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>. Find the lowest point and the asymptotes, and sketch the graph.</p></li>
+<li><p><strong>A new song.</strong> <span class="math notranslate nohighlight">\(t\)</span> weeks after its release, a song is played <span class="math notranslate nohighlight">\(N(t) = 100t e^{-0.25t}\)</span> thousand times per week. When is it most popular? When does the number fall fastest?</p></li>
+<li><p><strong>Learning.</strong> After <span class="math notranslate nohighlight">\(t\)</span> weeks, a new worker can make <span class="math notranslate nohighlight">\(W(t) = 50 - 40e^{-0.2t}\)</span> items per hour. Find <span class="math notranslate nohighlight">\(W(0)\)</span> and the horizontal asymptote. Is the graph concave up or concave down? Explain it.</p></li>
+<li><p><strong>Pollution.</strong> To remove <span class="math notranslate nohighlight">\(x\)</span> percent of the pollution from a lake costs <span class="math notranslate nohighlight">\(C(x) = \dfrac{12x}{100 - x}\)</span> million dollars, for <span class="math notranslate nohighlight">\(0 \le x &lt; 100\)</span>. Find <span class="math notranslate nohighlight">\(C(50)\)</span>, <span class="math notranslate nohighlight">\(C(90)\)</span> and the vertical asymptote. What does it mean?</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="17">
+<li><p>Why must a number that is not in the domain also be in the sign table?</p></li>
+<li><p>Describe in words a graph with <span class="math notranslate nohighlight">\(f(2) = 5\)</span>, <span class="math notranslate nohighlight">\(f'(2) = 0\)</span> and <span class="math notranslate nohighlight">\(f''(2) = -3\)</span> near <span class="math notranslate nohighlight">\(x = 2\)</span>.</p></li>
+<li><p>A reporter writes: “Inflation fell from 8.5% to 2.9%, so things are cheaper now.” What is wrong?</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="20">
+<li><p><strong>Table.</strong> Use the table to sketch a possible graph with <span class="math notranslate nohighlight">\(f(1) = 6\)</span>, <span class="math notranslate nohighlight">\(f(3) = 4\)</span> and <span class="math notranslate nohighlight">\(f(5) = 2\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Interval</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &lt; 1\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(1 &lt; x &lt; 3\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(3 &lt; x &lt; 5\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(x &gt; 5\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Sign of <span class="math notranslate nohighlight">\(f'\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>Sign of <span class="math notranslate nohighlight">\(f''\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(-\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(+\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> Read the graph. Give the asymptotes, the intervals where the function rises, and the local minimum.</p>
+<p><img alt="Graph with a vertical dashed line at x = 0. The left branch rises to a top at (-2, -4) and falls. The right branch falls to a bottom at (2, 4) and rises" src="../_images/fig_12_14_read.png" /></p>
+<p><em>Figure 12.14. The graph for Exercise 21.</em></p>
+</li>
+<li><p><strong>Real data.</strong> Use the model of Example 12.6.6. Find <span class="math notranslate nohighlight">\(I'(1)\)</span> and <span class="math notranslate nohighlight">\(I'(2)\)</span>, and explain the signs. (<span class="math notranslate nohighlight">\(e^{-1.73} \approx 0.1773\)</span> and <span class="math notranslate nohighlight">\(e^{-3.46} \approx 0.0314\)</span>)</p></li>
+<li><p><strong>Draw.</strong> Sketch a graph with the vertical asymptote <span class="math notranslate nohighlight">\(x = 2\)</span> and the horizontal asymptote <span class="math notranslate nohighlight">\(y = 1\)</span> that is falling on both sides of <span class="math notranslate nohighlight">\(x = 2\)</span>.</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="24">
+<li><p>The graph of <span class="math notranslate nohighlight">\(f(x) = x^3 + ax^2 + bx\)</span> has the inflection point <span class="math notranslate nohighlight">\((1, 2)\)</span>. Find <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span>.</p></li>
+<li><p>Show that <span class="math notranslate nohighlight">\(f(x) = x^3 + cx\)</span> has no turning points if <span class="math notranslate nohighlight">\(c &gt; 0\)</span>, and two turning points if <span class="math notranslate nohighlight">\(c &lt; 0\)</span>.</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> It rises, but more and more slowly.</p>
+<p><strong>2.</strong> Vertical: <span class="math notranslate nohighlight">\(x = 7\)</span>. Horizontal: <span class="math notranslate nohighlight">\(y = 4\)</span>.</p>
+<p><strong>3.</strong> False. A horizontal asymptote describes only what happens far away. For example, <span class="math notranslate nohighlight">\(f(x) = x e^{-x}\)</span> crosses <span class="math notranslate nohighlight">\(y = 0\)</span> at the origin.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
+<p><strong>4.</strong> Intercepts: <span class="math notranslate nohighlight">\((0, 5)\)</span>, <span class="math notranslate nohighlight">\((1, 0)\)</span> and <span class="math notranslate nohighlight">\((5, 0)\)</span>. <span class="math notranslate nohighlight">\(f'(x) = 2x - 6\)</span>: minimum <span class="math notranslate nohighlight">\((3, -4)\)</span>. <span class="math notranslate nohighlight">\(f''(x) = 2\)</span>: concave up everywhere, no inflection point.</p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(x(x^2 - 3) = 0\)</span>: <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(x = \pm\sqrt3 \approx \pm 1.73\)</span>. <span class="math notranslate nohighlight">\(f'(x) = 3(x - 1)(x + 1)\)</span>: maximum <span class="math notranslate nohighlight">\((-1, 2)\)</span>, minimum <span class="math notranslate nohighlight">\((1, -2)\)</span>. <span class="math notranslate nohighlight">\(f''(x) = 6x\)</span>: inflection point <span class="math notranslate nohighlight">\((0, 0)\)</span>.</p>
+<p><strong>6.</strong> Intercept <span class="math notranslate nohighlight">\((0, 0)\)</span> only. <span class="math notranslate nohighlight">\(f'(x) = 3(x - 2)^2\)</span> is never negative: no extrema. <span class="math notranslate nohighlight">\(f''(x) = 6x - 12\)</span>: inflection point <span class="math notranslate nohighlight">\((2, 8)\)</span> with a horizontal tangent.</p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(x^2(x^2 - 2) = 0\)</span>: <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(x = \pm\sqrt2 \approx \pm 1.41\)</span>. <span class="math notranslate nohighlight">\(f'(x) = 4x(x - 1)(x + 1)\)</span>: maximum <span class="math notranslate nohighlight">\((0, 0)\)</span>, minima <span class="math notranslate nohighlight">\((-1, -1)\)</span> and <span class="math notranslate nohighlight">\((1, -1)\)</span>. <span class="math notranslate nohighlight">\(f''(x) = 12x^2 - 4\)</span>: inflection points at <span class="math notranslate nohighlight">\(x = \pm\dfrac{1}{\sqrt3} \approx \pm 0.58\)</span>, with height <span class="math notranslate nohighlight">\(-\dfrac59\)</span>.</p>
+<p><strong>8.</strong> Intercept <span class="math notranslate nohighlight">\((0, 0)\)</span>. Asymptotes <span class="math notranslate nohighlight">\(x = -1\)</span> and <span class="math notranslate nohighlight">\(y = 1\)</span>. <span class="math notranslate nohighlight">\(f'(x) = \dfrac{1}{(x + 1)^2} &gt; 0\)</span>: always rising. <span class="math notranslate nohighlight">\(f''(x) = -\dfrac{2}{(x + 1)^3}\)</span>: concave up for <span class="math notranslate nohighlight">\(x &lt; -1\)</span>, concave down for <span class="math notranslate nohighlight">\(x &gt; -1\)</span>. No inflection point.</p>
+<p><strong>9.</strong> Intercept <span class="math notranslate nohighlight">\((0, 0)\)</span>. Asymptote <span class="math notranslate nohighlight">\(y = 0\)</span> on the right. <span class="math notranslate nohighlight">\(f'(x) = (1 - x)e^{-x}\)</span>: maximum <span class="math notranslate nohighlight">\((1, e^{-1})\)</span>, about <span class="math notranslate nohighlight">\((1, 0.37)\)</span>. <span class="math notranslate nohighlight">\(f''(x) = (x - 2)e^{-x}\)</span>: inflection point <span class="math notranslate nohighlight">\((2, 2e^{-2})\)</span>, about <span class="math notranslate nohighlight">\((2, 0.27)\)</span>.</p>
+<p><strong>10.</strong> Vertical: <span class="math notranslate nohighlight">\(x = -4\)</span>. Horizontal: <span class="math notranslate nohighlight">\(y = \dfrac62 = 3\)</span>.</p>
+<p><strong>11.</strong> Vertical: <span class="math notranslate nohighlight">\(x = -3\)</span> and <span class="math notranslate nohighlight">\(x = 3\)</span>. Horizontal: <span class="math notranslate nohighlight">\(y = 0\)</span>.</p>
+<p><strong>12.</strong> Horizontal: <span class="math notranslate nohighlight">\(y = 3\)</span> on the right. No vertical asymptote.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (13 to 16)</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(\bar C'(x) = 0.2 - \dfrac{80}{x^2} = 0\)</span> at <span class="math notranslate nohighlight">\(x = 20\)</span>. Lowest point: <span class="math notranslate nohighlight">\(\bar C(20) = 4 + 4 + 4 = 12\)</span> dollars per bag. Vertical asymptote <span class="math notranslate nohighlight">\(x = 0\)</span>, oblique asymptote <span class="math notranslate nohighlight">\(y = 0.2x + 4\)</span>. Always concave up.</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(N'(t) = 100e^{-0.25t}(1 - 0.25t) = 0\)</span> at <span class="math notranslate nohighlight">\(t = 4\)</span> weeks: the maximum, about 147 thousand times per week. <span class="math notranslate nohighlight">\(N''(t) = 100e^{-0.25t}(0.0625t - 0.5) = 0\)</span> at <span class="math notranslate nohighlight">\(t = 8\)</span>. After 8 weeks the number falls fastest.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(W(0) = 10\)</span> items per hour. The asymptote is <span class="math notranslate nohighlight">\(y = 50\)</span>. <span class="math notranslate nohighlight">\(W''(t) = -1.6e^{-0.2t} &lt; 0\)</span>: concave down. The worker gets better, but more and more slowly, and comes close to 50 items per hour.</p>
+<p><strong>16.</strong> <span class="math notranslate nohighlight">\(C(50) = 12\)</span> and <span class="math notranslate nohighlight">\(C(90) = 108\)</span> million dollars. The vertical asymptote is <span class="math notranslate nohighlight">\(x = 100\)</span>. Each additional percent costs more, and it is impossible to pay for removing all of the pollution.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
+<p><strong>17.</strong> The signs of <span class="math notranslate nohighlight">\(f'\)</span> and <span class="math notranslate nohighlight">\(f''\)</span> can change there. For <span class="math notranslate nohighlight">\(\dfrac{2x}{x - 1}\)</span>, the concavity changes at <span class="math notranslate nohighlight">\(x = 1\)</span>.</p>
+<p><strong>18.</strong> At <span class="math notranslate nohighlight">\((2, 5)\)</span> the graph is flat and concave down. It is a local maximum of 5.</p>
+<p><strong>19.</strong> Inflation is the rate of change of prices. It is still positive, so prices are still rising, only more slowly. Things are more expensive than before.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
+<p><strong>20.</strong> The graph rises to a local maximum at <span class="math notranslate nohighlight">\((1, 6)\)</span>, falls through the inflection point <span class="math notranslate nohighlight">\((3, 4)\)</span> to a local minimum at <span class="math notranslate nohighlight">\((5, 2)\)</span>, and rises again.</p>
+<p><strong>21.</strong> Vertical asymptote <span class="math notranslate nohighlight">\(x = 0\)</span>. There is also an oblique asymptote, <span class="math notranslate nohighlight">\(y = x\)</span>. The function rises for <span class="math notranslate nohighlight">\(x &lt; -2\)</span> and for <span class="math notranslate nohighlight">\(x &gt; 2\)</span>. The local minimum is <span class="math notranslate nohighlight">\((2, 4)\)</span>.</p>
+<p><strong>22.</strong> <span class="math notranslate nohighlight">\(I'(1) = 35.9(0.1773)(0.27) \approx 1.72\)</span>: after one year, inflation was rising by about 1.7 percentage points per year. <span class="math notranslate nohighlight">\(I'(2) = 35.9(2)(0.0314)(-1.46) \approx -3.29\)</span>: after two years it was falling by about 3.3 percentage points per year.</p>
+<p><strong>23.</strong> Answers vary. One example is <span class="math notranslate nohighlight">\(y = 1 + \dfrac{1}{x - 2}\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (24 and 25)</p>
+<p><strong>24.</strong> <span class="math notranslate nohighlight">\(f''(x) = 6x + 2a = 0\)</span> at <span class="math notranslate nohighlight">\(x = 1\)</span> gives <span class="math notranslate nohighlight">\(a = -3\)</span>. Then <span class="math notranslate nohighlight">\(f(1) = 1 - 3 + b = 2\)</span> gives <span class="math notranslate nohighlight">\(b = 4\)</span>.</p>
+<p><strong>25.</strong> <span class="math notranslate nohighlight">\(f'(x) = 3x^2 + c\)</span>. If <span class="math notranslate nohighlight">\(c &gt; 0\)</span>, it is always positive, and the graph never turns. If <span class="math notranslate nohighlight">\(c &lt; 0\)</span>, it is 0 at <span class="math notranslate nohighlight">\(x = \pm\sqrt{-\dfrac{c}{3}}\)</span>, and the sign changes at both numbers.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>12.6.12 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>A good sketch shows the <strong>intercepts</strong>, the <strong>asymptotes</strong>, the <strong>turning points</strong> and the <strong>inflection points</strong>. Vertical asymptotes come from a bottom that is 0. Horizontal asymptotes come from limits far to the right and left. Put the important numbers of <span class="math notranslate nohighlight">\(f'\)</span> and <span class="math notranslate nohighlight">\(f''\)</span> into <strong>one table</strong>: the sign of <span class="math notranslate nohighlight">\(f'\)</span> gives rising or falling, and the sign of <span class="math notranslate nohighlight">\(f''\)</span> gives the bend. Then plot the points and connect them with the shapes.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for a friend who says: <em>“Inflation is falling, so why is my shopping not getting cheaper?”</em> Use the words <strong>rate</strong>, <strong>positive</strong> and <strong>rising more slowly</strong>.</p>
+</div>
+<p><strong>Looking ahead.</strong> This is the end of Chapter 12. Until now you started with a function and found its rate. In Section 13.1 you will go the other way: you know the rate, and you look for the function.</p>
+<p><em>Parallel reading:</em> E-text, Section 12.6 (Curve Sketching).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch12"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="03-optimization.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">12.3 Optimization Applications</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../ch13/01-antiderivatives.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">13.1 Antiderivatives</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-a-good-sketch-shows">12.6.1 What a good sketch shows</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#asymptotes">12.6.2 Asymptotes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-procedure">12.6.3 The procedure</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-polynomial">12.6.4 A polynomial</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-quotient">12.6.5 A quotient</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-exponential-function">12.6.6 An exponential function</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-average-cost">12.6.7 An average cost</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">12.6.8 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-a-sketch-with-the-ti-84">Check a sketch with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">12.6.9 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-inflation">12.6.10 Explore real data: inflation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">12.6.11 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">12.6.12 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

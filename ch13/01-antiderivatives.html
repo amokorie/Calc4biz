@@ -1,0 +1,1178 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>13.1 Antiderivatives &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch13/01-antiderivatives';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="13.2 Integration by Substitution" href="02-substitution.html" />
+    <link rel="prev" title="12.6 Curve Sketching" href="../ch12/06-curve-sketching.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch13/01-antiderivatives.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>13.1 Antiderivatives</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#backwards-from-the-derivative">13.1.1 Backwards from the derivative</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-indefinite-integral">13.1.2 The indefinite integral</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-power-rule-for-antiderivatives">13.1.3 The power rule for antiderivatives</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sums-constants-exponentials-and-frac1x">13.1.4 Sums, constants, exponentials and <span class="math notranslate nohighlight">\(\frac1x\)</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#finding-the-constant">13.1.5 Finding the constant</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#from-marginal-cost-to-cost">13.1.6 From marginal cost to cost</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">13.1.7 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-an-antiderivative-with-the-ti-84">Check an antiderivative with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">13.1.8 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-the-world-population">13.1.9 Explore real data: the world population</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">13.1.10 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">13.1.11 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="antiderivatives">
+<h1>13.1 Antiderivatives<a class="headerlink" href="#antiderivatives" title="Link to this heading">#</a></h1>
+<p>In 2010, the world had about 7.0 billion people. The number grew by about 86 million in the next year. Fifteen years later there were 8.2 billion people, and the growth was slower: about 74 million in one year.</p>
+<p>If you know the population today and the <em>rate</em> at which it changes, can you find the population in ten years? Until now, you started with a function and found its derivative. Here you go backwards. You start with the derivative, and you look for the function.</p>
+<!-- photo -->
+<figure class="align-default" id="id1">
+<img alt="A street with trees between tall buildings, completely filled with people on foot" src="../_images/crowd.jpg" />
+<figcaption>
+<p><span class="caption-number">Fig. 14 </span><span class="caption-text">A crowded street in the center of São Paulo, Brazil. Photo: <a class="reference external" href="https://commons.wikimedia.org/wiki/File:Crowded_pedestrian_street_in_the_centre_of_S%C3%A3o_Paulo.jpg">Wilfredo Rodríguez</a>, <a class="reference external" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+</figcaption>
+</figure>
+<!-- /photo -->
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>13.1.1 Backwards from the derivative</p></li>
+<li><p>13.1.2 The indefinite integral</p></li>
+<li><p>13.1.3 The power rule for antiderivatives</p></li>
+<li><p>13.1.4 Sums, constants, exponentials and <span class="math notranslate nohighlight">\(\frac1x\)</span></p></li>
+<li><p>13.1.5 Finding the constant</p></li>
+<li><p>13.1.6 From marginal cost to cost</p></li>
+<li><p>13.1.7 Step-by-step calculations</p></li>
+<li><p>13.1.8 Use Python</p></li>
+<li><p>13.1.9 Explore real data: the world population</p></li>
+<li><p>13.1.10 Exercises</p></li>
+<li><p>13.1.11 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>what an antiderivative is, and why there are many of them;</p></li>
+<li><p>what the constant <span class="math notranslate nohighlight">\(C\)</span> means in an application.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>find antiderivatives of powers, exponentials and <span class="math notranslate nohighlight">\(\frac1x\)</span>;</p></li>
+<li><p>check an antiderivative by differentiating;</p></li>
+<li><p>use one known value to find <span class="math notranslate nohighlight">\(C\)</span>;</p></li>
+<li><p>find a cost from a marginal cost, and a revenue from a marginal revenue.</p></li>
+</ul>
+</div>
+<section id="backwards-from-the-derivative">
+<h2>13.1.1 Backwards from the derivative<a class="headerlink" href="#backwards-from-the-derivative" title="Link to this heading">#</a></h2>
+<p>Which function has the derivative <span class="math notranslate nohighlight">\(2x\)</span>? One answer is <span class="math notranslate nohighlight">\(x^2\)</span>. But <span class="math notranslate nohighlight">\(x^2 + 5\)</span> and <span class="math notranslate nohighlight">\(x^2 - 3\)</span> also have the derivative <span class="math notranslate nohighlight">\(2x\)</span>, because the derivative of a constant is 0.</p>
+<div class="admonition-definition-13-1-1-antiderivative admonition">
+<p class="admonition-title">Definition 13.1.1 (Antiderivative)</p>
+<p>A function <span class="math notranslate nohighlight">\(F\)</span> is an <strong>antiderivative</strong> of <span class="math notranslate nohighlight">\(f\)</span> if <span class="math notranslate nohighlight">\(F'(x) = f(x)\)</span>.</p>
+</div>
+<div class="admonition-rule-13-1-2-all-antiderivatives admonition">
+<p class="admonition-title">Rule 13.1.2 (All antiderivatives)</p>
+<p>If <span class="math notranslate nohighlight">\(F\)</span> is one antiderivative of <span class="math notranslate nohighlight">\(f\)</span> on an interval, then every antiderivative of <span class="math notranslate nohighlight">\(f\)</span> there has the form <span class="math notranslate nohighlight">\(F(x) + C\)</span>, where <span class="math notranslate nohighlight">\(C\)</span> is a constant.</p>
+</div>
+<p><img alt="Four parabolas with the same shape, one above the other. At x = 1 the four tangent lines are parallel" src="../_images/fig_13_1_family.png" /></p>
+<p><em>Figure 13.1. Four antiderivatives of <span class="math notranslate nohighlight">\(f(x) = 2x\)</span>. At each <span class="math notranslate nohighlight">\(x\)</span> they all have the same slope.</em></p>
+<p><strong>Example 13.1.1.</strong> Is <span class="math notranslate nohighlight">\(F(x) = x^3 - 4x + 7\)</span> an antiderivative of <span class="math notranslate nohighlight">\(f(x) = 3x^2 - 4\)</span>?</p>
+<p><em>Solution.</em> Differentiate: <span class="math notranslate nohighlight">\(F'(x) = 3x^2 - 4 = f(x)\)</span>. Yes.</p>
+<p>This check always works. You never need to be unsure about an antiderivative.</p>
+</section>
+<section id="the-indefinite-integral">
+<h2>13.1.2 The indefinite integral<a class="headerlink" href="#the-indefinite-integral" title="Link to this heading">#</a></h2>
+<div class="admonition-definition-13-1-3-indefinite-integral admonition">
+<p class="admonition-title">Definition 13.1.3 (Indefinite integral)</p>
+<p>The <strong>indefinite integral</strong> of <span class="math notranslate nohighlight">\(f\)</span> is the family of all its antiderivatives:</p>
+<div class="math notranslate nohighlight">
+\[\int f(x)\,dx = F(x) + C, \quad \text{where } F'(x) = f(x).\]</div>
+<p>The sign <span class="math notranslate nohighlight">\(\int\)</span> is the <strong>integral sign</strong>, <span class="math notranslate nohighlight">\(f(x)\)</span> is the <strong>integrand</strong>, and <span class="math notranslate nohighlight">\(dx\)</span> says that the variable is <span class="math notranslate nohighlight">\(x\)</span>.</p>
+</div>
+<p>So <span class="math notranslate nohighlight">\(\displaystyle\int 2x\,dx = x^2 + C\)</span>. Read it: “the integral of <span class="math notranslate nohighlight">\(2x\)</span>, with respect to <span class="math notranslate nohighlight">\(x\)</span>, is <span class="math notranslate nohighlight">\(x^2\)</span> plus a constant.”</p>
+</section>
+<section id="the-power-rule-for-antiderivatives">
+<h2>13.1.3 The power rule for antiderivatives<a class="headerlink" href="#the-power-rule-for-antiderivatives" title="Link to this heading">#</a></h2>
+<p>The derivative multiplies by the exponent and then lowers it by 1. Go backwards, in the opposite order: <em>raise</em> the exponent by 1, and then <em>divide</em> by the new exponent.</p>
+<div class="admonition-rule-13-1-4-power-rule admonition">
+<p class="admonition-title">Rule 13.1.4 (Power rule)</p>
+<p>For every number <span class="math notranslate nohighlight">\(n \neq -1\)</span>,</p>
+<div class="math notranslate nohighlight">
+\[\int x^n\,dx = \frac{x^{n+1}}{n + 1} + C.\]</div>
+</div>
+<p><em>Algebra you need: write roots and fractions as powers first.</em> <span class="math notranslate nohighlight">\(\sqrt{x} = x^{1/2}\)</span> and <span class="math notranslate nohighlight">\(\dfrac{1}{x^3} = x^{-3}\)</span>.</p>
+<p><strong>Example 13.1.2.</strong> Find: (a) <span class="math notranslate nohighlight">\(\displaystyle\int x^4\,dx\)</span> (b) <span class="math notranslate nohighlight">\(\displaystyle\int \sqrt{x}\,dx\)</span> (c) <span class="math notranslate nohighlight">\(\displaystyle\int \frac{1}{x^3}\,dx\)</span> (d) <span class="math notranslate nohighlight">\(\displaystyle\int 6\,dx\)</span></p>
+<p><em>Solution.</em></p>
+<p>(a) <span class="math notranslate nohighlight">\(\displaystyle\int x^4\,dx = \frac{x^5}{5} + C\)</span></p>
+<p>(b) <span class="math notranslate nohighlight">\(\displaystyle\int x^{1/2}\,dx = \frac{x^{3/2}}{3/2} + C = \frac23 x^{3/2} + C\)</span></p>
+<p>(c) <span class="math notranslate nohighlight">\(\displaystyle\int x^{-3}\,dx = \frac{x^{-2}}{-2} + C = -\frac{1}{2x^2} + C\)</span></p>
+<p>(d) <span class="math notranslate nohighlight">\(\displaystyle\int 6\,dx = 6x + C\)</span>, because the derivative of <span class="math notranslate nohighlight">\(6x\)</span> is 6.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Lowering the exponent.</strong> That is the derivative. Here the exponent goes up.</p>
+<p><strong>Dividing by the old exponent.</strong> Divide by the <em>new</em> one. <span class="math notranslate nohighlight">\(\int x^4\,dx\)</span> is <span class="math notranslate nohighlight">\(\frac{x^5}{5}\)</span>, not <span class="math notranslate nohighlight">\(\frac{x^5}{4}\)</span>.</p>
+<p><strong>Going the wrong way with a negative exponent.</strong> One more than <span class="math notranslate nohighlight">\(-3\)</span> is <span class="math notranslate nohighlight">\(-2\)</span>, not <span class="math notranslate nohighlight">\(-4\)</span>.</p>
+<p><strong>Forgetting <span class="math notranslate nohighlight">\(+ C\)</span>.</strong> Without it, you have only one of the antiderivatives.</p>
+</div>
+<p><strong>Quick Check 1.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int x^7\,dx\)</span>, and check it.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p><span class="math notranslate nohighlight">\(\dfrac{x^8}{8} + C\)</span>. Check: the derivative is <span class="math notranslate nohighlight">\(\dfrac{8x^7}{8} = x^7\)</span>.</p>
+</div>
+</section>
+<section id="sums-constants-exponentials-and-frac1x">
+<h2>13.1.4 Sums, constants, exponentials and <span class="math notranslate nohighlight">\(\frac1x\)</span><a class="headerlink" href="#sums-constants-exponentials-and-frac1x" title="Link to this heading">#</a></h2>
+<div class="admonition-rule-13-1-5-constants-and-sums admonition">
+<p class="admonition-title">Rule 13.1.5 (Constants and sums)</p>
+<div class="math notranslate nohighlight">
+\[\int k \cdot f(x)\,dx = k \int f(x)\,dx, \qquad \int \big(f(x) \pm g(x)\big)\,dx = \int f(x)\,dx \pm \int g(x)\,dx\]</div>
+</div>
+<div class="admonition-rule-13-1-6-exponentials-and-frac1x admonition">
+<p class="admonition-title">Rule 13.1.6 (Exponentials and <span class="math notranslate nohighlight">\(\frac1x\)</span>)</p>
+<p>For every number <span class="math notranslate nohighlight">\(k \neq 0\)</span>,</p>
+<div class="math notranslate nohighlight">
+\[\int e^x\,dx = e^x + C, \qquad \int e^{kx}\,dx = \frac{e^{kx}}{k} + C, \qquad \int \frac1x\,dx = \ln|x| + C.\]</div>
+</div>
+<p>The last rule closes the gap in the power rule: <span class="math notranslate nohighlight">\(\dfrac1x = x^{-1}\)</span> is exactly the case <span class="math notranslate nohighlight">\(n = -1\)</span>. The absolute value makes the rule work for negative <span class="math notranslate nohighlight">\(x\)</span> too.</p>
+<p><strong>Example 13.1.3.</strong> Find: (a) <span class="math notranslate nohighlight">\(\displaystyle\int (6x^2 - 10x + 4)\,dx\)</span> (b) <span class="math notranslate nohighlight">\(\displaystyle\int \left(8e^{2x} - \frac5x\right)dx\)</span></p>
+<p><em>Solution.</em></p>
+<p>(a) Work on each term. One <span class="math notranslate nohighlight">\(C\)</span> at the end is enough.</p>
+<div class="math notranslate nohighlight">
+\[6 \cdot \frac{x^3}{3} - 10 \cdot \frac{x^2}{2} + 4x + C = 2x^3 - 5x^2 + 4x + C\]</div>
+<p>(b) <span class="math notranslate nohighlight">\(\displaystyle 8 \cdot \frac{e^{2x}}{2} - 5\ln|x| + C = 4e^{2x} - 5\ln|x| + C\)</span></p>
+<p><strong>There is no product rule or quotient rule here.</strong> Rewrite the integrand first.</p>
+<p><strong>Example 13.1.4.</strong> Find: (a) <span class="math notranslate nohighlight">\(\displaystyle\int x(x + 3)\,dx\)</span> (b) <span class="math notranslate nohighlight">\(\displaystyle\int \frac{x^3 + 2}{x^2}\,dx\)</span></p>
+<p><em>Solution.</em></p>
+<p>(a) Multiply first: <span class="math notranslate nohighlight">\(\displaystyle\int (x^2 + 3x)\,dx = \frac{x^3}{3} + \frac{3x^2}{2} + C\)</span>.</p>
+<p>(b) Divide each term first: <span class="math notranslate nohighlight">\(\displaystyle\int (x + 2x^{-2})\,dx = \frac{x^2}{2} - 2x^{-1} + C = \frac{x^2}{2} - \frac2x + C\)</span>.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Integrating the factors one by one.</strong> <span class="math notranslate nohighlight">\(\int x(x + 3)\,dx\)</span> is <em>not</em> <span class="math notranslate nohighlight">\(\frac{x^2}{2}\left(\frac{x^2}{2} + 3x\right)\)</span>. Differentiate it, and you see that it is wrong.</p>
+<p><strong>Multiplying by <span class="math notranslate nohighlight">\(k\)</span> in <span class="math notranslate nohighlight">\(e^{kx}\)</span>.</strong> The derivative multiplies by <span class="math notranslate nohighlight">\(k\)</span>. The antiderivative divides by <span class="math notranslate nohighlight">\(k\)</span>.</p>
+</div>
+<p><strong>Quick Check 2.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int 12e^{-3x}\,dx\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p><span class="math notranslate nohighlight">\(\dfrac{12e^{-3x}}{-3} + C = -4e^{-3x} + C\)</span></p>
+</div>
+</section>
+<section id="finding-the-constant">
+<h2>13.1.5 Finding the constant<a class="headerlink" href="#finding-the-constant" title="Link to this heading">#</a></h2>
+<p>In an application, one known value tells you which antiderivative is the right one. It is called an <strong>initial condition</strong>.</p>
+<div class="admonition-method-13-1-7-use-an-initial-condition admonition">
+<p class="admonition-title">Method 13.1.7 (Use an initial condition)</p>
+<ol class="arabic simple">
+<li><p>Find the antiderivative with <span class="math notranslate nohighlight">\(+ C\)</span>.</p></li>
+<li><p>Put the known values into it.</p></li>
+<li><p>Solve for <span class="math notranslate nohighlight">\(C\)</span>, and write the function.</p></li>
+</ol>
+</div>
+<p><strong>Example 13.1.5.</strong> Find <span class="math notranslate nohighlight">\(f(x)\)</span> if <span class="math notranslate nohighlight">\(f'(x) = 6x^2 - 4\)</span> and <span class="math notranslate nohighlight">\(f(1) = 5\)</span>.</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(f(x) = 2x^3 - 4x + C\)</span>. Then <span class="math notranslate nohighlight">\(f(1) = 2 - 4 + C = 5\)</span>, so <span class="math notranslate nohighlight">\(C = 7\)</span>. The function is <span class="math notranslate nohighlight">\(f(x) = 2x^3 - 4x + 7\)</span>.</p>
+<p><strong>Example 13.1.6 (A new store).</strong> After <span class="math notranslate nohighlight">\(t\)</span> months, a store gains customers at the rate <span class="math notranslate nohighlight">\(N'(t) = 60 + 12\sqrt{t}\)</span> customers per month. (The numbers are made up.) It opened with 100 customers. How many does it have after 9 months?</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(N(t) = 60t + 12 \cdot \frac23 t^{3/2} + C = 60t + 8t^{3/2} + C\)</span>. At <span class="math notranslate nohighlight">\(t = 0\)</span>, <span class="math notranslate nohighlight">\(N(0) = C = 100\)</span>. So</p>
+<div class="math notranslate nohighlight">
+\[N(9) = 60(9) + 8 \cdot 9^{3/2} + 100 = 540 + 216 + 100 = 856 \text{ customers.}\]</div>
+</section>
+<section id="from-marginal-cost-to-cost">
+<h2>13.1.6 From marginal cost to cost<a class="headerlink" href="#from-marginal-cost-to-cost" title="Link to this heading">#</a></h2>
+<p>Marginal cost is the derivative of cost. So cost is an antiderivative of marginal cost. The constant is the <strong>fixed cost</strong>, the cost of making 0 items.</p>
+<p><strong>Example 13.1.7 (Cost).</strong> The marginal cost of <span class="math notranslate nohighlight">\(x\)</span> lamps is <span class="math notranslate nohighlight">\(C'(x) = 0.06x^2 - 1.2x + 20\)</span> dollars per lamp. The fixed cost is $800. (The numbers are made up.) Find the cost of 50 lamps.</p>
+<p><em>Solution.</em> We use <span class="math notranslate nohighlight">\(K\)</span> for the constant, because <span class="math notranslate nohighlight">\(C\)</span> is already the cost.</p>
+<div class="math notranslate nohighlight">
+\[C(x) = 0.02x^3 - 0.6x^2 + 20x + K, \quad C(0) = K = 800\]</div>
+<p><span class="math notranslate nohighlight">\(C(50) = 2500 - 1500 + 1000 + 800 = 2800\)</span> dollars.</p>
+<p><strong>Example 13.1.8 (Revenue and demand).</strong> The marginal revenue is <span class="math notranslate nohighlight">\(R'(x) = 60 - 0.04x\)</span> dollars per item. Find the revenue and the price <span class="math notranslate nohighlight">\(p\)</span> at which <span class="math notranslate nohighlight">\(x\)</span> items sell.</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(R(x) = 60x - 0.02x^2 + K\)</span>. If nothing is sold, there is no revenue. So <span class="math notranslate nohighlight">\(R(0) = 0\)</span> and <span class="math notranslate nohighlight">\(K = 0\)</span>. Because <span class="math notranslate nohighlight">\(R = x \cdot p\)</span>,</p>
+<div class="math notranslate nohighlight">
+\[p = \frac{R(x)}{x} = 60 - 0.02x \text{ dollars.}\]</div>
+<p><strong>Quick Check 3.</strong> A marginal cost is <span class="math notranslate nohighlight">\(C'(x) = 5\)</span> dollars per item, and the fixed cost is $300. Find <span class="math notranslate nohighlight">\(C(x)\)</span>.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p><span class="math notranslate nohighlight">\(C(x) = 5x + 300\)</span> dollars.</p>
+</div>
+</section>
+<section id="step-by-step-calculations">
+<h2>13.1.7 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (Powers).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int \left(3\sqrt{x} + \frac{8}{x^2}\right)dx\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Write as powers.</p></td>
+<td><p><span class="math notranslate nohighlight">\(3x^{1/2} + 8x^{-2}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Raise the exponents.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\frac12 + 1 = \frac32\)</span> and <span class="math notranslate nohighlight">\(-2 + 1 = -1\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Divide by the new exponents.</p></td>
+<td><p><span class="math notranslate nohighlight">\(3 \cdot \dfrac{x^{3/2}}{3/2} + 8 \cdot \dfrac{x^{-1}}{-1} + C\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Simplify.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2x^{3/2} - \dfrac8x + C\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Check</strong></p></td>
+<td><p>The derivative is <span class="math notranslate nohighlight">\(3x^{1/2} + 8x^{-2}\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (Rewrite first).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int \frac{4x^3 - 6x + 5}{x}\,dx\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Divide each term by <span class="math notranslate nohighlight">\(x\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(4x^2 - 6 + \dfrac5x\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Integrate each term.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{4x^3}{3}\)</span>, <span class="math notranslate nohighlight">\(-6x\)</span> and <span class="math notranslate nohighlight">\(5\ln\lvert x\rvert\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Add <span class="math notranslate nohighlight">\(C\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac43x^3 - 6x + 5\ln\lvert x\rvert + C\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Check</strong></p></td>
+<td><p>The derivative is <span class="math notranslate nohighlight">\(4x^2 - 6 + \dfrac5x\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (Initial condition).</strong> Find <span class="math notranslate nohighlight">\(f(x)\)</span> if <span class="math notranslate nohighlight">\(f'(x) = 10e^{0.5x} - 2\)</span> and <span class="math notranslate nohighlight">\(f(0) = 25\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Integrate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f(x) = 10 \cdot \dfrac{e^{0.5x}}{0.5} - 2x + C\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Simplify.</p></td>
+<td><p><span class="math notranslate nohighlight">\(f(x) = 20e^{0.5x} - 2x + C\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Use <span class="math notranslate nohighlight">\(f(0) = 25\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(20 \cdot 1 - 0 + C = 25\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Solve.</p></td>
+<td><p><span class="math notranslate nohighlight">\(C = 5\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(f(x) = 20e^{0.5x} - 2x + 5\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 4 (Profit).</strong> The marginal profit is <span class="math notranslate nohighlight">\(P'(x) = 40 - 0.1x\)</span> dollars per item. With 100 items, the profit is $2,000 (made up). Find the profit for 200 items.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Integrate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(P(x) = 40x - 0.05x^2 + K\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Use <span class="math notranslate nohighlight">\(P(100) = 2000\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(4000 - 500 + K = 2000\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Solve.</p></td>
+<td><p><span class="math notranslate nohighlight">\(K = -1500\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Find <span class="math notranslate nohighlight">\(P(200)\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(8000 - 2000 - 1500 = 4500\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Meaning</strong></p></td>
+<td><p>200 items give a profit of $4,500. With 0 items, the company loses $1,500, its fixed cost</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="check-an-antiderivative-with-the-ti-84">
+<h3>Check an antiderivative with the TI-84<a class="headerlink" href="#check-an-antiderivative-with-the-ti-84" title="Link to this heading">#</a></h3>
+<p>The calculator cannot find an antiderivative with <span class="math notranslate nohighlight">\(+ C\)</span>. But it can check yours. Check Example 13.1.3 (a) at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p>
+<ol class="arabic simple">
+<li><p>The integrand at 2 is <span class="math notranslate nohighlight">\(6(4) - 10(2) + 4 = 8\)</span>.</p></li>
+<li><p>Press <kbd>math</kbd> <kbd>8</kbd> and fill in <code class="docutils literal notranslate"><span class="pre">nDeriv(2X³-5X²+4X,X,2)</span></code>.</p></li>
+<li><p>Press <kbd>enter</kbd>. The result is close to 8. So the antiderivative is right at <span class="math notranslate nohighlight">\(x = 2\)</span>.</p></li>
+</ol>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">8.000002</span></code></p></td>
+<td><p>The calculator uses a small step</p></td>
+<td><p>Round it to 8</p></td>
+</tr>
+<tr class="row-odd"><td><p>A very different number</p></td>
+<td><p>A term is wrong</p></td>
+<td><p>Check the terms one by one</p></td>
+</tr>
+<tr class="row-even"><td><p>The right number, but only at one <span class="math notranslate nohighlight">\(x\)</span></p></td>
+<td><p>Luck: two different functions can agree at one point</p></td>
+<td><p>Test a second value of <span class="math notranslate nohighlight">\(x\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR:</span> <span class="pre">DOMAIN</span></code></p></td>
+<td><p>You tested <span class="math notranslate nohighlight">\(\ln(X)\)</span> at <span class="math notranslate nohighlight">\(X \le 0\)</span></p></td>
+<td><p>Choose a positive <span class="math notranslate nohighlight">\(x\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>13.1.8 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/bee5571834e684a33d6b2202aae003a4/Section_13.1_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_13.1_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (Integrate and check).</strong> SymPy finds the antiderivative, and then <code class="docutils literal notranslate"><span class="pre">diff</span></code> checks it.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">integrate</span><span class="p">,</span> <span class="n">diff</span><span class="p">,</span> <span class="n">simplify</span><span class="p">,</span> <span class="n">sqrt</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">positive</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">f</span> <span class="o">=</span> <span class="mi">3</span><span class="o">*</span><span class="n">sqrt</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="o">+</span> <span class="mi">8</span><span class="o">/</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span>                   <span class="c1"># CHANGE the integrand</span>
+
+<span class="n">F</span> <span class="o">=</span> <span class="n">integrate</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"antiderivative:"</span><span class="p">,</span> <span class="n">F</span><span class="p">,</span> <span class="s2">"+ C"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"check, F'(x) - f(x) ="</span><span class="p">,</span> <span class="n">simplify</span><span class="p">(</span><span class="n">diff</span><span class="p">(</span><span class="n">F</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span> <span class="o">-</span> <span class="n">f</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>antiderivative: 2*x**(3/2) - 8/x + C
+check, F'(x) - f(x) = 0
+</pre></div>
+</div>
+<p><em>Read it:</em> SymPy does not write <span class="math notranslate nohighlight">\(+ C\)</span>, so the block prints it. The difference 0 shows that the antiderivative is right.</p>
+<p><strong>Python Example 2 (Find the constant).</strong> This block solves Step-by-step 3.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">integrate</span><span class="p">,</span> <span class="n">solve</span><span class="p">,</span> <span class="n">exp</span><span class="p">,</span> <span class="n">Rational</span>
+
+<span class="n">x</span><span class="p">,</span> <span class="n">C</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x C"</span><span class="p">)</span>
+<span class="n">rate</span> <span class="o">=</span> <span class="mi">10</span><span class="o">*</span><span class="n">exp</span><span class="p">(</span><span class="n">Rational</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span><span class="o">*</span><span class="n">x</span><span class="p">)</span> <span class="o">-</span> <span class="mi">2</span>      <span class="c1"># CHANGE the derivative</span>
+<span class="n">x0</span><span class="p">,</span> <span class="n">y0</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">25</span>                           <span class="c1"># CHANGE the known point: f(x0) = y0</span>
+
+<span class="n">family</span> <span class="o">=</span> <span class="n">integrate</span><span class="p">(</span><span class="n">rate</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span> <span class="o">+</span> <span class="n">C</span>
+<span class="n">constant</span> <span class="o">=</span> <span class="n">solve</span><span class="p">(</span><span class="n">family</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">x0</span><span class="p">)</span> <span class="o">-</span> <span class="n">y0</span><span class="p">,</span> <span class="n">C</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"C ="</span><span class="p">,</span> <span class="n">constant</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"f(x) ="</span><span class="p">,</span> <span class="n">family</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">C</span><span class="p">,</span> <span class="n">constant</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>C = 5
+f(x) = -2*x + 20*exp(x/2) + 5
+</pre></div>
+</div>
+<p><em>Read it:</em> <code class="docutils literal notranslate"><span class="pre">solve</span></code> finds the <span class="math notranslate nohighlight">\(C\)</span> that makes <span class="math notranslate nohighlight">\(f(0)\)</span> equal to 25.</p>
+<p><strong>Python Example 3 (The family of costs).</strong> The same marginal cost can belong to companies with different fixed costs.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">fixed</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">400</span><span class="p">,</span> <span class="mi">800</span><span class="p">,</span> <span class="mi">1200</span><span class="p">]:</span>                    <span class="c1"># CHANGE the fixed costs</span>
+    <span class="n">cost</span> <span class="o">=</span> <span class="mf">0.02</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">3</span> <span class="o">-</span> <span class="mf">0.6</span><span class="o">*</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">20</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="n">fixed</span>       <span class="c1"># CHANGE the antiderivative</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">cost</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"fixed cost </span><span class="si">{</span><span class="n">fixed</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Cost of 50 lamps with fixed cost 800:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mf">0.02</span><span class="o">*</span><span class="mi">50</span><span class="o">**</span><span class="mi">3</span> <span class="o">-</span> <span class="mf">0.6</span><span class="o">*</span><span class="mi">50</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">20</span><span class="o">*</span><span class="mi">50</span> <span class="o">+</span> <span class="mi">800</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"x (lamps)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"cost (dollars)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Cost of 50 lamps with fixed cost 800: 2800.0
+</pre></div>
+</div>
+<p><img alt="Python graph of four cost curves with the same shape. Each one is 400 dollars higher than the one before" src="../_images/py_13_1_3.png" /></p>
+<p><em>Read it:</em> the curves are parallel in the up direction. The fixed cost moves the curve, but it does not change the slope.</p>
+<p><strong>Try it.</strong> In Python Example 2, change the known point to <span class="math notranslate nohighlight">\(f(0) = 30\)</span>. What is <span class="math notranslate nohighlight">\(C\)</span> now?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p><span class="math notranslate nohighlight">\(C = 10\)</span>. The whole graph moves up by 5.</p>
+</div>
+</section>
+<section id="explore-real-data-the-world-population">
+<h2>13.1.9 Explore real data: the world population<a class="headerlink" href="#explore-real-data-the-world-population" title="Link to this heading">#</a></h2>
+<p>The table shows the world population in the middle of each year.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Year</p></th>
+<th class="head"><p>2010</p></th>
+<th class="head"><p>2013</p></th>
+<th class="head"><p>2016</p></th>
+<th class="head"><p>2019</p></th>
+<th class="head"><p>2022</p></th>
+<th class="head"><p>2025</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(t\)</span></p></td>
+<td><p>0</p></td>
+<td><p>3</p></td>
+<td><p>6</p></td>
+<td><p>9</p></td>
+<td><p>12</p></td>
+<td><p>15</p></td>
+</tr>
+<tr class="row-odd"><td><p>Population (millions)</p></td>
+<td><p>7001</p></td>
+<td><p>7265</p></td>
+<td><p>7528</p></td>
+<td><p>7777</p></td>
+<td><p>7989</p></td>
+<td><p>8216</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Example 13.1.9 (From the rate to the population).</strong> A line fitted to the yearly growth from 2010 to 2025 gives the rate</p>
+<div class="math notranslate nohighlight">
+\[P'(t) = 91.4 - 1.38t \quad \text{million people per year.}\]</div>
+<p>In 2010, the population was 7,001 million. Find <span class="math notranslate nohighlight">\(P(t)\)</span>, and compare <span class="math notranslate nohighlight">\(P(15)\)</span> with the data.</p>
+<p><em>Solution.</em> Integrate: <span class="math notranslate nohighlight">\(P(t) = 91.4t - 1.38 \cdot \dfrac{t^2}{2} + C = 91.4t - 0.69t^2 + C\)</span>. The initial condition <span class="math notranslate nohighlight">\(P(0) = 7001\)</span> gives <span class="math notranslate nohighlight">\(C = 7001\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[P(t) = 7001 + 91.4t - 0.69t^2.\]</div>
+<p><span class="math notranslate nohighlight">\(P(15) = 7001 + 1371 - 155.25 \approx 8217\)</span> million. The table says 8,216 million.</p>
+<p><strong>What the model does and does not say.</strong> The model used only the rate and <em>one</em> population, the one of 2010. Still, it is never more than about 10 million people away from the data. This is close to 0.1%. But the real rate is not a perfect line. It was lowest between 2020 and 2022, during the COVID-19 pandemic. And the rate depends on births and deaths in the future, which nobody knows exactly.</p>
+<p><strong>Python Example 4 (Rebuild the population from its rate).</strong> This block fits the rate, integrates it, and compares the result with the data.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># World population in millions, 2010 to 2025 (SP.POP.TOTL, World Bank)</span>
+<span class="n">people</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span>
+    <span class="mf">7001.0</span><span class="p">,</span> <span class="mf">7086.8</span><span class="p">,</span> <span class="mf">7176.6</span><span class="p">,</span> <span class="mf">7265.5</span><span class="p">,</span> <span class="mf">7353.6</span><span class="p">,</span> <span class="mf">7441.2</span><span class="p">,</span> <span class="mf">7528.4</span><span class="p">,</span> <span class="mf">7614.0</span><span class="p">,</span>
+    <span class="mf">7696.3</span><span class="p">,</span> <span class="mf">7777.3</span><span class="p">,</span> <span class="mf">7853.9</span><span class="p">,</span> <span class="mf">7919.9</span><span class="p">,</span> <span class="mf">7989.4</span><span class="p">,</span> <span class="mf">8064.1</span><span class="p">,</span> <span class="mf">8142.1</span><span class="p">,</span> <span class="mf">8216.4</span><span class="p">])</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">16</span><span class="p">)</span>                        <span class="c1"># 0 = 2010</span>
+
+<span class="n">growth</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">people</span><span class="p">)</span>                 <span class="c1"># millions per year</span>
+<span class="n">middle</span> <span class="o">=</span> <span class="n">t</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="mf">0.5</span>                    <span class="c1"># each growth belongs to the middle of its year</span>
+<span class="n">rate</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">poly1d</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">middle</span><span class="p">,</span> <span class="n">growth</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"rate: P'(t) = </span><span class="si">{</span><span class="n">rate</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> + (</span><span class="si">{</span><span class="n">rate</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">) t"</span><span class="p">)</span>
+
+<span class="n">P</span> <span class="o">=</span> <span class="n">rate</span><span class="o">.</span><span class="n">integ</span><span class="p">(</span><span class="n">k</span><span class="o">=</span><span class="n">people</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>              <span class="c1"># antiderivative with P(0) = the 2010 population</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"P(15) = </span><span class="si">{</span><span class="n">P</span><span class="p">(</span><span class="mi">15</span><span class="p">)</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">, data </span><span class="si">{</span><span class="n">people</span><span class="p">[</span><span class="mi">15</span><span class="p">]</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"largest difference: </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">P</span><span class="p">(</span><span class="n">t</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">people</span><span class="p">)</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> million"</span><span class="p">)</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="p">(</span><span class="n">top</span><span class="p">,</span> <span class="n">bottom</span><span class="p">)</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">7</span><span class="p">),</span> <span class="n">sharex</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">top</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2010</span> <span class="o">+</span> <span class="n">middle</span><span class="p">,</span> <span class="n">growth</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">)</span>
+<span class="n">top</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2010</span> <span class="o">+</span> <span class="n">t</span><span class="p">,</span> <span class="n">rate</span><span class="p">(</span><span class="n">t</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">)</span>
+<span class="n">top</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"rate (millions per year)"</span><span class="p">)</span>
+<span class="n">bottom</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2010</span> <span class="o">+</span> <span class="n">t</span><span class="p">,</span> <span class="n">people</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">)</span>
+<span class="n">bottom</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">2010</span> <span class="o">+</span> <span class="n">t</span><span class="p">,</span> <span class="n">P</span><span class="p">(</span><span class="n">t</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">bottom</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"population (millions)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>rate: P'(t) = 91.4 + (-1.38) t
+P(15) = 8216, data 8216
+largest difference: 10 million
+</pre></div>
+</div>
+<p><img alt="Two Python graphs. On top, the yearly growth with a falling line. Below, the population with a curve that rises and bends slightly down" src="../_images/py_13_1_4.png" /></p>
+<p><em>Read it:</em> the points on top are far from the line in some years. But below, the curve fits very well. Adding up the rate makes small ups and downs smooth.</p>
+<p><em>Data source:</em> World Bank, World Development Indicators, <a class="reference external" href="https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W">Population, total (SP.POP.TOTL)</a>, accessed December 28, 2026. The numbers are rounded. The model is our own.</p>
+</section>
+<section id="exercises">
+<h2>13.1.10 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>Is <span class="math notranslate nohighlight">\(F(x) = x^4 + 9\)</span> an antiderivative of <span class="math notranslate nohighlight">\(f(x) = 4x^3\)</span>?</p></li>
+<li><p>True or false: a function has only one antiderivative.</p></li>
+<li><p>Which rule do you need for <span class="math notranslate nohighlight">\(\displaystyle\int x^{-1}\,dx\)</span>?</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>Find the indefinite integral.</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int (5x^4 - 6x^2 + 3)\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int 9\sqrt{x}\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int \frac{10}{x^6}\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int \left(6e^{3x} + \frac4x\right)dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int (x + 2)(x - 5)\,dx\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle\int \frac{x^2 + 7x}{x}\,dx\)</span></p></li>
+</ol>
+<p>Find the function.</p>
+<ol class="arabic simple" start="10">
+<li><p><span class="math notranslate nohighlight">\(f'(x) = 3x^2 + 2x\)</span> and <span class="math notranslate nohighlight">\(f(2) = 20\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f'(x) = 8e^{4x}\)</span> and <span class="math notranslate nohighlight">\(f(0) = 1\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(f'(x) = \dfrac6x\)</span> and <span class="math notranslate nohighlight">\(f(1) = 10\)</span></p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 13 to 16 are made up.</em></p>
+<ol class="arabic simple" start="13">
+<li><p><strong>Cost.</strong> The marginal cost of <span class="math notranslate nohighlight">\(x\)</span> shirts is <span class="math notranslate nohighlight">\(C'(x) = 8 + 0.02x\)</span> dollars per shirt. The fixed cost is $500. Find <span class="math notranslate nohighlight">\(C(x)\)</span> and <span class="math notranslate nohighlight">\(C(100)\)</span>.</p></li>
+<li><p><strong>Demand.</strong> The marginal revenue from <span class="math notranslate nohighlight">\(x\)</span> bags is <span class="math notranslate nohighlight">\(R'(x) = 90 - 0.6x\)</span> dollars per bag. Find the revenue and the price at which 50 bags sell.</p></li>
+<li><p><strong>A stone.</strong> A stone falls from a bridge that is 144 feet high. Its velocity after <span class="math notranslate nohighlight">\(t\)</span> seconds is <span class="math notranslate nohighlight">\(v(t) = -32t\)</span> feet per second. Find its height <span class="math notranslate nohighlight">\(s(t)\)</span>. When does it hit the water?</p></li>
+<li><p><strong>Followers.</strong> A channel gains followers at the rate <span class="math notranslate nohighlight">\(f'(t) = 200e^{0.1t}\)</span> per week. It starts with 500 followers. How many does it have after 10 weeks?</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="17">
+<li><p>Why does an indefinite integral need <span class="math notranslate nohighlight">\(+ C\)</span>, but a derivative does not?</p></li>
+<li><p>What does the constant mean in a cost function that comes from a marginal cost?</p></li>
+<li><p>A student writes <span class="math notranslate nohighlight">\(\displaystyle\int x^2 \cdot e^x\,dx = \frac{x^3}{3} \cdot e^x + C\)</span>. Show that this is wrong.</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="20">
+<li><p><strong>Table.</strong> <span class="math notranslate nohighlight">\(F\)</span> is an antiderivative of <span class="math notranslate nohighlight">\(f(x) = 2x\)</span>. Find <span class="math notranslate nohighlight">\(C\)</span> in <span class="math notranslate nohighlight">\(F(x) = x^2 + C\)</span>, and fill in the empty cells.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p>0</p></th>
+<th class="head"><p>1</p></th>
+<th class="head"><p>2</p></th>
+<th class="head"><p>3</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(F(x)\)</span></p></td>
+<td><p></p></td>
+<td><p>5</p></td>
+<td><p></p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> Which of the curves A, B and C is an antiderivative of the line <span class="math notranslate nohighlight">\(f\)</span>? Look at where <span class="math notranslate nohighlight">\(f\)</span> is 0.</p>
+<p><img alt="Two graphs. On the left, a rising line f that is 0 at x = 2. On the right, three curves: A has its lowest point at 2, B has its highest point at 2, and C has its lowest point at 0" src="../_images/fig_13_2_which.png" /></p>
+<p><em>Figure 13.2. The graphs for Exercise 21.</em></p>
+</li>
+<li><p><strong>Real data.</strong> Use <span class="math notranslate nohighlight">\(P(t)\)</span> from Example 13.1.9 to find <span class="math notranslate nohighlight">\(P(20)\)</span>, the population in 2030. In which year would <span class="math notranslate nohighlight">\(P'(t)\)</span> be 0? Should you trust this year?</p></li>
+<li><p><strong>Draw.</strong> Sketch <span class="math notranslate nohighlight">\(f(x) = 3\)</span> and two different antiderivatives of it.</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="24">
+<li><p><span class="math notranslate nohighlight">\(f''(x) = 12x - 6\)</span>, <span class="math notranslate nohighlight">\(f'(1) = 4\)</span> and <span class="math notranslate nohighlight">\(f(1) = 3\)</span>. Find <span class="math notranslate nohighlight">\(f(x)\)</span>.</p></li>
+<li><p>Show that <span class="math notranslate nohighlight">\(F(x) = x \ln x - x\)</span> is an antiderivative of <span class="math notranslate nohighlight">\(\ln x\)</span> for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>.</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> Yes. <span class="math notranslate nohighlight">\(F'(x) = 4x^3\)</span>.</p>
+<p><strong>2.</strong> False. You can add any constant.</p>
+<p><strong>3.</strong> <span class="math notranslate nohighlight">\(\displaystyle\int \frac1x\,dx = \ln|x| + C\)</span>. The power rule does not work for <span class="math notranslate nohighlight">\(n = -1\)</span>, because it would divide by 0.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(x^5 - 2x^3 + 3x + C\)</span></p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(9 \cdot \frac23 x^{3/2} + C = 6x^{3/2} + C\)</span></p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(\displaystyle\int 10x^{-6}\,dx = \frac{10x^{-5}}{-5} + C = -\frac{2}{x^5} + C\)</span></p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(2e^{3x} + 4\ln|x| + C\)</span></p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\displaystyle\int (x^2 - 3x - 10)\,dx = \frac{x^3}{3} - \frac{3x^2}{2} - 10x + C\)</span></p>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(\displaystyle\int (x + 7)\,dx = \frac{x^2}{2} + 7x + C\)</span></p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(f(x) = x^3 + x^2 + C\)</span> and <span class="math notranslate nohighlight">\(f(2) = 12 + C = 20\)</span>, so <span class="math notranslate nohighlight">\(C = 8\)</span>: <span class="math notranslate nohighlight">\(f(x) = x^3 + x^2 + 8\)</span>.</p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(f(x) = 2e^{4x} + C\)</span> and <span class="math notranslate nohighlight">\(f(0) = 2 + C = 1\)</span>, so <span class="math notranslate nohighlight">\(f(x) = 2e^{4x} - 1\)</span>.</p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(f(x) = 6\ln|x| + C\)</span> and <span class="math notranslate nohighlight">\(f(1) = C = 10\)</span>, so <span class="math notranslate nohighlight">\(f(x) = 6\ln|x| + 10\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (13 to 16)</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(C(x) = 8x + 0.01x^2 + 500\)</span>. <span class="math notranslate nohighlight">\(C(100) = 800 + 100 + 500 = 1400\)</span> dollars.</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(R(x) = 90x - 0.3x^2\)</span>, because <span class="math notranslate nohighlight">\(R(0) = 0\)</span>. The price is <span class="math notranslate nohighlight">\(p = 90 - 0.3x\)</span>, and for <span class="math notranslate nohighlight">\(x = 50\)</span> it is 75 dollars.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(s(t) = -16t^2 + 144\)</span> feet. <span class="math notranslate nohighlight">\(s(t) = 0\)</span> gives <span class="math notranslate nohighlight">\(t^2 = 9\)</span>, so it hits the water after 3 seconds.</p>
+<p><strong>16.</strong> <span class="math notranslate nohighlight">\(f(t) = 2000e^{0.1t} + C\)</span> and <span class="math notranslate nohighlight">\(f(0) = 2000 + C = 500\)</span>, so <span class="math notranslate nohighlight">\(C = -1500\)</span>. <span class="math notranslate nohighlight">\(f(10) = 2000e - 1500 \approx 3937\)</span> followers.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
+<p><strong>17.</strong> The derivative of a constant is 0. So the derivative “forgets” the constant, and going backwards cannot find it. All values of <span class="math notranslate nohighlight">\(C\)</span> are possible.</p>
+<p><strong>18.</strong> It is the fixed cost, the cost of making 0 items.</p>
+<p><strong>19.</strong> By the product rule, the derivative of <span class="math notranslate nohighlight">\(\frac{x^3}{3}e^x\)</span> is <span class="math notranslate nohighlight">\(x^2e^x + \frac{x^3}{3}e^x\)</span>. This is not <span class="math notranslate nohighlight">\(x^2e^x\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
+<p><strong>20.</strong> <span class="math notranslate nohighlight">\(F(1) = 1 + C = 5\)</span>, so <span class="math notranslate nohighlight">\(C = 4\)</span>. The values are <span class="math notranslate nohighlight">\(F(0) = 4\)</span>, <span class="math notranslate nohighlight">\(F(2) = 8\)</span> and <span class="math notranslate nohighlight">\(F(3) = 13\)</span>.</p>
+<p><strong>21.</strong> Curve A. The line is negative before 2 and positive after 2. So the antiderivative falls until 2 and then rises: its lowest point is at 2.</p>
+<p><strong>22.</strong> <span class="math notranslate nohighlight">\(P(20) = 7001 + 1828 - 276 = 8553\)</span> million, about 8.55 billion. <span class="math notranslate nohighlight">\(P'(t) = 0\)</span> gives <span class="math notranslate nohighlight">\(t = \dfrac{91.4}{1.38} \approx 66.2\)</span>, about the year 2076. Do not trust it much. The model comes from 15 years of data, and 2076 is far outside them.</p>
+<p><strong>23.</strong> <span class="math notranslate nohighlight">\(f\)</span> is a horizontal line at height 3. The antiderivatives are parallel lines with slope 3, such as <span class="math notranslate nohighlight">\(y = 3x\)</span> and <span class="math notranslate nohighlight">\(y = 3x + 2\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (24 and 25)</p>
+<p><strong>24.</strong> <span class="math notranslate nohighlight">\(f'(x) = 6x^2 - 6x + C\)</span> and <span class="math notranslate nohighlight">\(f'(1) = C = 4\)</span>. Then <span class="math notranslate nohighlight">\(f(x) = 2x^3 - 3x^2 + 4x + K\)</span> and <span class="math notranslate nohighlight">\(f(1) = 3 + K = 3\)</span>, so <span class="math notranslate nohighlight">\(K = 0\)</span>: <span class="math notranslate nohighlight">\(f(x) = 2x^3 - 3x^2 + 4x\)</span>.</p>
+<p><strong>25.</strong> By the product rule, <span class="math notranslate nohighlight">\(F'(x) = 1 \cdot \ln x + x \cdot \dfrac1x - 1 = \ln x + 1 - 1 = \ln x\)</span>.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>13.1.11 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>An <strong>antiderivative</strong> of <span class="math notranslate nohighlight">\(f\)</span> is a function <span class="math notranslate nohighlight">\(F\)</span> with <span class="math notranslate nohighlight">\(F'(x) = f(x)\)</span>. All antiderivatives together are the <strong>indefinite integral</strong> <span class="math notranslate nohighlight">\(\int f(x)\,dx = F(x) + C\)</span>. For a power, raise the exponent by 1 and divide by the new exponent. For <span class="math notranslate nohighlight">\(e^{kx}\)</span>, divide by <span class="math notranslate nohighlight">\(k\)</span>. For <span class="math notranslate nohighlight">\(\frac1x\)</span>, use <span class="math notranslate nohighlight">\(\ln|x|\)</span>. There is no product rule, so rewrite first. One known value, the <strong>initial condition</strong>, gives <span class="math notranslate nohighlight">\(C\)</span>. For a cost function, the constant is the fixed cost.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for a classmate: <em>I know how fast the world population grows. Why is this not enough to know the population?</em> Use the words <strong>antiderivative</strong>, <strong>constant</strong> and <strong>initial condition</strong>.</p>
+</div>
+<p><strong>Looking ahead.</strong> The rules here work for simple functions. Section 13.2 shows how to go backwards through the chain rule.</p>
+<p><em>Parallel reading:</em> E-text, Section 13.1 (Antiderivatives).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch13"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../ch12/06-curve-sketching.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">12.6 Curve Sketching</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="02-substitution.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">13.2 Integration by Substitution</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#backwards-from-the-derivative">13.1.1 Backwards from the derivative</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-indefinite-integral">13.1.2 The indefinite integral</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-power-rule-for-antiderivatives">13.1.3 The power rule for antiderivatives</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sums-constants-exponentials-and-frac1x">13.1.4 Sums, constants, exponentials and <span class="math notranslate nohighlight">\(\frac1x\)</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#finding-the-constant">13.1.5 Finding the constant</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#from-marginal-cost-to-cost">13.1.6 From marginal cost to cost</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">13.1.7 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#check-an-antiderivative-with-the-ti-84">Check an antiderivative with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">13.1.8 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-the-world-population">13.1.9 Explore real data: the world population</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">13.1.10 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">13.1.11 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
