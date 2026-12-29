@@ -12,4 +12,6 @@ These notes cover MTSC 225. Section numbers match the course: Differential Calcu
 - **Explore real data**, one short example that uses the mathematics of the section.
 - Exercises with fold-out solutions, a *Say it out loud* prompt and a summary.
 
+**Extra sections.** Sections 12.4, 12.5, 13.3 and 13.7 are at the end of the menu. They are not part of a module, and they are not on the Practices, the Tests or the Final. Read them if you want to know more, or if another course needs them.
+
 **What you need.** Pencil, paper and a TI-84 graphing calculator. Each section also has a short *Use Python* part with code that is ready to run in Google Colab, in your browser.

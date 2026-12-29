@@ -1,0 +1,1113 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>13.7 Differential Equations &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch13/07-differential-equations';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="prev" title="13.3 Integration by Parts" href="03-integration-by-parts.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Extra sections</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch12/04-implicit-differentiation.html">12.4 Implicit Differentiation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch12/05-related-rates.html">12.5 Related Rates</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03-integration-by-parts.html">13.3 Integration by Parts</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">13.7 Differential Equations</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch13/07-differential-equations.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>13.7 Differential Equations</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-equation-for-a-function">13.7.1 An equation for a function</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#separate-the-variables">13.7.2 Separate the variables</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#growth-without-a-limit">13.7.3 Growth without a limit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#growth-with-a-limit">13.7.4 Growth with a limit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#loans-and-savings">13.7.5 Loans and savings</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">13.7.6 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#find-a-time-with-the-ti-84">Find a time with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">13.7.7 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-mortgages">13.7.8 Explore real data: mortgages</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">13.7.9 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">13.7.10 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="differential-equations">
+<h1>13.7 Differential Equations<a class="headerlink" href="#differential-equations" title="Link to this heading">#</a></h1>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><strong>Extra section.</strong> This section is not part of a module, and it is not on the Practices, the Tests or the Final. Read it if you want to know more, or if another course needs it.</p>
+</div>
+<p>Two families buy a house. Each borrows $300,000 for 30 years. The first family signs in 2021, when the average interest rate is 2.96%. The second one signs in 2023, when it is 6.81%. The second family pays over $8,000 more <em>every year</em>, for the same loan.</p>
+<p>The balance of a loan changes for two reasons. The interest makes it larger, and the payments make it smaller. The interest depends on the balance itself. So we do not know the balance, but we know an equation for its <em>rate of change</em>. This is a <strong>differential equation</strong>.</p>
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>13.7.1 An equation for a function</p></li>
+<li><p>13.7.2 Separate the variables</p></li>
+<li><p>13.7.3 Growth without a limit</p></li>
+<li><p>13.7.4 Growth with a limit</p></li>
+<li><p>13.7.5 Loans and savings</p></li>
+<li><p>13.7.6 Step-by-step calculations</p></li>
+<li><p>13.7.7 Use Python</p></li>
+<li><p>13.7.8 Explore real data: mortgages</p></li>
+<li><p>13.7.9 Exercises</p></li>
+<li><p>13.7.10 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>that the solution of a differential equation is a function;</p></li>
+<li><p>how a sentence about a rate becomes a differential equation.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>check if a function is a solution;</p></li>
+<li><p>solve an equation by separating the variables;</p></li>
+<li><p>use an initial condition to find the constant;</p></li>
+<li><p>use differential equations for growth, learning, loans and savings.</p></li>
+</ul>
+</div>
+<section id="an-equation-for-a-function">
+<h2>13.7.1 An equation for a function<a class="headerlink" href="#an-equation-for-a-function" title="Link to this heading">#</a></h2>
+<p>In the equation <span class="math notranslate nohighlight">\(x + 3 = 5\)</span>, the unknown is a number. In <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 2y\)</span>, the unknown is a <em>function</em>: which function has a derivative that is two times the function itself?</p>
+<div class="admonition-definition-13-7-1-differential-equation admonition">
+<p class="admonition-title">Definition 13.7.1 (Differential equation)</p>
+<p>A <strong>differential equation</strong> is an equation with an unknown function and its derivative. The <strong>general solution</strong> contains a constant <span class="math notranslate nohighlight">\(C\)</span>. With an <strong>initial condition</strong>, such as <span class="math notranslate nohighlight">\(y(0) = 5\)</span>, you find <span class="math notranslate nohighlight">\(C\)</span> and get one <strong>particular solution</strong>.</p>
+</div>
+<p><strong>Example 13.7.1 (Check a solution).</strong> Show that <span class="math notranslate nohighlight">\(y = 5e^{2x}\)</span> solves <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 2y\)</span> with <span class="math notranslate nohighlight">\(y(0) = 5\)</span>.</p>
+<p><em>Solution.</em> Left side: <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 10e^{2x}\)</span>. Right side: <span class="math notranslate nohighlight">\(2y = 10e^{2x}\)</span>. They are equal, and <span class="math notranslate nohighlight">\(y(0) = 5e^0 = 5\)</span>.</p>
+<p><strong>Example 13.7.2 (Only <span class="math notranslate nohighlight">\(x\)</span> on the right side).</strong> Solve <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 6x^2 - 4\)</span> with <span class="math notranslate nohighlight">\(y(1) = 3\)</span>.</p>
+<p><em>Solution.</em> You know this from Section 13.1. The general solution is <span class="math notranslate nohighlight">\(y = 2x^3 - 4x + C\)</span>. From <span class="math notranslate nohighlight">\(3 = 2 - 4 + C\)</span> you get <span class="math notranslate nohighlight">\(C = 5\)</span>. So <span class="math notranslate nohighlight">\(y = 2x^3 - 4x + 5\)</span>.</p>
+</section>
+<section id="separate-the-variables">
+<h2>13.7.2 Separate the variables<a class="headerlink" href="#separate-the-variables" title="Link to this heading">#</a></h2>
+<p>If <span class="math notranslate nohighlight">\(y\)</span> is on the right side, you cannot integrate at once. First bring every <span class="math notranslate nohighlight">\(y\)</span> to the side of <span class="math notranslate nohighlight">\(dy\)</span>, and every <span class="math notranslate nohighlight">\(x\)</span> to the side of <span class="math notranslate nohighlight">\(dx\)</span>.</p>
+<div class="admonition-rule-13-7-2-separation-of-variables admonition">
+<p class="admonition-title">Rule 13.7.2 (Separation of variables)</p>
+<ol class="arabic simple">
+<li><p>Write the equation so that all <span class="math notranslate nohighlight">\(y\)</span> are with <span class="math notranslate nohighlight">\(dy\)</span>, and all <span class="math notranslate nohighlight">\(x\)</span> are with <span class="math notranslate nohighlight">\(dx\)</span>.</p></li>
+<li><p>Integrate both sides. Write <em>one</em> constant <span class="math notranslate nohighlight">\(C\)</span> at once.</p></li>
+<li><p>Use the initial condition to find <span class="math notranslate nohighlight">\(C\)</span>.</p></li>
+<li><p>Solve for <span class="math notranslate nohighlight">\(y\)</span>.</p></li>
+</ol>
+</div>
+<p><strong>Example 13.7.3.</strong> Solve <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \dfrac{x^2}{y^2}\)</span> with <span class="math notranslate nohighlight">\(y(0) = 2\)</span>.</p>
+<p><em>Solution.</em> Separate: <span class="math notranslate nohighlight">\(y^2\,dy = x^2\,dx\)</span>. Integrate:</p>
+<div class="math notranslate nohighlight">
+\[\frac{y^3}{3} = \frac{x^3}{3} + C\]</div>
+<p>For <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(y = 2\)</span>: <span class="math notranslate nohighlight">\(\frac83 = C\)</span>. So <span class="math notranslate nohighlight">\(y^3 = x^3 + 8\)</span>, and <span class="math notranslate nohighlight">\(y = \sqrt[3]{x^3 + 8}\)</span>.</p>
+<p><strong>Example 13.7.4.</strong> Solve <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = 2xy\)</span> with <span class="math notranslate nohighlight">\(y(0) = 3\)</span>.</p>
+<p><em>Solution.</em> Separate: <span class="math notranslate nohighlight">\(\frac1y\,dy = 2x\,dx\)</span>. Integrate, with <span class="math notranslate nohighlight">\(y &gt; 0\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[\ln y = x^2 + C\]</div>
+<p>For <span class="math notranslate nohighlight">\(x = 0\)</span>: <span class="math notranslate nohighlight">\(C = \ln 3\)</span>. So <span class="math notranslate nohighlight">\(y = e^{x^2 + \ln 3} = 3e^{x^2}\)</span>.</p>
+<p><em>Check:</em> <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 3e^{x^2}\cdot 2x = 2x \cdot y\)</span>. Correct.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Adding <span class="math notranslate nohighlight">\(C\)</span> at the end.</strong> <span class="math notranslate nohighlight">\(C\)</span> belongs to the integration. If <span class="math notranslate nohighlight">\(\ln y = x + C\)</span>, then <span class="math notranslate nohighlight">\(y = e^{x + C}\)</span>, and this is <em>not</em> <span class="math notranslate nohighlight">\(e^x + C\)</span>.</p>
+<p><strong>Separating a sum.</strong> In <span class="math notranslate nohighlight">\(\frac{dy}{dx} = x + y\)</span> you cannot separate <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span>. Separation needs a product or a quotient.</p>
+<p><strong>Forgetting the check.</strong> Put your solution into the equation. This always works.</p>
+</div>
+<p><strong>Quick Check 1.</strong> Can you separate the variables? (a) <span class="math notranslate nohighlight">\(\frac{dy}{dx} = xy^2\)</span> (b) <span class="math notranslate nohighlight">\(\frac{dy}{dx} = x - y\)</span></p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p>(a) Yes: <span class="math notranslate nohighlight">\(\dfrac{1}{y^2}\,dy = x\,dx\)</span>. (b) No, it is a difference.</p>
+</div>
+</section>
+<section id="growth-without-a-limit">
+<h2>13.7.3 Growth without a limit<a class="headerlink" href="#growth-without-a-limit" title="Link to this heading">#</a></h2>
+<p>“The rate is proportional to the amount” means <span class="math notranslate nohighlight">\(\frac{dy}{dt} = ky\)</span>. Separate and integrate: <span class="math notranslate nohighlight">\(\ln y = kt + C\)</span>, so <span class="math notranslate nohighlight">\(y = e^C e^{kt}\)</span>. At <span class="math notranslate nohighlight">\(t = 0\)</span> the amount is <span class="math notranslate nohighlight">\(y_0 = e^C\)</span>.</p>
+<div class="admonition-rule-13-7-3-exponential-growth-and-decay admonition">
+<p class="admonition-title">Rule 13.7.3 (Exponential growth and decay)</p>
+<p>The solution of <span class="math notranslate nohighlight">\(\dfrac{dy}{dt} = ky\)</span> with <span class="math notranslate nohighlight">\(y(0) = y_0\)</span> is <span class="math notranslate nohighlight">\(y = y_0e^{kt}\)</span>.</p>
+</div>
+<p>This explains why the exponential functions of Section 11.8 are everywhere: interest, populations and decay all follow this equation.</p>
+<p><strong>Example 13.7.5 (Falling sales).</strong> Without advertising, the sales <span class="math notranslate nohighlight">\(y\)</span> of a product fall at a rate of 8% of <span class="math notranslate nohighlight">\(y\)</span> per year. Now they are 500 thousand dollars per year. (The numbers are made up.) What are they after 5 years?</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(\frac{dy}{dt} = -0.08y\)</span>, so <span class="math notranslate nohighlight">\(y = 500e^{-0.08t}\)</span>. After 5 years: <span class="math notranslate nohighlight">\(500e^{-0.4} \approx 335.2\)</span> thousand dollars per year.</p>
+</section>
+<section id="growth-with-a-limit">
+<h2>13.7.4 Growth with a limit<a class="headerlink" href="#growth-with-a-limit" title="Link to this heading">#</a></h2>
+<p>Many things cannot grow forever. A market has only so many customers, and a new worker can learn only so much. Often the rate is proportional to what is <em>still missing</em>: <span class="math notranslate nohighlight">\(M - y\)</span>.</p>
+<div class="admonition-rule-13-7-4-limited-growth admonition">
+<p class="admonition-title">Rule 13.7.4 (Limited growth)</p>
+<p>The solution of <span class="math notranslate nohighlight">\(\dfrac{dy}{dt} = k(M - y)\)</span> with <span class="math notranslate nohighlight">\(y(0) = y_0\)</span> is <span class="math notranslate nohighlight">\(y = M - (M - y_0)e^{-kt}\)</span>.</p>
+</div>
+<p><em>Why:</em> separate to get <span class="math notranslate nohighlight">\(\frac{1}{M - y}\,dy = k\,dt\)</span>. The substitution <span class="math notranslate nohighlight">\(u = M - y\)</span> gives <span class="math notranslate nohighlight">\(-\ln(M - y) = kt + C\)</span>, so <span class="math notranslate nohighlight">\(M - y = e^{-C}e^{-kt}\)</span>. At <span class="math notranslate nohighlight">\(t = 0\)</span> this is <span class="math notranslate nohighlight">\(M - y_0\)</span>.</p>
+<p><strong>Example 13.7.6 (News on campus).</strong> A university has 8,000 students. A video ad reaches them so that the rate is proportional to the number of students who have not seen it yet. At the start, nobody has seen it. After 2 days, 3,000 students have. (The numbers are made up.) When have 6,000 students seen it?</p>
+<p><img alt="A curve that starts at 0, rises fast at first and then gets closer and closer to the dashed line at 8000. The points for 3000 and 6000 students are marked" src="../_images/fig_13_17_limited.png" /></p>
+<p><em>Figure 13.17. Growth with a limit. At first many students have not seen the ad, so the number grows fast.</em></p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(M = 8000\)</span> and <span class="math notranslate nohighlight">\(y_0 = 0\)</span>, so <span class="math notranslate nohighlight">\(y = 8000(1 - e^{-kt})\)</span>.</p>
+<p>Find <span class="math notranslate nohighlight">\(k\)</span> from <span class="math notranslate nohighlight">\(y(2) = 3000\)</span>: <span class="math notranslate nohighlight">\(e^{-2k} = \frac58\)</span>, so <span class="math notranslate nohighlight">\(k = \frac{\ln 1.6}{2} \approx 0.235\)</span>.</p>
+<p>Then <span class="math notranslate nohighlight">\(8000(1 - e^{-kt}) = 6000\)</span> gives <span class="math notranslate nohighlight">\(e^{-kt} = \frac14\)</span>, so <span class="math notranslate nohighlight">\(t = \frac{\ln 4}{k} \approx 5.9\)</span> days.</p>
+<p><strong>Quick Check 2.</strong> How many students have not seen the ad after a very long time?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p>In this model, almost none: <span class="math notranslate nohighlight">\(e^{-kt}\)</span> goes to 0, so <span class="math notranslate nohighlight">\(y\)</span> goes to 8,000.</p>
+</div>
+</section>
+<section id="loans-and-savings">
+<h2>13.7.5 Loans and savings<a class="headerlink" href="#loans-and-savings" title="Link to this heading">#</a></h2>
+<p>Let <span class="math notranslate nohighlight">\(B\)</span> be the balance of a loan in dollars. The bank adds interest at the rate <span class="math notranslate nohighlight">\(r\)</span>, and you pay <span class="math notranslate nohighlight">\(p\)</span> dollars per year. If both happen all the time, then</p>
+<div class="math notranslate nohighlight">
+\[\frac{dB}{dt} = rB - p.\]</div>
+<div class="admonition-rule-13-7-5-loan-with-steady-payments admonition">
+<p class="admonition-title">Rule 13.7.5 (Loan with steady payments)</p>
+<p>The solution of <span class="math notranslate nohighlight">\(\dfrac{dB}{dt} = rB - p\)</span> with <span class="math notranslate nohighlight">\(B(0) = B_0\)</span> is <span class="math notranslate nohighlight">\(B = \dfrac{p}{r} - \left(\dfrac{p}{r} - B_0\right)e^{rt}\)</span>.</p>
+</div>
+<p><em>Check:</em> <span class="math notranslate nohighlight">\(\frac{dB}{dt} = -r\left(\frac{p}{r} - B_0\right)e^{rt}\)</span>, and <span class="math notranslate nohighlight">\(rB - p\)</span> is the same.</p>
+<p><strong>Example 13.7.7 (A car loan).</strong> You borrow $24,000 for a car at 6% per year, and pay $5,400 per year. (The numbers are made up.) When is the loan paid? How much interest do you pay?</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(\frac{p}{r} = \frac{5400}{0.06} = 90{,}000\)</span>, so <span class="math notranslate nohighlight">\(B = 90{,}000 - 66{,}000e^{0.06t}\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[B = 0 \quad\Rightarrow\quad e^{0.06t} = \frac{90}{66} \quad\Rightarrow\quad t = \frac{\ln(90/66)}{0.06} \approx 5.17 \text{ years}\]</div>
+<p>You pay <span class="math notranslate nohighlight">\(5400 \cdot 5.17 \approx 27{,}900\)</span> dollars. About $3,900 of this is interest.</p>
+<p><strong>What if you pay less?</strong> The first year’s interest is about <span class="math notranslate nohighlight">\(0.06 \cdot 24{,}000 = 1440\)</span> dollars. If you pay exactly $1,440 per year, then <span class="math notranslate nohighlight">\(\frac{dB}{dt} = 0\)</span>, and the balance never changes. If you pay less, the loan <em>grows</em>.</p>
+<p>For savings, you add money instead: <span class="math notranslate nohighlight">\(\frac{dB}{dt} = rB + p\)</span>. Use the same rule with <span class="math notranslate nohighlight">\(-p\)</span> in place of <span class="math notranslate nohighlight">\(p\)</span>.</p>
+</section>
+<section id="step-by-step-calculations">
+<h2>13.7.6 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (Separate).</strong> Solve <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 3x^2y\)</span> with <span class="math notranslate nohighlight">\(y(0) = 4\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Separate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac1y\,dy = 3x^2\,dx\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Integrate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\ln y = x^3 + C\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Initial condition.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\ln 4 = 0 + C\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Solve for <span class="math notranslate nohighlight">\(y\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(y = e^{x^3 + \ln 4}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(y = 4e^{x^3}\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (With a root).</strong> Solve <span class="math notranslate nohighlight">\(\frac{dy}{dx} = \frac{2x + 1}{y}\)</span> with <span class="math notranslate nohighlight">\(y(0) = 3\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Separate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(y\,dy = (2x + 1)\,dx\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Integrate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{y^2}{2} = x^2 + x + C\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Initial condition.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac92 = C\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Solve for <span class="math notranslate nohighlight">\(y\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(y^2 = 2x^2 + 2x + 9\)</span>. Because <span class="math notranslate nohighlight">\(y(0) = 3\)</span> is positive, take the positive root</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(y = \sqrt{2x^2 + 2x + 9}\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (Cooling).</strong> A cup of coffee has 180°F in a room with 70°F. After 10 minutes, it has 150°F. It cools at a rate proportional to the difference to the room. (The numbers are made up.) How warm is it after 20 minutes?</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Equation.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{dy}{dt} = k(70 - y)\)</span>, so <span class="math notranslate nohighlight">\(M = 70\)</span> and <span class="math notranslate nohighlight">\(y_0 = 180\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Solution.</p></td>
+<td><p><span class="math notranslate nohighlight">\(y = 70 - (70 - 180)e^{-kt} = 70 + 110e^{-kt}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Find <span class="math notranslate nohighlight">\(e^{-10k}\)</span>.</p></td>
+<td><p><span class="math notranslate nohighlight">\(150 = 70 + 110e^{-10k}\)</span>, so <span class="math notranslate nohighlight">\(e^{-10k} = \dfrac{8}{11}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. After 20 minutes.</p></td>
+<td><p><span class="math notranslate nohighlight">\(e^{-20k} = \left(\dfrac{8}{11}\right)^2\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(y = 70 + 110\left(\dfrac{8}{11}\right)^2 \approx 128.2\)</span>°F</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="find-a-time-with-the-ti-84">
+<h3>Find a time with the TI-84<a class="headerlink" href="#find-a-time-with-the-ti-84" title="Link to this heading">#</a></h3>
+<p>Check Example 13.7.6.</p>
+<ol class="arabic simple">
+<li><p>Press <kbd>y=</kbd>. Enter <code class="docutils literal notranslate"><span class="pre">Y₁=8000(1-e^(-ln(1.6)X/2))</span></code> and <code class="docutils literal notranslate"><span class="pre">Y₂=6000</span></code>.</p></li>
+<li><p>Press <kbd>window</kbd>. Use <span class="math notranslate nohighlight">\(X\)</span> from 0 to 15 and <span class="math notranslate nohighlight">\(Y\)</span> from 0 to 9000. Press <kbd>graph</kbd>.</p></li>
+<li><p>Press <kbd>2nd</kbd> <kbd>trace</kbd> <kbd>5</kbd> (<code class="docutils literal notranslate"><span class="pre">intersect</span></code>), and then <kbd>enter</kbd> three times. The calculator shows <span class="math notranslate nohighlight">\(X \approx 5.899\)</span>.</p></li>
+</ol>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>An empty screen</p></td>
+<td><p>The window ends at <span class="math notranslate nohighlight">\(Y = 10\)</span></p></td>
+<td><p>Set <code class="docutils literal notranslate"><span class="pre">Ymax</span></code> to 9000</p></td>
+</tr>
+<tr class="row-odd"><td><p>A straight line at 0</p></td>
+<td><p>A minus sign is missing in the exponent</p></td>
+<td><p>Use the key <kbd>(−)</kbd></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR:</span> <span class="pre">NO</span> <span class="pre">SIGN</span> <span class="pre">CHNG</span></code></p></td>
+<td><p>The curves do not meet in the window</p></td>
+<td><p>Make <code class="docutils literal notranslate"><span class="pre">Xmax</span></code> larger</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>13.7.7 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/e7b763156aee40ba0d4f437cddb35da4/Section_13.7_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_13.7_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (Solve a differential equation).</strong> <code class="docutils literal notranslate"><span class="pre">dsolve</span></code> finds the function. <code class="docutils literal notranslate"><span class="pre">checkodesol</span></code> puts it into the equation.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">Function</span><span class="p">,</span> <span class="n">Eq</span><span class="p">,</span> <span class="n">dsolve</span><span class="p">,</span> <span class="n">checkodesol</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+<span class="n">y</span> <span class="o">=</span> <span class="n">Function</span><span class="p">(</span><span class="s2">"y"</span><span class="p">)</span>
+<span class="n">equation</span> <span class="o">=</span> <span class="n">Eq</span><span class="p">(</span><span class="n">y</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="mi">2</span><span class="o">*</span><span class="n">x</span><span class="o">*</span><span class="n">y</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>    <span class="c1"># CHANGE the right side</span>
+
+<span class="n">general</span> <span class="o">=</span> <span class="n">dsolve</span><span class="p">(</span><span class="n">equation</span><span class="p">,</span> <span class="n">y</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+<span class="n">particular</span> <span class="o">=</span> <span class="n">dsolve</span><span class="p">(</span><span class="n">equation</span><span class="p">,</span> <span class="n">y</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">ics</span><span class="o">=</span><span class="p">{</span><span class="n">y</span><span class="p">(</span><span class="mi">0</span><span class="p">):</span> <span class="mi">3</span><span class="p">})</span>   <span class="c1"># CHANGE the initial condition</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"general solution:   "</span><span class="p">,</span> <span class="n">general</span><span class="o">.</span><span class="n">lhs</span><span class="p">,</span> <span class="s2">"="</span><span class="p">,</span> <span class="n">general</span><span class="o">.</span><span class="n">rhs</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"particular solution:"</span><span class="p">,</span> <span class="n">particular</span><span class="o">.</span><span class="n">lhs</span><span class="p">,</span> <span class="s2">"="</span><span class="p">,</span> <span class="n">particular</span><span class="o">.</span><span class="n">rhs</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"check:"</span><span class="p">,</span> <span class="n">checkodesol</span><span class="p">(</span><span class="n">equation</span><span class="p">,</span> <span class="n">particular</span><span class="p">)[</span><span class="mi">0</span><span class="p">])</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>general solution:    y(x) = C1*exp(x**2)
+particular solution: y(x) = 3*exp(x**2)
+check: True
+</pre></div>
+</div>
+<p><em>Read it:</em> <code class="docutils literal notranslate"><span class="pre">C1</span></code> is Python’s name for the constant <span class="math notranslate nohighlight">\(C\)</span>. The result is the one from Example 13.7.4.</p>
+<p><strong>Python Example 2 (Growth with a limit).</strong> This block finds <span class="math notranslate nohighlight">\(k\)</span> from one known value, and then the time you want.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+
+<span class="n">M</span><span class="p">,</span> <span class="n">y0</span> <span class="o">=</span> <span class="mi">8000</span><span class="p">,</span> <span class="mi">0</span>                          <span class="c1"># CHANGE the limit and the start</span>
+<span class="n">t1</span><span class="p">,</span> <span class="n">y1</span> <span class="o">=</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3000</span>                         <span class="c1"># CHANGE the known value</span>
+<span class="n">goal</span> <span class="o">=</span> <span class="mi">6000</span>                              <span class="c1"># CHANGE the goal</span>
+
+<span class="n">k</span> <span class="o">=</span> <span class="o">-</span><span class="n">math</span><span class="o">.</span><span class="n">log</span><span class="p">((</span><span class="n">M</span> <span class="o">-</span> <span class="n">y1</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="n">M</span> <span class="o">-</span> <span class="n">y0</span><span class="p">))</span><span class="o">/</span><span class="n">t1</span>
+<span class="n">time</span> <span class="o">=</span> <span class="o">-</span><span class="n">math</span><span class="o">.</span><span class="n">log</span><span class="p">((</span><span class="n">M</span> <span class="o">-</span> <span class="n">goal</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="n">M</span> <span class="o">-</span> <span class="n">y0</span><span class="p">))</span><span class="o">/</span><span class="n">k</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"k = </span><span class="si">{</span><span class="n">k</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">goal</span><span class="si">}</span><span class="s2"> is reached after </span><span class="si">{</span><span class="n">time</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> days"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"day </span><span class="si">{</span><span class="n">t</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">M</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="p">(</span><span class="n">M</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">y0</span><span class="p">)</span><span class="o">*</span><span class="n">math</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">k</span><span class="o">*</span><span class="n">t</span><span class="p">)</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>k = 0.2350
+6000 is reached after 5.9 days
+day 1: 1675
+day 5: 5529
+day 10: 7237
+day 20: 7927
+</pre></div>
+</div>
+<p><em>Read it:</em> from day 10 to day 20, the number hardly grows. Almost everybody has already seen the ad.</p>
+<p><strong>Python Example 3 (Four payments for the same loan).</strong> The block draws the balance of the car loan of Example 13.7.7 for different payments.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="n">B0</span><span class="p">,</span> <span class="n">r</span> <span class="o">=</span> <span class="mi">24000</span><span class="p">,</span> <span class="mf">0.06</span>                      <span class="c1"># CHANGE the loan and the interest rate</span>
+<span class="n">payments</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1000</span><span class="p">,</span> <span class="mi">1440</span><span class="p">,</span> <span class="mi">3000</span><span class="p">,</span> <span class="mi">5400</span><span class="p">]</span>      <span class="c1"># CHANGE the payments per year</span>
+
+<span class="n">t</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">300</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">payments</span><span class="p">:</span>
+    <span class="n">B</span> <span class="o">=</span> <span class="n">p</span><span class="o">/</span><span class="n">r</span> <span class="o">-</span> <span class="p">(</span><span class="n">p</span><span class="o">/</span><span class="n">r</span> <span class="o">-</span> <span class="n">B0</span><span class="p">)</span><span class="o">*</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">r</span><span class="o">*</span><span class="n">t</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">p</span> <span class="o">&gt;</span> <span class="n">r</span><span class="o">*</span><span class="n">B0</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">p</span><span class="si">}</span><span class="s2"> per year: paid after </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">p</span><span class="o">/</span><span class="p">(</span><span class="n">p</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">r</span><span class="o">*</span><span class="n">B0</span><span class="p">))</span><span class="o">/</span><span class="n">r</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> years"</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">p</span><span class="si">}</span><span class="s2"> per year: never paid, balance after 10 years </span><span class="si">{</span><span class="n">B</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">B</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">,</span> <span class="n">B</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">),</span> <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">p</span><span class="si">}</span><span class="s2"> dollars per year"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylim</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">32000</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"years"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"balance (dollars)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>1000 per year: never paid, balance after 10 years 30029
+1440 per year: never paid, balance after 10 years 24000
+3000 per year: paid after 10.9 years
+5400 per year: paid after 5.2 years
+</pre></div>
+</div>
+<p><img alt="Python graph with four balances that start at 24000 dollars. One rises, one stays the same, and two fall" src="../_images/py_13_7_3.png" /></p>
+<p><em>Read it:</em> a payment of $1,440 covers only the interest. Every dollar above it makes the loan smaller.</p>
+<p><strong>Try it.</strong> In Python Example 3, change the interest rate to <code class="docutils literal notranslate"><span class="pre">0.09</span></code>. What happens to the payment of $5,400?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p>Now the loan is paid after about 5.7 years, not 5.2. The interest alone is $2,160 per year at the start, so the payments of $1,000 and $1,440 are too small, and the balance grows.</p>
+</div>
+</section>
+<section id="explore-real-data-mortgages">
+<h2>13.7.8 Explore real data: mortgages<a class="headerlink" href="#explore-real-data-mortgages" title="Link to this heading">#</a></h2>
+<p>A loan for a house is called a <em>mortgage</em>. The table shows the average interest rate for a new 30-year mortgage in the United States.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Year</p></th>
+<th class="head"><p>2019</p></th>
+<th class="head"><p>2020</p></th>
+<th class="head"><p>2021</p></th>
+<th class="head"><p>2022</p></th>
+<th class="head"><p>2023</p></th>
+<th class="head"><p>2024</p></th>
+<th class="head"><p>2025</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Rate (percent)</p></td>
+<td><p>3.94</p></td>
+<td><p>3.11</p></td>
+<td><p>2.96</p></td>
+<td><p>5.34</p></td>
+<td><p>6.81</p></td>
+<td><p>6.72</p></td>
+<td><p>6.60</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Example 13.7.8 (Two families).</strong> Each family borrows $300,000, and wants to pay it back in exactly 30 years. How much must it pay per year, with the rate of 2021 and with the rate of 2023?</p>
+<p><em>Solution.</em> Set <span class="math notranslate nohighlight">\(B(30) = 0\)</span> in Rule 13.7.5 and solve for <span class="math notranslate nohighlight">\(p\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[\frac{p}{r} = \left(\frac{p}{r} - B_0\right)e^{30r} \quad\Rightarrow\quad p = \frac{rB_0}{1 - e^{-30r}}\]</div>
+<p>2021: <span class="math notranslate nohighlight">\(p = \dfrac{0.0296(300{,}000)}{1 - e^{-0.888}} \approx 15{,}089\)</span> dollars per year.</p>
+<p>2023: <span class="math notranslate nohighlight">\(p = \dfrac{0.0681(300{,}000)}{1 - e^{-2.043}} \approx 23{,}473\)</span> dollars per year.</p>
+<p>The second family pays about $8,384 more every year. Over 30 years, it pays about $704,000 for a loan of $300,000.</p>
+<p><strong>What the model does and does not say.</strong> The model says that you pay a little at every moment. Real families pay once per month. The usual formula for monthly payments gives almost the same: about $15,100 and $23,490 per year. The numbers are for the <em>average</em> rate. Your own rate depends on your credit, your down payment and the bank. Taxes and insurance are not included.</p>
+<p><strong>Python Example 4 (The same loan in seven years).</strong> The block computes the yearly payment for each rate, with the differential equation and with the monthly formula.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># Average rate of 30-year fixed mortgages in the U.S., percent (MORTGAGE30US, Freddie Mac, FRED)</span>
+<span class="n">year</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">2019</span><span class="p">,</span> <span class="mi">2026</span><span class="p">)</span>
+<span class="n">rate</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">3.94</span><span class="p">,</span> <span class="mf">3.11</span><span class="p">,</span> <span class="mf">2.96</span><span class="p">,</span> <span class="mf">5.34</span><span class="p">,</span> <span class="mf">6.81</span><span class="p">,</span> <span class="mf">6.72</span><span class="p">,</span> <span class="mf">6.60</span><span class="p">])</span>
+<span class="n">B0</span><span class="p">,</span> <span class="n">T</span> <span class="o">=</span> <span class="mi">300000</span><span class="p">,</span> <span class="mi">30</span>                       <span class="c1"># CHANGE the loan and the number of years</span>
+
+<span class="n">r</span> <span class="o">=</span> <span class="n">rate</span><span class="o">/</span><span class="mi">100</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">r</span><span class="o">*</span><span class="n">B0</span><span class="o">/</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">r</span><span class="o">*</span><span class="n">T</span><span class="p">))</span>          <span class="c1"># from the differential equation</span>
+<span class="n">i</span> <span class="o">=</span> <span class="n">r</span><span class="o">/</span><span class="mi">12</span>
+<span class="n">monthly</span> <span class="o">=</span> <span class="mi">12</span><span class="o">*</span><span class="n">i</span><span class="o">*</span><span class="n">B0</span><span class="o">/</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="n">i</span><span class="p">)</span><span class="o">**</span><span class="p">(</span><span class="o">-</span><span class="mi">12</span><span class="o">*</span><span class="n">T</span><span class="p">))</span> <span class="c1"># usual formula with 12 payments per year</span>
+<span class="k">for</span> <span class="n">y</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">model</span><span class="p">,</span> <span class="n">monthly</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">y</span><span class="si">}</span><span class="s2">: model </span><span class="si">{</span><span class="n">a</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">, monthly formula </span><span class="si">{</span><span class="n">b</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> dollars per year"</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">model</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"steelblue"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"payment (dollars per year)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Loan of </span><span class="si">{</span><span class="n">B0</span><span class="si">}</span><span class="s2"> dollars for </span><span class="si">{</span><span class="n">T</span><span class="si">}</span><span class="s2"> years"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>2019: model 17048, monthly formula 17063 dollars per year
+2020: model 15380, monthly formula 15392 dollars per year
+2021: model 15089, monthly formula 15100 dollars per year
+2022: model 20062, monthly formula 20080 dollars per year
+2023: model 23473, monthly formula 23493 dollars per year
+2024: model 23258, monthly formula 23278 dollars per year
+2025: model 22972, monthly formula 22992 dollars per year
+</pre></div>
+</div>
+<p><img alt="Python graph with seven bars. The payments are lowest in 2021 and much higher from 2023 on" src="../_images/py_13_7_4.png" /></p>
+<p><em>Read it:</em> the two methods differ by less than $30 per year. The simple differential equation is a very good model here.</p>
+<p><em>Data source:</em> Freddie Mac, through FRED, Federal Reserve Bank of St. Louis, <a class="reference external" href="https://fred.stlouisfed.org/series/MORTGAGE30US">30-Year Fixed Rate Mortgage Average in the United States (MORTGAGE30US)</a>, accessed December 29, 2026. Each number is the average of the weeks of the year, rounded.</p>
+</section>
+<section id="exercises">
+<h2>13.7.9 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>Which one is a differential equation? (a) <span class="math notranslate nohighlight">\(y = 3x\)</span> (b) <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 3y\)</span></p></li>
+<li><p>What do you need to find the constant <span class="math notranslate nohighlight">\(C\)</span>?</p></li>
+<li><p>Is <span class="math notranslate nohighlight">\(y = e^{3x}\)</span> a solution of <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 3y\)</span>?</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>Solve the differential equation with the initial condition.</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = 4x - 3\)</span>, <span class="math notranslate nohighlight">\(y(0) = 2\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = e^{2x}\)</span>, <span class="math notranslate nohighlight">\(y(0) = 1\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = 5y\)</span>, <span class="math notranslate nohighlight">\(y(0) = 2\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = \frac{x}{y}\)</span>, <span class="math notranslate nohighlight">\(y(0) = 4\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = xy^2\)</span>, <span class="math notranslate nohighlight">\(y(0) = 1\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = \frac{y}{x}\)</span> for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>, <span class="math notranslate nohighlight">\(y(1) = 3\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = 2(10 - y)\)</span>, <span class="math notranslate nohighlight">\(y(0) = 4\)</span></p></li>
+<li><p>Find the general solution of <span class="math notranslate nohighlight">\(\frac{dy}{dx} = e^{-y}\)</span>.</p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 12 to 15 are made up.</em></p>
+<ol class="arabic simple" start="12">
+<li><p><strong>A town.</strong> A town with 50,000 people grows at a rate of 2% of its population per year. Write the differential equation and its solution. When has the population doubled?</p></li>
+<li><p><strong>Learning.</strong> A new worker makes 10 parts per day. The most that anyone can make is 40. The number <span class="math notranslate nohighlight">\(y\)</span> grows at the rate <span class="math notranslate nohighlight">\(0.1(40 - y)\)</span> per day. How many parts does the worker make after 10 days?</p></li>
+<li><p><strong>Savings.</strong> You have $10,000 at 5% interest, and add $2,000 per year. Find the balance after 10 years.</p></li>
+<li><p><strong>A loan.</strong> You borrow $12,000 at 8% and pay $2,000 per year. When is the loan paid?</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="16">
+<li><p>In <span class="math notranslate nohighlight">\(\frac{dy}{dt} = k(M - y)\)</span>, why does the growth get slower and slower?</p></li>
+<li><p>A student solves <span class="math notranslate nohighlight">\(\frac{dy}{dx} = y\)</span> like this: “<span class="math notranslate nohighlight">\(\ln y = x\)</span>, so <span class="math notranslate nohighlight">\(y = e^x + C\)</span>.” Put this into the equation. What do you find?</p></li>
+<li><p>What happens to a loan if the payments are smaller than the interest? Use <span class="math notranslate nohighlight">\(\frac{dB}{dt} = rB - p\)</span>.</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="19">
+<li><p><strong>Table.</strong> You can also follow a differential equation in small steps: new value = old value + rate · step. Do this for <span class="math notranslate nohighlight">\(\frac{dy}{dt} = 0.5y\)</span> with <span class="math notranslate nohighlight">\(y(0) = 100\)</span> and steps of 1. Compare with the exact solution <span class="math notranslate nohighlight">\(100e^{0.5t}\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(t\)</span></p></th>
+<th class="head"><p>0</p></th>
+<th class="head"><p>1</p></th>
+<th class="head"><p>2</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Steps</p></td>
+<td><p>100</p></td>
+<td><p>?</p></td>
+<td><p>?</p></td>
+</tr>
+<tr class="row-odd"><td><p>Exact</p></td>
+<td><p>100</p></td>
+<td><p>164.9</p></td>
+<td><p>271.8</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> The graph shows a solution of <span class="math notranslate nohighlight">\(\frac{dy}{dt} = k(M - y)\)</span>. Read <span class="math notranslate nohighlight">\(M\)</span> and <span class="math notranslate nohighlight">\(y_0\)</span> from the graph. Use the marked point to find <span class="math notranslate nohighlight">\(k\)</span>.</p>
+<p><img alt="A curve that starts at 10 and gets closer to the dashed line at 50. The point (3.5, 30) is marked" src="../_images/fig_13_18_read.png" /></p>
+<p><em>Figure 13.18. Growth with a limit, for Exercise 20.</em></p>
+</li>
+<li><p><strong>Real data.</strong> Use the rate of 2020 to find the yearly payment for a loan of $300,000 over 30 years. How much is this per month?</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="22">
+<li><p>Show that <span class="math notranslate nohighlight">\(y = \dfrac{100}{1 + 9e^{-0.5t}}\)</span> solves <span class="math notranslate nohighlight">\(\frac{dy}{dt} = 0.005y(100 - y)\)</span>. What is <span class="math notranslate nohighlight">\(y(0)\)</span>? What happens for large <span class="math notranslate nohighlight">\(t\)</span>?</p></li>
+<li><p>You want to pay back $200,000 at 5% in exactly 15 years. How much must you pay per year? How much interest do you pay in total?</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> (b). It contains an unknown function and its derivative.</p>
+<p><strong>2.</strong> An initial condition: one point of the solution.</p>
+<p><strong>3.</strong> Yes: <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 3e^{3x} = 3y\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 11)</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(y = 2x^2 - 3x + 2\)</span></p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(y = \frac12e^{2x} + C\)</span> and <span class="math notranslate nohighlight">\(1 = \frac12 + C\)</span>: <span class="math notranslate nohighlight">\(y = \frac12e^{2x} + \frac12\)</span></p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(y = 2e^{5x}\)</span></p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\frac{y^2}{2} = \frac{x^2}{2} + 8\)</span>: <span class="math notranslate nohighlight">\(y = \sqrt{x^2 + 16}\)</span></p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(-\frac1y = \frac{x^2}{2} - 1\)</span>: <span class="math notranslate nohighlight">\(y = \dfrac{2}{2 - x^2}\)</span></p>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(\ln y = \ln x + \ln 3\)</span>: <span class="math notranslate nohighlight">\(y = 3x\)</span></p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(M = 10\)</span>, <span class="math notranslate nohighlight">\(k = 2\)</span>: <span class="math notranslate nohighlight">\(y = 10 - 6e^{-2x}\)</span></p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(e^y\,dy = dx\)</span>, so <span class="math notranslate nohighlight">\(e^y = x + C\)</span> and <span class="math notranslate nohighlight">\(y = \ln(x + C)\)</span></p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (12 to 15)</p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(\frac{dy}{dt} = 0.02y\)</span>, so <span class="math notranslate nohighlight">\(y = 50{,}000e^{0.02t}\)</span>. It has doubled when <span class="math notranslate nohighlight">\(e^{0.02t} = 2\)</span>, so <span class="math notranslate nohighlight">\(t = \frac{\ln 2}{0.02} \approx 34.7\)</span> years.</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(y = 40 - 30e^{-0.1t}\)</span>. After 10 days: <span class="math notranslate nohighlight">\(40 - 30e^{-1} \approx 29.0\)</span> parts per day.</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(\frac{dB}{dt} = 0.05B + 2000\)</span>, so <span class="math notranslate nohighlight">\(B = -40{,}000 + 50{,}000e^{0.05t}\)</span>. After 10 years: <span class="math notranslate nohighlight">\(-40{,}000 + 50{,}000e^{0.5} \approx 42{,}436\)</span> dollars.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(\frac{p}{r} = 25{,}000\)</span>, so <span class="math notranslate nohighlight">\(B = 25{,}000 - 13{,}000e^{0.08t}\)</span>. <span class="math notranslate nohighlight">\(B = 0\)</span> for <span class="math notranslate nohighlight">\(t = \frac{\ln(25/13)}{0.08} \approx 8.17\)</span> years.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (16 to 18)</p>
+<p><strong>16.</strong> The closer <span class="math notranslate nohighlight">\(y\)</span> is to <span class="math notranslate nohighlight">\(M\)</span>, the smaller is <span class="math notranslate nohighlight">\(M - y\)</span>. The rate is proportional to this difference, so it goes to 0.</p>
+<p><strong>17.</strong> The left side is <span class="math notranslate nohighlight">\(\frac{dy}{dx} = e^x\)</span>, but the right side is <span class="math notranslate nohighlight">\(y = e^x + C\)</span>. They are equal only for <span class="math notranslate nohighlight">\(C = 0\)</span>. The constant belongs to the integration: <span class="math notranslate nohighlight">\(\ln y = x + C\)</span>, so <span class="math notranslate nohighlight">\(y = e^C e^x\)</span>.</p>
+<p><strong>18.</strong> If <span class="math notranslate nohighlight">\(p &lt; rB\)</span>, then <span class="math notranslate nohighlight">\(\frac{dB}{dt}\)</span> is positive. The loan grows, although you pay every month.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (19 to 21)</p>
+<p><strong>19.</strong> <span class="math notranslate nohighlight">\(100 + 0.5(100) = 150\)</span>, and <span class="math notranslate nohighlight">\(150 + 0.5(150) = 225\)</span>. The steps are too low, because the rate grows during each step. Smaller steps give a better result.</p>
+<p><strong>20.</strong> <span class="math notranslate nohighlight">\(M = 50\)</span> and <span class="math notranslate nohighlight">\(y_0 = 10\)</span>, so <span class="math notranslate nohighlight">\(y = 50 - 40e^{-kt}\)</span>. From <span class="math notranslate nohighlight">\(30 = 50 - 40e^{-3.5k}\)</span> you get <span class="math notranslate nohighlight">\(e^{-3.5k} = \frac12\)</span>, so <span class="math notranslate nohighlight">\(k = \frac{\ln 2}{3.5} \approx 0.198\)</span>.</p>
+<p><strong>21.</strong> <span class="math notranslate nohighlight">\(p = \dfrac{0.0311(300{,}000)}{1 - e^{-0.933}} \approx 15{,}380\)</span> dollars per year, or about $1,282 per month.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (22 and 23)</p>
+<p><strong>22.</strong> Let <span class="math notranslate nohighlight">\(E = 9e^{-0.5t}\)</span>. Then <span class="math notranslate nohighlight">\(\frac{dy}{dt} = \frac{50E}{(1 + E)^2}\)</span>. Also <span class="math notranslate nohighlight">\(100 - y = \frac{100E}{1 + E}\)</span>, so <span class="math notranslate nohighlight">\(0.005y(100 - y) = 0.005 \cdot \frac{100}{1 + E}\cdot\frac{100E}{1 + E} = \frac{50E}{(1 + E)^2}\)</span>. They are equal. <span class="math notranslate nohighlight">\(y(0) = 10\)</span>. For large <span class="math notranslate nohighlight">\(t\)</span>, <span class="math notranslate nohighlight">\(E\)</span> goes to 0, and <span class="math notranslate nohighlight">\(y\)</span> goes to 100. This is called <em>logistic growth</em>.</p>
+<p><strong>23.</strong> <span class="math notranslate nohighlight">\(p = \dfrac{0.05(200{,}000)}{1 - e^{-0.75}} \approx 18{,}953\)</span> dollars per year. In 15 years this is about $284,300, so about $84,300 is interest.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>13.7.10 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>A <strong>differential equation</strong> is an equation for an unknown function and its rate. Its general solution has a constant <span class="math notranslate nohighlight">\(C\)</span>, and an <strong>initial condition</strong> fixes <span class="math notranslate nohighlight">\(C\)</span>. If the right side is a product or a quotient, <strong>separate the variables</strong> and integrate both sides. If the rate is proportional to the amount, the solution is <span class="math notranslate nohighlight">\(y_0e^{kt}\)</span>. If it is proportional to what is still missing, the solution is <span class="math notranslate nohighlight">\(M - (M - y_0)e^{-kt}\)</span>. For a loan with steady payments, <span class="math notranslate nohighlight">\(\frac{dB}{dt} = rB - p\)</span>. Always check your solution in the equation.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for a family that wants to buy a house: <em>Why does a higher interest rate change the payment so much?</em> Use the words <strong>balance</strong>, <strong>interest</strong> and <strong>rate of change</strong>.</p>
+</div>
+<p><strong>Looking back.</strong> Many laws in business and science do not tell you the function. They tell you how it <em>changes</em>. With an antiderivative and one known point, you get the function back.</p>
+<p><em>Parallel reading:</em> E-text, Section 13.7 (Differential Equations).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch13"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="03-integration-by-parts.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">13.3 Integration by Parts</p>
+      </div>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#an-equation-for-a-function">13.7.1 An equation for a function</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#separate-the-variables">13.7.2 Separate the variables</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#growth-without-a-limit">13.7.3 Growth without a limit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#growth-with-a-limit">13.7.4 Growth with a limit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#loans-and-savings">13.7.5 Loans and savings</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">13.7.6 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#find-a-time-with-the-ti-84">Find a time with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">13.7.7 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-mortgages">13.7.8 Explore real data: mortgages</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">13.7.9 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">13.7.10 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

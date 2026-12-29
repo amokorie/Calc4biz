@@ -1,0 +1,1114 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>12.4 Implicit Differentiation &#8212; Calculus for Business and Social Sciences I</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'ch12/04-implicit-differentiation';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="12.5 Related Rates" href="05-related-rates.html" />
+    <link rel="prev" title="13.6 Applications of Integrals" href="../ch13/06-applications-of-integrals.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Calculus for Business and Social Sciences I</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../index.html">
+                    Calculus for Business and Social Sciences I
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 1</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/01-limits.html">11.1 Limits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/02-one-sided-limits.html">11.2 One-Sided Limits and Limits Involving Infinity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/03-rates-of-change.html">11.3 Rates of Change</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 2</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/04-tangent-lines-and-derivatives.html">11.4 Tangent Lines and Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/05-techniques-for-finding-derivatives.html">11.5 Techniques for Finding Derivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/06-derivatives-of-products-and-quotients.html">11.6 Derivatives of Products and Quotients</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 3</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch11/07-chain-rule.html">11.7 The Chain Rule</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/08-exponential-and-logarithmic-functions.html">11.8 Derivatives of Exponential and Logarithmic Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch11/09-continuity-and-differentiability.html">11.9 Continuity and Differentiability</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 4</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01-local-extrema.html">12.1 Local Extrema</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02-second-derivative.html">12.2 The Second Derivative</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 5</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="03-optimization.html">12.3 Optimization Applications</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06-curve-sketching.html">12.6 Curve Sketching</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 6</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/01-antiderivatives.html">13.1 Antiderivatives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/02-substitution.html">13.2 Integration by Substitution</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Module 7</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Extra sections</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">12.4 Implicit Differentiation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05-related-rates.html">12.5 Related Rates</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/03-integration-by-parts.html">13.3 Integration by Parts</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch13/07-differential-equations.html">13.7 Differential Equations</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/ch12/04-implicit-differentiation.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>12.4 Implicit Differentiation</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explicit-and-implicit">12.4.1 Explicit and implicit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-method">12.4.2 The method</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tangent-lines">12.4.3 Tangent lines</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-you-cannot-solve-for-y">12.4.4 When you cannot solve for <span class="math notranslate nohighlight">\(y\)</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#implicit-equations-in-business">12.4.5 Implicit equations in business</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">12.4.6 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#draw-a-circle-with-the-ti-84">Draw a circle with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">12.4.7 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-open-jobs-and-unemployment">12.4.8 Explore real data: open jobs and unemployment</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">12.4.9 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">12.4.10 Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="implicit-differentiation">
+<h1>12.4 Implicit Differentiation<a class="headerlink" href="#implicit-differentiation" title="Link to this heading">#</a></h1>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><strong>Extra section.</strong> This section is not part of a module, and it is not on the Practices, the Tests or the Final. Read it if you want to know more, or if another course needs it.</p>
+</div>
+<p>When many people look for work, companies have few open jobs. When few people look for work, there are many open jobs. For the United States from 2010 to 2019, the two rates followed one equation quite well: <span class="math notranslate nohighlight">\(u^{0.7}\,v = 11.7\)</span>. Here <span class="math notranslate nohighlight">\(u\)</span> is the unemployment rate and <span class="math notranslate nohighlight">\(v\)</span> is the rate of open jobs, both in percent.</p>
+<p>In this equation, <span class="math notranslate nohighlight">\(u\)</span> and <span class="math notranslate nohighlight">\(v\)</span> are mixed. No side says “<span class="math notranslate nohighlight">\(v =\)</span>”. How fast does <span class="math notranslate nohighlight">\(v\)</span> fall when <span class="math notranslate nohighlight">\(u\)</span> rises by one point? You can answer this <em>without</em> solving the equation first. The method is called <strong>implicit differentiation</strong>.</p>
+<p><strong>Contents</strong></p>
+<ul class="simple">
+<li><p>12.4.1 Explicit and implicit</p></li>
+<li><p>12.4.2 The method</p></li>
+<li><p>12.4.3 Tangent lines</p></li>
+<li><p>12.4.4 When you cannot solve for <span class="math notranslate nohighlight">\(y\)</span></p></li>
+<li><p>12.4.5 Implicit equations in business</p></li>
+<li><p>12.4.6 Step-by-step calculations</p></li>
+<li><p>12.4.7 Use Python</p></li>
+<li><p>12.4.8 Explore real data: open jobs and unemployment</p></li>
+<li><p>12.4.9 Exercises</p></li>
+<li><p>12.4.10 Summary</p></li>
+</ul>
+<div class="admonition-objectives-for-this-section admonition">
+<p class="admonition-title">Objectives for this section</p>
+<p><strong>You will understand:</strong></p>
+<ul class="simple">
+<li><p>the difference between an explicit and an implicit equation;</p></li>
+<li><p>why the derivative of <span class="math notranslate nohighlight">\(y^2\)</span> is <span class="math notranslate nohighlight">\(2y \cdot \frac{dy}{dx}\)</span>, and not only <span class="math notranslate nohighlight">\(2y\)</span>.</p></li>
+</ul>
+<p><strong>You will be able to:</strong></p>
+<ul class="simple">
+<li><p>find <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span> from an equation with <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span> mixed;</p></li>
+<li><p>find the tangent line to a curve that is not a function;</p></li>
+<li><p>find how a price or an input must change when the other quantity changes.</p></li>
+</ul>
+</div>
+<section id="explicit-and-implicit">
+<h2>12.4.1 Explicit and implicit<a class="headerlink" href="#explicit-and-implicit" title="Link to this heading">#</a></h2>
+<p><span class="math notranslate nohighlight">\(y = 3x^2 + 1\)</span> is <strong>explicit</strong>: <span class="math notranslate nohighlight">\(y\)</span> stands alone on one side. The equation <span class="math notranslate nohighlight">\(x^2 + y^2 = 25\)</span> is <strong>implicit</strong>: <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span> are mixed.</p>
+<p><img alt="A circle with radius 5. The point (3, 4) is on the upper half and the point (3, minus 4) is on the lower half. Each has its tangent line" src="../_images/fig_12_15_circle.png" /></p>
+<p><em>Figure 12.15. The circle <span class="math notranslate nohighlight">\(x^2 + y^2 = 25\)</span>. For <span class="math notranslate nohighlight">\(x = 3\)</span> there are two points, and each has its own slope.</em></p>
+<p>The circle is not the graph of one function, because <span class="math notranslate nohighlight">\(x = 3\)</span> gives both <span class="math notranslate nohighlight">\(y = 4\)</span> and <span class="math notranslate nohighlight">\(y = -4\)</span>. But near the point <span class="math notranslate nohighlight">\((3, 4)\)</span>, a small piece of the circle <em>is</em> the graph of a function. So it has a slope there.</p>
+</section>
+<section id="the-method">
+<h2>12.4.2 The method<a class="headerlink" href="#the-method" title="Link to this heading">#</a></h2>
+<p>The idea: <span class="math notranslate nohighlight">\(y\)</span> depends on <span class="math notranslate nohighlight">\(x\)</span>, although we do not know the formula. So treat <span class="math notranslate nohighlight">\(y\)</span> as an <em>inside function</em>, and use the chain rule from Section 11.7.</p>
+<div class="math notranslate nohighlight">
+\[\frac{d}{dx}\,x^2 = 2x \qquad\text{but}\qquad \frac{d}{dx}\,y^2 = 2y \cdot \frac{dy}{dx}\]</div>
+<div class="admonition-rule-12-4-1-implicit-differentiation admonition">
+<p class="admonition-title">Rule 12.4.1 (Implicit differentiation)</p>
+<ol class="arabic simple">
+<li><p>Differentiate both sides with respect to <span class="math notranslate nohighlight">\(x\)</span>. Every time you differentiate a term with <span class="math notranslate nohighlight">\(y\)</span>, multiply by <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span>.</p></li>
+<li><p>Bring all terms with <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span> to one side, and the rest to the other side.</p></li>
+<li><p>Factor out <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span>, and divide.</p></li>
+</ol>
+</div>
+<p><strong>Example 12.4.1 (A circle).</strong> Find <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span> for <span class="math notranslate nohighlight">\(x^2 + y^2 = 25\)</span>, and the slope at <span class="math notranslate nohighlight">\((3, 4)\)</span>.</p>
+<p><em>Solution.</em></p>
+<div class="math notranslate nohighlight">
+\[2x + 2y\,\frac{dy}{dx} = 0 \quad\Rightarrow\quad 2y\,\frac{dy}{dx} = -2x \quad\Rightarrow\quad \frac{dy}{dx} = -\frac{x}{y}\]</div>
+<p>At <span class="math notranslate nohighlight">\((3, 4)\)</span> the slope is <span class="math notranslate nohighlight">\(-\frac34\)</span>.</p>
+<p><em>Check with the explicit form:</em> the upper half is <span class="math notranslate nohighlight">\(y = \sqrt{25 - x^2}\)</span>. Its derivative is <span class="math notranslate nohighlight">\(\dfrac{-x}{\sqrt{25 - x^2}}\)</span>, and at <span class="math notranslate nohighlight">\(x = 3\)</span> this is <span class="math notranslate nohighlight">\(-\frac34\)</span>. The implicit way is shorter, and it also works for the lower half.</p>
+<p><strong>Example 12.4.2 (A product).</strong> Find <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span> for <span class="math notranslate nohighlight">\(xy + y^3 = 10\)</span>, and the slope at <span class="math notranslate nohighlight">\((1, 2)\)</span>.</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(xy\)</span> is a product, so use the product rule: its derivative is <span class="math notranslate nohighlight">\(1 \cdot y + x \cdot \frac{dy}{dx}\)</span>.</p>
+<div class="math notranslate nohighlight">
+\[y + x\,\frac{dy}{dx} + 3y^2\,\frac{dy}{dx} = 0 \quad\Rightarrow\quad (x + 3y^2)\,\frac{dy}{dx} = -y \quad\Rightarrow\quad \frac{dy}{dx} = -\frac{y}{x + 3y^2}\]</div>
+<p>At <span class="math notranslate nohighlight">\((1, 2)\)</span> the slope is <span class="math notranslate nohighlight">\(-\dfrac{2}{1 + 12} = -\dfrac{2}{13} \approx -0.154\)</span>.</p>
+<div class="warning admonition">
+<p class="admonition-title">Common Mistakes</p>
+<p><strong>Forgetting <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span>.</strong> The derivative of <span class="math notranslate nohighlight">\(y^3\)</span> with respect to <span class="math notranslate nohighlight">\(x\)</span> is <span class="math notranslate nohighlight">\(3y^2\,\frac{dy}{dx}\)</span>, not <span class="math notranslate nohighlight">\(3y^2\)</span>.</p>
+<p><strong>Forgetting the product rule.</strong> The derivative of <span class="math notranslate nohighlight">\(xy\)</span> has two terms.</p>
+<p><strong>Forgetting the other side.</strong> The derivative of the number 10 is 0, not 10.</p>
+<p><strong>Putting in the point too early.</strong> First differentiate. Then use the numbers. If you put in the numbers first, only constants are left.</p>
+</div>
+<p><strong>Quick Check 1.</strong> Differentiate with respect to <span class="math notranslate nohighlight">\(x\)</span>: (a) <span class="math notranslate nohighlight">\(y^4\)</span> (b) <span class="math notranslate nohighlight">\(x^2 y\)</span></p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 1</p>
+<p>(a) <span class="math notranslate nohighlight">\(4y^3\,\dfrac{dy}{dx}\)</span> (b) <span class="math notranslate nohighlight">\(2xy + x^2\,\dfrac{dy}{dx}\)</span></p>
+</div>
+</section>
+<section id="tangent-lines">
+<h2>12.4.3 Tangent lines<a class="headerlink" href="#tangent-lines" title="Link to this heading">#</a></h2>
+<p><strong>Example 12.4.3.</strong> Find the tangent line to <span class="math notranslate nohighlight">\(x^2 + xy + y^2 = 7\)</span> at <span class="math notranslate nohighlight">\((1, 2)\)</span>.</p>
+<p><img alt="A tilted oval curve and its tangent line at the point (1, 2)" src="../_images/fig_12_16_oval.png" /></p>
+<p><em>Figure 12.16. The curve <span class="math notranslate nohighlight">\(x^2 + xy + y^2 = 7\)</span> and its tangent line at <span class="math notranslate nohighlight">\((1, 2)\)</span>.</em></p>
+<p><em>Solution.</em> The point is on the curve: <span class="math notranslate nohighlight">\(1 + 2 + 4 = 7\)</span>. Now differentiate:</p>
+<div class="math notranslate nohighlight">
+\[2x + y + x\,\frac{dy}{dx} + 2y\,\frac{dy}{dx} = 0 \quad\Rightarrow\quad \frac{dy}{dx} = -\frac{2x + y}{x + 2y}\]</div>
+<p>At <span class="math notranslate nohighlight">\((1, 2)\)</span> the slope is <span class="math notranslate nohighlight">\(-\frac45\)</span>. The tangent line is <span class="math notranslate nohighlight">\(y = 2 - \frac45(x - 1)\)</span>, or <span class="math notranslate nohighlight">\(y = -0.8x + 2.8\)</span>.</p>
+<p><strong>Quick Check 2.</strong> What is the slope of the circle <span class="math notranslate nohighlight">\(x^2 + y^2 = 25\)</span> at <span class="math notranslate nohighlight">\((3, -4)\)</span>?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 2</p>
+<p><span class="math notranslate nohighlight">\(-\dfrac{x}{y} = -\dfrac{3}{-4} = \dfrac34\)</span>. On the lower half, the circle goes up at <span class="math notranslate nohighlight">\(x = 3\)</span>.</p>
+</div>
+</section>
+<section id="when-you-cannot-solve-for-y">
+<h2>12.4.4 When you cannot solve for <span class="math notranslate nohighlight">\(y\)</span><a class="headerlink" href="#when-you-cannot-solve-for-y" title="Link to this heading">#</a></h2>
+<p>Sometimes there is no other way.</p>
+<p><strong>Example 12.4.4.</strong> Find <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span> for <span class="math notranslate nohighlight">\(y + \ln y = x\)</span>, and the slope at <span class="math notranslate nohighlight">\((1, 1)\)</span>.</p>
+<p><em>Solution.</em> You cannot solve this equation for <span class="math notranslate nohighlight">\(y\)</span> with algebra. But you can differentiate it:</p>
+<div class="math notranslate nohighlight">
+\[\frac{dy}{dx} + \frac1y\,\frac{dy}{dx} = 1 \quad\Rightarrow\quad \frac{dy}{dx}\left(1 + \frac1y\right) = 1 \quad\Rightarrow\quad \frac{dy}{dx} = \frac{y}{y + 1}\]</div>
+<p>At <span class="math notranslate nohighlight">\((1, 1)\)</span> the slope is <span class="math notranslate nohighlight">\(\frac12\)</span>.</p>
+</section>
+<section id="implicit-equations-in-business">
+<h2>12.4.5 Implicit equations in business<a class="headerlink" href="#implicit-equations-in-business" title="Link to this heading">#</a></h2>
+<p><strong>Example 12.4.5 (Price and demand).</strong> A company sells <span class="math notranslate nohighlight">\(x\)</span> thousand items at a price of <span class="math notranslate nohighlight">\(p\)</span> dollars. The two are linked by <span class="math notranslate nohighlight">\(p^2 + px + x^2 = 700\)</span>. (The numbers are made up.) Now it sells 10 thousand items at $20. How must the price change if it wants to sell more?</p>
+<p><em>Solution.</em> The numbers fit: <span class="math notranslate nohighlight">\(400 + 200 + 100 = 700\)</span>. Differentiate with respect to <span class="math notranslate nohighlight">\(x\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[2p\,\frac{dp}{dx} + p + x\,\frac{dp}{dx} + 2x = 0 \quad\Rightarrow\quad \frac{dp}{dx} = -\frac{p + 2x}{2p + x} = -\frac{40}{50} = -0.80\]</div>
+<p><strong>Meaning:</strong> to sell one thousand items more, the company must lower the price by about $0.80.</p>
+<p>The other question is: how do the sales react to the price? Turn the fraction around: <span class="math notranslate nohighlight">\(\dfrac{dx}{dp} = -\dfrac{50}{40} = -1.25\)</span>. If the price rises by $1, the company sells about 1,250 items less.</p>
+<p><strong>Example 12.4.6 (Workers or machines).</strong> With <span class="math notranslate nohighlight">\(L\)</span> workers and <span class="math notranslate nohighlight">\(K\)</span> machines, a factory makes <span class="math notranslate nohighlight">\(Q = 2K^{1/4}L^{3/4}\)</span> thousand items per week. (The numbers are made up.) Now it has 81 workers and 16 machines. It wants to keep the same output. How many machines can one more worker replace?</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(Q\)</span> does not change, so its derivative is 0. Divide by 2, and differentiate with respect to <span class="math notranslate nohighlight">\(L\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[\frac14K^{-3/4}\,\frac{dK}{dL}\,L^{3/4} + \frac34K^{1/4}L^{-1/4} = 0 \quad\Rightarrow\quad \frac{dK}{dL} = -\frac{3K}{L} = -\frac{48}{81} \approx -0.59\]</div>
+<p><strong>Meaning:</strong> one more worker replaces about 0.59 of a machine. If a machine costs more than about <span class="math notranslate nohighlight">\(\frac{81}{48} \approx 1.7\)</span> times as much as a worker, it is cheaper to hire. Economists call <span class="math notranslate nohighlight">\(-\frac{dK}{dL}\)</span> the <em>marginal rate of technical substitution</em>.</p>
+<p><strong>Quick Check 3.</strong> Why are both answers in this part negative?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Quick Check 3</p>
+<p>The total must stay the same. If one quantity goes up, the other one must go down.</p>
+</div>
+</section>
+<section id="step-by-step-calculations">
+<h2>12.4.6 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
+<p><strong>Step-by-step 1 (Powers).</strong> Find the slope of <span class="math notranslate nohighlight">\(x^3 + y^3 = 9\)</span> at <span class="math notranslate nohighlight">\((1, 2)\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Differentiate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(3x^2 + 3y^2\,\dfrac{dy}{dx} = 0\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Move the rest.</p></td>
+<td><p><span class="math notranslate nohighlight">\(3y^2\,\dfrac{dy}{dx} = -3x^2\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Divide.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = -\dfrac{x^2}{y^2}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Result</strong></p></td>
+<td><p>At <span class="math notranslate nohighlight">\((1, 2)\)</span>: <span class="math notranslate nohighlight">\(-\dfrac14\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 2 (Tangent line).</strong> Find the tangent line to <span class="math notranslate nohighlight">\(x^2y = 12\)</span> at <span class="math notranslate nohighlight">\((2, 3)\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Product rule.</p></td>
+<td><p><span class="math notranslate nohighlight">\(2xy + x^2\,\dfrac{dy}{dx} = 0\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Solve.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = -\dfrac{2xy}{x^2} = -\dfrac{2y}{x}\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Slope.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-\dfrac{2 \cdot 3}{2} = -3\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Result</strong></p></td>
+<td><p><span class="math notranslate nohighlight">\(y = 3 - 3(x - 2) = -3x + 9\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Step-by-step 3 (Demand with roots).</strong> The price <span class="math notranslate nohighlight">\(p\)</span> (dollars) and the demand <span class="math notranslate nohighlight">\(x\)</span> (thousand items) follow <span class="math notranslate nohighlight">\(\sqrt{x} + \sqrt{p} = 10\)</span> (made up). Find <span class="math notranslate nohighlight">\(\frac{dp}{dx}\)</span> for <span class="math notranslate nohighlight">\(x = 36\)</span>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Work</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1. Price.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\sqrt{p} = 10 - 6 = 4\)</span>, so <span class="math notranslate nohighlight">\(p = 16\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>2. Differentiate.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{1}{2\sqrt{x}} + \dfrac{1}{2\sqrt{p}}\,\dfrac{dp}{dx} = 0\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>3. Solve.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\dfrac{dp}{dx} = -\dfrac{\sqrt{p}}{\sqrt{x}}\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>4. Numbers.</p></td>
+<td><p><span class="math notranslate nohighlight">\(-\dfrac46\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Result</strong></p></td>
+<td><p>About <span class="math notranslate nohighlight">\(-0.67\)</span>: one thousand items more need a price that is about 67 cents lower</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="draw-a-circle-with-the-ti-84">
+<h3>Draw a circle with the TI-84<a class="headerlink" href="#draw-a-circle-with-the-ti-84" title="Link to this heading">#</a></h3>
+<p>The TI-84 only draws functions. So draw the two halves.</p>
+<ol class="arabic simple">
+<li><p>Press <kbd>y=</kbd>. Enter <code class="docutils literal notranslate"><span class="pre">Y₁=√(25-X²)</span></code> and <code class="docutils literal notranslate"><span class="pre">Y₂=-√(25-X²)</span></code>.</p></li>
+<li><p>Press <kbd>zoom</kbd> <kbd>6</kbd>, and then <kbd>zoom</kbd> <kbd>5</kbd> (<code class="docutils literal notranslate"><span class="pre">ZSquare</span></code>). Now the circle looks round.</p></li>
+<li><p>Go back to the home screen. Press <kbd>math</kbd> <kbd>8</kbd> and fill in <code class="docutils literal notranslate"><span class="pre">nDeriv(√(25-X²),X,3)</span></code>. The result is very close to <span class="math notranslate nohighlight">\(-0.75\)</span>.</p></li>
+<li><p>The number for the lower half is <code class="docutils literal notranslate"><span class="pre">nDeriv(-√(25-X²),X,3)</span></code>, very close to <span class="math notranslate nohighlight">\(0.75\)</span>.</p></li>
+</ol>
+<div class="warning admonition">
+<p class="admonition-title">Common calculator errors</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>What you see</p></th>
+<th class="head"><p>Likely cause</p></th>
+<th class="head"><p>Fix</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Only half a circle</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">Y₂</span></code> is missing</p></td>
+<td><p>Enter both halves</p></td>
+</tr>
+<tr class="row-odd"><td><p>The circle looks like an egg</p></td>
+<td><p>The two axes have different scales</p></td>
+<td><p><kbd>zoom</kbd> <kbd>5</kbd></p></td>
+</tr>
+<tr class="row-even"><td><p>Gaps at the left and right ends</p></td>
+<td><p>The calculator only tests some values of <span class="math notranslate nohighlight">\(x\)</span></p></td>
+<td><p>This is normal</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR:</span> <span class="pre">NONREAL</span> <span class="pre">ANSWERS</span></code></p></td>
+<td><p><span class="math notranslate nohighlight">\(x\)</span> is outside the circle</p></td>
+<td><p>Use <span class="math notranslate nohighlight">\(x\)</span> between <span class="math notranslate nohighlight">\(-5\)</span> and 5</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="use-python">
+<h2>12.4.7 Use Python<a class="headerlink" href="#use-python" title="Link to this heading">#</a></h2>
+<p>Copy a whole block into <a class="reference external" href="https://colab.research.google.com/">Google Colab</a> and press <kbd>Shift</kbd> <kbd>Enter</kbd>. It gives the result shown under it. To try your own numbers, change only the lines marked <code class="docutils literal notranslate"><span class="pre">#</span> <span class="pre">CHANGE</span></code>. All the blocks are also in the notebook <a class="reference download internal" download="" href="../_downloads/7b6c2b5e687821f6263a1af79b062480/Section_12.4_Python.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Section_12.4_Python.ipynb</span></code></a>. If you see an error message, use the table in Section 11.1.9.</p>
+<p><strong>Python Example 1 (Implicit differentiation in one line).</strong> SymPy has the function <code class="docutils literal notranslate"><span class="pre">idiff</span></code>. Write the equation with everything on the left side, so that the right side is 0.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">idiff</span><span class="p">,</span> <span class="n">factor</span>
+
+<span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x y"</span><span class="p">)</span>
+<span class="n">curve</span> <span class="o">=</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="o">*</span><span class="n">y</span> <span class="o">+</span> <span class="n">y</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">7</span>            <span class="c1"># CHANGE the curve (left side, right side is 0)</span>
+<span class="n">point</span> <span class="o">=</span> <span class="p">{</span><span class="n">x</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="mi">2</span><span class="p">}</span>                     <span class="c1"># CHANGE the point</span>
+
+<span class="n">slope</span> <span class="o">=</span> <span class="n">factor</span><span class="p">(</span><span class="n">idiff</span><span class="p">(</span><span class="n">curve</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">x</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"on the curve:"</span><span class="p">,</span> <span class="n">curve</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">point</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"dy/dx ="</span><span class="p">,</span> <span class="n">slope</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"slope at the point:"</span><span class="p">,</span> <span class="n">slope</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">point</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>on the curve: True
+dy/dx = -(2*x + y)/(x + 2*y)
+slope at the point: -4/5
+</pre></div>
+</div>
+<p><em>Read it:</em> this is Example 12.4.3. The first line checks that the point is really on the curve.</p>
+<p><strong>Python Example 2 (See every step).</strong> Here Python does what you do by hand. It replaces <span class="math notranslate nohighlight">\(y\)</span> by a function <span class="math notranslate nohighlight">\(y(x)\)</span>, differentiates, and solves for the derivative.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">Function</span><span class="p">,</span> <span class="n">diff</span><span class="p">,</span> <span class="n">solve</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">symbols</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+<span class="n">y</span> <span class="o">=</span> <span class="n">Function</span><span class="p">(</span><span class="s2">"y"</span><span class="p">)(</span><span class="n">x</span><span class="p">)</span>                     <span class="c1"># y depends on x</span>
+<span class="n">left</span> <span class="o">=</span> <span class="n">x</span><span class="o">*</span><span class="n">y</span> <span class="o">+</span> <span class="n">y</span><span class="o">**</span><span class="mi">3</span>                        <span class="c1"># CHANGE the left side</span>
+<span class="n">right</span> <span class="o">=</span> <span class="mi">10</span>                               <span class="c1"># CHANGE the right side</span>
+
+<span class="n">step1</span> <span class="o">=</span> <span class="n">diff</span><span class="p">(</span><span class="n">left</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span> <span class="o">-</span> <span class="n">diff</span><span class="p">(</span><span class="n">right</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+<span class="n">slope</span> <span class="o">=</span> <span class="n">solve</span><span class="p">(</span><span class="n">step1</span><span class="p">,</span> <span class="n">diff</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">x</span><span class="p">))[</span><span class="mi">0</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"differentiate:"</span><span class="p">,</span> <span class="n">step1</span><span class="p">,</span> <span class="s2">"= 0"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"solve:  dy/dx ="</span><span class="p">,</span> <span class="n">slope</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>differentiate: x*Derivative(y(x), x) + 3*y(x)**2*Derivative(y(x), x) + y(x) = 0
+solve:  dy/dx = -y(x)/(x + 3*y(x)**2)
+</pre></div>
+</div>
+<p><em>Read it:</em> <code class="docutils literal notranslate"><span class="pre">Derivative(y(x),</span> <span class="pre">x)</span></code> is Python’s way to write <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span>. The result is the one from Example 12.4.2.</p>
+<p><strong>Python Example 3 (Draw the curve).</strong> <code class="docutils literal notranslate"><span class="pre">contour</span></code> draws all the points where a formula with <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span> has the value 0. So you do not need two halves.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">curve</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="o">*</span><span class="n">y</span> <span class="o">+</span> <span class="n">y</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">7</span>         <span class="c1"># CHANGE the curve</span>
+
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">slope</span> <span class="o">=</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.8</span>                 <span class="c1"># CHANGE the point and the slope</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"value at the point:"</span><span class="p">,</span> <span class="n">curve</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">))</span>
+
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="o">-</span><span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">400</span><span class="p">)</span>
+<span class="n">X</span><span class="p">,</span> <span class="n">Y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">meshgrid</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">contour</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">Y</span><span class="p">,</span> <span class="n">curve</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">Y</span><span class="p">),</span> <span class="n">levels</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">colors</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">b</span> <span class="o">+</span> <span class="n">slope</span><span class="o">*</span><span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">a</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"tangent line"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="s2">"ko"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylim</span><span class="p">(</span><span class="o">-</span><span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">gca</span><span class="p">()</span><span class="o">.</span><span class="n">set_aspect</span><span class="p">(</span><span class="s2">"equal"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"y"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>value at the point: 0
+</pre></div>
+</div>
+<p><img alt="Python graph of the tilted oval with its tangent line at the point (1, 2)" src="../_images/py_12_4_3.png" /></p>
+<p><em>Read it:</em> the red line touches the curve only at the point. If your slope is wrong, the line cuts through the curve.</p>
+<p><strong>Try it.</strong> In Python Example 1, change the point to <span class="math notranslate nohighlight">\((2, 1)\)</span>. Is it on the curve? What is the slope there?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer to Try it</p>
+<p>Yes: <span class="math notranslate nohighlight">\(4 + 2 + 1 = 7\)</span>. The slope is <span class="math notranslate nohighlight">\(-\frac54\)</span>. The curve is symmetric in <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span>, so the slope is 1 divided by the slope at <span class="math notranslate nohighlight">\((1, 2)\)</span>.</p>
+</div>
+</section>
+<section id="explore-real-data-open-jobs-and-unemployment">
+<h2>12.4.8 Explore real data: open jobs and unemployment<a class="headerlink" href="#explore-real-data-open-jobs-and-unemployment" title="Link to this heading">#</a></h2>
+<p>The table shows the yearly average of the unemployment rate <span class="math notranslate nohighlight">\(u\)</span> and of the rate of open jobs <span class="math notranslate nohighlight">\(v\)</span> in the United States, in percent.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Year</p></th>
+<th class="head"><p>2010</p></th>
+<th class="head"><p>2012</p></th>
+<th class="head"><p>2014</p></th>
+<th class="head"><p>2016</p></th>
+<th class="head"><p>2018</p></th>
+<th class="head"><p>2019</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Unemployment rate <span class="math notranslate nohighlight">\(u\)</span></p></td>
+<td><p>9.6</p></td>
+<td><p>8.1</p></td>
+<td><p>6.2</p></td>
+<td><p>4.9</p></td>
+<td><p>3.9</p></td>
+<td><p>3.7</p></td>
+</tr>
+<tr class="row-odd"><td><p>Open jobs <span class="math notranslate nohighlight">\(v\)</span></p></td>
+<td><p>2.2</p></td>
+<td><p>2.8</p></td>
+<td><p>3.3</p></td>
+<td><p>3.9</p></td>
+<td><p>4.6</p></td>
+<td><p>4.5</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Economists call this pattern the <em>Beveridge curve</em>. For the years 2010 to 2019 it is close to</p>
+<div class="math notranslate nohighlight">
+\[u^{0.7}\,v = 11.7.\]</div>
+<p><strong>Example 12.4.7 (How strong is the link?).</strong> Find <span class="math notranslate nohighlight">\(\frac{dv}{du}\)</span>. Compare 2010 and 2019.</p>
+<p><em>Solution.</em> Use the product rule:</p>
+<div class="math notranslate nohighlight">
+\[0.7u^{-0.3}\,v + u^{0.7}\,\frac{dv}{du} = 0 \quad\Rightarrow\quad \frac{dv}{du} = -\frac{0.7\,v}{u}\]</div>
+<p>For 2010: <span class="math notranslate nohighlight">\(-\dfrac{0.7(2.2)}{9.6} \approx -0.16\)</span>. For 2019: <span class="math notranslate nohighlight">\(-\dfrac{0.7(4.5)}{3.7} \approx -0.85\)</span>.</p>
+<p><strong>Meaning:</strong> in 2010, one point less unemployment came with about 0.16 points more open jobs. In 2019, it came with about 0.85 points more. When few people look for work, it gets much harder to fill the jobs.</p>
+<p><strong>What the model does and does not say.</strong> The curve describes ten quiet years. It does not say that open jobs <em>cause</em> low unemployment. And it did not last: in 2022, the rates were <span class="math notranslate nohighlight">\(u \approx 3.7\)</span> and <span class="math notranslate nohighlight">\(v \approx 6.9\)</span>. Then <span class="math notranslate nohighlight">\(u^{0.7}v\)</span> is about 17, far from 11.7. After the COVID-19 pandemic, there were many more open jobs than the old curve allows.</p>
+<p><strong>Python Example 4 (Fit the curve).</strong> If <span class="math notranslate nohighlight">\(u^a v = k\)</span>, then <span class="math notranslate nohighlight">\(\ln v = \ln k - a\ln u\)</span>. This is a line in <span class="math notranslate nohighlight">\(\ln u\)</span> and <span class="math notranslate nohighlight">\(\ln v\)</span>, so <code class="docutils literal notranslate"><span class="pre">polyfit</span></code> can find <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(k\)</span>.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+<span class="c1"># U.S. unemployment rate and job openings rate, percent, yearly averages 2010 to 2019 (UNRATE, JTSJOR, FRED)</span>
+<span class="n">u</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">9.6</span><span class="p">,</span> <span class="mf">8.9</span><span class="p">,</span> <span class="mf">8.1</span><span class="p">,</span> <span class="mf">7.4</span><span class="p">,</span> <span class="mf">6.2</span><span class="p">,</span> <span class="mf">5.3</span><span class="p">,</span> <span class="mf">4.9</span><span class="p">,</span> <span class="mf">4.4</span><span class="p">,</span> <span class="mf">3.9</span><span class="p">,</span> <span class="mf">3.7</span><span class="p">])</span>
+<span class="n">v</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">2.2</span><span class="p">,</span> <span class="mf">2.6</span><span class="p">,</span> <span class="mf">2.8</span><span class="p">,</span> <span class="mf">2.9</span><span class="p">,</span> <span class="mf">3.3</span><span class="p">,</span> <span class="mf">3.8</span><span class="p">,</span> <span class="mf">3.9</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="mf">4.6</span><span class="p">,</span> <span class="mf">4.5</span><span class="p">])</span>
+
+<span class="n">line</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">polyfit</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">u</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">v</span><span class="p">),</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">a</span><span class="p">,</span> <span class="n">k</span> <span class="o">=</span> <span class="o">-</span><span class="n">line</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">line</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"a = </span><span class="si">{</span><span class="n">a</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"u^0.7 * v, year by year:"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">u</span><span class="o">**</span><span class="mf">0.7</span> <span class="o">*</span> <span class="n">v</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"average: </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">u</span><span class="o">**</span><span class="mf">0.7</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">v</span><span class="p">)</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"slope dv/du in 2010 and 2019:"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="o">-</span><span class="mf">0.7</span><span class="o">*</span><span class="n">v</span><span class="p">[[</span><span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">]]</span><span class="o">/</span><span class="n">u</span><span class="p">[[</span><span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">]],</span> <span class="mi">2</span><span class="p">))</span>
+
+<span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">3.3</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="mf">11.7</span><span class="o">/</span><span class="n">s</span><span class="o">**</span><span class="mf">0.7</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"model"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">u</span><span class="p">,</span> <span class="n">v</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"firebrick"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"2010 to 2019"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mf">3.7</span><span class="p">,</span> <span class="mf">6.9</span><span class="p">,</span> <span class="s2">"s"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"2022"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"unemployment rate (%)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"job openings rate (%)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+<p><em>Result:</em></p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>a = 0.70
+u^0.7 * v, year by year: [10.7 12.  12.1 11.8 11.8 12.2 11.9 11.3 11.9 11.2]
+average: 11.7
+slope dv/du in 2010 and 2019: [-0.16 -0.85]
+</pre></div>
+</div>
+<p><img alt="Python graph with ten points close to a falling curve. The point for 2022 is far above the curve" src="../_images/py_12_4_4.png" /></p>
+<p><em>Read it:</em> for ten years, <span class="math notranslate nohighlight">\(u^{0.7}v\)</span> stays between 10.7 and 12.2. The gray square for 2022 is far above the curve.</p>
+<p><em>Data sources:</em> U.S. Bureau of Labor Statistics, through FRED, Federal Reserve Bank of St. Louis, <a class="reference external" href="https://fred.stlouisfed.org/series/UNRATE">Unemployment Rate (UNRATE)</a> and <a class="reference external" href="https://fred.stlouisfed.org/series/JTSJOR">Job Openings: Total Nonfarm (JTSJOR)</a>, accessed December 29, 2026. Each number is the average of the 12 months of the year, rounded. The model is our own.</p>
+</section>
+<section id="exercises">
+<h2>12.4.9 Exercises<a class="headerlink" href="#exercises" title="Link to this heading">#</a></h2>
+<section id="quick-check">
+<h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p>Differentiate <span class="math notranslate nohighlight">\(y^5\)</span> with respect to <span class="math notranslate nohighlight">\(x\)</span>.</p></li>
+<li><p>Which equation is explicit, and which is implicit? (a) <span class="math notranslate nohighlight">\(y = 3x + 1\)</span> (b) <span class="math notranslate nohighlight">\(xy + y^2 = 6\)</span></p></li>
+<li><p>Why does the derivative of <span class="math notranslate nohighlight">\(xy\)</span> have two terms?</p></li>
+</ol>
+</section>
+<section id="basic-practice">
+<h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
+<p>Find <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span>.</p>
+<ol class="arabic simple" start="4">
+<li><p><span class="math notranslate nohighlight">\(x^2 + y^2 = 100\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(2x^2 + 3y^2 = 30\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(xy = 8\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y^3 + x = 4x^2\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(x^2y^3 = 1\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(x^2 + 3xy - y^2 = 5\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(e^y = x + y\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\ln y + x^2 = 3\)</span></p></li>
+</ol>
+<p>Find the slope at the given point.</p>
+<ol class="arabic simple" start="12">
+<li><p><span class="math notranslate nohighlight">\(x^2 + y^2 = 13\)</span> at <span class="math notranslate nohighlight">\((2, 3)\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(y^2 - xy = 6\)</span> at <span class="math notranslate nohighlight">\((1, 3)\)</span></p></li>
+<li><p>Find the tangent line to <span class="math notranslate nohighlight">\(x^3 + y^2 = 17\)</span> at <span class="math notranslate nohighlight">\((2, 3)\)</span>.</p></li>
+</ol>
+</section>
+<section id="applications">
+<h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
+<p><em>The situations and numbers in Exercises 15 to 17 are made up.</em></p>
+<ol class="arabic simple" start="15">
+<li><p><strong>Demand.</strong> For <span class="math notranslate nohighlight">\(x\)</span> hundred shirts at <span class="math notranslate nohighlight">\(p\)</span> dollars, <span class="math notranslate nohighlight">\(2p^2 + x^2 = 900\)</span>. Find <span class="math notranslate nohighlight">\(\frac{dp}{dx}\)</span> when <span class="math notranslate nohighlight">\(p = 20\)</span> and <span class="math notranslate nohighlight">\(x = 10\)</span>. What does it mean?</p></li>
+<li><p><strong>Same output.</strong> A bakery makes <span class="math notranslate nohighlight">\(K^{1/2}L^{1/2} = 60\)</span> hundred loaves with <span class="math notranslate nohighlight">\(K\)</span> ovens and <span class="math notranslate nohighlight">\(L\)</span> workers. It has 40 ovens and 90 workers. How many ovens can one more worker replace?</p></li>
+<li><p><strong>Cost.</strong> The cost <span class="math notranslate nohighlight">\(C\)</span> (hundred dollars) of <span class="math notranslate nohighlight">\(x\)</span> hundred items follows <span class="math notranslate nohighlight">\(C^2 = 400 + 9x^2\)</span> for <span class="math notranslate nohighlight">\(C &gt; 0\)</span>. Find <span class="math notranslate nohighlight">\(\frac{dC}{dx}\)</span> when <span class="math notranslate nohighlight">\(x = 5\)</span>. What is the unit?</p></li>
+</ol>
+</section>
+<section id="conceptual-understanding">
+<h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="18">
+<li><p>A student writes: “The derivative of <span class="math notranslate nohighlight">\(xy = 8\)</span> is <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 0\)</span>.” What went wrong?</p></li>
+<li><p>What happens to <span class="math notranslate nohighlight">\(\frac{dy}{dx} = -\frac{x}{y}\)</span> at the point <span class="math notranslate nohighlight">\((5, 0)\)</span> of the circle? What does the tangent line look like?</p></li>
+<li><p>The answer to Exercise 4 contains <span class="math notranslate nohighlight">\(y\)</span>. Why is this useful for a circle?</p></li>
+</ol>
+</section>
+<section id="explore-with-tables-and-graphs">
+<h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
+<ol class="arabic" start="21">
+<li><p><strong>Table.</strong> Fill in the slopes of the circle <span class="math notranslate nohighlight">\(x^2 + y^2 = 25\)</span>. What happens as you go to the right?</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Point</p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\((0, 5)\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\((3, 4)\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\((4, 3)\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Slope</p></td>
+<td><p>?</p></td>
+<td><p>?</p></td>
+<td><p>?</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><p><strong>Graph.</strong> Estimate the slope of the tangent line from the graph. Then find it with implicit differentiation. The curve is <span class="math notranslate nohighlight">\(x^2 + 4y^2 = 100\)</span>.</p>
+<p><img alt="A flat oval with the tangent line at the point (6, 4)" src="../_images/fig_12_17_flat.png" /></p>
+<p><em>Figure 12.17. The curve <span class="math notranslate nohighlight">\(x^2 + 4y^2 = 100\)</span> with its tangent line at <span class="math notranslate nohighlight">\((6, 4)\)</span>.</em></p>
+</li>
+<li><p><strong>Real data.</strong> In 2015 the rates were <span class="math notranslate nohighlight">\(u = 5.3\)</span> and <span class="math notranslate nohighlight">\(v = 3.8\)</span>. Use <span class="math notranslate nohighlight">\(\frac{dv}{du} = -\frac{0.7v}{u}\)</span> to find the slope. Is it between the slopes for 2010 and 2019?</p></li>
+</ol>
+</section>
+<section id="challenge">
+<h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="24">
+<li><p>At which points does <span class="math notranslate nohighlight">\(x^2 + xy + y^2 = 7\)</span> have a horizontal tangent line?</p></li>
+<li><p>The power rule says that the derivative of <span class="math notranslate nohighlight">\(x^{2/3}\)</span> is <span class="math notranslate nohighlight">\(\frac23x^{-1/3}\)</span>. Show that this is right: write <span class="math notranslate nohighlight">\(y = x^{2/3}\)</span> as <span class="math notranslate nohighlight">\(y^3 = x^2\)</span>, and use implicit differentiation.</p></li>
+</ol>
+</section>
+<section id="solutions">
+<h3>Solutions<a class="headerlink" href="#solutions" title="Link to this heading">#</a></h3>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
+<p><strong>1.</strong> <span class="math notranslate nohighlight">\(5y^4\,\dfrac{dy}{dx}\)</span></p>
+<p><strong>2.</strong> (a) explicit (b) implicit</p>
+<p><strong>3.</strong> Both <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span> change, so it is a product of two functions: <span class="math notranslate nohighlight">\(y + x\,\frac{dy}{dx}\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Basic Practice (4 to 14)</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(2x + 2y\,\frac{dy}{dx} = 0\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = -\dfrac{x}{y}\)</span></p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(4x + 6y\,\frac{dy}{dx} = 0\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = -\dfrac{2x}{3y}\)</span></p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(y + x\,\frac{dy}{dx} = 0\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = -\dfrac{y}{x}\)</span></p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(3y^2\,\frac{dy}{dx} + 1 = 8x\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \dfrac{8x - 1}{3y^2}\)</span></p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(2xy^3 + 3x^2y^2\,\frac{dy}{dx} = 0\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = -\dfrac{2y}{3x}\)</span></p>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(2x + 3y + 3x\,\frac{dy}{dx} - 2y\,\frac{dy}{dx} = 0\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \dfrac{2x + 3y}{2y - 3x}\)</span></p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(e^y\,\frac{dy}{dx} = 1 + \frac{dy}{dx}\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \dfrac{1}{e^y - 1}\)</span></p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(\frac1y\,\frac{dy}{dx} + 2x = 0\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = -2xy\)</span></p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(-\dfrac{x}{y} = -\dfrac23\)</span></p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(2y\,\frac{dy}{dx} - y - x\,\frac{dy}{dx} = 0\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \dfrac{y}{2y - x} = \dfrac35\)</span></p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = -\dfrac{3x^2}{2y} = -\dfrac{12}{6} = -2\)</span>. The line is <span class="math notranslate nohighlight">\(y = 3 - 2(x - 2) = -2x + 7\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Applications (15 to 17)</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(4p\,\frac{dp}{dx} + 2x = 0\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dp}{dx} = -\dfrac{x}{2p} = -\dfrac{10}{40} = -0.25\)</span>. To sell one hundred shirts more, the price must fall by about 25 cents.</p>
+<p><strong>16.</strong> <span class="math notranslate nohighlight">\(\frac12K^{-1/2}\,\frac{dK}{dL}\,L^{1/2} + \frac12K^{1/2}L^{-1/2} = 0\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dK}{dL} = -\dfrac{K}{L} = -\dfrac{40}{90} \approx -0.44\)</span>. One more worker replaces about 0.44 of an oven.</p>
+<p><strong>17.</strong> For <span class="math notranslate nohighlight">\(x = 5\)</span>: <span class="math notranslate nohighlight">\(C^2 = 625\)</span>, so <span class="math notranslate nohighlight">\(C = 25\)</span>. <span class="math notranslate nohighlight">\(2C\,\frac{dC}{dx} = 18x\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dC}{dx} = \dfrac{9x}{C} = \dfrac{45}{25} = 1.8\)</span>. The unit is hundred dollars per hundred items, so $1.80 per item.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Conceptual Understanding (18 to 20)</p>
+<p><strong>18.</strong> The right side is correct: the derivative of 8 is 0. But the derivative of the left side is <span class="math notranslate nohighlight">\(y + x\,\frac{dy}{dx}\)</span>, not <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span>. So <span class="math notranslate nohighlight">\(\frac{dy}{dx} = -\frac{y}{x}\)</span>.</p>
+<p><strong>19.</strong> You would divide by 0, so the slope does not exist. The tangent line at <span class="math notranslate nohighlight">\((5, 0)\)</span> is vertical: <span class="math notranslate nohighlight">\(x = 5\)</span>.</p>
+<p><strong>20.</strong> One <span class="math notranslate nohighlight">\(x\)</span> belongs to two points of the circle. The value of <span class="math notranslate nohighlight">\(y\)</span> tells the formula which point you mean.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Explore with tables and graphs (21 to 23)</p>
+<p><strong>21.</strong> <span class="math notranslate nohighlight">\(0\)</span>, <span class="math notranslate nohighlight">\(-\frac34\)</span> and <span class="math notranslate nohighlight">\(-\frac43\)</span>. The upper half of the circle gets steeper and steeper as you go to the right.</p>
+<p><strong>22.</strong> The line goes through <span class="math notranslate nohighlight">\((2, 5.5)\)</span> and <span class="math notranslate nohighlight">\((10, 2.5)\)</span>, so the slope is <span class="math notranslate nohighlight">\(-\frac{3}{8}\)</span>. With the formula: <span class="math notranslate nohighlight">\(2x + 8y\,\frac{dy}{dx} = 0\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = -\dfrac{x}{4y} = -\dfrac{6}{16} = -0.375\)</span>.</p>
+<p><strong>23.</strong> <span class="math notranslate nohighlight">\(-\dfrac{0.7(3.8)}{5.3} \approx -0.50\)</span>. Yes, it is between <span class="math notranslate nohighlight">\(-0.16\)</span> and <span class="math notranslate nohighlight">\(-0.85\)</span>.</p>
+</div>
+<div class="dropdown admonition">
+<p class="admonition-title">Solutions to Challenge (24 and 25)</p>
+<p><strong>24.</strong> The slope <span class="math notranslate nohighlight">\(-\frac{2x + y}{x + 2y}\)</span> is 0 for <span class="math notranslate nohighlight">\(y = -2x\)</span>. Put this in the equation: <span class="math notranslate nohighlight">\(x^2 - 2x^2 + 4x^2 = 3x^2 = 7\)</span>, so <span class="math notranslate nohighlight">\(x = \pm\sqrt{\frac73} \approx \pm 1.53\)</span>. The points are about <span class="math notranslate nohighlight">\((1.53, -3.06)\)</span> and <span class="math notranslate nohighlight">\((-1.53, 3.06)\)</span>.</p>
+<p><strong>25.</strong> <span class="math notranslate nohighlight">\(3y^2\,\dfrac{dy}{dx} = 2x\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \dfrac{2x}{3y^2} = \dfrac{2x}{3x^{4/3}} = \dfrac23x^{-1/3}\)</span>. This is what the power rule gives.</p>
+</div>
+</section>
+</section>
+<section id="summary">
+<h2>12.4.10 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<p>In an <strong>implicit</strong> equation, <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span> are mixed. To find <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span>, differentiate both sides with respect to <span class="math notranslate nohighlight">\(x\)</span>. Treat <span class="math notranslate nohighlight">\(y\)</span> as a function of <span class="math notranslate nohighlight">\(x\)</span>: each time you differentiate a <span class="math notranslate nohighlight">\(y\)</span>, the chain rule gives a factor <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span>. Then solve for <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span>. The answer often contains both <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span>, so you need a point to get a number. In business, the method shows how one quantity must change so that an equation stays true: a price and a demand, or workers and machines.</p>
+<div class="note admonition">
+<p class="admonition-title">Say it out loud</p>
+<p>Prepare a 60-second explanation for a classmate: <em>Why is the derivative of <span class="math notranslate nohighlight">\(y^2\)</span> not just <span class="math notranslate nohighlight">\(2y\)</span>?</em> Use the words <strong>chain rule</strong>, <strong>inside</strong> and <strong>depends on</strong>.</p>
+</div>
+<p><strong>Looking ahead.</strong> Section 12.5 uses the same idea when both quantities change with <em>time</em>.</p>
+<p><em>Parallel reading:</em> E-text, Section 12.4 (Implicit Differentiation).</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./ch12"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../ch13/06-applications-of-integrals.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">13.6 Applications of Integrals</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="05-related-rates.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">12.5 Related Rates</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explicit-and-implicit">12.4.1 Explicit and implicit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-method">12.4.2 The method</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tangent-lines">12.4.3 Tangent lines</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-you-cannot-solve-for-y">12.4.4 When you cannot solve for <span class="math notranslate nohighlight">\(y\)</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#implicit-equations-in-business">12.4.5 Implicit equations in business</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">12.4.6 Step-by-step calculations</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#draw-a-circle-with-the-ti-84">Draw a circle with the TI-84</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#use-python">12.4.7 Use Python</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-real-data-open-jobs-and-unemployment">12.4.8 Explore real data: open jobs and unemployment</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercises">12.4.9 Exercises</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-check">Quick Check</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-practice">Basic Practice</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#applications">Applications</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conceptual-understanding">Conceptual Understanding</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-with-tables-and-graphs">Explore with tables and graphs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#challenge">Challenge</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solutions">Solutions</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">12.4.10 Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Azubuike Okorie
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
