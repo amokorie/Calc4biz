@@ -98,7 +98,7 @@ $$\frac{dy}{dx} = \sqrt x \cdot 2x + (x^2 - 5) \cdot \frac{1}{2\sqrt x} = 2x\sqr
 :class: warning
 **Multiplying the two derivatives.** In Example 11.6.1, $u' \cdot v' = 2 \cdot 6x = 12x$. This is wrong. The correct derivative is $18x^2 + 18x$.
 
-**Forgetting parentheses.** Write $(x^2 - 5) \cdot \frac{1}{2\sqrt x}$, not $x^2 - 5 \cdot \frac{1}{2\sqrt x}$.
+**Forgetting parentheses.** Write $\displaystyle (x^2 - 5) \cdot \frac{1}{2\sqrt x}$, not $\displaystyle x^2 - 5 \cdot \frac{1}{2\sqrt x}$.
 ```
 
 **Quick Check 1.** Find $f'(x)$ for $f(x) = x^3(4x - 1)$ with the product rule.
@@ -166,7 +166,7 @@ The easiest way is often to change the form first.
 | $x^2(3x + 1)$ | Multiply first: $3x^3 + x^2$ |
 | $\dfrac{x^3 + 4x}{x}$ | Divide each term: $x^2 + 4$ |
 | $\dfrac{7}{x^3}$ | Write a power: $7x^{-3}$. The top is a constant, so you do not need the quotient rule |
-| $\dfrac{x^2 + 1}{5}$ | Write $\frac15(x^2 + 1)$. The bottom is a constant |
+| $\dfrac{x^2 + 1}{5}$ | Write $\displaystyle \frac15(x^2 + 1)$. The bottom is a constant |
 | $(x^2 + 1)(x^3 - 2x + 4)$ | Product rule |
 | $\dfrac{2x - 1}{4x + 3}$ | Quotient rule |
 
@@ -233,7 +233,7 @@ Rising. The next item costs more than the average, so it pulls the average up.
 |---|---|
 | 1. Name top and bottom. | $u = 3x + 2$, $v = x^2 + 5$ |
 | 2. Differentiate each one. | $u' = 3$, $v' = 2x$ |
-| 3. Write $\frac{v u' - u v'}{v^2}$. | $\dfrac{(x^2 + 5)(3) - (3x + 2)(2x)}{(x^2 + 5)^2}$ |
+| 3. Write $\displaystyle \frac{v u' - u v'}{v^2}$. | $\dfrac{(x^2 + 5)(3) - (3x + 2)(2x)}{(x^2 + 5)^2}$ |
 | 4. Multiply on top. | $3x^2 + 15 - 6x^2 - 4x$ |
 | 5. Collect terms. | $-3x^2 - 4x + 15$ |
 | **Derivative** | $f'(x) = \dfrac{-3x^2 - 4x + 15}{(x^2 + 5)^2}$ |
@@ -246,7 +246,7 @@ Rising. The next item costs more than the average, so it pulls the average up.
 | 2. Product: calculate. | $15 - 4 = 11$ |
 | 3. Quotient: put in the values. | $\dfrac{v u' - u v'}{v^2} = \dfrac{4(-1) - 5(3)}{4^2}$ |
 | 4. Quotient: calculate. | $\dfrac{-4 - 15}{16} = -\dfrac{19}{16}$ |
-| **Result** | $(uv)'(2) = 11$ and $\left(\frac uv\right)'(2) = -\frac{19}{16}$ |
+| **Result** | $(uv)'(2) = 11$ and $\displaystyle \left(\frac uv\right)'(2) = -\frac{19}{16}$ |
 
 **Step-by-step 4 (Marginal average cost).** The cost of $x$ tables is $C(x) = 40x + 1800$ dollars (made up). Find and explain $\bar C'(30)$.
 
@@ -269,10 +269,10 @@ Check Step-by-step 2 at $x = 1$. The formula gives $f'(1) = \dfrac{-3 - 4 + 15}{
 :class: warning
 | What you see | Likely cause | Fix |
 |---|---|---|
-| A wrong value, with no error message | Missing parentheses: `3X+2/X²+5` means $3x + \frac{2}{x^2} + 5$ | Put the top and the bottom in parentheses |
+| A wrong value, with no error message | Missing parentheses: `3X+2/X²+5` means $\displaystyle 3x + \frac{2}{x^2} + 5$ | Put the top and the bottom in parentheses |
 | The right number with the wrong sign | You changed the order on top in your own work | Write $v u'$ first |
 | `ERROR: DIVIDE BY 0` | The bottom is 0 at this $x$ | Choose another value of $x$ |
-| Your own answer is 1.5, and the calculator says 0.2222 | You divided the two derivatives: $\frac{u'}{v'} = \frac32$ | Use the quotient rule |
+| Your own answer is 1.5, and the calculator says 0.2222 | You divided the two derivatives: $\displaystyle \frac{u'}{v'} = \frac32$ | Use the quotient rule |
 ```
 
 ## 11.6.7 Use Python
@@ -410,7 +410,7 @@ $$\left(\frac GN\right)' = \frac{N \cdot G' - G \cdot N'}{N^2} \approx \frac{340
 
 In 2024, GDP per person was rising by about 3.85 thousand dollars per year, or \$3,850.
 
-**Look at the two parts.** Without population growth, the rate would be $\frac{G'}{N} \approx 4.46$ thousand dollars per year. The larger population takes away about 0.61 thousand dollars.
+**Look at the two parts.** Without population growth, the rate would be $\displaystyle \frac{G'}{N} \approx 4.46$ thousand dollars per year. The larger population takes away about 0.61 thousand dollars.
 
 **What the number does and does not say.** This is not what a typical person earns. It is an average, and it also includes rising prices. In these data, a part of the growth is inflation.
 
@@ -546,7 +546,7 @@ Find the derivative.
 
 **11.** The top is $x^2 + x - 2$. $\dfrac{(x + 5)(2x + 1) - (x^2 + x - 2)}{(x + 5)^2} = \dfrac{x^2 + 10x + 7}{(x + 5)^2}$
 
-**12.** $f(1) = 2$. $f'(x) = \dfrac{12}{(x + 2)^2}$, so $f'(1) = \dfrac{12}{9} = \dfrac43$. The line is $y = 2 + \frac43(x - 1) = \frac43 x + \frac23$.
+**12.** $f(1) = 2$. $f'(x) = \dfrac{12}{(x + 2)^2}$, so $f'(1) = \dfrac{12}{9} = \dfrac43$. The line is $\displaystyle y = 2 + \frac43(x - 1) = \frac43 x + \frac23$.
 ```
 
 ```{admonition} Solutions to Applications (13 to 16)
@@ -557,7 +557,7 @@ Find the derivative.
 
 **15.** Harvest = acres times yield. The rate is $200(2) + 170(5) = 400 + 850 = 1250$ bushels per year.
 
-**16.** $N'(t) = \dfrac{(t + 4)(60) - 60t(1)}{(t + 4)^2} = \dfrac{240}{(t + 4)^2}$. $N'(2) = \frac{240}{36} \approx 6.67$ and $N'(16) = \frac{240}{400} = 0.6$ boxes per hour, for each additional hour of practice. The worker learns fast at first and slowly later.
+**16.** $N'(t) = \dfrac{(t + 4)(60) - 60t(1)}{(t + 4)^2} = \dfrac{240}{(t + 4)^2}$. $\displaystyle N'(2) = \frac{240}{36} \approx 6.67$ and $\displaystyle N'(16) = \frac{240}{400} = 0.6$ boxes per hour, for each additional hour of practice. The worker learns fast at first and slowly later.
 ```
 
 ```{admonition} Solutions to Conceptual Understanding (17 to 19)
@@ -589,7 +589,7 @@ Find the derivative.
 
 ## 11.6.10 Summary
 
-When two factors change at the same time, the derivative has two parts. The **product rule** is $(uv)' = uv' + vu'$. The **quotient rule** is $\left(\frac uv\right)' = \frac{vu' - uv'}{v^2}$, and the order on top matters. Before you use a rule, see if you can multiply, divide each term, or write a power. The **marginal average cost** is the derivative of $\bar C(x) = \frac{C(x)}{x}$. It is negative while one more item costs less than the average, and 0 at the lowest average cost. The same rule describes every quantity "per person."
+When two factors change at the same time, the derivative has two parts. The **product rule** is $(uv)' = uv' + vu'$. The **quotient rule** is $\displaystyle \left(\frac uv\right)' = \frac{vu' - uv'}{v^2}$, and the order on top matters. Before you use a rule, see if you can multiply, divide each term, or write a power. The **marginal average cost** is the derivative of $\displaystyle \bar C(x) = \frac{C(x)}{x}$. It is negative while one more item costs less than the average, and 0 at the lowest average cost. The same rule describes every quantity "per person."
 
 ```{admonition} Say it out loud
 :class: note

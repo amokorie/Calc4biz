@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
@@ -538,7 +538,7 @@
 <p><strong>Example 11.8.2 (Break up a logarithm).</strong> Write <span class="math notranslate nohighlight">\(\ln\left(\dfrac{x^3 \sqrt{x + 1}}{2x + 5}\right)\)</span> as a sum of simple logarithms, for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>.</p>
 <p><em>Solution.</em> A product becomes a sum, a quotient becomes a difference, and a power comes to the front:</p>
 <div class="math notranslate nohighlight">
-\[3 \ln x + \tfrac12 \ln(x + 1) - \ln(2x + 5)\]</div>
+\[3 \ln x + \frac12 \ln(x + 1) - \ln(2x + 5)\]</div>
 <p><strong>Example 11.8.3 (Solve for an exponent).</strong> Solve <span class="math notranslate nohighlight">\(e^{0.05t} = 2\)</span>.</p>
 <p><em>Solution.</em> Take <span class="math notranslate nohighlight">\(\ln\)</span> of both sides: <span class="math notranslate nohighlight">\(0.05t = \ln 2\)</span>, so <span class="math notranslate nohighlight">\(t = \dfrac{\ln 2}{0.05} \approx 13.86\)</span>. The savings account doubles in about 13.9 years.</p>
 <div class="warning admonition">
@@ -563,7 +563,7 @@
 <p><em>Solution.</em> The factors are <span class="math notranslate nohighlight">\(x^2\)</span> and <span class="math notranslate nohighlight">\(e^{3x}\)</span>, with derivatives <span class="math notranslate nohighlight">\(2x\)</span> and <span class="math notranslate nohighlight">\(3e^{3x}\)</span>.</p>
 <div class="math notranslate nohighlight">
 \[f'(x) = x^2 \cdot 3e^{3x} + e^{3x} \cdot 2x = x e^{3x}(3x + 2)\]</div>
-<p>An exponential is never 0. So <span class="math notranslate nohighlight">\(f'(x) = 0\)</span> only at <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(x = -\frac23\)</span>.</p>
+<p>An exponential is never 0. So <span class="math notranslate nohighlight">\(f'(x) = 0\)</span> only at <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(\displaystyle x = -\frac23\)</span>.</p>
 <p><strong>Example 11.8.6 (A new product).</strong> After <span class="math notranslate nohighlight">\(t\)</span> months, a store sells <span class="math notranslate nohighlight">\(S(t) = \dfrac{900}{1 + 8e^{-0.5t}}\)</span> units of a new product per month (made up). How fast do the sales grow at <span class="math notranslate nohighlight">\(t = 0\)</span>?</p>
 <p><em>Solution.</em> Write <span class="math notranslate nohighlight">\(S(t) = 900\left(1 + 8e^{-0.5t}\right)^{-1}\)</span>. The derivative of the inside is <span class="math notranslate nohighlight">\(8e^{-0.5t} \cdot (-0.5) = -4e^{-0.5t}\)</span>.</p>
 <div class="math notranslate nohighlight">
@@ -595,7 +595,7 @@
 <p>(b) <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \dfrac{2x}{x^2 + 4}\)</span></p>
 <p>(c) By the product rule, <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = x \cdot \dfrac1x + \ln x \cdot 1 = 1 + \ln x\)</span>.</p>
 <p><strong>Example 11.8.8 (Break it up first).</strong> Find <span class="math notranslate nohighlight">\(f'(x)\)</span> for <span class="math notranslate nohighlight">\(f(x) = \ln\left(\dfrac{x^3 \sqrt{x + 1}}{2x + 5}\right)\)</span>.</p>
-<p><em>Solution.</em> Example 11.8.2 gives <span class="math notranslate nohighlight">\(f(x) = 3 \ln x + \frac12 \ln(x + 1) - \ln(2x + 5)\)</span>. Now each term is easy.</p>
+<p><em>Solution.</em> Example 11.8.2 gives <span class="math notranslate nohighlight">\(\displaystyle f(x) = 3 \ln x + \frac12 \ln(x + 1) - \ln(2x + 5)\)</span>. Now each term is easy.</p>
 <div class="math notranslate nohighlight">
 \[f'(x) = \frac3x + \frac{1}{2(x + 1)} - \frac{2}{2x + 5}\]</div>
 <p>Without the properties of logarithms, this would need the chain, quotient and product rules together.</p>
@@ -1067,7 +1067,7 @@ Doubling time: 8.9 years
 <p><strong>8.</strong> <span class="math notranslate nohighlight">\(f'(x) = \dfrac{(x + 1)e^x - e^x(1)}{(x + 1)^2} = \dfrac{x e^x}{(x + 1)^2}\)</span></p>
 <p><strong>9.</strong> <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = (\ln 5) \, 5^x\)</span></p>
 <p><strong>10.</strong> <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \dfrac{1}{x \ln 2}\)</span></p>
-<p><strong>11.</strong> <span class="math notranslate nohighlight">\(y = \frac12 \ln(4x + 3)\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \dfrac12 \cdot \dfrac{4}{4x + 3} = \dfrac{2}{4x + 3}\)</span></p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(\displaystyle y = \frac12 \ln(4x + 3)\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \dfrac12 \cdot \dfrac{4}{4x + 3} = \dfrac{2}{4x + 3}\)</span></p>
 <p><strong>12.</strong> <span class="math notranslate nohighlight">\(f(0) = 1\)</span> and <span class="math notranslate nohighlight">\(f'(0) = 2\)</span>. The line is <span class="math notranslate nohighlight">\(y = 2x + 1\)</span>.</p>
 </div>
 <div class="dropdown admonition">
@@ -1085,7 +1085,7 @@ Doubling time: 8.9 years
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
-<p><strong>20.</strong> <span class="math notranslate nohighlight">\(f'(x) = \frac1x\)</span>: 2, 1, 0.5, 0.1. The slope gets closer to 0, but it stays positive.</p>
+<p><strong>20.</strong> <span class="math notranslate nohighlight">\(\displaystyle f'(x) = \frac1x\)</span>: 2, 1, 0.5, 0.1. The slope gets closer to 0, but it stays positive.</p>
 <p><strong>21.</strong> The slope is also 5. <span class="math notranslate nohighlight">\(e^x = 5\)</span> gives <span class="math notranslate nohighlight">\(x = \ln 5 \approx 1.61\)</span>.</p>
 <p><strong>22.</strong> <span class="math notranslate nohighlight">\(D(10) = 5.73e^{0.78} \approx 12.50\)</span> trillion dollars, and <span class="math notranslate nohighlight">\(D'(10) \approx 0.078 \cdot 12.50 \approx 0.97\)</span> trillion dollars per year. The real average rate was <span class="math notranslate nohighlight">\(\dfrac{18.92 - 8.17}{10} \approx 1.08\)</span>, a little more.</p>
 <p><strong>23.</strong> (a) <span class="math notranslate nohighlight">\(5 \ln x\)</span>, so <span class="math notranslate nohighlight">\(\dfrac5x\)</span>. (b) <span class="math notranslate nohighlight">\(3x\)</span>, so <span class="math notranslate nohighlight">\(3\)</span>. (c) <span class="math notranslate nohighlight">\(x\)</span>, so <span class="math notranslate nohighlight">\(1\)</span>. (d) Nothing to simplify: <span class="math notranslate nohighlight">\(\dfrac{1}{x + 5}\)</span>.</p>
@@ -1099,7 +1099,7 @@ Doubling time: 8.9 years
 </section>
 <section id="summary">
 <h2>11.8.11 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>The function <span class="math notranslate nohighlight">\(e^x\)</span> is <strong>its own derivative</strong>. With an inside function, copy it and multiply: <span class="math notranslate nohighlight">\(\frac{d}{dx}\left(e^{g(x)}\right) = e^{g(x)} \cdot g'(x)\)</span>. For logarithms, <span class="math notranslate nohighlight">\(\frac{d}{dx}(\ln x) = \frac1x\)</span> and <span class="math notranslate nohighlight">\(\frac{d}{dx}(\ln g(x)) = \frac{g'(x)}{g(x)}\)</span>. The properties of logarithms turn products into sums, so use them first. For another base <span class="math notranslate nohighlight">\(a\)</span>, there is an additional factor <span class="math notranslate nohighlight">\(\ln a\)</span> or <span class="math notranslate nohighlight">\(\frac{1}{\ln a}\)</span>. If <span class="math notranslate nohighlight">\(y = y_0 e^{kt}\)</span>, the rate of change is always the same percent of the amount: <span class="math notranslate nohighlight">\(\frac{dy}{dt} = ky\)</span>.</p>
+<p>The function <span class="math notranslate nohighlight">\(e^x\)</span> is <strong>its own derivative</strong>. With an inside function, copy it and multiply: <span class="math notranslate nohighlight">\(\displaystyle \frac{d}{dx}\left(e^{g(x)}\right) = e^{g(x)} \cdot g'(x)\)</span>. For logarithms, <span class="math notranslate nohighlight">\(\displaystyle \frac{d}{dx}(\ln x) = \frac1x\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac{d}{dx}(\ln g(x)) = \frac{g'(x)}{g(x)}\)</span>. The properties of logarithms turn products into sums, so use them first. For another base <span class="math notranslate nohighlight">\(a\)</span>, there is an additional factor <span class="math notranslate nohighlight">\(\ln a\)</span> or <span class="math notranslate nohighlight">\(\displaystyle \frac{1}{\ln a}\)</span>. If <span class="math notranslate nohighlight">\(y = y_0 e^{kt}\)</span>, the rate of change is always the same percent of the amount: <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = ky\)</span>.</p>
 <div class="note admonition">
 <p class="admonition-title">Say it out loud</p>
 <p>Prepare a 60-second explanation for a friend who wants to start saving: <em>Why does the same account earn more dollars per year later?</em> Use the words <strong>balance</strong>, <strong>percent</strong> and <strong>rate</strong>.</p>

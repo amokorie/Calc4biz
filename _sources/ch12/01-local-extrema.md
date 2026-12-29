@@ -172,7 +172,7 @@ The bottom is always positive, so only the top gives the sign. The critical numb
 | Sign of $f'(x)$ | $-$ | $+$ | $-$ |
 | $f$ is | decreasing | increasing | decreasing |
 
-There is a local minimum of $f(-2) = -\frac14$ at $x = -2$, and a local maximum of $f(2) = \frac14$ at $x = 2$.
+There is a local minimum of $\displaystyle f(-2) = -\frac14$ at $x = -2$, and a local maximum of $\displaystyle f(2) = \frac14$ at $x = 2$.
 
 ```{admonition} Common Mistakes
 :class: warning
@@ -592,7 +592,7 @@ Find all local extrema. Give $x$ and the value.
 :class: dropdown
 **17.** $f'(c) = 0$ says only that the graph is flat at $c$. For a local extremum, the graph must also turn: $f'$ must change its sign.
 
-**18.** Yes. $f(x) = x + \frac4x$ has the local maximum $-4$ and the local minimum 4.
+**18.** Yes. $\displaystyle f(x) = x + \frac4x$ has the local maximum $-4$ and the local minimum 4.
 
 **19.** No. At the turning point the marginal profit is 0. One more item adds about \$4, so the company should make more.
 ```

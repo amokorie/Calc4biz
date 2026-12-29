@@ -120,11 +120,11 @@ From the left, $1^2 + 1 = 2$. From the right, $3(1) = 3$. They are different, so
 
 ## 11.2.3 Infinite limits and vertical asymptotes
 
-Divide 1 by a very small positive number and you get a very large one: $\frac{1}{0.01} = 100$ and $\frac{1}{0.0001} = 10{,}000$. The closer the denominator is to 0, the larger the result.
+Divide 1 by a very small positive number and you get a very large one: $\displaystyle \frac{1}{0.01} = 100$ and $\displaystyle \frac{1}{0.0001} = 10{,}000$. The closer the denominator is to 0, the larger the result.
 
 ![Left, the graph of 1 over x falls without bound on the left of 0 and rises without bound on the right of 0. Right, the graph of 1 over x squared rises without bound on both sides of 0](figures/fig_11_7_infinite.png)
 
-*Figure 11.7. Left: $\frac1x$ goes to $-\infty$ on one side of 0 and to $\infty$ on the other. Right: $\frac{1}{x^2}$ goes to $\infty$ on both sides.*
+*Figure 11.7. Left: $\displaystyle \frac1x$ goes to $-\infty$ on one side of 0 and to $\infty$ on the other. Right: $\displaystyle \frac{1}{x^2}$ goes to $\infty$ on both sides.*
 
 ```{admonition} Definition 11.2.3 (Infinite limits and vertical asymptotes)
 $\displaystyle\lim_{x \to a^+} f(x) = \infty$ means that $f(x)$ becomes larger than any number we choose when $x$ gets close enough to $a$ from the right. For $-\infty$, the values become less than any negative number we choose. The left side works in the same way.
@@ -132,10 +132,10 @@ $\displaystyle\lim_{x \to a^+} f(x) = \infty$ means that $f(x)$ becomes larger t
 If $f(x)$ goes to $\infty$ or $-\infty$ on at least one side of $a$, then the line $x = a$ is a **vertical asymptote** of the graph.
 ```
 
-The symbol $\infty$ is not a number. When we write $\lim f(x) = \infty$, the limit still does not exist as a number. We say *how* it fails: the values grow without bound.
+The symbol $\infty$ is not a number. When we write $\displaystyle \lim f(x) = \infty$, the limit still does not exist as a number. We say *how* it fails: the values grow without bound.
 
 ```{admonition} Method 11.2.4 (A nonzero number over zero)
-When substitution gives $\frac{\text{nonzero}}{0}$, find the sign on each side.
+When substitution gives $\displaystyle \frac{\text{nonzero}}{0}$, find the sign on each side.
 
 1. Find the sign of the **numerator** near $a$.
 2. Find the sign of the **denominator** for $x$ a little less than $a$, and for $x$ a little more than $a$.
@@ -144,7 +144,7 @@ When substitution gives $\frac{\text{nonzero}}{0}$, find the sign on each side.
 
 **Example 11.2.5.** Find the one-sided limits of $f(x) = \dfrac{x + 2}{x - 3}$ at $x = 3$.
 
-*Solution.* Substitution gives $\frac50$. Near 3 the numerator is close to 5, which is positive.
+*Solution.* Substitution gives $\displaystyle \frac50$. Near 3 the numerator is close to 5, which is positive.
 
 | Side | A test value | Sign of $x + 2$ | Sign of $x - 3$ | Limit |
 |---|---|---|---|---|
@@ -161,14 +161,14 @@ $$f(x) = \frac{\enclose{box}{(x - 2)}(x + 2)}{\enclose{box}{(x - 2)}(x + 1)}.$$
 
 The denominator is 0 at $x = 2$ and at $x = -1$.
 
-- **At $x = 2$** the factor cancels: $\displaystyle\lim_{x \to 2} f(x) = \frac{2 + 2}{2 + 1} = \frac43$. The graph has a **hole** at $\left(2, \frac43\right)$.
+- **At $x = 2$** the factor cancels: $\displaystyle\lim_{x \to 2} f(x) = \frac{2 + 2}{2 + 1} = \frac43$. The graph has a **hole** at $\displaystyle \left(2, \frac43\right)$.
 - **At $x = -1$** the factor $x + 1$ does not cancel. The numerator $x + 2$ is close to 1, and $x + 1$ changes sign. So $\displaystyle\lim_{x \to -1^-} f(x) = -\infty$ and $\displaystyle\lim_{x \to -1^+} f(x) = \infty$. The line $x = -1$ is a **vertical asymptote**.
 
 ```{admonition} Common Mistakes
 :class: warning
 **Calling every zero of the denominator an asymptote.** Factor and cancel first. A factor that cancels completely gives a hole.
 
-**Calculating with $\infty$.** Expressions such as $\infty - \infty$ and $\frac{\infty}{\infty}$ are not numbers. Like $\frac00$, they mean "not decided yet."
+**Calculating with $\infty$.** Expressions such as $\infty - \infty$ and $\displaystyle \frac{\infty}{\infty}$ are not numbers. Like $\displaystyle \frac00$, they mean "not decided yet."
 ```
 
 **Quick Check 2.** Find $\displaystyle\lim_{x \to 4^-} \frac{5}{x - 4}$ and $\displaystyle\lim_{x \to 4^+} \frac{5}{x - 4}$.
@@ -206,7 +206,7 @@ If $\displaystyle\lim_{x \to \infty} f(x) = L$ or $\displaystyle\lim_{x \to -\in
 
 ## 11.2.5 Horizontal asymptotes of rational functions
 
-For large $x$, both the numerator and the denominator of a rational function can be very large. We cannot decide $\frac{\infty}{\infty}$ by looking. But we can change the form.
+For large $x$, both the numerator and the denominator of a rational function can be very large. We cannot decide $\displaystyle \frac{\infty}{\infty}$ by looking. But we can change the form.
 
 ```{admonition} Method 11.2.7 (Limit of a rational function at infinity)
 Divide **every term** of the numerator and the denominator by the highest power of $x$ in the **denominator**. Then use Rule 11.2.5.
@@ -244,7 +244,7 @@ The denominator approaches 5, and the numerator grows without bound. So the limi
 
 ```{admonition} Answer to Quick Check 3
 :class: dropdown
-The degrees are the same, so the limit is $\frac73$. With the method: $\dfrac{7 - \frac2x}{3 + \frac{10}{x}} \to \dfrac{7 - 0}{3 + 0} = \dfrac73$.
+The degrees are the same, so the limit is $\displaystyle \frac73$. With the method: $\displaystyle \dfrac{7 - \frac2x}{3 + \frac{10}{x}} \to \dfrac{7 - 0}{3 + 0} = \dfrac73$.
 ```
 
 ## 11.2.6 Average cost in the long run
@@ -273,7 +273,7 @@ Near zero, the numerator is close to 400 and the denominator is small and positi
 
 *Figure 11.8. Average cost. The dashed line is the horizontal asymptote $\bar C = 5$. The vertical axis is a vertical asymptote.*
 
-**When is the average below \$6?** Solve $\frac{400}{x} + 5 < 6$. This gives $\frac{400}{x} < 1$, so $x > 400$ shirts.
+**When is the average below \$6?** Solve $\displaystyle \frac{400}{x} + 5 < 6$. This gives $\displaystyle \frac{400}{x} < 1$, so $x > 400$ shirts.
 
 ## 11.2.7 Step-by-step calculations
 
@@ -294,7 +294,7 @@ $$f(x) = \begin{cases} 3x - 1 & \text{if } x < 2 \\ x^2 + 1 & \text{if } x \ge 2
 
 | Step | Work |
 |---|---|
-| 1. Substitute. | $\frac{4 - 7}{4 - 4} = \frac{-3}{0}$: a nonzero number over 0 |
+| 1. Substitute. | $\displaystyle \frac{4 - 7}{4 - 4} = \frac{-3}{0}$: a nonzero number over 0 |
 | 2. Sign of the numerator near 4. | close to $-3$: negative |
 | 3. Sign of the denominator on the left. | $3.99 - 4 = -0.01$: negative |
 | 4. Left-hand limit. | negative over negative: $\infty$ |
@@ -308,11 +308,11 @@ $$f(x) = \begin{cases} 3x - 1 & \text{if } x < 2 \\ x^2 + 1 & \text{if } x \ge 2
 | Step | Work |
 |---|---|
 | 1. Find the highest power in the denominator. | $x^2$ |
-| 2. Divide every term by $x^2$. | $\dfrac{5 - \frac2x + \frac{8}{x^2}}{3 + \frac1x}$ |
-| 3. Find what each small term approaches. | $\frac2x \to 0$, $\frac{8}{x^2} \to 0$, $\frac1x \to 0$ |
+| 2. Divide every term by $x^2$. | $\displaystyle \dfrac{5 - \frac2x + \frac{8}{x^2}}{3 + \frac1x}$ |
+| 3. Find what each small term approaches. | $\displaystyle \frac2x \to 0$, $\displaystyle \frac{8}{x^2} \to 0$, $\displaystyle \frac1x \to 0$ |
 | 4. Put the limits together. | $\dfrac{5 - 0 + 0}{3 + 0} = \dfrac53$ |
-| 5. Check at $x = 1000$. | about 1.6654, close to $\frac53 \approx 1.6667$ |
-| **Limit** | $\frac53$ |
+| 5. Check at $x = 1000$. | about 1.6654, close to $\displaystyle \frac53 \approx 1.6667$ |
+| **Limit** | $\displaystyle \frac53$ |
 
 **Step-by-step 4 (All the asymptotes).** Find the holes and the asymptotes of $f(x) = \dfrac{2x^2 - 8}{x^2 - x - 6}$.
 
@@ -323,9 +323,9 @@ $$f(x) = \begin{cases} 3x - 1 & \text{if } x < 2 \\ x^2 + 1 & \text{if } x \ge 2
 | 3. Cancel the common factor. | $\dfrac{2(x - 2)\,\enclose{box}{(x + 2)}}{(x - 3)\,\enclose{box}{(x + 2)}} = \dfrac{2(x - 2)}{x - 3}$ for $x \neq -2$ |
 | 4. Hole at $x = -2$. | height $\dfrac{2(-4)}{-5} = \dfrac85$ |
 | 5. Vertical asymptote. | $x = 3$, because $x - 3$ stays in the denominator and the numerator is $2 \neq 0$ there |
-| 6. Signs at 3. | left: $\frac{+}{-}$, so $-\infty$; right: $\frac{+}{+}$, so $\infty$ |
-| 7. Horizontal asymptote. | same degree: $y = \frac21 = 2$ |
-| **Result** | hole $\left(-2, \frac85\right)$, vertical asymptote $x = 3$, horizontal asymptote $y = 2$ |
+| 6. Signs at 3. | left: $\displaystyle \frac{+}{-}$, so $-\infty$; right: $\displaystyle \frac{+}{+}$, so $\infty$ |
+| 7. Horizontal asymptote. | same degree: $\displaystyle y = \frac21 = 2$ |
+| **Result** | hole $\displaystyle \left(-2, \frac85\right)$, vertical asymptote $x = 3$, horizontal asymptote $y = 2$ |
 
 ### Check a limit at infinity with the TI-84
 
@@ -335,7 +335,7 @@ Check Step-by-step 3 with a table.
 2. Press <kbd>2nd</kbd> <kbd>window</kbd> (**TBLSET**). Beside `Indpnt`, choose **Ask**.
 3. Press <kbd>2nd</kbd> <kbd>graph</kbd> (**TABLE**). Type `100`, `1000` and `10000`, with <kbd>enter</kbd> after each one.
 
-The values are about 1.6548, 1.6654 and 1.6665. They approach $\frac53$.
+The values are about 1.6548, 1.6654 and 1.6665. They approach $\displaystyle \frac53$.
 
 ```{admonition} Common calculator errors
 :class: warning
@@ -473,7 +473,7 @@ $$I(t) = \frac{122t + 67}{t + 10.2} \quad \text{percent.}$$
 
 Find $\displaystyle\lim_{t \to \infty} I(t)$. Is the model reasonable in the long run?
 
-*Solution.* The degrees are the same, so the limit is $\frac{122}{1} = 122$ percent. That is impossible, because no more than 100% of people can use the internet. The model follows the data for 1995 to 2024, but it is wrong in the long run.
+*Solution.* The degrees are the same, so the limit is $\displaystyle \frac{122}{1} = 122$ percent. That is impossible, because no more than 100% of people can use the internet. The model follows the data for 1995 to 2024, but it is wrong in the long run.
 
 When does it stop making sense? Set $I(t) = 100$:
 
@@ -568,8 +568,8 @@ Model for 2024: 91.7 percent.  Data for 2024: 94.7 percent
 
 ### Conceptual Understanding
 
-17. Explain why $\infty$ is not a number, in your own words. Use the function $\frac{1}{x^2}$ in your answer.
-18. A classmate says: "The denominator of $\frac{x - 1}{x^2 - 1}$ is 0 at $x = 1$, so $x = 1$ is a vertical asymptote." What is wrong?
+17. Explain why $\infty$ is not a number, in your own words. Use the function $\displaystyle \frac{1}{x^2}$ in your answer.
+18. A classmate says: "The denominator of $\displaystyle \frac{x - 1}{x^2 - 1}$ is 0 at $x = 1$, so $x = 1$ is a vertical asymptote." What is wrong?
 19. Can a graph cross its horizontal asymptote? Look at $y = \dfrac{6x + 1}{x^2 + 4}$, with asymptote $y = 0$. Find where it crosses.
 
 ### Explore with tables and graphs
@@ -617,15 +617,15 @@ Model for 2024: 91.7 percent.  Data for 2024: 94.7 percent
 
 **7.** The numerator is positive, and $(x + 2)^2$ is positive on both sides. The limit is $\infty$.
 
-**8.** Same degree: $\frac82 = 4$.
+**8.** Same degree: $\displaystyle \frac82 = 4$.
 
 **9.** The denominator has the higher degree: 0.
 
-**10.** Same degree: $\frac64 = \frac32$.
+**10.** Same degree: $\displaystyle \frac64 = \frac32$.
 
-**11.** Divide by $x^2$: $\dfrac{2x - \frac{7}{x^2}}{1 + \frac3x}$. The numerator grows without bound, so the limit is $\infty$.
+**11.** Divide by $x^2$: $\displaystyle \dfrac{2x - \frac{7}{x^2}}{1 + \frac3x}$. The numerator grows without bound, so the limit is $\infty$.
 
-**12.** $\dfrac{\enclose{box}{(x - 3)}(x + 3)}{\enclose{box}{(x - 3)}(x + 1)}$. Hole at $x = 3$ with height $\frac64 = \frac32$. Vertical asymptote $x = -1$. Horizontal asymptote $y = 1$.
+**12.** $\dfrac{\enclose{box}{(x - 3)}(x + 3)}{\enclose{box}{(x - 3)}(x + 1)}$. Hole at $x = 3$ with height $\displaystyle \frac64 = \frac32$. Vertical asymptote $x = -1$. Horizontal asymptote $y = 1$.
 ```
 
 ```{admonition} Solutions to Applications (13 to 16)
@@ -634,18 +634,18 @@ Model for 2024: 91.7 percent.  Data for 2024: 94.7 percent
 
 **14.** $\displaystyle\lim_{t \to 2^-} P(t) = 6$ dollars, $\displaystyle\lim_{t \to 2^+} P(t) = 10$ dollars, and $P(2) = 6$ dollars.
 
-**15.** $N(1) = \frac{80}{5} = 16$ boxes per hour. The limit is $\frac{60}{1} = 60$ boxes per hour. With a lot of practice, the worker gets close to 60 boxes per hour, but does not pass it.
+**15.** $\displaystyle N(1) = \frac{80}{5} = 16$ boxes per hour. The limit is $\displaystyle \frac{60}{1} = 60$ boxes per hour. With a lot of practice, the worker gets close to 60 boxes per hour, but does not pass it.
 
-**16.** $K(50) = \frac{1500}{50} = 30$ and $K(90) = \frac{2700}{10} = 270$, in thousands of dollars. Near 100 the numerator is close to 3000 and the denominator is small and positive, so the limit is $\infty$. In this model, no budget is large enough to remove all the pollution.
+**16.** $\displaystyle K(50) = \frac{1500}{50} = 30$ and $\displaystyle K(90) = \frac{2700}{10} = 270$, in thousands of dollars. Near 100 the numerator is close to 3000 and the denominator is small and positive, so the limit is $\infty$. In this model, no budget is large enough to remove all the pollution.
 ```
 
 ```{admonition} Solutions to Conceptual Understanding (17 to 19)
 :class: dropdown
-**17.** *Sample answer.* No value of $\frac{1}{x^2}$ is equal to $\infty$. For any number you name, $x$ close to 0 gives a larger value. The symbol describes growth that never stops.
+**17.** *Sample answer.* No value of $\displaystyle \frac{1}{x^2}$ is equal to $\infty$. For any number you name, $x$ close to 0 gives a larger value. The symbol describes growth that never stops.
 
-**18.** Factor first: $\dfrac{\enclose{box}{(x - 1)}}{\enclose{box}{(x - 1)}(x + 1)} = \dfrac{1}{x + 1}$. The factor cancels, so there is a hole at $x = 1$ with height $\frac12$. The vertical asymptote is $x = -1$.
+**18.** Factor first: $\dfrac{\enclose{box}{(x - 1)}}{\enclose{box}{(x - 1)}(x + 1)} = \dfrac{1}{x + 1}$. The factor cancels, so there is a hole at $x = 1$ with height $\displaystyle \frac12$. The vertical asymptote is $x = -1$.
 
-**19.** Yes. The fraction is 0 when $6x + 1 = 0$, so the graph crosses $y = 0$ at $x = -\frac16$. An asymptote describes the far ends of the graph, not the middle.
+**19.** Yes. The fraction is 0 when $6x + 1 = 0$, so the graph crosses $y = 0$ at $\displaystyle x = -\frac16$. An asymptote describes the far ends of the graph, not the middle.
 ```
 
 ```{admonition} Solutions to Explore with tables and graphs (20 to 23)
@@ -656,14 +656,14 @@ Model for 2024: 91.7 percent.  Data for 2024: 94.7 percent
 
 **22.** Answers vary. The graph must approach the height 1 on the left of $x = 2$, start again near the height 3 on the right, and get close to the $x$-axis far to the right.
 
-**23.** $I(5) = \frac{677}{15.2} \approx 44.5$ percent, and the data value is 43.1. $I(20) = \frac{2507}{30.2} \approx 83.0$ percent, and the data value is 74.6. The model is close in 2000 and about 8 points too high in 2015.
+**23.** $\displaystyle I(5) = \frac{677}{15.2} \approx 44.5$ percent, and the data value is 43.1. $\displaystyle I(20) = \frac{2507}{30.2} \approx 83.0$ percent, and the data value is 74.6. The model is close in 2000 and about 8 points too high in 2015.
 ```
 
 ```{admonition} Solutions to Challenge (24 and 25)
 :class: dropdown
 **24.** Left: $2k + 1$. Right: $2^2 + 3 = 7$. The sides must agree: $2k + 1 = 7$, so $k = 3$.
 
-**25.** The long-run value is \$8. Solve $\frac{1200}{x} \le 0.50$, which gives $x \ge 2400$ items.
+**25.** The long-run value is \$8. Solve $\displaystyle \frac{1200}{x} \le 0.50$, which gives $x \ge 2400$ items.
 ```
 
 ## 11.2.11 Summary

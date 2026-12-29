@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
@@ -510,7 +510,7 @@
 </div>
 <p>You also need to subtract 1 from a fraction or from a negative number:</p>
 <div class="math notranslate nohighlight">
-\[\tfrac12 - 1 = -\tfrac12, \qquad \tfrac23 - 1 = -\tfrac13, \qquad -3 - 1 = -4.\]</div>
+\[\frac12 - 1 = -\frac12, \qquad \frac23 - 1 = -\frac13, \qquad -3 - 1 = -4.\]</div>
 <div class="warning admonition">
 <p class="admonition-title">Common Mistakes</p>
 <p><strong>Moving a number with the power.</strong> <span class="math notranslate nohighlight">\(\dfrac{5}{x^2} = 5x^{-2}\)</span>, and <span class="math notranslate nohighlight">\(\dfrac{1}{5x^2} = \dfrac15 x^{-2}\)</span>. The 5 does not get the exponent.</p>
@@ -557,7 +557,7 @@
 <tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\sqrt x\)</span></p></td>
 <td><p><span class="math notranslate nohighlight">\(x^{1/2}\)</span></p></td>
 <td><p><span class="math notranslate nohighlight">\(\dfrac{1}{2\sqrt x}\)</span></p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac12 x^{-1/2}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac12 x^{-1/2}\)</span></p></td>
 </tr>
 </tbody>
 </table>
@@ -755,10 +755,10 @@
 <td><p><span class="math notranslate nohighlight">\(y = 12x^{1/3} + 5x^{-4}\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>2. First term: multiply.</p></td>
-<td><p><span class="math notranslate nohighlight">\(12 \cdot \frac13 = 4\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle 12 \cdot \frac13 = 4\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. First term: subtract 1.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac13 - 1 = -\frac23\)</span>, so the term is <span class="math notranslate nohighlight">\(4x^{-2/3}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac13 - 1 = -\frac23\)</span>, so the term is <span class="math notranslate nohighlight">\(4x^{-2/3}\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Second term: multiply.</p></td>
 <td><p><span class="math notranslate nohighlight">\(5 \cdot (-4) = -20\)</span></p></td>
@@ -853,7 +853,7 @@
 <td><p>This is normal. Round the result</p></td>
 </tr>
 <tr class="row-odd"><td><p>A wrong value for <code class="docutils literal notranslate"><span class="pre">X^1/3</span></code></p></td>
-<td><p>The calculator reads this as <span class="math notranslate nohighlight">\(\frac{x^1}{3}\)</span></p></td>
+<td><p>The calculator reads this as <span class="math notranslate nohighlight">\(\displaystyle \frac{x^1}{3}\)</span></p></td>
 <td><p>Type <code class="docutils literal notranslate"><span class="pre">X^(1/3)</span></code></p></td>
 </tr>
 <tr class="row-even"><td><p>A wrong value for <code class="docutils literal notranslate"><span class="pre">X^-2</span></code></p></td>
@@ -931,7 +931,7 @@ One more bag really adds 5.98 dollars
 P'(x) = 0 at x = 350
 </pre></div>
 </div>
-<p><em>Read it:</em> we wrote <code class="docutils literal notranslate"><span class="pre">x/100</span></code> for <span class="math notranslate nohighlight">\(0.01x\)</span>, so that Python keeps exact fractions: <span class="math notranslate nohighlight">\(\frac{x}{25}\)</span> is <span class="math notranslate nohighlight">\(0.04x\)</span>. The marginal profit 6.0 and the real change 5.98 are almost the same.</p>
+<p><em>Read it:</em> we wrote <code class="docutils literal notranslate"><span class="pre">x/100</span></code> for <span class="math notranslate nohighlight">\(0.01x\)</span>, so that Python keeps exact fractions: <span class="math notranslate nohighlight">\(\displaystyle \frac{x}{25}\)</span> is <span class="math notranslate nohighlight">\(0.04x\)</span>. The marginal profit 6.0 and the real change 5.98 are almost the same.</p>
 <p><strong>Python Example 3 (A function and its derivative).</strong> This block draws the two graphs of Example 11.5.6, one above the other.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
@@ -1181,7 +1181,7 @@ N'(t) = 0.0062 t + 2.36
 <p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
 <p><strong>20.</strong> <span class="math notranslate nohighlight">\(P'(x)\)</span>: 10, 6, 2. <span class="math notranslate nohighlight">\(P(x + 1) - P(x)\)</span>: 9.98, 5.98, 1.98. The difference is 2 cents every time, so all three are equally close.</p>
 <p><strong>21.</strong> Negative: <span class="math notranslate nohighlight">\(P'(400) = -2\)</span>. At 400 bags, one more bag lowers the profit by about $2. The company should make fewer.</p>
-<p><strong>22.</strong> <span class="math notranslate nohighlight">\(N'(40) = 0.248 + 2.36 \approx 2.61\)</span> million people per year. The real average rate was <span class="math notranslate nohighlight">\(\frac{296.0 - 266.6}{10} = 2.94\)</span> million people per year, so the model is too low there.</p>
+<p><strong>22.</strong> <span class="math notranslate nohighlight">\(N'(40) = 0.248 + 2.36 \approx 2.61\)</span> million people per year. The real average rate was <span class="math notranslate nohighlight">\(\displaystyle \frac{296.0 - 266.6}{10} = 2.94\)</span> million people per year, so the model is too low there.</p>
 <p><strong>23.</strong> <span class="math notranslate nohighlight">\(g(x) = x^3\)</span>. Its derivative <span class="math notranslate nohighlight">\(3x^2\)</span> is 0 only at <span class="math notranslate nohighlight">\(x = 0\)</span> and positive everywhere else.</p>
 </div>
 <div class="dropdown admonition">
@@ -1193,7 +1193,7 @@ N'(t) = 0.0062 t + 2.36
 </section>
 <section id="summary">
 <h2>11.5.10 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>To find derivatives quickly, first write every term as a <strong>power</strong> of <span class="math notranslate nohighlight">\(x\)</span>. Then use the <strong>power rule</strong>: <span class="math notranslate nohighlight">\(\frac{d}{dx}(x^n) = nx^{n-1}\)</span>. A number in front stays in front, a constant term disappears, and a sum is differentiated term by term. Products and quotients must be simplified first, or wait for Section 11.6. In business, the derivative is called <strong>marginal</strong>: marginal cost <span class="math notranslate nohighlight">\(C'(x)\)</span>, marginal revenue <span class="math notranslate nohighlight">\(R'(x)\)</span> and marginal profit <span class="math notranslate nohighlight">\(P'(x)\)</span>. Each one estimates the effect of one more item, in dollars per item.</p>
+<p>To find derivatives quickly, first write every term as a <strong>power</strong> of <span class="math notranslate nohighlight">\(x\)</span>. Then use the <strong>power rule</strong>: <span class="math notranslate nohighlight">\(\displaystyle \frac{d}{dx}(x^n) = nx^{n-1}\)</span>. A number in front stays in front, a constant term disappears, and a sum is differentiated term by term. Products and quotients must be simplified first, or wait for Section 11.6. In business, the derivative is called <strong>marginal</strong>: marginal cost <span class="math notranslate nohighlight">\(C'(x)\)</span>, marginal revenue <span class="math notranslate nohighlight">\(R'(x)\)</span> and marginal profit <span class="math notranslate nohighlight">\(P'(x)\)</span>. Each one estimates the effect of one more item, in dollars per item.</p>
 <div class="note admonition">
 <p class="admonition-title">Say it out loud</p>
 <p>Prepare a 60-second explanation for the coffee company: <em>You should roast more than 200 bags per week, but not more than 350.</em> Use the words <strong>one more bag</strong>, <strong>marginal profit</strong> and <strong>zero</strong>.</p>

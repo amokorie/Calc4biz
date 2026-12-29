@@ -72,7 +72,7 @@ $$\int x e^x\,dx = x e^x - \int e^x\,dx = x e^x - e^x + C$$
 
 ```{admonition} Common Mistakes
 :class: warning
-**Integrating both factors.** $\int xe^x\,dx$ is *not* $\frac{x^2}{2}\,e^x$. Differentiate it, and you see that it is wrong.
+**Integrating both factors.** $\displaystyle \int xe^x\,dx$ is *not* $\displaystyle \frac{x^2}{2}\,e^x$. Differentiate it, and you see that it is wrong.
 
 **Losing the minus sign.** The new integral is subtracted. If $v$ is negative, you get two minus signs.
 
@@ -97,13 +97,13 @@ The rest is $dv$. An exponential such as $e^{3x}$ belongs to $dv$.
 
 **Example 13.3.2 (With a logarithm).** Find $\displaystyle\int x^2\ln x\,dx$.
 
-*Solution.* There is a logarithm, so $u = \ln x$ and $dv = x^2\,dx$. Then $du = \frac1x\,dx$ and $v = \frac{x^3}{3}$.
+*Solution.* There is a logarithm, so $u = \ln x$ and $dv = x^2\,dx$. Then $\displaystyle du = \frac1x\,dx$ and $\displaystyle v = \frac{x^3}{3}$.
 
 $$\int x^2\ln x\,dx = \frac{x^3}{3}\ln x - \int \frac{x^3}{3}\cdot\frac1x\,dx = \frac{x^3}{3}\ln x - \int\frac{x^2}{3}\,dx = \frac{x^3}{3}\ln x - \frac{x^3}{9} + C$$
 
 **Example 13.3.3 (Only a logarithm).** Find $\displaystyle\int \ln x\,dx$.
 
-*Solution.* It does not look like a product, but it is $\ln x \cdot 1$. Take $u = \ln x$ and $dv = dx$. Then $du = \frac1x\,dx$ and $v = x$.
+*Solution.* It does not look like a product, but it is $\ln x \cdot 1$. Take $u = \ln x$ and $dv = dx$. Then $\displaystyle du = \frac1x\,dx$ and $v = x$.
 
 $$\int\ln x\,dx = x\ln x - \int x\cdot\frac1x\,dx = x\ln x - x + C$$
 
@@ -111,12 +111,12 @@ $$\int\ln x\,dx = x\ln x - \int x\cdot\frac1x\,dx = x\ln x - x + C$$
 
 | Integral | Method | Why |
 |---|---|---|
-| $\int xe^{x^2}\,dx$ | Substitution, $u = x^2$ | $x$ is the derivative of $x^2$, up to a number |
-| $\int xe^{2x}\,dx$ | Parts, $u = x$ | $x$ is not the derivative of $2x$ |
-| $\int \frac{\ln x}{x}\,dx$ | Substitution, $u = \ln x$ | $\frac1x$ is the derivative of $\ln x$ |
-| $\int x\ln x\,dx$ | Parts, $u = \ln x$ | $x$ is not the derivative of $\ln x$ |
+| $\displaystyle \int xe^{x^2}\,dx$ | Substitution, $u = x^2$ | $x$ is the derivative of $x^2$, up to a number |
+| $\displaystyle \int xe^{2x}\,dx$ | Parts, $u = x$ | $x$ is not the derivative of $2x$ |
+| $\displaystyle \int \frac{\ln x}{x}\,dx$ | Substitution, $u = \ln x$ | $\displaystyle \frac1x$ is the derivative of $\ln x$ |
+| $\displaystyle \int x\ln x\,dx$ | Parts, $u = \ln x$ | $x$ is not the derivative of $\ln x$ |
 
-**Quick Check 1.** Which method fits? What is $u$? (a) $\int x^2e^{x^3}\,dx$ (b) $\int xe^{-x}\,dx$
+**Quick Check 1.** Which method fits? What is $u$? (a) $\displaystyle \int x^2e^{x^3}\,dx$ (b) $\displaystyle \int xe^{-x}\,dx$
 
 ```{admonition} Answer to Quick Check 1
 :class: dropdown
@@ -184,7 +184,7 @@ $$\int(20 + 5t)e^{-0.05t}\,dt = -20(20 + 5t)e^{-0.05t} - 2000e^{-0.05t} + C$$
 
 $$\int_0^{10}(20 + 5t)e^{-0.05t}\,dt = -3400e^{-0.5} + 2400 \approx 337.8$$
 
-The income is worth about \$337,800 today. Without interest, the total is $\int_0^{10}(20 + 5t)\,dt = 450$ thousand dollars. Money that comes later is worth less today.
+The income is worth about \$337,800 today. Without interest, the total is $\displaystyle \int_0^{10}(20 + 5t)\,dt = 450$ thousand dollars. Money that comes later is worth less today.
 
 ## 13.3.6 Step-by-step calculations
 
@@ -193,8 +193,8 @@ The income is worth about \$337,800 today. Without interest, the total is $\int_
 | Step | Work |
 |---|---|
 | 1. Choose. | $u = x$, $dv = e^{4x}\,dx$ |
-| 2. Find $du$ and $v$. | $du = dx$, $v = \frac14e^{4x}$ |
-| 3. Use the rule. | $\dfrac{x}{4}e^{4x} - \displaystyle\int\dfrac14e^{4x}\,dx$ |
+| 2. Find $du$ and $v$. | $du = dx$, $\displaystyle v = \frac14e^{4x}$ |
+| 3. Use the rule. | $\displaystyle \dfrac{x}{4}e^{4x} - \displaystyle\int\dfrac14e^{4x}\,dx$ |
 | 4. Integrate. | $\dfrac{x}{4}e^{4x} - \dfrac{1}{16}e^{4x} + C$ |
 | **Check** | $\dfrac14e^{4x} + xe^{4x} - \dfrac14e^{4x} = xe^{4x}$ |
 
@@ -204,7 +204,7 @@ The income is worth about \$337,800 today. Without interest, the total is $\int_
 |---|---|
 | 1. Choose. | $u = \ln x$, $dv = x^{1/2}\,dx$ |
 | 2. Find $du$ and $v$. | $du = \dfrac1x\,dx$, $v = \dfrac23x^{3/2}$ |
-| 3. Use the rule. | $\dfrac23x^{3/2}\ln x - \displaystyle\int\dfrac23x^{1/2}\,dx$ |
+| 3. Use the rule. | $\displaystyle \dfrac23x^{3/2}\ln x - \displaystyle\int\dfrac23x^{1/2}\,dx$ |
 | 4. Integrate. | $\dfrac23x^{3/2}\ln x - \dfrac49x^{3/2} + C$ |
 | **Check** | $x^{1/2}\ln x + \dfrac23x^{1/2} - \dfrac23x^{1/2} = \sqrt{x}\,\ln x$ |
 
@@ -214,7 +214,7 @@ The income is worth about \$337,800 today. Without interest, the total is $\int_
 |---|---|
 | 1. Choose. | $u = x$, $dv = e^{-x}\,dx$ |
 | 2. Find $du$ and $v$. | $du = dx$, $v = -e^{-x}$ |
-| 3. Use the rule. | $-xe^{-x} + \displaystyle\int e^{-x}\,dx = -xe^{-x} - e^{-x}$ |
+| 3. Use the rule. | $\displaystyle -xe^{-x} + \displaystyle\int e^{-x}\,dx = -xe^{-x} - e^{-x}$ |
 | 4. Limits. | $\big(-2e^{-2} - e^{-2}\big) - (0 - 1)$ |
 | **Result** | $1 - 3e^{-2} \approx 0.594$ |
 
@@ -328,7 +328,7 @@ sold in 6 months: 38.4 thousand copies
 
 ```{admonition} Answer to Try it
 :class: dropdown
-The new integral is $\int 2x^2e^{4x}\,dx$. The power of $x$ went up, so it is more difficult than before. The final answer is still right, because Python can solve this integral too.
+The new integral is $\displaystyle \int 2x^2e^{4x}\,dx$. The power of $x$ went up, so it is more difficult than before. The final answer is still right, because Python can solve this integral too.
 ```
 
 ## 13.3.8 Explore real data: the spring of 2020
@@ -343,7 +343,7 @@ A model for these ten weeks is $C(t) = 6te^{-0.38t}$ million claims per week. He
 
 **Example 13.3.8 (All claims).** Use the model to find the total number of claims in the ten weeks.
 
-*Solution.* Take $u = 6t$ and $dv = e^{-0.38t}\,dt$. Then $du = 6\,dt$ and $v = -\frac{1}{0.38}e^{-0.38t}$.
+*Solution.* Take $u = 6t$ and $dv = e^{-0.38t}\,dt$. Then $du = 6\,dt$ and $\displaystyle v = -\frac{1}{0.38}e^{-0.38t}$.
 
 $$\int_0^{10}6te^{-0.38t}\,dt = \left[-\frac{6t}{0.38}e^{-0.38t} - \frac{6}{0.38^2}e^{-0.38t}\right]_0^{10} \approx 37.1$$
 
@@ -351,7 +351,7 @@ The model gives about 37.1 million claims. If you add the numbers of the ten wee
 
 **What the model does and does not say.** The total fits well, but the third week was higher than the model says. After week 10, the model falls to 0. The real numbers did not: in September 2020, there were still about 0.8 to 0.9 million new claims every week. So do not use the model for later weeks. Also, one claim is not always one person, because some people had to ask more than once.
 
-**Python Example 4 (The model and the total).** The block fits the model. If $C = ate^{-kt}$, then $\ln\frac{C}{t} = \ln a - kt$ is a line.
+**Python Example 4 (The model and the total).** The block fits the model. If $C = ate^{-kt}$, then $\displaystyle \ln\frac{C}{t} = \ln a - kt$ is a line.
 
 ```python
 import numpy as np
@@ -399,8 +399,8 @@ highest rate of the model after 2.6 weeks
 ### Quick Check
 
 1. Which rule for derivatives does integration by parts undo?
-2. What are $u$ and $dv$ for $\int xe^{3x}\,dx$?
-3. What are $u$ and $dv$ for $\int\ln x\,dx$?
+2. What are $u$ and $dv$ for $\displaystyle \int xe^{3x}\,dx$?
+3. What are $u$ and $dv$ for $\displaystyle \int\ln x\,dx$?
 
 ### Basic Practice
 
@@ -426,9 +426,9 @@ Find the integral.
 
 ### Conceptual Understanding
 
-16. For $\int xe^x\,dx$, a student takes $u = e^x$ and $dv = x\,dx$. What happens?
+16. For $\displaystyle \int xe^x\,dx$, a student takes $u = e^x$ and $dv = x\,dx$. What happens?
 17. When you find $v$ from $dv$, you do not write $+\,C$. Why does it not matter? Try $v = e^x + 5$ in Example 13.3.1.
-18. A student says that $\int xe^x\,dx = \frac{x^2}{2}e^x + C$. Show without integration that this is wrong.
+18. A student says that $\displaystyle \int xe^x\,dx = \frac{x^2}{2}e^x + C$. Show without integration that this is wrong.
 
 ### Explore with tables and graphs
 
@@ -472,7 +472,7 @@ Find the integral.
 
 **7.** $\dfrac{x^2}{2}\ln x - \dfrac{x^2}{4} + C$
 
-**8.** $u = \ln(5x)$, $du = \frac1x\,dx$: $x\ln(5x) - x + C$
+**8.** $u = \ln(5x)$, $\displaystyle du = \frac1x\,dx$: $x\ln(5x) - x + C$
 
 **9.** $\dfrac{x^4}{4}\ln x - \dfrac{x^4}{16} + C$
 
@@ -489,16 +489,16 @@ Find the integral.
 
 **14.** $C(x) = 2x + x\ln x - x + K = x + x\ln x + K$. $C(1) = 1 + K = 10$, so $K = 9$. $C(20) = 29 + 20\ln 20 \approx 88.9$ hundred dollars, so about \$8,890.
 
-**15.** $\displaystyle\int_0^510te^{-0.04t}\,dt = \Big[-(250t + 6250)e^{-0.04t}\Big]_0^5 = 6250 - 7500e^{-0.2} \approx 109.5$ thousand dollars. The total income is $\int_0^510t\,dt = 125$ thousand dollars.
+**15.** $\displaystyle\int_0^510te^{-0.04t}\,dt = \Big[-(250t + 6250)e^{-0.04t}\Big]_0^5 = 6250 - 7500e^{-0.2} \approx 109.5$ thousand dollars. The total income is $\displaystyle \int_0^510t\,dt = 125$ thousand dollars.
 ```
 
 ```{admonition} Solutions to Conceptual Understanding (16 to 18)
 :class: dropdown
-**16.** Then $v = \frac{x^2}{2}$, and the new integral is $\int\frac{x^2}{2}e^x\,dx$. It is more difficult than the old one.
+**16.** Then $\displaystyle v = \frac{x^2}{2}$, and the new integral is $\displaystyle \int\frac{x^2}{2}e^x\,dx$. It is more difficult than the old one.
 
-**17.** $x(e^x + 5) - \int(e^x + 5)\,dx = xe^x + 5x - e^x - 5x + C = xe^x - e^x + C$. The 5 cancels.
+**17.** $\displaystyle x(e^x + 5) - \int(e^x + 5)\,dx = xe^x + 5x - e^x - 5x + C = xe^x - e^x + C$. The 5 cancels.
 
-**18.** Differentiate: $\left(\frac{x^2}{2}e^x\right)' = xe^x + \frac{x^2}{2}e^x$. This is not $xe^x$.
+**18.** Differentiate: $\displaystyle \left(\frac{x^2}{2}e^x\right)' = xe^x + \frac{x^2}{2}e^x$. This is not $xe^x$.
 ```
 
 ```{admonition} Solutions to Explore with tables and graphs (19 to 21)
@@ -507,19 +507,19 @@ Find the integral.
 
 **20.** About 10 squares, so about 2.5. Exactly: $\Big[x\ln x - x\Big]_1^4 = 4\ln 4 - 3 \approx 2.545$.
 
-**21.** $\left[-\left(\frac{6t}{0.38} + \frac{6}{0.38^2}\right)e^{-0.38t}\right]_0^5 \approx 23.5$ million. The data give $2.91 + 5.95 + 6.14 + 4.87 + 4.20 = 24.07$ million. The model is about 2% too low.
+**21.** $\displaystyle \left[-\left(\frac{6t}{0.38} + \frac{6}{0.38^2}\right)e^{-0.38t}\right]_0^5 \approx 23.5$ million. The data give $2.91 + 5.95 + 6.14 + 4.87 + 4.20 = 24.07$ million. The model is about 2% too low.
 ```
 
 ```{admonition} Solutions to Challenge (22 and 23)
 :class: dropdown
-**22.** $-x^2e^{-x} + 2\int xe^{-x}\,dx = -x^2e^{-x} - 2xe^{-x} - 2e^{-x} + C = -(x^2 + 2x + 2)e^{-x} + C$
+**22.** $\displaystyle -x^2e^{-x} + 2\int xe^{-x}\,dx = -x^2e^{-x} - 2xe^{-x} - 2e^{-x} + C = -(x^2 + 2x + 2)e^{-x} + C$
 
 **23.** $\Big[-(x + 1)e^{-x}\Big]_0^b = 1 - (b + 1)e^{-b}$. For $b = 5$, 10 and 20 this is about 0.9596, 0.9995 and 0.99999996. It gets closer and closer to 1. The region never ends on the right side, but its area is never more than 1.
 ```
 
 ## 13.3.10 Summary
 
-**Integration by parts** undoes the product rule: $\int u\,dv = uv - \int v\,du$. Take a logarithm as $u$ if there is one, otherwise a power of $x$. The rest is $dv$. The new integral should be easier than the old one. If it is still a product, use the rule again. First check if substitution works, because it is often shorter. Always check your answer by differentiating it.
+**Integration by parts** undoes the product rule: $\displaystyle \int u\,dv = uv - \int v\,du$. Take a logarithm as $u$ if there is one, otherwise a power of $x$. The rest is $dv$. The new integral should be easier than the old one. If it is still a product, use the rule again. First check if substitution works, because it is often shorter. Always check your answer by differentiating it.
 
 ```{admonition} Say it out loud
 :class: note

@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
@@ -545,9 +545,9 @@
 </div>
 <div class="warning admonition">
 <p class="admonition-title">Common Mistakes</p>
-<p><strong>Mixing the order.</strong> If you start with <span class="math notranslate nohighlight">\(b\)</span> on top, start with <span class="math notranslate nohighlight">\(b\)</span> on the bottom: <span class="math notranslate nohighlight">\(\frac{f(b) - f(a)}{b - a}\)</span>.</p>
+<p><strong>Mixing the order.</strong> If you start with <span class="math notranslate nohighlight">\(b\)</span> on top, start with <span class="math notranslate nohighlight">\(b\)</span> on the bottom: <span class="math notranslate nohighlight">\(\displaystyle \frac{f(b) - f(a)}{b - a}\)</span>.</p>
 <p><strong>Leaving out the units.</strong> “The rate is 8” says nothing. “The cost rises by 8 dollars per shirt” says everything.</p>
-<p><strong>Confusing average cost and average rate of change.</strong> Average cost at 100 shirts is <span class="math notranslate nohighlight">\(\frac{C(100)}{100} = 11\)</span> dollars per shirt. It shares the <em>whole</em> cost. The rate 8 looks only at the <em>additional</em> cost.</p>
+<p><strong>Confusing average cost and average rate of change.</strong> Average cost at 100 shirts is <span class="math notranslate nohighlight">\(\displaystyle \frac{C(100)}{100} = 11\)</span> dollars per shirt. It shares the <em>whole</em> cost. The rate 8 looks only at the <em>additional</em> cost.</p>
 </div>
 <p><strong>Quick Check 1.</strong> A phone was worth $800 when it was new and $440 after 3 years. (Made-up numbers.) Find the average rate of change of its value, with units.</p>
 <div class="dropdown admonition">
@@ -557,7 +557,7 @@
 </section>
 <section id="the-slope-of-a-secant-line">
 <h2>11.3.2 The slope of a secant line<a class="headerlink" href="#the-slope-of-a-secant-line" title="Link to this heading">#</a></h2>
-<p>A line through two points of a graph is called a <strong>secant line</strong>. Its slope is <span class="math notranslate nohighlight">\(\frac{f(b) - f(a)}{b - a}\)</span>. This is exactly the average rate of change.</p>
+<p>A line through two points of a graph is called a <strong>secant line</strong>. Its slope is <span class="math notranslate nohighlight">\(\displaystyle \frac{f(b) - f(a)}{b - a}\)</span>. This is exactly the average rate of change.</p>
 <p><strong>Example 11.3.3 (From a graph).</strong> Figure 11.10 shows the daily revenue <span class="math notranslate nohighlight">\(R\)</span>, in hundreds of dollars, of a food truck that charges <span class="math notranslate nohighlight">\(x\)</span> dollars for a sandwich. (The data are made up.) Find the average rate of change (a) from <span class="math notranslate nohighlight">\(x = 2\)</span> to <span class="math notranslate nohighlight">\(x = 4\)</span>, (b) from <span class="math notranslate nohighlight">\(x = 4\)</span> to <span class="math notranslate nohighlight">\(x = 8\)</span>, and (c) from <span class="math notranslate nohighlight">\(x = 2\)</span> to <span class="math notranslate nohighlight">\(x = 6\)</span>.</p>
 <p><img alt="A curve rises from (0, 0) through (2, 12) to its top at (4, 16) and falls through (6, 12) to (8, 0). One secant line goes from (2, 12) to (4, 16) and another from (4, 16) to (8, 0)" src="../_images/fig_11_10_secants.png" /></p>
 <p><em>Figure 11.10. The revenue of the food truck, with two secant lines.</em></p>
@@ -662,7 +662,7 @@
 \[\lim_{h \to 0} \frac{f(a + h) - f(a)}{h},\]</div>
 <p>if this limit exists. It has the same units as an average rate: units of <span class="math notranslate nohighlight">\(f\)</span> per unit of <span class="math notranslate nohighlight">\(x\)</span>.</p>
 </div>
-<p>Substituting <span class="math notranslate nohighlight">\(h = 0\)</span> always gives <span class="math notranslate nohighlight">\(\frac00\)</span>. So this is a limit of the kind you met in Section 11.1: do the algebra, cancel the common factor, and substitute again. Here the common factor is always <span class="math notranslate nohighlight">\(h\)</span>.</p>
+<p>Substituting <span class="math notranslate nohighlight">\(h = 0\)</span> always gives <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>. So this is a limit of the kind you met in Section 11.1: do the algebra, cancel the common factor, and substitute again. Here the common factor is always <span class="math notranslate nohighlight">\(h\)</span>.</p>
 <div class="admonition-method-11-3-3-four-steps-to-an-instantaneous-rate admonition">
 <p class="admonition-title">Method 11.3.3 (Four steps to an instantaneous rate)</p>
 <ol class="arabic simple">
@@ -746,7 +746,7 @@
 <td><p><span class="math notranslate nohighlight">\(6 - 2 = 4\)</span> weeks</p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Divide.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac{-800}{4} = -200\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac{-800}{4} = -200\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Average rate</strong></p></td>
 <td><p><span class="math notranslate nohighlight">\(-200\)</span> dollars per week: sales fell by $200 per week</p></td>
@@ -775,7 +775,7 @@
 <td><p><span class="math notranslate nohighlight">\(25 - 9 = 16\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Average rate</strong></p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac{2}{16} = \frac18 = 0.125\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac{2}{16} = \frac18 = 0.125\)</span></p></td>
 </tr>
 </tbody>
 </table>
@@ -824,7 +824,7 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>1. Write the difference quotient.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\dfrac{\frac{120}{4 + h} - 30}{h}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \dfrac{\frac{120}{4 + h} - 30}{h}\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>2. One denominator in the numerator.</p></td>
 <td><p><span class="math notranslate nohighlight">\(\dfrac{120 - 30(4 + h)}{4 + h} = \dfrac{-30h}{4 + h}\)</span></p></td>
@@ -1023,7 +1023,7 @@ limit           = 7
 <div class="math notranslate nohighlight">
 \[\text{Right side: } \frac{S(1) - S(0)}{1} = \frac{205.4 - 154.3}{1} = 51.1\]</div>
 <p>Both are in billions of dollars per quarter. The two sides do not agree. Before the first quarter of 2020, sales grew by about 6 billion dollars per quarter. After it, they jumped by about 51. One number cannot describe the rate at <span class="math notranslate nohighlight">\(q = 0\)</span>.</p>
-<p>Then the growth became slower again. From <span class="math notranslate nohighlight">\(q = 1\)</span> to <span class="math notranslate nohighlight">\(q = 4\)</span> the average rate was <span class="math notranslate nohighlight">\(\frac{223.8 - 205.4}{3} \approx 6.1\)</span> billion dollars per quarter, almost the same as before. But the <em>level</em> of the sales stayed high.</p>
+<p>Then the growth became slower again. From <span class="math notranslate nohighlight">\(q = 1\)</span> to <span class="math notranslate nohighlight">\(q = 4\)</span> the average rate was <span class="math notranslate nohighlight">\(\displaystyle \frac{223.8 - 205.4}{3} \approx 6.1\)</span> billion dollars per quarter, almost the same as before. But the <em>level</em> of the sales stayed high.</p>
 <p><strong>What the rate does and does not say.</strong> Data come one quarter at a time, so we cannot make the window smaller. With data we can only <em>estimate</em> an instantaneous rate. And when something sudden happens, there may be no single rate at all.</p>
 <p><strong>Python Example 4 (Rates from data).</strong> This block computes the change in each quarter and draws two graphs.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
@@ -1141,20 +1141,20 @@ Fastest growth: 51.1 billion dollars per quarter, in 2020 Q2
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
-<p><strong>4.</strong> <span class="math notranslate nohighlight">\(\frac{17 - 2}{3} = 5\)</span></p>
-<p><strong>5.</strong> <span class="math notranslate nohighlight">\(\frac{43 - 3}{8} = 5\)</span>. For a line, every average rate is equal to the slope.</p>
-<p><strong>6.</strong> <span class="math notranslate nohighlight">\(\frac{2 - 6}{4} = -1\)</span></p>
-<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\frac{8 - 0}{2} = 4\)</span></p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{17 - 2}{3} = 5\)</span></p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{43 - 3}{8} = 5\)</span>. For a line, every average rate is equal to the slope.</p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{2 - 6}{4} = -1\)</span></p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{8 - 0}{2} = 4\)</span></p>
 <p><strong>8.</strong> <span class="math notranslate nohighlight">\(\dfrac{36 + 12h + h^2 - 36}{h} = 12 + h \to 12\)</span></p>
 <p><strong>9.</strong> <span class="math notranslate nohighlight">\(f(1 + h) = 3 + 6h + 3h^2 - 1 - h = 2 + 5h + 3h^2\)</span> and <span class="math notranslate nohighlight">\(f(1) = 2\)</span>. Then <span class="math notranslate nohighlight">\(5 + 3h \to 5\)</span>.</p>
-<p><strong>10.</strong> <span class="math notranslate nohighlight">\(f(5 + h) = -2 - 2h\)</span> and <span class="math notranslate nohighlight">\(f(5) = -2\)</span>. Then <span class="math notranslate nohighlight">\(\frac{-2h}{h} = -2\)</span>. The rate of a line is its slope everywhere.</p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(f(5 + h) = -2 - 2h\)</span> and <span class="math notranslate nohighlight">\(f(5) = -2\)</span>. Then <span class="math notranslate nohighlight">\(\displaystyle \frac{-2h}{h} = -2\)</span>. The rate of a line is its slope everywhere.</p>
 <p><strong>11.</strong> <span class="math notranslate nohighlight">\(\dfrac{8 + 12h + 6h^2 + h^3 - 8}{h} = 12 + 6h + h^2 \to 12\)</span></p>
-<p><strong>12.</strong> <span class="math notranslate nohighlight">\(\dfrac{\frac{6}{3 + h} - 2}{h} = \dfrac{-2h}{h(3 + h)} = \dfrac{-2}{3 + h} \to -\dfrac23\)</span></p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(\displaystyle \dfrac{\frac{6}{3 + h} - 2}{h} = \dfrac{-2h}{h(3 + h)} = \dfrac{-2}{3 + h} \to -\dfrac23\)</span></p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Applications (13 to 17)</p>
-<p><strong>13.</strong> <span class="math notranslate nohighlight">\(\frac{1790 - 1250}{9 - 3} = \frac{540}{6} = 90\)</span> dollars per month.</p>
-<p><strong>14.</strong> <span class="math notranslate nohighlight">\(P(10) = -200 + 400 - 50 = 150\)</span> and <span class="math notranslate nohighlight">\(P(5) = -50 + 200 - 50 = 100\)</span>. The rate is <span class="math notranslate nohighlight">\(\frac{150 - 100}{5} = 10\)</span>. From 500 to 1,000 cases, the profit rises by $10 per hundred cases on average.</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{1790 - 1250}{9 - 3} = \frac{540}{6} = 90\)</span> dollars per month.</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(P(10) = -200 + 400 - 50 = 150\)</span> and <span class="math notranslate nohighlight">\(P(5) = -50 + 200 - 50 = 100\)</span>. The rate is <span class="math notranslate nohighlight">\(\displaystyle \frac{150 - 100}{5} = 10\)</span>. From 500 to 1,000 cases, the profit rises by $10 per hundred cases on average.</p>
 <p><strong>15.</strong> <span class="math notranslate nohighlight">\(P(5 + h) = -2(25 + 10h + h^2) + 200 + 40h - 50 = 100 + 20h - 2h^2\)</span>. Then <span class="math notranslate nohighlight">\(20 - 2h \to 20\)</span> dollars per hundred cases. The rate is positive, so the profit is rising.</p>
 <p><strong>16.</strong> <span class="math notranslate nohighlight">\(C(40 + h) = 1140 + 20h + 0.1h^2\)</span>, so the rate is $20 per chair. <span class="math notranslate nohighlight">\(C(41) - C(40) = 1160.10 - 1140 = 20.10\)</span> dollars. The estimate is 10 cents too low.</p>
 <p><strong>17.</strong> At both times the rate is <span class="math notranslate nohighlight">\(-30\)</span> milligrams per hour. The function is linear, so its rate is the same everywhere.</p>
@@ -1162,26 +1162,26 @@ Fastest growth: 51.1 billion dollars per quarter, in 2020 Q2
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Conceptual Understanding (18 to 20)</p>
 <p><strong>18.</strong> <em>Sample answer.</em> The average rate is the whole distance divided by the whole time. The instantaneous rate is the speed at one moment, such as the number that the driver sees.</p>
-<p><strong>19.</strong> You get <span class="math notranslate nohighlight">\(\frac{f(a) - f(a)}{0} = \frac00\)</span>, which is not a number. First cancel <span class="math notranslate nohighlight">\(h\)</span>. Then you can put <span class="math notranslate nohighlight">\(h = 0\)</span>.</p>
+<p><strong>19.</strong> You get <span class="math notranslate nohighlight">\(\displaystyle \frac{f(a) - f(a)}{0} = \frac00\)</span>, which is not a number. First cancel <span class="math notranslate nohighlight">\(h\)</span>. Then you can put <span class="math notranslate nohighlight">\(h = 0\)</span>.</p>
 <p><strong>20.</strong> We cannot know. The average uses only the populations in 2010 and 2020. The town could have lost people in some years.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Explore with tables and graphs (21 to 24)</p>
 <p><strong>21.</strong> The values are 5.742, 5.564 and 5.547. The instantaneous rate is about 5.55. (In Section 11.8 you will find it exactly: <span class="math notranslate nohighlight">\(8 \ln 2\)</span>.)</p>
-<p><strong>22.</strong> From 0 to 4: <span class="math notranslate nohighlight">\(\frac{16 - 0}{4} = 4\)</span> hundred dollars per dollar of price. From 0 to 8: <span class="math notranslate nohighlight">\(\frac{0 - 0}{8} = 0\)</span>.</p>
-<p><strong>23.</strong> <span class="math notranslate nohighlight">\(\frac{213.1 - 205.4}{2} = 3.85\)</span> billion dollars per quarter. <span class="math notranslate nohighlight">\(\frac{223.8 - 128.7}{8} \approx 11.9\)</span> billion dollars per quarter.</p>
+<p><strong>22.</strong> From 0 to 4: <span class="math notranslate nohighlight">\(\displaystyle \frac{16 - 0}{4} = 4\)</span> hundred dollars per dollar of price. From 0 to 8: <span class="math notranslate nohighlight">\(\displaystyle \frac{0 - 0}{8} = 0\)</span>.</p>
+<p><strong>23.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{213.1 - 205.4}{2} = 3.85\)</span> billion dollars per quarter. <span class="math notranslate nohighlight">\(\displaystyle \frac{223.8 - 128.7}{8} \approx 11.9\)</span> billion dollars per quarter.</p>
 <p><strong>24.</strong> Answers vary. The secant line on <span class="math notranslate nohighlight">\([0, 2]\)</span> is steeper.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Challenge (25 and 26)</p>
 <p><strong>25.</strong> <span class="math notranslate nohighlight">\(\dfrac{(a + h)^2 - a^2}{h} = \dfrac{2ah + h^2}{h} = 2a + h\)</span>, and <span class="math notranslate nohighlight">\(\displaystyle\lim_{h \to 0} (2a + h) = 2a\)</span>.</p>
-<p><strong>26.</strong> <span class="math notranslate nohighlight">\(f(3) = 9 + 3k\)</span> and <span class="math notranslate nohighlight">\(f(1) = 1 + k\)</span>. The rate is <span class="math notranslate nohighlight">\(\frac{8 + 2k}{2} = 4 + k\)</span>. Set <span class="math notranslate nohighlight">\(4 + k = 10\)</span>, so <span class="math notranslate nohighlight">\(k = 6\)</span>.</p>
+<p><strong>26.</strong> <span class="math notranslate nohighlight">\(f(3) = 9 + 3k\)</span> and <span class="math notranslate nohighlight">\(f(1) = 1 + k\)</span>. The rate is <span class="math notranslate nohighlight">\(\displaystyle \frac{8 + 2k}{2} = 4 + k\)</span>. Set <span class="math notranslate nohighlight">\(4 + k = 10\)</span>, so <span class="math notranslate nohighlight">\(k = 6\)</span>.</p>
 </div>
 </section>
 </section>
 <section id="summary">
 <h2>11.3.11 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>A <strong>rate of change</strong> compares a change in the output with a change in the input, and its units are “output per input.” The <strong>average rate of change</strong> from <span class="math notranslate nohighlight">\(a\)</span> to <span class="math notranslate nohighlight">\(b\)</span> is <span class="math notranslate nohighlight">\(\frac{f(b) - f(a)}{b - a}\)</span>. It is the slope of the <strong>secant line</strong>, and it sees only the two ends of the interval. When the interval shrinks to one point, the average rates approach the <strong>instantaneous rate of change</strong>, <span class="math notranslate nohighlight">\(\lim_{h \to 0} \frac{f(a + h) - f(a)}{h}\)</span>. To find it, expand <span class="math notranslate nohighlight">\(f(a + h)\)</span>, subtract <span class="math notranslate nohighlight">\(f(a)\)</span>, cancel <span class="math notranslate nohighlight">\(h\)</span>, and then put <span class="math notranslate nohighlight">\(h = 0\)</span>. In business, the instantaneous rate of the cost is the <strong>marginal cost</strong>, and it estimates the cost of one more item.</p>
+<p>A <strong>rate of change</strong> compares a change in the output with a change in the input, and its units are “output per input.” The <strong>average rate of change</strong> from <span class="math notranslate nohighlight">\(a\)</span> to <span class="math notranslate nohighlight">\(b\)</span> is <span class="math notranslate nohighlight">\(\displaystyle \frac{f(b) - f(a)}{b - a}\)</span>. It is the slope of the <strong>secant line</strong>, and it sees only the two ends of the interval. When the interval shrinks to one point, the average rates approach the <strong>instantaneous rate of change</strong>, <span class="math notranslate nohighlight">\(\displaystyle \lim_{h \to 0} \frac{f(a + h) - f(a)}{h}\)</span>. To find it, expand <span class="math notranslate nohighlight">\(f(a + h)\)</span>, subtract <span class="math notranslate nohighlight">\(f(a)\)</span>, cancel <span class="math notranslate nohighlight">\(h\)</span>, and then put <span class="math notranslate nohighlight">\(h = 0\)</span>. In business, the instantaneous rate of the cost is the <strong>marginal cost</strong>, and it estimates the cost of one more item.</p>
 <div class="note admonition">
 <p class="admonition-title">Say it out loud</p>
 <p>Prepare a 60-second explanation for a manager: <em>Our cost is $7 per additional shirt at 50 shirts. Why is that different from our average cost per shirt?</em> Use the words <strong>additional</strong>, <strong>total</strong> and <strong>rate</strong>.</p>

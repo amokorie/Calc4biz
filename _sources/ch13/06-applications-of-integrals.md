@@ -62,7 +62,7 @@ $$\int_{-1}^{2} (x + 2 - x^2)\,dx = \left[\frac{x^2}{2} + 2x - \frac{x^3}{3}\rig
 
 ```{admonition} Common Mistakes
 :class: warning
-**Bottom minus top.** Then you get $-\frac92$. A negative area tells you that you exchanged the curves.
+**Bottom minus top.** Then you get $\displaystyle -\frac92$. A negative area tells you that you exchanged the curves.
 
 **Forgetting parentheses.** Top minus bottom is $x + 2 - (x^2)$. If the bottom has more than one term, the minus sign belongs to all of them.
 
@@ -151,11 +151,11 @@ $$\int_0^6 \big(64 - (4x + 40)\big)\,dx = \int_0^6 (24 - 4x)\,dx = \Big[24x - 2x
 
 The sellers gain 72 thousand dollars more than the lowest prices they would accept.
 
-*Check with geometry:* $S$ is a line, so the area is a triangle: $\frac12 \cdot 6 \cdot 24 = 72$.
+*Check with geometry:* $S$ is a line, so the area is a triangle: $\displaystyle \frac12 \cdot 6 \cdot 24 = 72$.
 
 ```{admonition} Common Mistakes
 :class: warning
-**Integrating $D(x)$ alone.** $\int_0^{x_0} D(x)\,dx$ is all the money the buyers *would* pay. Subtract what they really pay, $x_0 \cdot p_0$.
+**Integrating $D(x)$ alone.** $\displaystyle \int_0^{x_0} D(x)\,dx$ is all the money the buyers *would* pay. Subtract what they really pay, $x_0 \cdot p_0$.
 
 **Using $p_0$ as a limit.** The limits are values of $x$: from 0 to $x_0$.
 
@@ -468,34 +468,34 @@ Find the area between the graphs.
 
 ```{admonition} Solutions to Basic Practice (4 to 12)
 :class: dropdown
-**4.** $\int_0^4 (x + 2)\,dx = 8 + 8 = 16$
+**4.** $\displaystyle \int_0^4 (x + 2)\,dx = 8 + 8 = 16$
 
-**5.** They meet at 0 and 1: $\int_0^1 (x - x^2)\,dx = \frac16$
+**5.** They meet at 0 and 1: $\displaystyle \int_0^1 (x - x^2)\,dx = \frac16$
 
-**6.** $\int_0^1 (e^x - 1)\,dx = e - 2 \approx 0.72$
+**6.** $\displaystyle \int_0^1 (e^x - 1)\,dx = e - 2 \approx 0.72$
 
-**7.** They meet at 0 and 3: $\int_0^3 (3x - x^2)\,dx = 13.5 - 9 = 4.5$
+**7.** They meet at 0 and 3: $\displaystyle \int_0^3 (3x - x^2)\,dx = 13.5 - 9 = 4.5$
 
-**8.** They meet at 0 and 4: $\left[\frac23x^{3/2} - \frac{x^2}{4}\right]_0^4 = \frac{16}{3} - 4 = \frac43$
+**8.** They meet at 0 and 4: $\displaystyle \left[\frac23x^{3/2} - \frac{x^2}{4}\right]_0^4 = \frac{16}{3} - 4 = \frac43$
 
-**9.** They meet at $-1$ and 1: $\int_{-1}^1 (2 - 2x^2)\,dx = \frac83$
+**9.** They meet at $-1$ and 1: $\displaystyle \int_{-1}^1 (2 - 2x^2)\,dx = \frac83$
 
-**10.** $7 - x = \frac6x$ gives $x^2 - 7x + 6 = 0$, so $x = 1$ and $x = 6$: $\left[7x - \frac{x^2}{2} - 6\ln x\right]_1^6 = 17.5 - 6\ln 6 \approx 6.75$
+**10.** $\displaystyle 7 - x = \frac6x$ gives $x^2 - 7x + 6 = 0$, so $x = 1$ and $x = 6$: $\displaystyle \left[7x - \frac{x^2}{2} - 6\ln x\right]_1^6 = 17.5 - 6\ln 6 \approx 6.75$
 
-**11.** They cross at 0. Each part is $\frac14$: the area is $\frac12$.
+**11.** They cross at 0. Each part is $\displaystyle \frac14$: the area is $\displaystyle \frac12$.
 
-**12.** They cross at 1: $\int_0^1 (1 - x^2)\,dx + \int_1^2 (x^2 - 1)\,dx = \frac23 + \frac43 = 2$
+**12.** They cross at 1: $\displaystyle \int_0^1 (1 - x^2)\,dx + \int_1^2 (x^2 - 1)\,dx = \frac23 + \frac43 = 2$
 ```
 
 ```{admonition} Solutions to Applications (13 to 16)
 :class: dropdown
-**13.** $600 - 2x = 400$ gives $x_0 = 100$. $\int_0^{100} (200 - 2x)\,dx = 20{,}000 - 10{,}000 = 10{,}000$ dollars.
+**13.** $600 - 2x = 400$ gives $x_0 = 100$. $\displaystyle \int_0^{100} (200 - 2x)\,dx = 20{,}000 - 10{,}000 = 10{,}000$ dollars.
 
-**14.** $p_0 = 10 + 0.1(100) = 20$ dollars. $\int_0^{10} (10 - 0.1x^2)\,dx = 100 - \frac{100}{3} \approx 66.7$ thousand dollars.
+**14.** $p_0 = 10 + 0.1(100) = 20$ dollars. $\displaystyle \int_0^{10} (10 - 0.1x^2)\,dx = 100 - \frac{100}{3} \approx 66.7$ thousand dollars.
 
-**15.** $75 - x^2 = 2x + 12$ gives $x^2 + 2x - 63 = (x - 7)(x + 9) = 0$, so $x_0 = 7$ and $p_0 = 26$ dollars. Consumers: $\int_0^7 (49 - x^2)\,dx = 343 - \frac{343}{3} \approx 228.7$ thousand dollars. Producers: $\int_0^7 (14 - 2x)\,dx = 98 - 49 = 49$ thousand dollars.
+**15.** $75 - x^2 = 2x + 12$ gives $x^2 + 2x - 63 = (x - 7)(x + 9) = 0$, so $x_0 = 7$ and $p_0 = 26$ dollars. Consumers: $\displaystyle \int_0^7 (49 - x^2)\,dx = 343 - \frac{343}{3} \approx 228.7$ thousand dollars. Producers: $\displaystyle \int_0^7 (14 - 2x)\,dx = 98 - 49 = 49$ thousand dollars.
 
-**16.** $80 - t^2 = 2t^2 + 5$ gives $t = 5$ years. $\int_0^5 (75 - 3t^2)\,dt = 375 - 125 = 250$ million dollars.
+**16.** $80 - t^2 = 2t^2 + 5$ gives $t = 5$ years. $\displaystyle \int_0^5 (75 - 3t^2)\,dt = 375 - 125 = 250$ million dollars.
 ```
 
 ```{admonition} Solutions to Conceptual Understanding (17 to 19)
@@ -511,23 +511,23 @@ Find the area between the graphs.
 :class: dropdown
 **20.** The gaps are 6, 7, 6 and 4. Left: $(6 + 7 + 6) \cdot 2 = 38$. Right: $(7 + 6 + 4) \cdot 2 = 34$. The average is 36 thousand dollars.
 
-**21.** $x_0 = 4$ and $p_0 = 6$. Consumers: $\frac12 \cdot 4 \cdot 8 = 16$ thousand dollars. Producers: $\frac12 \cdot 4 \cdot 4 = 8$ thousand dollars.
+**21.** $x_0 = 4$ and $p_0 = 6$. Consumers: $\displaystyle \frac12 \cdot 4 \cdot 8 = 16$ thousand dollars. Producers: $\displaystyle \frac12 \cdot 4 \cdot 4 = 8$ thousand dollars.
 
 **22.** 2023 to 2025 go from $t = 8$ to $t = 11$: $\big[445t + 23t^2\big]_8^{11} = 7678 - 5032 = 2646$ billion dollars. The data give $763 + 882 + 921 = 2566$ billion. The model is about 3% too high.
 
-**23.** They meet at $(5, 5)$. Both are triangles with area $\frac12 \cdot 5 \cdot 5 = 12.5$.
+**23.** They meet at $(5, 5)$. Both are triangles with area $\displaystyle \frac12 \cdot 5 \cdot 5 = 12.5$.
 ```
 
 ```{admonition} Solutions to Challenge (24 and 25)
 :class: dropdown
 **24.** $\displaystyle\int_{-c}^{c} (c^2 - x^2)\,dx = 2c^3 - \frac{2c^3}{3} = \frac{4c^3}{3} = 36$, so $c^3 = 27$ and $c = 3$.
 
-**25.** $2x + 12 = 22$ gives $x = 5$, so 5 thousand books. Consumers: $\int_0^5 (75 - x^2 - 22)\,dx = 265 - \frac{125}{3} \approx 223.3$. Producers: $\int_0^5 (22 - 2x - 12)\,dx = 50 - 25 = 25$. Together about 248.3 thousand dollars. Before, it was $228.7 + 49 = 277.7$. So together they lose about 29.3 thousand dollars, because 2,000 useful sales do not happen.
+**25.** $2x + 12 = 22$ gives $x = 5$, so 5 thousand books. Consumers: $\displaystyle \int_0^5 (75 - x^2 - 22)\,dx = 265 - \frac{125}{3} \approx 223.3$. Producers: $\displaystyle \int_0^5 (22 - 2x - 12)\,dx = 50 - 25 = 25$. Together about 248.3 thousand dollars. Before, it was $228.7 + 49 = 277.7$. So together they lose about 29.3 thousand dollars, because 2,000 useful sales do not happen.
 ```
 
 ## 13.6.10 Summary
 
-The area between two curves is $\int_a^b (\text{top} - \text{bottom})\,dx$. Find the limits by solving $f(x) = g(x)$, and split the integral if the curves cross. For a rate of income and a rate of cost, this area is the **total profit**. It is largest if you stop when the two rates are equal. In a market with the equilibrium $(x_0, p_0)$, the **consumers' surplus** is $\int_0^{x_0} (D(x) - p_0)\,dx$, and the **producers' surplus** is $\int_0^{x_0} (p_0 - S(x))\,dx$. Always write the unit: height unit times width unit.
+The area between two curves is $\displaystyle \int_a^b (\text{top} - \text{bottom})\,dx$. Find the limits by solving $f(x) = g(x)$, and split the integral if the curves cross. For a rate of income and a rate of cost, this area is the **total profit**. It is largest if you stop when the two rates are equal. In a market with the equilibrium $(x_0, p_0)$, the **consumers' surplus** is $\displaystyle \int_0^{x_0} (D(x) - p_0)\,dx$, and the **producers' surplus** is $\displaystyle \int_0^{x_0} (p_0 - S(x))\,dx$. Always write the unit: height unit times width unit.
 
 ```{admonition} Say it out loud
 :class: note

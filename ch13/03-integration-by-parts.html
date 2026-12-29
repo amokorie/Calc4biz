@@ -517,7 +517,7 @@
 <p><em>Check:</em> the derivative of <span class="math notranslate nohighlight">\(xe^x - e^x\)</span> is <span class="math notranslate nohighlight">\((e^x + xe^x) - e^x = xe^x\)</span>. Correct.</p>
 <div class="warning admonition">
 <p class="admonition-title">Common Mistakes</p>
-<p><strong>Integrating both factors.</strong> <span class="math notranslate nohighlight">\(\int xe^x\,dx\)</span> is <em>not</em> <span class="math notranslate nohighlight">\(\frac{x^2}{2}\,e^x\)</span>. Differentiate it, and you see that it is wrong.</p>
+<p><strong>Integrating both factors.</strong> <span class="math notranslate nohighlight">\(\displaystyle \int xe^x\,dx\)</span> is <em>not</em> <span class="math notranslate nohighlight">\(\displaystyle \frac{x^2}{2}\,e^x\)</span>. Differentiate it, and you see that it is wrong.</p>
 <p><strong>Losing the minus sign.</strong> The new integral is subtracted. If <span class="math notranslate nohighlight">\(v\)</span> is negative, you get two minus signs.</p>
 <p><strong>Forgetting <span class="math notranslate nohighlight">\(dx\)</span>.</strong> <span class="math notranslate nohighlight">\(u\)</span> and <span class="math notranslate nohighlight">\(dv\)</span> together must be the whole integrand, with <span class="math notranslate nohighlight">\(dx\)</span>.</p>
 </div>
@@ -539,11 +539,11 @@
 <p>The rest is <span class="math notranslate nohighlight">\(dv\)</span>. An exponential such as <span class="math notranslate nohighlight">\(e^{3x}\)</span> belongs to <span class="math notranslate nohighlight">\(dv\)</span>.</p>
 </div>
 <p><strong>Example 13.3.2 (With a logarithm).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int x^2\ln x\,dx\)</span>.</p>
-<p><em>Solution.</em> There is a logarithm, so <span class="math notranslate nohighlight">\(u = \ln x\)</span> and <span class="math notranslate nohighlight">\(dv = x^2\,dx\)</span>. Then <span class="math notranslate nohighlight">\(du = \frac1x\,dx\)</span> and <span class="math notranslate nohighlight">\(v = \frac{x^3}{3}\)</span>.</p>
+<p><em>Solution.</em> There is a logarithm, so <span class="math notranslate nohighlight">\(u = \ln x\)</span> and <span class="math notranslate nohighlight">\(dv = x^2\,dx\)</span>. Then <span class="math notranslate nohighlight">\(\displaystyle du = \frac1x\,dx\)</span> and <span class="math notranslate nohighlight">\(\displaystyle v = \frac{x^3}{3}\)</span>.</p>
 <div class="math notranslate nohighlight">
 \[\int x^2\ln x\,dx = \frac{x^3}{3}\ln x - \int \frac{x^3}{3}\cdot\frac1x\,dx = \frac{x^3}{3}\ln x - \int\frac{x^2}{3}\,dx = \frac{x^3}{3}\ln x - \frac{x^3}{9} + C\]</div>
 <p><strong>Example 13.3.3 (Only a logarithm).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int \ln x\,dx\)</span>.</p>
-<p><em>Solution.</em> It does not look like a product, but it is <span class="math notranslate nohighlight">\(\ln x \cdot 1\)</span>. Take <span class="math notranslate nohighlight">\(u = \ln x\)</span> and <span class="math notranslate nohighlight">\(dv = dx\)</span>. Then <span class="math notranslate nohighlight">\(du = \frac1x\,dx\)</span> and <span class="math notranslate nohighlight">\(v = x\)</span>.</p>
+<p><em>Solution.</em> It does not look like a product, but it is <span class="math notranslate nohighlight">\(\ln x \cdot 1\)</span>. Take <span class="math notranslate nohighlight">\(u = \ln x\)</span> and <span class="math notranslate nohighlight">\(dv = dx\)</span>. Then <span class="math notranslate nohighlight">\(\displaystyle du = \frac1x\,dx\)</span> and <span class="math notranslate nohighlight">\(v = x\)</span>.</p>
 <div class="math notranslate nohighlight">
 \[\int\ln x\,dx = x\ln x - \int x\cdot\frac1x\,dx = x\ln x - x + C\]</div>
 <p><strong>Substitution or parts?</strong> First look for an inside function whose derivative is also there. Then use substitution (Section 13.2). If there is none, try parts.</p>
@@ -555,26 +555,26 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\int xe^{x^2}\,dx\)</span></p></td>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\displaystyle \int xe^{x^2}\,dx\)</span></p></td>
 <td><p>Substitution, <span class="math notranslate nohighlight">\(u = x^2\)</span></p></td>
 <td><p><span class="math notranslate nohighlight">\(x\)</span> is the derivative of <span class="math notranslate nohighlight">\(x^2\)</span>, up to a number</p></td>
 </tr>
-<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\int xe^{2x}\,dx\)</span></p></td>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\displaystyle \int xe^{2x}\,dx\)</span></p></td>
 <td><p>Parts, <span class="math notranslate nohighlight">\(u = x\)</span></p></td>
 <td><p><span class="math notranslate nohighlight">\(x\)</span> is not the derivative of <span class="math notranslate nohighlight">\(2x\)</span></p></td>
 </tr>
-<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\int \frac{\ln x}{x}\,dx\)</span></p></td>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\displaystyle \int \frac{\ln x}{x}\,dx\)</span></p></td>
 <td><p>Substitution, <span class="math notranslate nohighlight">\(u = \ln x\)</span></p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac1x\)</span> is the derivative of <span class="math notranslate nohighlight">\(\ln x\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac1x\)</span> is the derivative of <span class="math notranslate nohighlight">\(\ln x\)</span></p></td>
 </tr>
-<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\int x\ln x\,dx\)</span></p></td>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\displaystyle \int x\ln x\,dx\)</span></p></td>
 <td><p>Parts, <span class="math notranslate nohighlight">\(u = \ln x\)</span></p></td>
 <td><p><span class="math notranslate nohighlight">\(x\)</span> is not the derivative of <span class="math notranslate nohighlight">\(\ln x\)</span></p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><strong>Quick Check 1.</strong> Which method fits? What is <span class="math notranslate nohighlight">\(u\)</span>? (a) <span class="math notranslate nohighlight">\(\int x^2e^{x^3}\,dx\)</span> (b) <span class="math notranslate nohighlight">\(\int xe^{-x}\,dx\)</span></p>
+<p><strong>Quick Check 1.</strong> Which method fits? What is <span class="math notranslate nohighlight">\(u\)</span>? (a) <span class="math notranslate nohighlight">\(\displaystyle \int x^2e^{x^3}\,dx\)</span> (b) <span class="math notranslate nohighlight">\(\displaystyle \int xe^{-x}\,dx\)</span></p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Quick Check 1</p>
 <p>(a) Substitution with <span class="math notranslate nohighlight">\(u = x^3\)</span>. (b) Parts with <span class="math notranslate nohighlight">\(u = x\)</span> and <span class="math notranslate nohighlight">\(dv = e^{-x}\,dx\)</span>.</p>
@@ -624,7 +624,7 @@
 \[\int(20 + 5t)e^{-0.05t}\,dt = -20(20 + 5t)e^{-0.05t} - 2000e^{-0.05t} + C\]</div>
 <div class="math notranslate nohighlight">
 \[\int_0^{10}(20 + 5t)e^{-0.05t}\,dt = -3400e^{-0.5} + 2400 \approx 337.8\]</div>
-<p>The income is worth about $337,800 today. Without interest, the total is <span class="math notranslate nohighlight">\(\int_0^{10}(20 + 5t)\,dt = 450\)</span> thousand dollars. Money that comes later is worth less today.</p>
+<p>The income is worth about $337,800 today. Without interest, the total is <span class="math notranslate nohighlight">\(\displaystyle \int_0^{10}(20 + 5t)\,dt = 450\)</span> thousand dollars. Money that comes later is worth less today.</p>
 </section>
 <section id="step-by-step-calculations">
 <h2>13.3.6 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
@@ -640,10 +640,10 @@
 <td><p><span class="math notranslate nohighlight">\(u = x\)</span>, <span class="math notranslate nohighlight">\(dv = e^{4x}\,dx\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>2. Find <span class="math notranslate nohighlight">\(du\)</span> and <span class="math notranslate nohighlight">\(v\)</span>.</p></td>
-<td><p><span class="math notranslate nohighlight">\(du = dx\)</span>, <span class="math notranslate nohighlight">\(v = \frac14e^{4x}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(du = dx\)</span>, <span class="math notranslate nohighlight">\(\displaystyle v = \frac14e^{4x}\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. Use the rule.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\dfrac{x}{4}e^{4x} - \displaystyle\int\dfrac14e^{4x}\,dx\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \dfrac{x}{4}e^{4x} - \displaystyle\int\dfrac14e^{4x}\,dx\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Integrate.</p></td>
 <td><p><span class="math notranslate nohighlight">\(\dfrac{x}{4}e^{4x} - \dfrac{1}{16}e^{4x} + C\)</span></p></td>
@@ -669,7 +669,7 @@
 <td><p><span class="math notranslate nohighlight">\(du = \dfrac1x\,dx\)</span>, <span class="math notranslate nohighlight">\(v = \dfrac23x^{3/2}\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. Use the rule.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\dfrac23x^{3/2}\ln x - \displaystyle\int\dfrac23x^{1/2}\,dx\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \dfrac23x^{3/2}\ln x - \displaystyle\int\dfrac23x^{1/2}\,dx\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Integrate.</p></td>
 <td><p><span class="math notranslate nohighlight">\(\dfrac23x^{3/2}\ln x - \dfrac49x^{3/2} + C\)</span></p></td>
@@ -695,7 +695,7 @@
 <td><p><span class="math notranslate nohighlight">\(du = dx\)</span>, <span class="math notranslate nohighlight">\(v = -e^{-x}\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. Use the rule.</p></td>
-<td><p><span class="math notranslate nohighlight">\(-xe^{-x} + \displaystyle\int e^{-x}\,dx = -xe^{-x} - e^{-x}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle -xe^{-x} + \displaystyle\int e^{-x}\,dx = -xe^{-x} - e^{-x}\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Limits.</p></td>
 <td><p><span class="math notranslate nohighlight">\(\big(-2e^{-2} - e^{-2}\big) - (0 - 1)\)</span></p></td>
@@ -818,7 +818,7 @@ present value: 337.8 thousand dollars
 <p><strong>Try it.</strong> In Python Example 1, take the bad choice: <code class="docutils literal notranslate"><span class="pre">u</span> <span class="pre">=</span> <span class="pre">exp(4*x)</span></code> and <code class="docutils literal notranslate"><span class="pre">dv</span> <span class="pre">=</span> <span class="pre">x</span></code>. What does the new integral look like?</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Try it</p>
-<p>The new integral is <span class="math notranslate nohighlight">\(\int 2x^2e^{4x}\,dx\)</span>. The power of <span class="math notranslate nohighlight">\(x\)</span> went up, so it is more difficult than before. The final answer is still right, because Python can solve this integral too.</p>
+<p>The new integral is <span class="math notranslate nohighlight">\(\displaystyle \int 2x^2e^{4x}\,dx\)</span>. The power of <span class="math notranslate nohighlight">\(x\)</span> went up, so it is more difficult than before. The final answer is still right, because Python can solve this integral too.</p>
 </div>
 </section>
 <section id="explore-real-data-the-spring-of-2020">
@@ -857,12 +857,12 @@ present value: 337.8 thousand dollars
 </div>
 <p>A model for these ten weeks is <span class="math notranslate nohighlight">\(C(t) = 6te^{-0.38t}\)</span> million claims per week. Here <span class="math notranslate nohighlight">\(t\)</span> is the time in weeks, and <span class="math notranslate nohighlight">\(t = 0\)</span> is the start of week 1.</p>
 <p><strong>Example 13.3.8 (All claims).</strong> Use the model to find the total number of claims in the ten weeks.</p>
-<p><em>Solution.</em> Take <span class="math notranslate nohighlight">\(u = 6t\)</span> and <span class="math notranslate nohighlight">\(dv = e^{-0.38t}\,dt\)</span>. Then <span class="math notranslate nohighlight">\(du = 6\,dt\)</span> and <span class="math notranslate nohighlight">\(v = -\frac{1}{0.38}e^{-0.38t}\)</span>.</p>
+<p><em>Solution.</em> Take <span class="math notranslate nohighlight">\(u = 6t\)</span> and <span class="math notranslate nohighlight">\(dv = e^{-0.38t}\,dt\)</span>. Then <span class="math notranslate nohighlight">\(du = 6\,dt\)</span> and <span class="math notranslate nohighlight">\(\displaystyle v = -\frac{1}{0.38}e^{-0.38t}\)</span>.</p>
 <div class="math notranslate nohighlight">
 \[\int_0^{10}6te^{-0.38t}\,dt = \left[-\frac{6t}{0.38}e^{-0.38t} - \frac{6}{0.38^2}e^{-0.38t}\right]_0^{10} \approx 37.1\]</div>
 <p>The model gives about 37.1 million claims. If you add the numbers of the ten weeks, you get 36.8 million. The model is less than 1% too high.</p>
 <p><strong>What the model does and does not say.</strong> The total fits well, but the third week was higher than the model says. After week 10, the model falls to 0. The real numbers did not: in September 2020, there were still about 0.8 to 0.9 million new claims every week. So do not use the model for later weeks. Also, one claim is not always one person, because some people had to ask more than once.</p>
-<p><strong>Python Example 4 (The model and the total).</strong> The block fits the model. If <span class="math notranslate nohighlight">\(C = ate^{-kt}\)</span>, then <span class="math notranslate nohighlight">\(\ln\frac{C}{t} = \ln a - kt\)</span> is a line.</p>
+<p><strong>Python Example 4 (The model and the total).</strong> The block fits the model. If <span class="math notranslate nohighlight">\(C = ate^{-kt}\)</span>, then <span class="math notranslate nohighlight">\(\displaystyle \ln\frac{C}{t} = \ln a - kt\)</span> is a line.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">scipy.integrate</span><span class="w"> </span><span class="kn">import</span> <span class="n">quad</span>
@@ -905,8 +905,8 @@ highest rate of the model after 2.6 weeks
 <h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
 <ol class="arabic simple">
 <li><p>Which rule for derivatives does integration by parts undo?</p></li>
-<li><p>What are <span class="math notranslate nohighlight">\(u\)</span> and <span class="math notranslate nohighlight">\(dv\)</span> for <span class="math notranslate nohighlight">\(\int xe^{3x}\,dx\)</span>?</p></li>
-<li><p>What are <span class="math notranslate nohighlight">\(u\)</span> and <span class="math notranslate nohighlight">\(dv\)</span> for <span class="math notranslate nohighlight">\(\int\ln x\,dx\)</span>?</p></li>
+<li><p>What are <span class="math notranslate nohighlight">\(u\)</span> and <span class="math notranslate nohighlight">\(dv\)</span> for <span class="math notranslate nohighlight">\(\displaystyle \int xe^{3x}\,dx\)</span>?</p></li>
+<li><p>What are <span class="math notranslate nohighlight">\(u\)</span> and <span class="math notranslate nohighlight">\(dv\)</span> for <span class="math notranslate nohighlight">\(\displaystyle \int\ln x\,dx\)</span>?</p></li>
 </ol>
 </section>
 <section id="basic-practice">
@@ -936,9 +936,9 @@ highest rate of the model after 2.6 weeks
 <section id="conceptual-understanding">
 <h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
 <ol class="arabic simple" start="16">
-<li><p>For <span class="math notranslate nohighlight">\(\int xe^x\,dx\)</span>, a student takes <span class="math notranslate nohighlight">\(u = e^x\)</span> and <span class="math notranslate nohighlight">\(dv = x\,dx\)</span>. What happens?</p></li>
+<li><p>For <span class="math notranslate nohighlight">\(\displaystyle \int xe^x\,dx\)</span>, a student takes <span class="math notranslate nohighlight">\(u = e^x\)</span> and <span class="math notranslate nohighlight">\(dv = x\,dx\)</span>. What happens?</p></li>
 <li><p>When you find <span class="math notranslate nohighlight">\(v\)</span> from <span class="math notranslate nohighlight">\(dv\)</span>, you do not write <span class="math notranslate nohighlight">\(+\,C\)</span>. Why does it not matter? Try <span class="math notranslate nohighlight">\(v = e^x + 5\)</span> in Example 13.3.1.</p></li>
-<li><p>A student says that <span class="math notranslate nohighlight">\(\int xe^x\,dx = \frac{x^2}{2}e^x + C\)</span>. Show without integration that this is wrong.</p></li>
+<li><p>A student says that <span class="math notranslate nohighlight">\(\displaystyle \int xe^x\,dx = \frac{x^2}{2}e^x + C\)</span>. Show without integration that this is wrong.</p></li>
 </ol>
 </section>
 <section id="explore-with-tables-and-graphs">
@@ -995,7 +995,7 @@ highest rate of the model after 2.6 weeks
 <p><strong>5.</strong> <span class="math notranslate nohighlight">\(-xe^{-x} - e^{-x} + C\)</span></p>
 <p><strong>6.</strong> <span class="math notranslate nohighlight">\(u = 3x + 1\)</span>: <span class="math notranslate nohighlight">\((3x + 1)e^x - 3e^x + C = (3x - 2)e^x + C\)</span></p>
 <p><strong>7.</strong> <span class="math notranslate nohighlight">\(\dfrac{x^2}{2}\ln x - \dfrac{x^2}{4} + C\)</span></p>
-<p><strong>8.</strong> <span class="math notranslate nohighlight">\(u = \ln(5x)\)</span>, <span class="math notranslate nohighlight">\(du = \frac1x\,dx\)</span>: <span class="math notranslate nohighlight">\(x\ln(5x) - x + C\)</span></p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(u = \ln(5x)\)</span>, <span class="math notranslate nohighlight">\(\displaystyle du = \frac1x\,dx\)</span>: <span class="math notranslate nohighlight">\(x\ln(5x) - x + C\)</span></p>
 <p><strong>9.</strong> <span class="math notranslate nohighlight">\(\dfrac{x^4}{4}\ln x - \dfrac{x^4}{16} + C\)</span></p>
 <p><strong>10.</strong> <span class="math notranslate nohighlight">\(\Big[xe^x - e^x\Big]_0^3 = 2e^3 + 1 \approx 41.17\)</span></p>
 <p><strong>11.</strong> <span class="math notranslate nohighlight">\(\Big[x\ln x - x\Big]_1^2 = 2\ln 2 - 1 \approx 0.386\)</span></p>
@@ -1005,30 +1005,30 @@ highest rate of the model after 2.6 weeks
 <p class="admonition-title">Solutions to Applications (13 to 15)</p>
 <p><strong>13.</strong> <span class="math notranslate nohighlight">\(\displaystyle\int_0^410te^{-t}\,dt = \Big[-10(t + 1)e^{-t}\Big]_0^4 = 10 - 50e^{-4} \approx 9.08\)</span> million times.</p>
 <p><strong>14.</strong> <span class="math notranslate nohighlight">\(C(x) = 2x + x\ln x - x + K = x + x\ln x + K\)</span>. <span class="math notranslate nohighlight">\(C(1) = 1 + K = 10\)</span>, so <span class="math notranslate nohighlight">\(K = 9\)</span>. <span class="math notranslate nohighlight">\(C(20) = 29 + 20\ln 20 \approx 88.9\)</span> hundred dollars, so about $8,890.</p>
-<p><strong>15.</strong> <span class="math notranslate nohighlight">\(\displaystyle\int_0^510te^{-0.04t}\,dt = \Big[-(250t + 6250)e^{-0.04t}\Big]_0^5 = 6250 - 7500e^{-0.2} \approx 109.5\)</span> thousand dollars. The total income is <span class="math notranslate nohighlight">\(\int_0^510t\,dt = 125\)</span> thousand dollars.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(\displaystyle\int_0^510te^{-0.04t}\,dt = \Big[-(250t + 6250)e^{-0.04t}\Big]_0^5 = 6250 - 7500e^{-0.2} \approx 109.5\)</span> thousand dollars. The total income is <span class="math notranslate nohighlight">\(\displaystyle \int_0^510t\,dt = 125\)</span> thousand dollars.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Conceptual Understanding (16 to 18)</p>
-<p><strong>16.</strong> Then <span class="math notranslate nohighlight">\(v = \frac{x^2}{2}\)</span>, and the new integral is <span class="math notranslate nohighlight">\(\int\frac{x^2}{2}e^x\,dx\)</span>. It is more difficult than the old one.</p>
-<p><strong>17.</strong> <span class="math notranslate nohighlight">\(x(e^x + 5) - \int(e^x + 5)\,dx = xe^x + 5x - e^x - 5x + C = xe^x - e^x + C\)</span>. The 5 cancels.</p>
-<p><strong>18.</strong> Differentiate: <span class="math notranslate nohighlight">\(\left(\frac{x^2}{2}e^x\right)' = xe^x + \frac{x^2}{2}e^x\)</span>. This is not <span class="math notranslate nohighlight">\(xe^x\)</span>.</p>
+<p><strong>16.</strong> Then <span class="math notranslate nohighlight">\(\displaystyle v = \frac{x^2}{2}\)</span>, and the new integral is <span class="math notranslate nohighlight">\(\displaystyle \int\frac{x^2}{2}e^x\,dx\)</span>. It is more difficult than the old one.</p>
+<p><strong>17.</strong> <span class="math notranslate nohighlight">\(\displaystyle x(e^x + 5) - \int(e^x + 5)\,dx = xe^x + 5x - e^x - 5x + C = xe^x - e^x + C\)</span>. The 5 cancels.</p>
+<p><strong>18.</strong> Differentiate: <span class="math notranslate nohighlight">\(\displaystyle \left(\frac{x^2}{2}e^x\right)' = xe^x + \frac{x^2}{2}e^x\)</span>. This is not <span class="math notranslate nohighlight">\(xe^x\)</span>.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Explore with tables and graphs (19 to 21)</p>
 <p><strong>19.</strong> Left: <span class="math notranslate nohighlight">\(0 + 3.68 + 2.71 + 1.49 = 7.88\)</span>. Right: <span class="math notranslate nohighlight">\(3.68 + 2.71 + 1.49 + 0.73 = 8.61\)</span>. The average is about 8.25 million. The exact answer is 9.08. The curve bends a lot in the first week, so four steps are not enough.</p>
 <p><strong>20.</strong> About 10 squares, so about 2.5. Exactly: <span class="math notranslate nohighlight">\(\Big[x\ln x - x\Big]_1^4 = 4\ln 4 - 3 \approx 2.545\)</span>.</p>
-<p><strong>21.</strong> <span class="math notranslate nohighlight">\(\left[-\left(\frac{6t}{0.38} + \frac{6}{0.38^2}\right)e^{-0.38t}\right]_0^5 \approx 23.5\)</span> million. The data give <span class="math notranslate nohighlight">\(2.91 + 5.95 + 6.14 + 4.87 + 4.20 = 24.07\)</span> million. The model is about 2% too low.</p>
+<p><strong>21.</strong> <span class="math notranslate nohighlight">\(\displaystyle \left[-\left(\frac{6t}{0.38} + \frac{6}{0.38^2}\right)e^{-0.38t}\right]_0^5 \approx 23.5\)</span> million. The data give <span class="math notranslate nohighlight">\(2.91 + 5.95 + 6.14 + 4.87 + 4.20 = 24.07\)</span> million. The model is about 2% too low.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Challenge (22 and 23)</p>
-<p><strong>22.</strong> <span class="math notranslate nohighlight">\(-x^2e^{-x} + 2\int xe^{-x}\,dx = -x^2e^{-x} - 2xe^{-x} - 2e^{-x} + C = -(x^2 + 2x + 2)e^{-x} + C\)</span></p>
+<p><strong>22.</strong> <span class="math notranslate nohighlight">\(\displaystyle -x^2e^{-x} + 2\int xe^{-x}\,dx = -x^2e^{-x} - 2xe^{-x} - 2e^{-x} + C = -(x^2 + 2x + 2)e^{-x} + C\)</span></p>
 <p><strong>23.</strong> <span class="math notranslate nohighlight">\(\Big[-(x + 1)e^{-x}\Big]_0^b = 1 - (b + 1)e^{-b}\)</span>. For <span class="math notranslate nohighlight">\(b = 5\)</span>, 10 and 20 this is about 0.9596, 0.9995 and 0.99999996. It gets closer and closer to 1. The region never ends on the right side, but its area is never more than 1.</p>
 </div>
 </section>
 </section>
 <section id="summary">
 <h2>13.3.10 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p><strong>Integration by parts</strong> undoes the product rule: <span class="math notranslate nohighlight">\(\int u\,dv = uv - \int v\,du\)</span>. Take a logarithm as <span class="math notranslate nohighlight">\(u\)</span> if there is one, otherwise a power of <span class="math notranslate nohighlight">\(x\)</span>. The rest is <span class="math notranslate nohighlight">\(dv\)</span>. The new integral should be easier than the old one. If it is still a product, use the rule again. First check if substitution works, because it is often shorter. Always check your answer by differentiating it.</p>
+<p><strong>Integration by parts</strong> undoes the product rule: <span class="math notranslate nohighlight">\(\displaystyle \int u\,dv = uv - \int v\,du\)</span>. Take a logarithm as <span class="math notranslate nohighlight">\(u\)</span> if there is one, otherwise a power of <span class="math notranslate nohighlight">\(x\)</span>. The rest is <span class="math notranslate nohighlight">\(dv\)</span>. The new integral should be easier than the old one. If it is still a product, use the rule again. First check if substitution works, because it is often shorter. Always check your answer by differentiating it.</p>
 <div class="note admonition">
 <p class="admonition-title">Say it out loud</p>
 <p>Prepare a 60-second explanation for a classmate: <em>How do you decide between substitution and integration by parts?</em> Use the words <strong>inside function</strong>, <strong>product</strong> and <strong>easier</strong>.</p>

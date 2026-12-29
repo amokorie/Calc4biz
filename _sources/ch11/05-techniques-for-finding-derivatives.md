@@ -54,7 +54,7 @@ The main rule of this section works for powers $x^n$. Many expressions do not lo
 
 You also need to subtract 1 from a fraction or from a negative number:
 
-$$\tfrac12 - 1 = -\tfrac12, \qquad \tfrac23 - 1 = -\tfrac13, \qquad -3 - 1 = -4.$$
+$$\frac12 - 1 = -\frac12, \qquad \frac23 - 1 = -\frac13, \qquad -3 - 1 = -4.$$
 
 ```{admonition} Common Mistakes
 :class: warning
@@ -85,7 +85,7 @@ In Section 11.4 we used the definition for several powers. Put the results in a 
 | $x^2$ | $x^2$ | $2x$ | $2x^{1}$ |
 | $x^3$ | $x^3$ | $3x^2$ | $3x^{2}$ |
 | $\dfrac1x$ | $x^{-1}$ | $-\dfrac{1}{x^2}$ | $-1x^{-2}$ |
-| $\sqrt x$ | $x^{1/2}$ | $\dfrac{1}{2\sqrt x}$ | $\frac12 x^{-1/2}$ |
+| $\sqrt x$ | $x^{1/2}$ | $\dfrac{1}{2\sqrt x}$ | $\displaystyle \frac12 x^{-1/2}$ |
 
 In every row the exponent comes down to the front, and the new exponent is 1 less.
 
@@ -255,8 +255,8 @@ Fewer. At 500 items, one more item lowers the profit by about \$3.
 | Step | Work |
 |---|---|
 | 1. Write as powers. | $y = 12x^{1/3} + 5x^{-4}$ |
-| 2. First term: multiply. | $12 \cdot \frac13 = 4$ |
-| 3. First term: subtract 1. | $\frac13 - 1 = -\frac23$, so the term is $4x^{-2/3}$ |
+| 2. First term: multiply. | $\displaystyle 12 \cdot \frac13 = 4$ |
+| 3. First term: subtract 1. | $\displaystyle \frac13 - 1 = -\frac23$, so the term is $4x^{-2/3}$ |
 | 4. Second term: multiply. | $5 \cdot (-4) = -20$ |
 | 5. Second term: subtract 1. | $-4 - 1 = -5$, so the term is $-20x^{-5}$ |
 | 6. Write without negative exponents. | $\dfrac{4}{\sqrt[3]{x^2}} - \dfrac{20}{x^5}$ |
@@ -296,7 +296,7 @@ Compare your derivative with the calculator at one or two points. Check Step-by-
 | What you see | Likely cause | Fix |
 |---|---|---|
 | 27.00002 and not 27 | `nDeriv(` uses a small $h$ | This is normal. Round the result |
-| A wrong value for `X^1/3` | The calculator reads this as $\frac{x^1}{3}$ | Type `X^(1/3)` |
+| A wrong value for `X^1/3` | The calculator reads this as $\displaystyle \frac{x^1}{3}$ | Type `X^(1/3)` |
 | A wrong value for `X^-2` | The subtraction key was used for the sign | Use the <kbd>(-)</kbd> key |
 | The values agree at $x = 1$ but not at $x = 2$ | An exponent is wrong. At $x = 1$, all powers are 1 | Always check at a second point such as $x = 2$ |
 ```
@@ -372,7 +372,7 @@ One more bag really adds 5.98 dollars
 P'(x) = 0 at x = 350
 ```
 
-*Read it:* we wrote `x/100` for $0.01x$, so that Python keeps exact fractions: $\frac{x}{25}$ is $0.04x$. The marginal profit 6.0 and the real change 5.98 are almost the same.
+*Read it:* we wrote `x/100` for $0.01x$, so that Python keeps exact fractions: $\displaystyle \frac{x}{25}$ is $0.04x$. The marginal profit 6.0 and the real change 5.98 are almost the same.
 
 **Python Example 3 (A function and its derivative).** This block draws the two graphs of Example 11.5.6, one above the other.
 
@@ -602,7 +602,7 @@ Find the derivative.
 
 **21.** Negative: $P'(400) = -2$. At 400 bags, one more bag lowers the profit by about \$2. The company should make fewer.
 
-**22.** $N'(40) = 0.248 + 2.36 \approx 2.61$ million people per year. The real average rate was $\frac{296.0 - 266.6}{10} = 2.94$ million people per year, so the model is too low there.
+**22.** $N'(40) = 0.248 + 2.36 \approx 2.61$ million people per year. The real average rate was $\displaystyle \frac{296.0 - 266.6}{10} = 2.94$ million people per year, so the model is too low there.
 
 **23.** $g(x) = x^3$. Its derivative $3x^2$ is 0 only at $x = 0$ and positive everywhere else.
 ```
@@ -616,7 +616,7 @@ Find the derivative.
 
 ## 11.5.10 Summary
 
-To find derivatives quickly, first write every term as a **power** of $x$. Then use the **power rule**: $\frac{d}{dx}(x^n) = nx^{n-1}$. A number in front stays in front, a constant term disappears, and a sum is differentiated term by term. Products and quotients must be simplified first, or wait for Section 11.6. In business, the derivative is called **marginal**: marginal cost $C'(x)$, marginal revenue $R'(x)$ and marginal profit $P'(x)$. Each one estimates the effect of one more item, in dollars per item.
+To find derivatives quickly, first write every term as a **power** of $x$. Then use the **power rule**: $\displaystyle \frac{d}{dx}(x^n) = nx^{n-1}$. A number in front stays in front, a constant term disappears, and a sum is differentiated term by term. Products and quotients must be simplified first, or wait for Section 11.6. In business, the derivative is called **marginal**: marginal cost $C'(x)$, marginal revenue $R'(x)$ and marginal profit $P'(x)$. Each one estimates the effect of one more item, in dollars per item.
 
 ```{admonition} Say it out loud
 :class: note

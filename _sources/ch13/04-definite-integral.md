@@ -120,7 +120,7 @@ $$\int_a^b f(x)\,dx = \lim_{n \to \infty}\big(f(x_1) + f(x_2) + \cdots + f(x_n)\
 The numbers $a$ and $b$ are the **limits of integration**.
 ```
 
-The sign $\int$ is an old letter S, for "sum". And $dx$ reminds you of $\Delta x$, the width of a very thin rectangle.
+The sign $\displaystyle \int$ is an old letter S, for "sum". And $dx$ reminds you of $\Delta x$, the width of a very thin rectangle.
 
 From the table, $\displaystyle\int_0^4 (x^2 + 1)\,dx \approx 25.33$. The exact value is $\dfrac{76}{3}$. Section 13.5 shows how to find it in one line.
 
@@ -128,7 +128,7 @@ From the table, $\displaystyle\int_0^4 (x^2 + 1)\,dx \approx 25.33$. The exact v
 
 | | Indefinite integral | Definite integral |
 |---|---|---|
-| Looks like | $\int 2x\,dx$ | $\int_0^3 2x\,dx$ |
+| Looks like | $\displaystyle \int 2x\,dx$ | $\displaystyle \int_0^3 2x\,dx$ |
 | Is | a family of functions, $x^2 + C$ | one number, 9 |
 | Tells you | which functions have this derivative | a total, or an area |
 
@@ -167,7 +167,7 @@ $\displaystyle\int_a^b f(x)\,dx$ = (area above the $x$-axis) $-$ (area below the
 
 *Figure 13.6. The part above the axis counts as plus, and the part below as minus.*
 
-*Solution.* The line crosses the axis at $t = 2$. The first triangle has the area $\frac12 \cdot 2 \cdot 4 = 4$. The second one has the area $\frac12 \cdot 3 \cdot 6 = 9$ and is below the axis.
+*Solution.* The line crosses the axis at $t = 2$. The first triangle has the area $\displaystyle \frac12 \cdot 2 \cdot 4 = 4$. The second one has the area $\displaystyle \frac12 \cdot 3 \cdot 6 = 9$ and is below the axis.
 
 $$\int_0^5 (4 - 2t)\,dt = 4 - 9 = -5$$
 
@@ -245,8 +245,8 @@ The average of the left and the right sum is the same as using trapezoids. It is
 | Step | Work |
 |---|---|
 | 1. Where is $x - 2 = 0$? | At $x = 2$ |
-| 2. From 0 to 2. | Below the axis: $\frac12 \cdot 2 \cdot 2 = 2$ |
-| 3. From 2 to 6. | Above the axis: $\frac12 \cdot 4 \cdot 4 = 8$ |
+| 2. From 0 to 2. | Below the axis: $\displaystyle \frac12 \cdot 2 \cdot 2 = 2$ |
+| 3. From 2 to 6. | Above the axis: $\displaystyle \frac12 \cdot 4 \cdot 4 = 8$ |
 | 4. Above minus below. | $8 - 2$ |
 | **Result** | $6$ |
 
@@ -350,7 +350,7 @@ left sum: 19.11
 
 *Read it:* this is Step-by-step 1. The parts of the rectangles above the curve are the error.
 
-**Python Example 3 (An integral without a formula).** In Section 13.2 you learned that $\int e^{x^2}\,dx$ has no simple formula. But the definite integral from 0 to 1 is an area, so it is a number.
+**Python Example 3 (An integral without a formula).** In Section 13.2 you learned that $\displaystyle \int e^{x^2}\,dx$ has no simple formula. But the definite integral from 0 to 1 is an area, so it is a number.
 
 ```python
 import numpy as np
@@ -536,24 +536,24 @@ Use the rules.
 
 **8.** Rectangle: $5 \cdot 4 = 20$
 
-**9.** Triangle: $\frac12 \cdot 4 \cdot 12 = 24$
+**9.** Triangle: $\displaystyle \frac12 \cdot 4 \cdot 12 = 24$
 
 **10.** Two equal triangles, one above and one below: $4.5 - 4.5 = 0$
 
-**11.** Half a circle with radius 2: $\frac12\pi \cdot 4 = 2\pi \approx 6.28$
+**11.** Half a circle with radius 2: $\displaystyle \frac12\pi \cdot 4 = 2\pi \approx 6.28$
 
 **12.** $10 - 4 = 6$ and $2 \cdot 10 = 20$
 ```
 
 ```{admonition} Solutions to Applications (13 to 16)
 :class: dropdown
-**13.** The rate is 0 at $t = 10$. The triangle has the area $\frac12 \cdot 10 \cdot 20 = 100$ liters.
+**13.** The rate is 0 at $t = 10$. The triangle has the area $\displaystyle \frac12 \cdot 10 \cdot 20 = 100$ liters.
 
 **14.** $P'(200) = 10$ and $P'(300) = -10$. The two triangles from 200 to 250 and from 250 to 300 are equal: $250 - 250 = 0$ dollars. The profit first rises by \$250, and then it falls by \$250.
 
 **15.** Left: $(1.2 + 1.6 + 3.4 + 2.8) \cdot 3 = 27$. Right: $(1.6 + 3.4 + 2.8 + 0.8) \cdot 3 = 25.8$. Average: 26.4 kilowatt-hours.
 
-**16.** The car stops at $t = 4$. The triangle has the area $\frac12 \cdot 4 \cdot 88 = 176$ feet.
+**16.** The car stops at $t = 4$. The triangle has the area $\displaystyle \frac12 \cdot 4 \cdot 88 = 176$ feet.
 ```
 
 ```{admonition} Solutions to Conceptual Understanding (17 to 19)
@@ -569,23 +569,23 @@ Use the rules.
 :class: dropdown
 **20.** Left: $(3 + 5 + 6 + 4) \cdot 2 = 36$. Right: $(5 + 6 + 4 + 1) \cdot 2 = 32$.
 
-**21.** From 0 to 2: a rectangle, 4. From 2 to 3: a triangle, 1. So $\int_0^3 = 5$. From 3 to 4 the triangle counts $-1$, and from 4 to 6 it counts $-2$. So $\int_0^6 = 5 - 3 = 2$.
+**21.** From 0 to 2: a rectangle, 4. From 2 to 3: a triangle, 1. So $\displaystyle \int_0^3 = 5$. From 3 to 4 the triangle counts $-1$, and from 4 to 6 it counts $-2$. So $\displaystyle \int_0^6 = 5 - 3 = 2$.
 
 **22.** Left: $4.69 + 5.02 + 5.07 + 4.92 + 4.91 = 24.61$. Right: $5.02 + 5.07 + 4.92 + 4.91 + 5.04 = 24.96$. The average is about 24.8 billion tonnes.
 
-**23.** Too small, because the function is decreasing. $\left(4 + \frac83 + 2 + 1.6\right) \cdot 1 \approx 10.27$.
+**23.** Too small, because the function is decreasing. $\displaystyle \left(4 + \frac83 + 2 + 1.6\right) \cdot 1 \approx 10.27$.
 ```
 
 ```{admonition} Solutions to Challenge (24 and 25)
 :class: dropdown
 **24.** $n = 3$: $\dfrac{9 \cdot 4 \cdot 7}{18} = 14$, the same as in Exercise 5. For large $n$, the top is close to $18n^2$ and the bottom is $2n^2$, so the limit is 9. This is the exact area: $\displaystyle\int_0^3 x^2\,dx = 9$.
 
-**25.** The graph is a V that touches the axis at 1. Two triangles: $\frac12 \cdot 1 \cdot 1 + \frac12 \cdot 3 \cdot 3 = 0.5 + 4.5 = 5$.
+**25.** The graph is a V that touches the axis at 1. Two triangles: $\displaystyle \frac12 \cdot 1 \cdot 1 + \frac12 \cdot 3 \cdot 3 = 0.5 + 4.5 = 5$.
 ```
 
 ## 13.4.13 Summary
 
-The area under the graph of a rate is a **total**. You can estimate it with rectangles: a **Riemann sum** is the sum of the heights times the width $\Delta x$. More rectangles give a better estimate, and the limit is the **definite integral** $\int_a^b f(x)\,dx$. It is a number, not a function. Area below the axis counts as minus. For simple shapes, use geometry. For a table, use the left sum, the right sum, or their average. The unit is always the unit of the rate times the unit of $x$.
+The area under the graph of a rate is a **total**. You can estimate it with rectangles: a **Riemann sum** is the sum of the heights times the width $\Delta x$. More rectangles give a better estimate, and the limit is the **definite integral** $\displaystyle \int_a^b f(x)\,dx$. It is a number, not a function. Area below the axis counts as minus. For simple shapes, use geometry. For a table, use the left sum, the right sum, or their average. The unit is always the unit of the rate times the unit of $x$.
 
 ```{admonition} Say it out loud
 :class: note

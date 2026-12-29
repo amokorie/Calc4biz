@@ -122,7 +122,7 @@ There are several ways to write a derivative. All of these mean the same for $y 
 
 $$f'(x), \qquad y', \qquad \frac{dy}{dx}, \qquad \frac{d}{dx}\,f(x).$$
 
-The notation $\frac{dy}{dx}$ reminds us of "change in $y$ over change in $x$." It also shows the units: units of $y$ per unit of $x$. It is one symbol, and not a fraction.
+The notation $\displaystyle \frac{dy}{dx}$ reminds us of "change in $y$ over change in $x$." It also shows the units: units of $y$ per unit of $x$. It is one symbol, and not a fraction.
 
 **Example 11.4.3.** Find the derivative of $f(x) = x^2$. Then find the slopes at $x = -1$, $0$, $1$ and $3$.
 
@@ -164,7 +164,7 @@ $$f'(x) = \lim_{h \to 0} \frac{\enclose{box}{h}\,(6x + 3h - 5)}{\enclose{box}{h}
 
 ```{admonition} Answer to Quick Check 2
 :class: dropdown
-$f(x + h) - f(x) = 7x + 7h + 2 - 7x - 2 = 7h$, and $\frac{7h}{h} = 7$. So $f'(x) = 7$. The graph is a line with slope 7, and its slope is the same everywhere.
+$f(x + h) - f(x) = 7x + 7h + 2 - 7x - 2 = 7h$, and $\displaystyle \frac{7h}{h} = 7$. So $f'(x) = 7$. The graph is a line with slope 7, and its slope is the same everywhere.
 ```
 
 ## 11.4.4 What the derivative says about a graph
@@ -281,7 +281,7 @@ $P(5.5) \approx 18{,}000 + (-120)(0.5) = 17{,}940$ people.
 The calculator can estimate the derivative *at one point*. Check Step-by-step 1.
 
 1. Press <kbd>math</kbd> and then <kbd>8</kbd> for `nDeriv(`.
-2. Fill in the template so that it reads $\frac{d}{dX}(X^2 - 3X)\big|_{X = 4}$. On an older model, type `nDeriv(X²-3X,X,4)`.
+2. Fill in the template so that it reads $\displaystyle \frac{d}{dX}(X^2 - 3X)\big|_{X = 4}$. On an older model, type `nDeriv(X²-3X,X,4)`.
 3. Press <kbd>enter</kbd>. The result is 5.
 
 To see the tangent line, graph the function in `Y1`, press <kbd>2nd</kbd> <kbd>prgm</kbd> (**DRAW**), choose **5:Tangent(**, type `4` and press <kbd>enter</kbd>.
@@ -544,34 +544,34 @@ Find the equation of the tangent line.
 
 ```{admonition} Solutions to Basic Practice (4 to 12)
 :class: dropdown
-**4.** $\frac{4h}{h} = 4$, so $f'(x) = 4$.
+**4.** $\displaystyle \frac{4h}{h} = 4$, so $f'(x) = 4$.
 
-**5.** $\frac{2xh + h^2 + 6h}{h} = 2x + h + 6$, so $f'(x) = 2x + 6$.
+**5.** $\displaystyle \frac{2xh + h^2 + 6h}{h} = 2x + h + 6$, so $f'(x) = 2x + 6$.
 
-**6.** $\frac{-4xh - 2h^2}{h} = -4x - 2h$, so $f'(x) = -4x$.
+**6.** $\displaystyle \frac{-4xh - 2h^2}{h} = -4x - 2h$, so $f'(x) = -4x$.
 
-**7.** $\frac{4xh + 2h^2 - 3h}{h} = 4x + 2h - 3$, so $f'(x) = 4x - 3$.
+**7.** $\displaystyle \frac{4xh + 2h^2 - 3h}{h} = 4x + 2h - 3$, so $f'(x) = 4x - 3$.
 
-**8.** $\dfrac{\frac{3}{x + h} - \frac3x}{h} = \dfrac{-3}{x(x + h)}$, so $f'(x) = -\dfrac{3}{x^2}$.
+**8.** $\displaystyle \dfrac{\frac{3}{x + h} - \frac3x}{h} = \dfrac{-3}{x(x + h)}$, so $f'(x) = -\dfrac{3}{x^2}$.
 
 **9.** $f(3) = 9$ and $f'(3) = 6$: $y = 9 + 6(x - 3) = 6x - 9$.
 
 **10.** $f(-1) = -5$ and $f'(-1) = 4$: $y = -5 + 4(x + 1) = 4x - 1$.
 
-**11.** $f(2) = \frac12$ and $f'(2) = -\frac14$: $y = \frac12 - \frac14(x - 2) = -\frac14 x + 1$.
+**11.** $\displaystyle f(2) = \frac12$ and $\displaystyle f'(2) = -\frac14$: $\displaystyle y = \frac12 - \frac14(x - 2) = -\frac14 x + 1$.
 
-**12.** $f(9) = 3$ and $f'(9) = \frac16$: $y = 3 + \frac16(x - 9) = \frac16 x + \frac32$.
+**12.** $f(9) = 3$ and $\displaystyle f'(9) = \frac16$: $\displaystyle y = 3 + \frac16(x - 9) = \frac16 x + \frac32$.
 ```
 
 ```{admonition} Solutions to Applications (13 to 16)
 :class: dropdown
-**13.** $\frac{80h - 0.4xh - 0.2h^2}{h} = 80 - 0.4x - 0.2h$, so $R'(x) = 80 - 0.4x$. $R'(50) = 60$ dollars per lamp. At 50 lamps, one more lamp adds about \$60 to the revenue.
+**13.** $\displaystyle \frac{80h - 0.4xh - 0.2h^2}{h} = 80 - 0.4x - 0.2h$, so $R'(x) = 80 - 0.4x$. $R'(50) = 60$ dollars per lamp. At 50 lamps, one more lamp adds about \$60 to the revenue.
 
 **14.** $C(305) \approx 1450 + 3.20(5) = 1466$ dollars.
 
 **15.** After 10 minutes the tea is at 140 degrees. At that moment it is cooling by 2.5 degrees per minute. $T(12) \approx 140 - 2.5(2) = 135$ degrees.
 
-**16.** $\frac{6th + 3h^2 + 40h}{h} = 6t + 3h + 40$, so $D'(t) = 6t + 40$. At $t = 10$: 100 downloads per day.
+**16.** $\displaystyle \frac{6th + 3h^2 + 40h}{h} = 6t + 3h + 40$, so $D'(t) = 6t + 40$. At $t = 10$: 100 downloads per day.
 ```
 
 ```{admonition} Solutions to Conceptual Understanding (17 to 19)
@@ -587,7 +587,7 @@ Find the equation of the tangent line.
 :class: dropdown
 **20.** Positive for $x < 3$ and negative for $x > 3$. $f'(2)$ is smaller than $f'(1)$, because the graph becomes flatter near the top.
 
-**21.** The values are 0.2485, 0.2498 and 0.2500. $f'(4) = \frac{1}{2\sqrt4} = 0.25$.
+**21.** The values are 0.2485, 0.2498 and 0.2500. $\displaystyle f'(4) = \frac{1}{2\sqrt4} = 0.25$.
 
 **22.** $G'(0) = 0.42$: in January the price was rising by about 42 cents per month. $G'(10) = -0.38$: in November it was falling by about 38 cents per month.
 
@@ -603,7 +603,7 @@ Find the equation of the tangent line.
 
 ## 11.4.11 Summary
 
-The **tangent line** at a point is the limit of secant lines. Its slope is the **derivative** $f'(a)$, which is also the instantaneous rate of change. With $x$ in place of $a$, the derivative $f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}$ is a new function that gives the slope at every point. We also write it as $\frac{dy}{dx}$. A positive derivative means a rising graph, a negative one means a falling graph, and zero means a horizontal tangent line. There is no derivative at a corner, a jump, a hole or a vertical tangent. The tangent line $y = f(a) + f'(a)(x - a)$ also gives good estimates near $a$.
+The **tangent line** at a point is the limit of secant lines. Its slope is the **derivative** $f'(a)$, which is also the instantaneous rate of change. With $x$ in place of $a$, the derivative $\displaystyle f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}$ is a new function that gives the slope at every point. We also write it as $\displaystyle \frac{dy}{dx}$. A positive derivative means a rising graph, a negative one means a falling graph, and zero means a horizontal tangent line. There is no derivative at a corner, a jump, a hole or a vertical tangent. The tangent line $y = f(a) + f'(a)(x - a)$ also gives good estimates near $a$.
 
 ```{admonition} Say it out loud
 :class: note

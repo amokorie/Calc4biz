@@ -85,7 +85,7 @@ We can leave out the absolute value here, because $3x^2 + 1$ is always positive.
 
 ```{admonition} Answer to Quick Check 1
 :class: dropdown
-$u = x^3$ and $du = 3x^2\,dx$. The integral is $\int e^u\,du = e^{x^3} + C$.
+$u = x^3$ and $du = 3x^2\,dx$. The integral is $\displaystyle \int e^u\,du = e^{x^3} + C$.
 ```
 
 ## 13.2.3 When a number is missing
@@ -108,13 +108,13 @@ $$-\frac12\int e^u\,du = -\frac12 e^{-x^2} + C$$
 
 ```{admonition} Common Mistakes
 :class: warning
-**Fixing a missing variable like a missing number.** You can move a constant out of the integral, but never an $x$. In $\int e^{x^2}\,dx$ the factor $x$ is missing, and substitution does not work.
+**Fixing a missing variable like a missing number.** You can move a constant out of the integral, but never an $x$. In $\displaystyle \int e^{x^2}\,dx$ the factor $x$ is missing, and substitution does not work.
 
 **Mixing $x$ and $u$.** In step 3, *all* of the $x$ must go away before you integrate.
 
 **Forgetting to go back.** The question is in $x$, so the answer must be in $x$.
 
-**Losing $du$.** If you just write $\int \sqrt{u}\,dx$, the factor $\frac13$ gets lost.
+**Losing $du$.** If you just write $\displaystyle \int \sqrt{u}\,dx$, the factor $\displaystyle \frac13$ gets lost.
 ```
 
 **Quick Check 2.** If $u = 5x^2 - 3$, what is $x\,dx$ in terms of $du$?
@@ -143,7 +143,7 @@ Then ask: is the derivative of $u$ in the integral, except perhaps for a constan
 
 (a) $u = x^2 - 4$, the inside of the power. $du = 2x\,dx$ fits, except for the 2.
 
-(b) $u = \ln x$. $du = \dfrac1x\,dx$ is there. The result is $\int u^2\,du = \dfrac{(\ln x)^3}{3} + C$.
+(b) $u = \ln x$. $du = \dfrac1x\,dx$ is there. The result is $\displaystyle \int u^2\,du = \dfrac{(\ln x)^3}{3} + C$.
 
 (c) $u = e^x + 7$, the bottom. $du = e^x\,dx$ is the top. The result is $\ln(e^x + 7) + C$.
 
@@ -183,7 +183,7 @@ $$\int (u - 1)\sqrt{u}\,du = \int \left(u^{3/2} - u^{1/2}\right)du = \frac25u^{5
 
 Go back to $x$: $\dfrac25(x + 1)^{5/2} - \dfrac23(x + 1)^{3/2} + C$.
 
-**Some integrals do not work at all.** For $\int e^{x^2}\,dx$ there is no formula made of the functions that you know. It is not your fault. In Section 13.4 you will see how to work with such functions anyway.
+**Some integrals do not work at all.** For $\displaystyle \int e^{x^2}\,dx$ there is no formula made of the functions that you know. It is not your fault. In Section 13.4 you will see how to work with such functions anyway.
 
 ## 13.2.7 Applications
 
@@ -223,8 +223,8 @@ At $t = 0$ the first part is $60\ln 4$, not 0. The constant must cancel it. Alwa
 | Step | Work |
 |---|---|
 | 1. Choose. | $u = x^2 - 3$ |
-| 2. Differentiate. | $du = 2x\,dx$, so $x\,dx = \frac12\,du$ |
-| 3. Replace. | $\frac12\displaystyle\int u^5\,du$ |
+| 2. Differentiate. | $du = 2x\,dx$, so $\displaystyle x\,dx = \frac12\,du$ |
+| 3. Replace. | $\displaystyle \frac12\displaystyle\int u^5\,du$ |
 | 4. Integrate. | $\dfrac12 \cdot \dfrac{u^6}{6} + C$ |
 | 5. Go back. | $\dfrac{(x^2 - 3)^6}{12} + C$ |
 | **Check** | $\dfrac{6(x^2 - 3)^5 \cdot 2x}{12} = x(x^2 - 3)^5$ |
@@ -235,7 +235,7 @@ At $t = 0$ the first part is $60\ln 4$, not 0. The constant must cancel it. Alwa
 |---|---|
 | 1. Choose. | $u = \sqrt{x} = x^{1/2}$ |
 | 2. Differentiate. | $du = \dfrac{1}{2\sqrt{x}}\,dx$, so $\dfrac{1}{\sqrt{x}}\,dx = 2\,du$ |
-| 3. Replace. | $2\displaystyle\int e^u\,du$ |
+| 3. Replace. | $\displaystyle 2\displaystyle\int e^u\,du$ |
 | 4. Integrate and go back. | $2e^{\sqrt{x}} + C$ |
 | **Check** | $2e^{\sqrt{x}} \cdot \dfrac{1}{2\sqrt{x}} = \dfrac{e^{\sqrt{x}}}{\sqrt{x}}$ |
 
@@ -245,8 +245,8 @@ At $t = 0$ the first part is $60\ln 4$, not 0. The constant must cancel it. Alwa
 |---|---|
 | 1. Choose the bottom. | $u = x^2 + 2x + 5$ |
 | 2. Differentiate. | $du = (2x + 2)\,dx = 2(x + 1)\,dx$ |
-| 3. Replace. | $\frac12\displaystyle\int \dfrac1u\,du$ |
-| 4. Integrate and go back. | $\frac12\ln(x^2 + 2x + 5) + C$ |
+| 3. Replace. | $\displaystyle \frac12\displaystyle\int \dfrac1u\,du$ |
+| 4. Integrate and go back. | $\displaystyle \frac12\ln(x^2 + 2x + 5) + C$ |
 | **Check** | $\dfrac12 \cdot \dfrac{2x + 2}{x^2 + 2x + 5} = \dfrac{x + 1}{x^2 + 2x + 5}$ |
 
 **Step-by-step 4 (With an initial condition).** A movie earns money at the rate $R'(t) = 40te^{-0.1t^2}$ million dollars per week (made up), with $R(0) = 0$. Find $R(5)$.
@@ -332,7 +332,7 @@ for f, answer in work:
 log(x**2 + 2*x + 5) -> wrong by the factor 2
 ```
 
-*Read it:* the third answer is wrong on purpose. It misses the factor $\frac12$ from $du$.
+*Read it:* the third answer is wrong on purpose. It misses the factor $\displaystyle \frac12$ from $du$.
 
 **Python Example 3 (From the rate to the total).** This block draws the rate of the movie in Step-by-step 4 and the money it has earned.
 
@@ -488,9 +488,9 @@ Find the indefinite integral.
 
     | Integral | $u$ | $du$ | Integral in $u$ |
     |---|---|---|---|
-    | $\int 4x^3(x^4 - 2)^5\,dx$ | $x^4 - 2$ | | |
-    | $\int \frac{2x + 3}{x^2 + 3x}\,dx$ | | $(2x + 3)\,dx$ | |
-    | $\int e^{7x}\,dx$ | $7x$ | | |
+    | $\displaystyle \int 4x^3(x^4 - 2)^5\,dx$ | $x^4 - 2$ | | |
+    | $\displaystyle \int \frac{2x + 3}{x^2 + 3x}\,dx$ | | $(2x + 3)\,dx$ | |
+    | $\displaystyle \int e^{7x}\,dx$ | $7x$ | | |
 
 21. **Graph.** The graph shows the rate $R'(t)$ of the movie in Step-by-step 4. When is the total $R(t)$ steepest? Is $R(t)$ ever decreasing for $t > 0$?
 
@@ -521,21 +521,21 @@ Find the indefinite integral.
 :class: dropdown
 **4.** $u = x^3 + 2$: $\dfrac{(x^3 + 2)^5}{5} + C$
 
-**5.** $u = x^2 + 9$, $x\,dx = \frac12\,du$: $\dfrac13(x^2 + 9)^{3/2} + C$
+**5.** $u = x^2 + 9$, $\displaystyle x\,dx = \frac12\,du$: $\dfrac13(x^2 + 9)^{3/2} + C$
 
-**6.** $u = x^3 + 1$, $x^2\,dx = \frac13\,du$: $\dfrac13\ln|x^3 + 1| + C$
+**6.** $u = x^3 + 1$, $\displaystyle x^2\,dx = \frac13\,du$: $\dfrac13\ln|x^3 + 1| + C$
 
-**7.** $u = x^4$, $x^3\,dx = \frac14\,du$: $\dfrac14e^{x^4} + C$
+**7.** $u = x^4$, $\displaystyle x^3\,dx = \frac14\,du$: $\dfrac14e^{x^4} + C$
 
-**8.** $u = \ln x$, $du = \frac1x\,dx$: $\dfrac{(\ln x)^2}{2} + C$
+**8.** $u = \ln x$, $\displaystyle du = \frac1x\,dx$: $\dfrac{(\ln x)^2}{2} + C$
 
-**9.** $u = 3x + 7$, $dx = \frac13\,du$: $\dfrac{(3x + 7)^9}{27} + C$
+**9.** $u = 3x + 7$, $\displaystyle dx = \frac13\,du$: $\dfrac{(3x + 7)^9}{27} + C$
 
 **10.** $u = -0.5x$, $dx = -2\,du$: $-12e^{-0.5x} + C$
 
-**11.** $u = x^2 + 1$, $x\,dx = \frac12\,du$: $-\dfrac{1}{2(x^2 + 1)} + C$
+**11.** $u = x^2 + 1$, $\displaystyle x\,dx = \frac12\,du$: $-\dfrac{1}{2(x^2 + 1)} + C$
 
-**12.** $u = e^{2x} + 5$, $e^{2x}\,dx = \frac12\,du$: $\dfrac12\ln(e^{2x} + 5) + C$
+**12.** $u = e^{2x} + 5$, $\displaystyle e^{2x}\,dx = \frac12\,du$: $\dfrac12\ln(e^{2x} + 5) + C$
 ```
 
 ```{admonition} Solutions to Applications (13 to 16)
@@ -555,12 +555,12 @@ Find the indefinite integral.
 
 **18.** The derivative of the answer is $2x(x^2 + 1)^3$, not $(x^2 + 1)^3$. The factor $2x$ is not in the integral. Multiply out: $\displaystyle\int (x^6 + 3x^4 + 3x^2 + 1)\,dx = \frac{x^7}{7} + \frac{3x^5}{5} + x^3 + x + C$.
 
-**19.** Substitution: $\dfrac{(x^2 + 3)^2}{2} + C$. Multiplying: $\displaystyle\int (2x^3 + 6x)\,dx = \frac{x^4}{2} + 3x^2 + C$. The first one is $\frac{x^4}{2} + 3x^2 + \frac92 + C$. The two answers differ only by a constant, so both are right.
+**19.** Substitution: $\dfrac{(x^2 + 3)^2}{2} + C$. Multiplying: $\displaystyle\int (2x^3 + 6x)\,dx = \frac{x^4}{2} + 3x^2 + C$. The first one is $\displaystyle \frac{x^4}{2} + 3x^2 + \frac92 + C$. The two answers differ only by a constant, so both are right.
 ```
 
 ```{admonition} Solutions to Explore with tables and graphs (20 to 23)
 :class: dropdown
-**20.** Row 1: $du = 4x^3\,dx$ and $\int u^5\,du$. Row 2: $u = x^2 + 3x$ and $\int \frac1u\,du$. Row 3: $du = 7\,dx$ and $\frac17\int e^u\,du$.
+**20.** Row 1: $du = 4x^3\,dx$ and $\displaystyle \int u^5\,du$. Row 2: $u = x^2 + 3x$ and $\displaystyle \int \frac1u\,du$. Row 3: $du = 7\,dx$ and $\displaystyle \frac17\int e^u\,du$.
 
 **21.** $R(t)$ is steepest where the rate is highest, at about 2.2 weeks (exactly $t = \sqrt5$). The rate is never negative for $t > 0$, so the total never decreases.
 
@@ -573,12 +573,12 @@ Find the indefinite integral.
 :class: dropdown
 **24.** $x = u - 3$: $\displaystyle\int \frac{u - 3}{u}\,du = \int \left(1 - \frac3u\right)du = u - 3\ln|u| + C = x - 3\ln|x + 3| + C$. The 3 in $u = x + 3$ goes into the constant.
 
-**25.** $u = \ln x$ and $du = \frac1x\,dx$: $\displaystyle\int \frac1u\,du = \ln(\ln x) + C$, because $\ln x > 0$ for $x > 1$.
+**25.** $u = \ln x$ and $\displaystyle du = \frac1x\,dx$: $\displaystyle\int \frac1u\,du = \ln(\ln x) + C$, because $\ln x > 0$ for $x > 1$.
 ```
 
 ## 13.2.12 Summary
 
-**Substitution** is the chain rule backwards. Choose $u$, usually the inside function. Write $du = u'\,dx$. Replace everything, integrate in $u$, and go back to $x$. A missing *constant* can be fixed, but a missing *variable* cannot. The three main patterns are $\int u^n\,du$, $\int e^u\,du$ and $\int \frac1u\,du$. Check every answer by differentiating. In an application, use the initial condition to find $C$, and do not guess it.
+**Substitution** is the chain rule backwards. Choose $u$, usually the inside function. Write $du = u'\,dx$. Replace everything, integrate in $u$, and go back to $x$. A missing *constant* can be fixed, but a missing *variable* cannot. The three main patterns are $\displaystyle \int u^n\,du$, $\displaystyle \int e^u\,du$ and $\displaystyle \int \frac1u\,du$. Check every answer by differentiating. In an application, use the initial condition to find $C$, and do not guess it.
 
 ```{admonition} Say it out loud
 :class: note

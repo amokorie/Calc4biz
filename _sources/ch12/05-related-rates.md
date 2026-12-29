@@ -64,7 +64,7 @@ A rate is positive if the quantity grows, and negative if it falls.
 
 *Figure 12.18. When the radius grows a little, the new area is a thin ring. A larger circle has a longer ring.*
 
-*Solution.* Known: $\frac{dr}{dt} = 0.5$. Wanted: $\frac{dA}{dt}$ when $r = 20$. The link is $A = \pi r^2$.
+*Solution.* Known: $\displaystyle \frac{dr}{dt} = 0.5$. Wanted: $\displaystyle \frac{dA}{dt}$ when $r = 20$. The link is $A = \pi r^2$.
 
 $$\frac{dA}{dt} = 2\pi r\,\frac{dr}{dt} = 2\pi(20)(0.5) = 20\pi \approx 62.8$$
 
@@ -84,9 +84,9 @@ $$\frac{dz}{dt} = \frac{80(40) + 60(30)}{100} = 50 \text{ miles per hour.}$$
 :class: warning
 **Putting in the numbers too early.** If you write $A = \pi(20)^2$ first, the area is a constant, and its rate is 0. Differentiate first.
 
-**Forgetting a rate.** Each letter that changes needs its own $\frac{d\,\cdot}{dt}$.
+**Forgetting a rate.** Each letter that changes needs its own $\displaystyle \frac{d\,\cdot}{dt}$.
 
-**The wrong sign.** If a price *falls* by \$2 per month, then $\frac{dp}{dt} = -2$.
+**The wrong sign.** If a price *falls* by \$2 per month, then $\displaystyle \frac{dp}{dt} = -2$.
 
 **Mixing units.** Do not use hours and minutes in the same equation.
 ```
@@ -282,7 +282,7 @@ foot at 12 feet: the top moves at -4.80 feet per second
 
 ```{admonition} Answer to Try it
 :class: dropdown
-$12\,\frac{dq}{dt} = 400$, so $\frac{dq}{dt} \approx 33.3$ notebooks per month. Enter `400/12`, and the result is 0 (or a tiny number close to 0).
+$\displaystyle 12\,\frac{dq}{dt} = 400$, so $\displaystyle \frac{dq}{dt} \approx 33.3$ notebooks per month. Enter `400/12`, and the result is 0 (or a tiny number close to 0).
 ```
 
 ## 12.5.6 Explore real data: what one hour of work can buy
@@ -308,7 +308,7 @@ $$\frac{dW}{dt} = 100 \cdot \frac{P\,\frac{dN}{dt} - N\,\frac{dP}{dt}}{P^2} = 10
 
 The real wage was about \$11.03, and it *fell* by about 11 cents per year. That is about 1% per year, although the wage in dollars went up.
 
-*Check with percents:* the wage grew by $\frac{1.545}{32.26} \approx 4.8\%$, and the prices by $\frac{16.85}{292.6} \approx 5.8\%$. For a quotient, the percent rates are *subtracted*: $4.8\% - 5.8\% = -1.0\%$.
+*Check with percents:* the wage grew by $\displaystyle \frac{1.545}{32.26} \approx 4.8\%$, and the prices by $\displaystyle \frac{16.85}{292.6} \approx 5.8\%$. For a quotient, the percent rates are *subtracted*: $4.8\% - 5.8\% = -1.0\%$.
 
 **What the numbers do and do not say.** They are averages. Some workers got a large raise, and some got none. The average can also change because different people work: in 2020 many people with low wages lost their jobs, and the average went up. And your own basket is not the typical basket.
 
@@ -353,7 +353,7 @@ plt.show()
 
 ### Quick Check
 
-1. $A = s^2$, and $s$ changes with time. What is $\frac{dA}{dt}$?
+1. $A = s^2$, and $s$ changes with time. What is $\displaystyle \frac{dA}{dt}$?
 2. A price falls by \$3 per week. Write this as a rate.
 3. What do you do first: put in the numbers, or differentiate?
 
@@ -361,12 +361,12 @@ plt.show()
 
 $x$ and $y$ change with time. Find the rate.
 
-4. $y = x^3$. Find $\frac{dy}{dt}$ when $x = 2$ and $\frac{dx}{dt} = 3$.
-5. $x^2 + y^2 = 25$. Find $\frac{dy}{dt}$ when $x = 3$, $y = 4$ and $\frac{dx}{dt} = 8$.
-6. $xy = 24$. Find $\frac{dy}{dt}$ when $x = 4$ and $\frac{dx}{dt} = 2$.
-7. $y = \sqrt{x}$. Find $\frac{dy}{dt}$ when $x = 16$ and $\frac{dx}{dt} = 4$.
-8. $y = e^{2x}$. Find $\frac{dy}{dt}$ when $x = 0$ and $\frac{dx}{dt} = 5$.
-9. $y = \ln x$. Find $\frac{dy}{dt}$ when $x = 50$ and $\frac{dx}{dt} = 2$.
+4. $y = x^3$. Find $\displaystyle \frac{dy}{dt}$ when $x = 2$ and $\displaystyle \frac{dx}{dt} = 3$.
+5. $x^2 + y^2 = 25$. Find $\displaystyle \frac{dy}{dt}$ when $x = 3$, $y = 4$ and $\displaystyle \frac{dx}{dt} = 8$.
+6. $xy = 24$. Find $\displaystyle \frac{dy}{dt}$ when $x = 4$ and $\displaystyle \frac{dx}{dt} = 2$.
+7. $y = \sqrt{x}$. Find $\displaystyle \frac{dy}{dt}$ when $x = 16$ and $\displaystyle \frac{dx}{dt} = 4$.
+8. $y = e^{2x}$. Find $\displaystyle \frac{dy}{dt}$ when $x = 0$ and $\displaystyle \frac{dx}{dt} = 5$.
+9. $y = \ln x$. Find $\displaystyle \frac{dy}{dt}$ when $x = 50$ and $\displaystyle \frac{dx}{dt} = 2$.
 10. The side of a cube is 10 cm and grows by 0.2 cm per minute. How fast does the volume grow?
 
 ### Applications
@@ -381,7 +381,7 @@ $x$ and $y$ change with time. Find the rate.
 
 ### Conceptual Understanding
 
-16. A student solves Example 12.5.1 like this: "$A = \pi(20)^2 = 400\pi$, so $\frac{dA}{dt} = 0$." What went wrong?
+16. A student solves Example 12.5.1 like this: "$A = \pi(20)^2 = 400\pi$, so $\displaystyle \frac{dA}{dt} = 0$." What went wrong?
 17. The price and the sales of a product both grow by 2% per year. By what percent does the revenue grow now?
 18. The area of an oil spill grows at a constant rate. Does the radius also grow at a constant rate? Explain.
 
@@ -400,12 +400,12 @@ $x$ and $y$ change with time. Find the rate.
 
     *Figure 12.19. The price (left) and the sales (right) for Exercise 20.*
 
-21. **Real data.** Use the table in Section 12.5.6 to find $\frac{dN}{dt}$, $\frac{dP}{dt}$ and $\frac{dW}{dt}$ for 2021.
+21. **Real data.** Use the table in Section 12.5.6 to find $\displaystyle \frac{dN}{dt}$, $\displaystyle \frac{dP}{dt}$ and $\displaystyle \frac{dW}{dt}$ for 2021.
 
 ### Challenge
 
 22. The foot of the ladder moves at 2 feet per second. Where is it when the top moves down at the same speed?
-23. The debt ratio of a country is $r = \frac{D}{G}$, with the debt $D$ and the yearly income $G$. Show that $\dfrac{dr/dt}{r} = \dfrac{dD/dt}{D} - \dfrac{dG/dt}{G}$. The debt grows by 7% and the income by 5% per year. What happens to the ratio?
+23. The debt ratio of a country is $\displaystyle r = \frac{D}{G}$, with the debt $D$ and the yearly income $G$. Show that $\dfrac{dr/dt}{r} = \dfrac{dD/dt}{D} - \dfrac{dG/dt}{G}$. The debt grows by 7% and the income by 5% per year. What happens to the ratio?
 
 ### Solutions
 
@@ -420,62 +420,62 @@ $x$ and $y$ change with time. Find the rate.
 
 ```{admonition} Solutions to Basic Practice (4 to 10)
 :class: dropdown
-**4.** $3x^2\,\frac{dx}{dt} = 12 \cdot 3 = 36$
+**4.** $\displaystyle 3x^2\,\frac{dx}{dt} = 12 \cdot 3 = 36$
 
-**5.** $\frac{dy}{dt} = -\frac{x}{y}\,\frac{dx}{dt} = -\frac34 \cdot 8 = -6$
+**5.** $\displaystyle \frac{dy}{dt} = -\frac{x}{y}\,\frac{dx}{dt} = -\frac34 \cdot 8 = -6$
 
-**6.** $y = 6$, and $\frac{dy}{dt} = -\frac{y}{x}\,\frac{dx}{dt} = -\frac64 \cdot 2 = -3$
+**6.** $y = 6$, and $\displaystyle \frac{dy}{dt} = -\frac{y}{x}\,\frac{dx}{dt} = -\frac64 \cdot 2 = -3$
 
-**7.** $\frac{1}{2\sqrt{x}}\,\frac{dx}{dt} = \frac18 \cdot 4 = 0.5$
+**7.** $\displaystyle \frac{1}{2\sqrt{x}}\,\frac{dx}{dt} = \frac18 \cdot 4 = 0.5$
 
-**8.** $2e^{2x}\,\frac{dx}{dt} = 2 \cdot 5 = 10$
+**8.** $\displaystyle 2e^{2x}\,\frac{dx}{dt} = 2 \cdot 5 = 10$
 
-**9.** $\frac1x\,\frac{dx}{dt} = \frac{2}{50} = 0.04$
+**9.** $\displaystyle \frac1x\,\frac{dx}{dt} = \frac{2}{50} = 0.04$
 
-**10.** $V = s^3$: $3s^2\,\frac{ds}{dt} = 300(0.2) = 60$ cubic centimeters per minute
+**10.** $V = s^3$: $\displaystyle 3s^2\,\frac{ds}{dt} = 300(0.2) = 60$ cubic centimeters per minute
 ```
 
 ```{admonition} Solutions to Applications (11 to 15)
 :class: dropdown
-**11.** $(12 + 0.02x)\,\frac{dx}{dt} = 18 \cdot 20 = 360$ dollars per month
+**11.** $\displaystyle (12 + 0.02x)\,\frac{dx}{dt} = 18 \cdot 20 = 360$ dollars per month
 
 **12.** $1 \cdot 600 + 25(-15) = 225$. The monthly revenue grows by \$225 per month.
 
-**13.** $90 = 2\pi(15)\,\frac{dr}{dt}$, so $\frac{dr}{dt} = \frac{3}{\pi} \approx 0.95$ meters per hour
+**13.** $\displaystyle 90 = 2\pi(15)\,\frac{dr}{dt}$, so $\displaystyle \frac{dr}{dt} = \frac{3}{\pi} \approx 0.95$ meters per hour
 
-**14.** $4p\,\frac{dp}{dt} + 2x\,\frac{dx}{dt} = 0$, so $\frac{dx}{dt} = -\frac{2p}{x}\,\frac{dp}{dt} = -\frac{40}{10}(-0.20) = 0.8$. The demand grows by about 80 shirts per week.
+**14.** $\displaystyle 4p\,\frac{dp}{dt} + 2x\,\frac{dx}{dt} = 0$, so $\displaystyle \frac{dx}{dt} = -\frac{2p}{x}\,\frac{dp}{dt} = -\frac{40}{10}(-0.20) = 0.8$. The demand grows by about 80 shirts per week.
 
-**15.** $Q = 10\sqrt{2500} = 500$. $\frac{dQ}{dt} = 5\sqrt{\frac{L}{K}}\,\frac{dK}{dt} + 5\sqrt{\frac{K}{L}}\,\frac{dL}{dt} = 2.5(-4) + 10(2) = 10$. The output grows by 10 items per day, every year.
+**15.** $Q = 10\sqrt{2500} = 500$. $\displaystyle \frac{dQ}{dt} = 5\sqrt{\frac{L}{K}}\,\frac{dK}{dt} + 5\sqrt{\frac{K}{L}}\,\frac{dL}{dt} = 2.5(-4) + 10(2) = 10$. The output grows by 10 items per day, every year.
 ```
 
 ```{admonition} Solutions to Conceptual Understanding (16 to 18)
 :class: dropdown
-**16.** The student put in $r = 20$ too early. Then nothing changes any more. First differentiate: $\frac{dA}{dt} = 2\pi r\,\frac{dr}{dt}$. Then use $r = 20$.
+**16.** The student put in $r = 20$ too early. Then nothing changes any more. First differentiate: $\displaystyle \frac{dA}{dt} = 2\pi r\,\frac{dr}{dt}$. Then use $r = 20$.
 
 **17.** 4%. For a product, the percent rates add up.
 
-**18.** No. $\frac{dr}{dt} = \frac{dA/dt}{2\pi r}$. The larger the radius, the slower it grows, because the same new area is spread over a longer ring.
+**18.** No. $\displaystyle \frac{dr}{dt} = \frac{dA/dt}{2\pi r}$. The larger the radius, the slower it grows, because the same new area is spread over a longer ring.
 ```
 
 ```{admonition} Solutions to Explore with tables and graphs (19 to 21)
 :class: dropdown
-**19.** $\frac{dy}{dt} = -\frac{2x}{y}$: $0$, $-0.83$ and $-4.8$. The top gets faster and faster.
+**19.** $\displaystyle \frac{dy}{dt} = -\frac{2x}{y}$: $0$, $-0.83$ and $-4.8$. The top gets faster and faster.
 
-**20.** At $t = 4$: $p = 16$ and $q = 140$. The slopes are $\frac{dp}{dt} = -1$ and $\frac{dq}{dt} = 10$. So $\frac{dR}{dt} = (-1)(140) + 16(10) = 20$. Yes, the weekly revenue grows by \$20 per week.
+**20.** At $t = 4$: $p = 16$ and $q = 140$. The slopes are $\displaystyle \frac{dp}{dt} = -1$ and $\displaystyle \frac{dq}{dt} = 10$. So $\displaystyle \frac{dR}{dt} = (-1)(140) + 16(10) = 20$. Yes, the weekly revenue grows by \$20 per week.
 
-**21.** $\frac{dN}{dt} \approx \frac{32.26 - 29.36}{2} = 1.45$, and $\frac{dP}{dt} \approx \frac{292.6 - 258.9}{2} = 16.85$. So $\frac{dW}{dt} \approx 100 \cdot \frac{271.0(1.45) - 30.61(16.85)}{271.0^2} \approx -0.167$. The real wage fell by about 17 cents per year.
+**21.** $\displaystyle \frac{dN}{dt} \approx \frac{32.26 - 29.36}{2} = 1.45$, and $\displaystyle \frac{dP}{dt} \approx \frac{292.6 - 258.9}{2} = 16.85$. So $\displaystyle \frac{dW}{dt} \approx 100 \cdot \frac{271.0(1.45) - 30.61(16.85)}{271.0^2} \approx -0.167$. The real wage fell by about 17 cents per year.
 ```
 
 ```{admonition} Solutions to Challenge (22 and 23)
 :class: dropdown
-**22.** $\frac{x}{y} \cdot 2 = 2$ gives $x = y$. Then $2x^2 = 169$, so $x = \frac{13}{\sqrt2} \approx 9.19$ feet.
+**22.** $\displaystyle \frac{x}{y} \cdot 2 = 2$ gives $x = y$. Then $2x^2 = 169$, so $\displaystyle x = \frac{13}{\sqrt2} \approx 9.19$ feet.
 
-**23.** $\frac{dr}{dt} = \dfrac{G\,\frac{dD}{dt} - D\,\frac{dG}{dt}}{G^2}$. Divide by $r = \frac{D}{G}$: $\dfrac{dr/dt}{r} = \dfrac{dD/dt}{D} - \dfrac{dG/dt}{G}$. The ratio grows by $7\% - 5\% = 2\%$ per year. It would be stable if the income grew as fast as the debt.
+**23.** $\displaystyle \frac{dr}{dt} = \dfrac{G\,\frac{dD}{dt} - D\,\frac{dG}{dt}}{G^2}$. Divide by $\displaystyle r = \frac{D}{G}$: $\dfrac{dr/dt}{r} = \dfrac{dD/dt}{D} - \dfrac{dG/dt}{G}$. The ratio grows by $7\% - 5\% = 2\%$ per year. It would be stable if the income grew as fast as the debt.
 ```
 
 ## 12.5.8 Summary
 
-If an equation links two quantities, then its derivative with respect to the time $t$ links their **rates**. Give each quantity a letter, write the link, differentiate, and only then put in the numbers. Growing quantities have positive rates, and falling ones have negative rates. If the price and the sales both change, then $\frac{dR}{dt} = \frac{dp}{dt}\,q + p\,\frac{dq}{dt}$. In percent, the rates of a product add up, and the rates of a quotient are subtracted.
+If an equation links two quantities, then its derivative with respect to the time $t$ links their **rates**. Give each quantity a letter, write the link, differentiate, and only then put in the numbers. Growing quantities have positive rates, and falling ones have negative rates. If the price and the sales both change, then $\displaystyle \frac{dR}{dt} = \frac{dp}{dt}\,q + p\,\frac{dq}{dt}$. In percent, the rates of a product add up, and the rates of a quotient are subtracted.
 
 ```{admonition} Say it out loud
 :class: note

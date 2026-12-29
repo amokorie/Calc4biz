@@ -87,11 +87,11 @@ A rate can be negative or zero.
 
 ```{admonition} Common Mistakes
 :class: warning
-**Mixing the order.** If you start with $b$ on top, start with $b$ on the bottom: $\frac{f(b) - f(a)}{b - a}$.
+**Mixing the order.** If you start with $b$ on top, start with $b$ on the bottom: $\displaystyle \frac{f(b) - f(a)}{b - a}$.
 
 **Leaving out the units.** "The rate is 8" says nothing. "The cost rises by 8 dollars per shirt" says everything.
 
-**Confusing average cost and average rate of change.** Average cost at 100 shirts is $\frac{C(100)}{100} = 11$ dollars per shirt. It shares the *whole* cost. The rate 8 looks only at the *additional* cost.
+**Confusing average cost and average rate of change.** Average cost at 100 shirts is $\displaystyle \frac{C(100)}{100} = 11$ dollars per shirt. It shares the *whole* cost. The rate 8 looks only at the *additional* cost.
 ```
 
 **Quick Check 1.** A phone was worth \$800 when it was new and \$440 after 3 years. (Made-up numbers.) Find the average rate of change of its value, with units.
@@ -103,7 +103,7 @@ $\dfrac{440 - 800}{3 - 0} = \dfrac{-360}{3} = -120$ dollars per year. The phone 
 
 ## 11.3.2 The slope of a secant line
 
-A line through two points of a graph is called a **secant line**. Its slope is $\frac{f(b) - f(a)}{b - a}$. This is exactly the average rate of change.
+A line through two points of a graph is called a **secant line**. Its slope is $\displaystyle \frac{f(b) - f(a)}{b - a}$. This is exactly the average rate of change.
 
 **Example 11.3.3 (From a graph).** Figure 11.10 shows the daily revenue $R$, in hundreds of dollars, of a food truck that charges $x$ dollars for a sandwich. (The data are made up.) Find the average rate of change (a) from $x = 2$ to $x = 4$, (b) from $x = 4$ to $x = 8$, and (c) from $x = 2$ to $x = 6$.
 
@@ -180,7 +180,7 @@ $$\lim_{h \to 0} \frac{f(a + h) - f(a)}{h},$$
 if this limit exists. It has the same units as an average rate: units of $f$ per unit of $x$.
 ```
 
-Substituting $h = 0$ always gives $\frac00$. So this is a limit of the kind you met in Section 11.1: do the algebra, cancel the common factor, and substitute again. Here the common factor is always $h$.
+Substituting $h = 0$ always gives $\displaystyle \frac00$. So this is a limit of the kind you met in Section 11.1: do the algebra, cancel the common factor, and substitute again. Here the common factor is always $h$.
 
 ```{admonition} Method 11.3.3 (Four steps to an instantaneous rate)
 1. **Find** $f(a + h)$ and expand it.
@@ -252,7 +252,7 @@ The instantaneous rate is \$7.00 per shirt. The two numbers differ by only 2 cen
 | 1. Pick the two ends. | week 2: 3400, week 6: 2600 |
 | 2. Change in sales. | $2600 - 3400 = -800$ dollars |
 | 3. Change in time. | $6 - 2 = 4$ weeks |
-| 4. Divide. | $\frac{-800}{4} = -200$ |
+| 4. Divide. | $\displaystyle \frac{-800}{4} = -200$ |
 | **Average rate** | $-200$ dollars per week: sales fell by \$200 per week |
 
 **Step-by-step 2 (Average rate from a formula).** Find the average rate of change of $f(x) = \sqrt{x}$ from $x = 9$ to $x = 25$.
@@ -263,7 +263,7 @@ The instantaneous rate is \$7.00 per shirt. The two numbers differ by only 2 cen
 | 2. $f(9)$ | $\sqrt9 = 3$ |
 | 3. Change in $f$. | $5 - 3 = 2$ |
 | 4. Change in $x$. | $25 - 9 = 16$ |
-| **Average rate** | $\frac{2}{16} = \frac18 = 0.125$ |
+| **Average rate** | $\displaystyle \frac{2}{16} = \frac18 = 0.125$ |
 
 **Step-by-step 3 (Instantaneous rate, revenue).** The revenue from $x$ items is $R(x) = 60x - 0.5x^2$ dollars (made up). Find the instantaneous rate at $x = 20$.
 
@@ -282,7 +282,7 @@ The instantaneous rate is \$7.00 per shirt. The two numbers differ by only 2 cen
 
 | Step | Work |
 |---|---|
-| 1. Write the difference quotient. | $\dfrac{\frac{120}{4 + h} - 30}{h}$ |
+| 1. Write the difference quotient. | $\displaystyle \dfrac{\frac{120}{4 + h} - 30}{h}$ |
 | 2. One denominator in the numerator. | $\dfrac{120 - 30(4 + h)}{4 + h} = \dfrac{-30h}{4 + h}$ |
 | 3. Divide by $h$. | $\dfrac{-30\,\enclose{box}{h}}{\enclose{box}{h}\,(4 + h)} = \dfrac{-30}{4 + h}$ |
 | 4. Put $h = 0$. | $\dfrac{-30}{4} = -7.5$ |
@@ -435,7 +435,7 @@ $$\text{Right side: } \frac{S(1) - S(0)}{1} = \frac{205.4 - 154.3}{1} = 51.1$$
 
 Both are in billions of dollars per quarter. The two sides do not agree. Before the first quarter of 2020, sales grew by about 6 billion dollars per quarter. After it, they jumped by about 51. One number cannot describe the rate at $q = 0$.
 
-Then the growth became slower again. From $q = 1$ to $q = 4$ the average rate was $\frac{223.8 - 205.4}{3} \approx 6.1$ billion dollars per quarter, almost the same as before. But the *level* of the sales stayed high.
+Then the growth became slower again. From $q = 1$ to $q = 4$ the average rate was $\displaystyle \frac{223.8 - 205.4}{3} \approx 6.1$ billion dollars per quarter, almost the same as before. But the *level* of the sales stayed high.
 
 **What the rate does and does not say.** Data come one quarter at a time, so we cannot make the window smaller. With data we can only *estimate* an instantaneous rate. And when something sudden happens, there may be no single rate at all.
 
@@ -554,30 +554,30 @@ Find the instantaneous rate of change with the four steps.
 
 ```{admonition} Solutions to Basic Practice (4 to 12)
 :class: dropdown
-**4.** $\frac{17 - 2}{3} = 5$
+**4.** $\displaystyle \frac{17 - 2}{3} = 5$
 
-**5.** $\frac{43 - 3}{8} = 5$. For a line, every average rate is equal to the slope.
+**5.** $\displaystyle \frac{43 - 3}{8} = 5$. For a line, every average rate is equal to the slope.
 
-**6.** $\frac{2 - 6}{4} = -1$
+**6.** $\displaystyle \frac{2 - 6}{4} = -1$
 
-**7.** $\frac{8 - 0}{2} = 4$
+**7.** $\displaystyle \frac{8 - 0}{2} = 4$
 
 **8.** $\dfrac{36 + 12h + h^2 - 36}{h} = 12 + h \to 12$
 
 **9.** $f(1 + h) = 3 + 6h + 3h^2 - 1 - h = 2 + 5h + 3h^2$ and $f(1) = 2$. Then $5 + 3h \to 5$.
 
-**10.** $f(5 + h) = -2 - 2h$ and $f(5) = -2$. Then $\frac{-2h}{h} = -2$. The rate of a line is its slope everywhere.
+**10.** $f(5 + h) = -2 - 2h$ and $f(5) = -2$. Then $\displaystyle \frac{-2h}{h} = -2$. The rate of a line is its slope everywhere.
 
 **11.** $\dfrac{8 + 12h + 6h^2 + h^3 - 8}{h} = 12 + 6h + h^2 \to 12$
 
-**12.** $\dfrac{\frac{6}{3 + h} - 2}{h} = \dfrac{-2h}{h(3 + h)} = \dfrac{-2}{3 + h} \to -\dfrac23$
+**12.** $\displaystyle \dfrac{\frac{6}{3 + h} - 2}{h} = \dfrac{-2h}{h(3 + h)} = \dfrac{-2}{3 + h} \to -\dfrac23$
 ```
 
 ```{admonition} Solutions to Applications (13 to 17)
 :class: dropdown
-**13.** $\frac{1790 - 1250}{9 - 3} = \frac{540}{6} = 90$ dollars per month.
+**13.** $\displaystyle \frac{1790 - 1250}{9 - 3} = \frac{540}{6} = 90$ dollars per month.
 
-**14.** $P(10) = -200 + 400 - 50 = 150$ and $P(5) = -50 + 200 - 50 = 100$. The rate is $\frac{150 - 100}{5} = 10$. From 500 to 1,000 cases, the profit rises by \$10 per hundred cases on average.
+**14.** $P(10) = -200 + 400 - 50 = 150$ and $P(5) = -50 + 200 - 50 = 100$. The rate is $\displaystyle \frac{150 - 100}{5} = 10$. From 500 to 1,000 cases, the profit rises by \$10 per hundred cases on average.
 
 **15.** $P(5 + h) = -2(25 + 10h + h^2) + 200 + 40h - 50 = 100 + 20h - 2h^2$. Then $20 - 2h \to 20$ dollars per hundred cases. The rate is positive, so the profit is rising.
 
@@ -590,7 +590,7 @@ Find the instantaneous rate of change with the four steps.
 :class: dropdown
 **18.** *Sample answer.* The average rate is the whole distance divided by the whole time. The instantaneous rate is the speed at one moment, such as the number that the driver sees.
 
-**19.** You get $\frac{f(a) - f(a)}{0} = \frac00$, which is not a number. First cancel $h$. Then you can put $h = 0$.
+**19.** You get $\displaystyle \frac{f(a) - f(a)}{0} = \frac00$, which is not a number. First cancel $h$. Then you can put $h = 0$.
 
 **20.** We cannot know. The average uses only the populations in 2010 and 2020. The town could have lost people in some years.
 ```
@@ -599,9 +599,9 @@ Find the instantaneous rate of change with the four steps.
 :class: dropdown
 **21.** The values are 5.742, 5.564 and 5.547. The instantaneous rate is about 5.55. (In Section 11.8 you will find it exactly: $8 \ln 2$.)
 
-**22.** From 0 to 4: $\frac{16 - 0}{4} = 4$ hundred dollars per dollar of price. From 0 to 8: $\frac{0 - 0}{8} = 0$.
+**22.** From 0 to 4: $\displaystyle \frac{16 - 0}{4} = 4$ hundred dollars per dollar of price. From 0 to 8: $\displaystyle \frac{0 - 0}{8} = 0$.
 
-**23.** $\frac{213.1 - 205.4}{2} = 3.85$ billion dollars per quarter. $\frac{223.8 - 128.7}{8} \approx 11.9$ billion dollars per quarter.
+**23.** $\displaystyle \frac{213.1 - 205.4}{2} = 3.85$ billion dollars per quarter. $\displaystyle \frac{223.8 - 128.7}{8} \approx 11.9$ billion dollars per quarter.
 
 **24.** Answers vary. The secant line on $[0, 2]$ is steeper.
 ```
@@ -610,12 +610,12 @@ Find the instantaneous rate of change with the four steps.
 :class: dropdown
 **25.** $\dfrac{(a + h)^2 - a^2}{h} = \dfrac{2ah + h^2}{h} = 2a + h$, and $\displaystyle\lim_{h \to 0} (2a + h) = 2a$.
 
-**26.** $f(3) = 9 + 3k$ and $f(1) = 1 + k$. The rate is $\frac{8 + 2k}{2} = 4 + k$. Set $4 + k = 10$, so $k = 6$.
+**26.** $f(3) = 9 + 3k$ and $f(1) = 1 + k$. The rate is $\displaystyle \frac{8 + 2k}{2} = 4 + k$. Set $4 + k = 10$, so $k = 6$.
 ```
 
 ## 11.3.11 Summary
 
-A **rate of change** compares a change in the output with a change in the input, and its units are "output per input." The **average rate of change** from $a$ to $b$ is $\frac{f(b) - f(a)}{b - a}$. It is the slope of the **secant line**, and it sees only the two ends of the interval. When the interval shrinks to one point, the average rates approach the **instantaneous rate of change**, $\lim_{h \to 0} \frac{f(a + h) - f(a)}{h}$. To find it, expand $f(a + h)$, subtract $f(a)$, cancel $h$, and then put $h = 0$. In business, the instantaneous rate of the cost is the **marginal cost**, and it estimates the cost of one more item.
+A **rate of change** compares a change in the output with a change in the input, and its units are "output per input." The **average rate of change** from $a$ to $b$ is $\displaystyle \frac{f(b) - f(a)}{b - a}$. It is the slope of the **secant line**, and it sees only the two ends of the interval. When the interval shrinks to one point, the average rates approach the **instantaneous rate of change**, $\displaystyle \lim_{h \to 0} \frac{f(a + h) - f(a)}{h}$. To find it, expand $f(a + h)$, subtract $f(a)$, cancel $h$, and then put $h = 0$. In business, the instantaneous rate of the cost is the **marginal cost**, and it estimates the cost of one more item.
 
 ```{admonition} Say it out loud
 :class: note

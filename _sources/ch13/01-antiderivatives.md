@@ -17,7 +17,7 @@ A crowded street in the center of São Paulo, Brazil. Photo: [Wilfredo Rodrígue
 - 13.1.1 Backwards from the derivative
 - 13.1.2 The indefinite integral
 - 13.1.3 The power rule for antiderivatives
-- 13.1.4 Sums, constants, exponentials and $\frac1x$
+- 13.1.4 Sums, constants, exponentials and $\displaystyle \frac1x$
 - 13.1.5 Finding the constant
 - 13.1.6 From marginal cost to cost
 - 13.1.7 Step-by-step calculations
@@ -34,7 +34,7 @@ A crowded street in the center of São Paulo, Brazil. Photo: [Wilfredo Rodrígue
 
 **You will be able to:**
 
-- find antiderivatives of powers, exponentials and $\frac1x$;
+- find antiderivatives of powers, exponentials and $\displaystyle \frac1x$;
 - check an antiderivative by differentiating;
 - use one known value to find $C$;
 - find a cost from a marginal cost, and a revenue from a marginal revenue.
@@ -69,7 +69,7 @@ The **indefinite integral** of $f$ is the family of all its antiderivatives:
 
 $$\int f(x)\,dx = F(x) + C, \quad \text{where } F'(x) = f(x).$$
 
-The sign $\int$ is the **integral sign**, $f(x)$ is the **integrand**, and $dx$ says that the variable is $x$.
+The sign $\displaystyle \int$ is the **integral sign**, $f(x)$ is the **integrand**, and $dx$ says that the variable is $x$.
 ```
 
 So $\displaystyle\int 2x\,dx = x^2 + C$. Read it: "the integral of $2x$, with respect to $x$, is $x^2$ plus a constant."
@@ -102,7 +102,7 @@ $$\int x^n\,dx = \frac{x^{n+1}}{n + 1} + C.$$
 :class: warning
 **Lowering the exponent.** That is the derivative. Here the exponent goes up.
 
-**Dividing by the old exponent.** Divide by the *new* one. $\int x^4\,dx$ is $\frac{x^5}{5}$, not $\frac{x^5}{4}$.
+**Dividing by the old exponent.** Divide by the *new* one. $\displaystyle \int x^4\,dx$ is $\displaystyle \frac{x^5}{5}$, not $\displaystyle \frac{x^5}{4}$.
 
 **Going the wrong way with a negative exponent.** One more than $-3$ is $-2$, not $-4$.
 
@@ -116,13 +116,13 @@ $$\int x^n\,dx = \frac{x^{n+1}}{n + 1} + C.$$
 $\dfrac{x^8}{8} + C$. Check: the derivative is $\dfrac{8x^7}{8} = x^7$.
 ```
 
-## 13.1.4 Sums, constants, exponentials and $\frac1x$
+## 13.1.4 Sums, constants, exponentials and $\displaystyle \frac1x$
 
 ```{admonition} Rule 13.1.5 (Constants and sums)
 $$\int k \cdot f(x)\,dx = k \int f(x)\,dx, \qquad \int \big(f(x) \pm g(x)\big)\,dx = \int f(x)\,dx \pm \int g(x)\,dx$$
 ```
 
-```{admonition} Rule 13.1.6 (Exponentials and $\frac1x$)
+```{admonition} Rule 13.1.6 (Exponentials and $\displaystyle \frac1x$)
 For every number $k \neq 0$,
 
 $$\int e^x\,dx = e^x + C, \qquad \int e^{kx}\,dx = \frac{e^{kx}}{k} + C, \qquad \int \frac1x\,dx = \ln|x| + C.$$
@@ -152,7 +152,7 @@ $$6 \cdot \frac{x^3}{3} - 10 \cdot \frac{x^2}{2} + 4x + C = 2x^3 - 5x^2 + 4x + C
 
 ```{admonition} Common Mistakes
 :class: warning
-**Integrating the factors one by one.** $\int x(x + 3)\,dx$ is *not* $\frac{x^2}{2}\left(\frac{x^2}{2} + 3x\right)$. Differentiate it, and you see that it is wrong.
+**Integrating the factors one by one.** $\displaystyle \int x(x + 3)\,dx$ is *not* $\displaystyle \frac{x^2}{2}\left(\frac{x^2}{2} + 3x\right)$. Differentiate it, and you see that it is wrong.
 
 **Multiplying by $k$ in $e^{kx}$.** The derivative multiplies by $k$. The antiderivative divides by $k$.
 ```
@@ -180,7 +180,7 @@ In an application, one known value tells you which antiderivative is the right o
 
 **Example 13.1.6 (A new store).** After $t$ months, a store gains customers at the rate $N'(t) = 60 + 12\sqrt{t}$ customers per month. (The numbers are made up.) It opened with 100 customers. How many does it have after 9 months?
 
-*Solution.* $N(t) = 60t + 12 \cdot \frac23 t^{3/2} + C = 60t + 8t^{3/2} + C$. At $t = 0$, $N(0) = C = 100$. So
+*Solution.* $\displaystyle N(t) = 60t + 12 \cdot \frac23 t^{3/2} + C = 60t + 8t^{3/2} + C$. At $t = 0$, $N(0) = C = 100$. So
 
 $$N(9) = 60(9) + 8 \cdot 9^{3/2} + 100 = 540 + 216 + 100 = 856 \text{ customers.}$$
 
@@ -216,7 +216,7 @@ $C(x) = 5x + 300$ dollars.
 | Step | Work |
 |---|---|
 | 1. Write as powers. | $3x^{1/2} + 8x^{-2}$ |
-| 2. Raise the exponents. | $\frac12 + 1 = \frac32$ and $-2 + 1 = -1$ |
+| 2. Raise the exponents. | $\displaystyle \frac12 + 1 = \frac32$ and $-2 + 1 = -1$ |
 | 3. Divide by the new exponents. | $3 \cdot \dfrac{x^{3/2}}{3/2} + 8 \cdot \dfrac{x^{-1}}{-1} + C$ |
 | 4. Simplify. | $2x^{3/2} - \dfrac8x + C$ |
 | **Check** | The derivative is $3x^{1/2} + 8x^{-2}$ |
@@ -498,7 +498,7 @@ Find the function.
 :class: dropdown
 **4.** $x^5 - 2x^3 + 3x + C$
 
-**5.** $9 \cdot \frac23 x^{3/2} + C = 6x^{3/2} + C$
+**5.** $\displaystyle 9 \cdot \frac23 x^{3/2} + C = 6x^{3/2} + C$
 
 **6.** $\displaystyle\int 10x^{-6}\,dx = \frac{10x^{-5}}{-5} + C = -\frac{2}{x^5} + C$
 
@@ -532,7 +532,7 @@ Find the function.
 
 **18.** It is the fixed cost, the cost of making 0 items.
 
-**19.** By the product rule, the derivative of $\frac{x^3}{3}e^x$ is $x^2e^x + \frac{x^3}{3}e^x$. This is not $x^2e^x$.
+**19.** By the product rule, the derivative of $\displaystyle \frac{x^3}{3}e^x$ is $\displaystyle x^2e^x + \frac{x^3}{3}e^x$. This is not $x^2e^x$.
 ```
 
 ```{admonition} Solutions to Explore with tables and graphs (20 to 23)
@@ -555,7 +555,7 @@ Find the function.
 
 ## 13.1.11 Summary
 
-An **antiderivative** of $f$ is a function $F$ with $F'(x) = f(x)$. All antiderivatives together are the **indefinite integral** $\int f(x)\,dx = F(x) + C$. For a power, raise the exponent by 1 and divide by the new exponent. For $e^{kx}$, divide by $k$. For $\frac1x$, use $\ln|x|$. There is no product rule, so rewrite first. One known value, the **initial condition**, gives $C$. For a cost function, the constant is the fixed cost.
+An **antiderivative** of $f$ is a function $F$ with $F'(x) = f(x)$. All antiderivatives together are the **indefinite integral** $\displaystyle \int f(x)\,dx = F(x) + C$. For a power, raise the exponent by 1 and divide by the new exponent. For $e^{kx}$, divide by $k$. For $\displaystyle \frac1x$, use $\ln|x|$. There is no product rule, so rewrite first. One known value, the **initial condition**, gives $C$. For a cost function, the constant is the fixed cost.
 
 ```{admonition} Say it out loud
 :class: note

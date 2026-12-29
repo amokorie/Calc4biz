@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
@@ -541,18 +541,18 @@
 </section>
 <section id="infinite-limits-and-vertical-asymptotes">
 <h2>11.2.3 Infinite limits and vertical asymptotes<a class="headerlink" href="#infinite-limits-and-vertical-asymptotes" title="Link to this heading">#</a></h2>
-<p>Divide 1 by a very small positive number and you get a very large one: <span class="math notranslate nohighlight">\(\frac{1}{0.01} = 100\)</span> and <span class="math notranslate nohighlight">\(\frac{1}{0.0001} = 10{,}000\)</span>. The closer the denominator is to 0, the larger the result.</p>
+<p>Divide 1 by a very small positive number and you get a very large one: <span class="math notranslate nohighlight">\(\displaystyle \frac{1}{0.01} = 100\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac{1}{0.0001} = 10{,}000\)</span>. The closer the denominator is to 0, the larger the result.</p>
 <p><img alt="Left, the graph of 1 over x falls without bound on the left of 0 and rises without bound on the right of 0. Right, the graph of 1 over x squared rises without bound on both sides of 0" src="../_images/fig_11_7_infinite.png" /></p>
-<p><em>Figure 11.7. Left: <span class="math notranslate nohighlight">\(\frac1x\)</span> goes to <span class="math notranslate nohighlight">\(-\infty\)</span> on one side of 0 and to <span class="math notranslate nohighlight">\(\infty\)</span> on the other. Right: <span class="math notranslate nohighlight">\(\frac{1}{x^2}\)</span> goes to <span class="math notranslate nohighlight">\(\infty\)</span> on both sides.</em></p>
+<p><em>Figure 11.7. Left: <span class="math notranslate nohighlight">\(\displaystyle \frac1x\)</span> goes to <span class="math notranslate nohighlight">\(-\infty\)</span> on one side of 0 and to <span class="math notranslate nohighlight">\(\infty\)</span> on the other. Right: <span class="math notranslate nohighlight">\(\displaystyle \frac{1}{x^2}\)</span> goes to <span class="math notranslate nohighlight">\(\infty\)</span> on both sides.</em></p>
 <div class="admonition-definition-11-2-3-infinite-limits-and-vertical-asymptotes admonition">
 <p class="admonition-title">Definition 11.2.3 (Infinite limits and vertical asymptotes)</p>
 <p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a^+} f(x) = \infty\)</span> means that <span class="math notranslate nohighlight">\(f(x)\)</span> becomes larger than any number we choose when <span class="math notranslate nohighlight">\(x\)</span> gets close enough to <span class="math notranslate nohighlight">\(a\)</span> from the right. For <span class="math notranslate nohighlight">\(-\infty\)</span>, the values become less than any negative number we choose. The left side works in the same way.</p>
 <p>If <span class="math notranslate nohighlight">\(f(x)\)</span> goes to <span class="math notranslate nohighlight">\(\infty\)</span> or <span class="math notranslate nohighlight">\(-\infty\)</span> on at least one side of <span class="math notranslate nohighlight">\(a\)</span>, then the line <span class="math notranslate nohighlight">\(x = a\)</span> is a <strong>vertical asymptote</strong> of the graph.</p>
 </div>
-<p>The symbol <span class="math notranslate nohighlight">\(\infty\)</span> is not a number. When we write <span class="math notranslate nohighlight">\(\lim f(x) = \infty\)</span>, the limit still does not exist as a number. We say <em>how</em> it fails: the values grow without bound.</p>
+<p>The symbol <span class="math notranslate nohighlight">\(\infty\)</span> is not a number. When we write <span class="math notranslate nohighlight">\(\displaystyle \lim f(x) = \infty\)</span>, the limit still does not exist as a number. We say <em>how</em> it fails: the values grow without bound.</p>
 <div class="admonition-method-11-2-4-a-nonzero-number-over-zero admonition">
 <p class="admonition-title">Method 11.2.4 (A nonzero number over zero)</p>
-<p>When substitution gives <span class="math notranslate nohighlight">\(\frac{\text{nonzero}}{0}\)</span>, find the sign on each side.</p>
+<p>When substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac{\text{nonzero}}{0}\)</span>, find the sign on each side.</p>
 <ol class="arabic simple">
 <li><p>Find the sign of the <strong>numerator</strong> near <span class="math notranslate nohighlight">\(a\)</span>.</p></li>
 <li><p>Find the sign of the <strong>denominator</strong> for <span class="math notranslate nohighlight">\(x\)</span> a little less than <span class="math notranslate nohighlight">\(a\)</span>, and for <span class="math notranslate nohighlight">\(x\)</span> a little more than <span class="math notranslate nohighlight">\(a\)</span>.</p></li>
@@ -560,7 +560,7 @@
 </ol>
 </div>
 <p><strong>Example 11.2.5.</strong> Find the one-sided limits of <span class="math notranslate nohighlight">\(f(x) = \dfrac{x + 2}{x - 3}\)</span> at <span class="math notranslate nohighlight">\(x = 3\)</span>.</p>
-<p><em>Solution.</em> Substitution gives <span class="math notranslate nohighlight">\(\frac50\)</span>. Near 3 the numerator is close to 5, which is positive.</p>
+<p><em>Solution.</em> Substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac50\)</span>. Near 3 the numerator is close to 5, which is positive.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p>Side</p></th>
@@ -593,13 +593,13 @@
 \[f(x) = \frac{\enclose{box}{(x - 2)}(x + 2)}{\enclose{box}{(x - 2)}(x + 1)}.\]</div>
 <p>The denominator is 0 at <span class="math notranslate nohighlight">\(x = 2\)</span> and at <span class="math notranslate nohighlight">\(x = -1\)</span>.</p>
 <ul class="simple">
-<li><p><strong>At <span class="math notranslate nohighlight">\(x = 2\)</span></strong> the factor cancels: <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} f(x) = \frac{2 + 2}{2 + 1} = \frac43\)</span>. The graph has a <strong>hole</strong> at <span class="math notranslate nohighlight">\(\left(2, \frac43\right)\)</span>.</p></li>
+<li><p><strong>At <span class="math notranslate nohighlight">\(x = 2\)</span></strong> the factor cancels: <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} f(x) = \frac{2 + 2}{2 + 1} = \frac43\)</span>. The graph has a <strong>hole</strong> at <span class="math notranslate nohighlight">\(\displaystyle \left(2, \frac43\right)\)</span>.</p></li>
 <li><p><strong>At <span class="math notranslate nohighlight">\(x = -1\)</span></strong> the factor <span class="math notranslate nohighlight">\(x + 1\)</span> does not cancel. The numerator <span class="math notranslate nohighlight">\(x + 2\)</span> is close to 1, and <span class="math notranslate nohighlight">\(x + 1\)</span> changes sign. So <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -1^-} f(x) = -\infty\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -1^+} f(x) = \infty\)</span>. The line <span class="math notranslate nohighlight">\(x = -1\)</span> is a <strong>vertical asymptote</strong>.</p></li>
 </ul>
 <div class="warning admonition">
 <p class="admonition-title">Common Mistakes</p>
 <p><strong>Calling every zero of the denominator an asymptote.</strong> Factor and cancel first. A factor that cancels completely gives a hole.</p>
-<p><strong>Calculating with <span class="math notranslate nohighlight">\(\infty\)</span>.</strong> Expressions such as <span class="math notranslate nohighlight">\(\infty - \infty\)</span> and <span class="math notranslate nohighlight">\(\frac{\infty}{\infty}\)</span> are not numbers. Like <span class="math notranslate nohighlight">\(\frac00\)</span>, they mean “not decided yet.”</p>
+<p><strong>Calculating with <span class="math notranslate nohighlight">\(\infty\)</span>.</strong> Expressions such as <span class="math notranslate nohighlight">\(\infty - \infty\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac{\infty}{\infty}\)</span> are not numbers. Like <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>, they mean “not decided yet.”</p>
 </div>
 <p><strong>Quick Check 2.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4^-} \frac{5}{x - 4}\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4^+} \frac{5}{x - 4}\)</span>.</p>
 <div class="dropdown admonition">
@@ -646,7 +646,7 @@
 </section>
 <section id="horizontal-asymptotes-of-rational-functions">
 <h2>11.2.5 Horizontal asymptotes of rational functions<a class="headerlink" href="#horizontal-asymptotes-of-rational-functions" title="Link to this heading">#</a></h2>
-<p>For large <span class="math notranslate nohighlight">\(x\)</span>, both the numerator and the denominator of a rational function can be very large. We cannot decide <span class="math notranslate nohighlight">\(\frac{\infty}{\infty}\)</span> by looking. But we can change the form.</p>
+<p>For large <span class="math notranslate nohighlight">\(x\)</span>, both the numerator and the denominator of a rational function can be very large. We cannot decide <span class="math notranslate nohighlight">\(\displaystyle \frac{\infty}{\infty}\)</span> by looking. But we can change the form.</p>
 <div class="admonition-method-11-2-7-limit-of-a-rational-function-at-infinity admonition">
 <p class="admonition-title">Method 11.2.7 (Limit of a rational function at infinity)</p>
 <p>Divide <strong>every term</strong> of the numerator and the denominator by the highest power of <span class="math notranslate nohighlight">\(x\)</span> in the <strong>denominator</strong>. Then use Rule 11.2.5.</p>
@@ -691,7 +691,7 @@
 <p><strong>Quick Check 3.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to \infty} \frac{7x - 2}{3x + 10}\)</span>.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Quick Check 3</p>
-<p>The degrees are the same, so the limit is <span class="math notranslate nohighlight">\(\frac73\)</span>. With the method: <span class="math notranslate nohighlight">\(\dfrac{7 - \frac2x}{3 + \frac{10}{x}} \to \dfrac{7 - 0}{3 + 0} = \dfrac73\)</span>.</p>
+<p>The degrees are the same, so the limit is <span class="math notranslate nohighlight">\(\displaystyle \frac73\)</span>. With the method: <span class="math notranslate nohighlight">\(\displaystyle \dfrac{7 - \frac2x}{3 + \frac{10}{x}} \to \dfrac{7 - 0}{3 + 0} = \dfrac73\)</span>.</p>
 </div>
 </section>
 <section id="average-cost-in-the-long-run">
@@ -731,7 +731,7 @@
 <p>Near zero, the numerator is close to 400 and the denominator is small and positive, so <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 0^+} \bar C(x) = \infty\)</span>. For a very small order, a few shirts must pay the whole $400.</p>
 <p><img alt="The average cost falls steeply from a high value near x = 0 and levels off just above the dashed line at 5 dollars" src="../_images/fig_11_8_average.png" /></p>
 <p><em>Figure 11.8. Average cost. The dashed line is the horizontal asymptote <span class="math notranslate nohighlight">\(\bar C = 5\)</span>. The vertical axis is a vertical asymptote.</em></p>
-<p><strong>When is the average below $6?</strong> Solve <span class="math notranslate nohighlight">\(\frac{400}{x} + 5 &lt; 6\)</span>. This gives <span class="math notranslate nohighlight">\(\frac{400}{x} &lt; 1\)</span>, so <span class="math notranslate nohighlight">\(x &gt; 400\)</span> shirts.</p>
+<p><strong>When is the average below $6?</strong> Solve <span class="math notranslate nohighlight">\(\displaystyle \frac{400}{x} + 5 &lt; 6\)</span>. This gives <span class="math notranslate nohighlight">\(\displaystyle \frac{400}{x} &lt; 1\)</span>, so <span class="math notranslate nohighlight">\(x &gt; 400\)</span> shirts.</p>
 </section>
 <section id="step-by-step-calculations">
 <h2>11.2.7 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
@@ -775,7 +775,7 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>1. Substitute.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac{4 - 7}{4 - 4} = \frac{-3}{0}\)</span>: a nonzero number over 0</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac{4 - 7}{4 - 4} = \frac{-3}{0}\)</span>: a nonzero number over 0</p></td>
 </tr>
 <tr class="row-odd"><td><p>2. Sign of the numerator near 4.</p></td>
 <td><p>close to <span class="math notranslate nohighlight">\(-3\)</span>: negative</p></td>
@@ -813,19 +813,19 @@
 <td><p><span class="math notranslate nohighlight">\(x^2\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>2. Divide every term by <span class="math notranslate nohighlight">\(x^2\)</span>.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\dfrac{5 - \frac2x + \frac{8}{x^2}}{3 + \frac1x}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \dfrac{5 - \frac2x + \frac{8}{x^2}}{3 + \frac1x}\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. Find what each small term approaches.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac2x \to 0\)</span>, <span class="math notranslate nohighlight">\(\frac{8}{x^2} \to 0\)</span>, <span class="math notranslate nohighlight">\(\frac1x \to 0\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac2x \to 0\)</span>, <span class="math notranslate nohighlight">\(\displaystyle \frac{8}{x^2} \to 0\)</span>, <span class="math notranslate nohighlight">\(\displaystyle \frac1x \to 0\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Put the limits together.</p></td>
 <td><p><span class="math notranslate nohighlight">\(\dfrac{5 - 0 + 0}{3 + 0} = \dfrac53\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>5. Check at <span class="math notranslate nohighlight">\(x = 1000\)</span>.</p></td>
-<td><p>about 1.6654, close to <span class="math notranslate nohighlight">\(\frac53 \approx 1.6667\)</span></p></td>
+<td><p>about 1.6654, close to <span class="math notranslate nohighlight">\(\displaystyle \frac53 \approx 1.6667\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Limit</strong></p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac53\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac53\)</span></p></td>
 </tr>
 </tbody>
 </table>
@@ -854,13 +854,13 @@
 <td><p><span class="math notranslate nohighlight">\(x = 3\)</span>, because <span class="math notranslate nohighlight">\(x - 3\)</span> stays in the denominator and the numerator is <span class="math notranslate nohighlight">\(2 \neq 0\)</span> there</p></td>
 </tr>
 <tr class="row-odd"><td><p>6. Signs at 3.</p></td>
-<td><p>left: <span class="math notranslate nohighlight">\(\frac{+}{-}\)</span>, so <span class="math notranslate nohighlight">\(-\infty\)</span>; right: <span class="math notranslate nohighlight">\(\frac{+}{+}\)</span>, so <span class="math notranslate nohighlight">\(\infty\)</span></p></td>
+<td><p>left: <span class="math notranslate nohighlight">\(\displaystyle \frac{+}{-}\)</span>, so <span class="math notranslate nohighlight">\(-\infty\)</span>; right: <span class="math notranslate nohighlight">\(\displaystyle \frac{+}{+}\)</span>, so <span class="math notranslate nohighlight">\(\infty\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>7. Horizontal asymptote.</p></td>
-<td><p>same degree: <span class="math notranslate nohighlight">\(y = \frac21 = 2\)</span></p></td>
+<td><p>same degree: <span class="math notranslate nohighlight">\(\displaystyle y = \frac21 = 2\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Result</strong></p></td>
-<td><p>hole <span class="math notranslate nohighlight">\(\left(-2, \frac85\right)\)</span>, vertical asymptote <span class="math notranslate nohighlight">\(x = 3\)</span>, horizontal asymptote <span class="math notranslate nohighlight">\(y = 2\)</span></p></td>
+<td><p>hole <span class="math notranslate nohighlight">\(\displaystyle \left(-2, \frac85\right)\)</span>, vertical asymptote <span class="math notranslate nohighlight">\(x = 3\)</span>, horizontal asymptote <span class="math notranslate nohighlight">\(y = 2\)</span></p></td>
 </tr>
 </tbody>
 </table>
@@ -873,7 +873,7 @@
 <li><p>Press <kbd>2nd</kbd> <kbd>window</kbd> (<strong>TBLSET</strong>). Beside <code class="docutils literal notranslate"><span class="pre">Indpnt</span></code>, choose <strong>Ask</strong>.</p></li>
 <li><p>Press <kbd>2nd</kbd> <kbd>graph</kbd> (<strong>TABLE</strong>). Type <code class="docutils literal notranslate"><span class="pre">100</span></code>, <code class="docutils literal notranslate"><span class="pre">1000</span></code> and <code class="docutils literal notranslate"><span class="pre">10000</span></code>, with <kbd>enter</kbd> after each one.</p></li>
 </ol>
-<p>The values are about 1.6548, 1.6654 and 1.6665. They approach <span class="math notranslate nohighlight">\(\frac53\)</span>.</p>
+<p>The values are about 1.6548, 1.6654 and 1.6665. They approach <span class="math notranslate nohighlight">\(\displaystyle \frac53\)</span>.</p>
 <div class="warning admonition">
 <p class="admonition-title">Common calculator errors</p>
 <div class="pst-scrollable-table-container"><table class="table">
@@ -1041,7 +1041,7 @@ x -&gt; oo:  limit of (x**3 + 2)/(5*x**2 - 1) is oo
 <div class="math notranslate nohighlight">
 \[I(t) = \frac{122t + 67}{t + 10.2} \quad \text{percent.}\]</div>
 <p>Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{t \to \infty} I(t)\)</span>. Is the model reasonable in the long run?</p>
-<p><em>Solution.</em> The degrees are the same, so the limit is <span class="math notranslate nohighlight">\(\frac{122}{1} = 122\)</span> percent. That is impossible, because no more than 100% of people can use the internet. The model follows the data for 1995 to 2024, but it is wrong in the long run.</p>
+<p><em>Solution.</em> The degrees are the same, so the limit is <span class="math notranslate nohighlight">\(\displaystyle \frac{122}{1} = 122\)</span> percent. That is impossible, because no more than 100% of people can use the internet. The model follows the data for 1995 to 2024, but it is wrong in the long run.</p>
 <p>When does it stop making sense? Set <span class="math notranslate nohighlight">\(I(t) = 100\)</span>:</p>
 <div class="math notranslate nohighlight">
 \[122t + 67 = 100(t + 10.2) \;\Rightarrow\; 22t = 953 \;\Rightarrow\; t \approx 43.3.\]</div>
@@ -1132,8 +1132,8 @@ Model for 2024: 91.7 percent.  Data for 2024: 94.7 percent
 <section id="conceptual-understanding">
 <h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
 <ol class="arabic simple" start="17">
-<li><p>Explain why <span class="math notranslate nohighlight">\(\infty\)</span> is not a number, in your own words. Use the function <span class="math notranslate nohighlight">\(\frac{1}{x^2}\)</span> in your answer.</p></li>
-<li><p>A classmate says: “The denominator of <span class="math notranslate nohighlight">\(\frac{x - 1}{x^2 - 1}\)</span> is 0 at <span class="math notranslate nohighlight">\(x = 1\)</span>, so <span class="math notranslate nohighlight">\(x = 1\)</span> is a vertical asymptote.” What is wrong?</p></li>
+<li><p>Explain why <span class="math notranslate nohighlight">\(\infty\)</span> is not a number, in your own words. Use the function <span class="math notranslate nohighlight">\(\displaystyle \frac{1}{x^2}\)</span> in your answer.</p></li>
+<li><p>A classmate says: “The denominator of <span class="math notranslate nohighlight">\(\displaystyle \frac{x - 1}{x^2 - 1}\)</span> is 0 at <span class="math notranslate nohighlight">\(x = 1\)</span>, so <span class="math notranslate nohighlight">\(x = 1\)</span> is a vertical asymptote.” What is wrong?</p></li>
 <li><p>Can a graph cross its horizontal asymptote? Look at <span class="math notranslate nohighlight">\(y = \dfrac{6x + 1}{x^2 + 4}\)</span>, with asymptote <span class="math notranslate nohighlight">\(y = 0\)</span>. Find where it crosses.</p></li>
 </ol>
 </section>
@@ -1191,36 +1191,36 @@ Model for 2024: 91.7 percent.  Data for 2024: 94.7 percent
 <p><strong>5.</strong> Left: <span class="math notranslate nohighlight">\(3^2 - 2 = 7\)</span>. Right: <span class="math notranslate nohighlight">\(10 - 3 = 7\)</span>. The limit is 7.</p>
 <p><strong>6.</strong> The numerator is close to 6, which is positive. Left: the denominator is negative, so <span class="math notranslate nohighlight">\(-\infty\)</span>. Right: it is positive, so <span class="math notranslate nohighlight">\(\infty\)</span>.</p>
 <p><strong>7.</strong> The numerator is positive, and <span class="math notranslate nohighlight">\((x + 2)^2\)</span> is positive on both sides. The limit is <span class="math notranslate nohighlight">\(\infty\)</span>.</p>
-<p><strong>8.</strong> Same degree: <span class="math notranslate nohighlight">\(\frac82 = 4\)</span>.</p>
+<p><strong>8.</strong> Same degree: <span class="math notranslate nohighlight">\(\displaystyle \frac82 = 4\)</span>.</p>
 <p><strong>9.</strong> The denominator has the higher degree: 0.</p>
-<p><strong>10.</strong> Same degree: <span class="math notranslate nohighlight">\(\frac64 = \frac32\)</span>.</p>
-<p><strong>11.</strong> Divide by <span class="math notranslate nohighlight">\(x^2\)</span>: <span class="math notranslate nohighlight">\(\dfrac{2x - \frac{7}{x^2}}{1 + \frac3x}\)</span>. The numerator grows without bound, so the limit is <span class="math notranslate nohighlight">\(\infty\)</span>.</p>
-<p><strong>12.</strong> <span class="math notranslate nohighlight">\(\dfrac{\enclose{box}{(x - 3)}(x + 3)}{\enclose{box}{(x - 3)}(x + 1)}\)</span>. Hole at <span class="math notranslate nohighlight">\(x = 3\)</span> with height <span class="math notranslate nohighlight">\(\frac64 = \frac32\)</span>. Vertical asymptote <span class="math notranslate nohighlight">\(x = -1\)</span>. Horizontal asymptote <span class="math notranslate nohighlight">\(y = 1\)</span>.</p>
+<p><strong>10.</strong> Same degree: <span class="math notranslate nohighlight">\(\displaystyle \frac64 = \frac32\)</span>.</p>
+<p><strong>11.</strong> Divide by <span class="math notranslate nohighlight">\(x^2\)</span>: <span class="math notranslate nohighlight">\(\displaystyle \dfrac{2x - \frac{7}{x^2}}{1 + \frac3x}\)</span>. The numerator grows without bound, so the limit is <span class="math notranslate nohighlight">\(\infty\)</span>.</p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(\dfrac{\enclose{box}{(x - 3)}(x + 3)}{\enclose{box}{(x - 3)}(x + 1)}\)</span>. Hole at <span class="math notranslate nohighlight">\(x = 3\)</span> with height <span class="math notranslate nohighlight">\(\displaystyle \frac64 = \frac32\)</span>. Vertical asymptote <span class="math notranslate nohighlight">\(x = -1\)</span>. Horizontal asymptote <span class="math notranslate nohighlight">\(y = 1\)</span>.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Applications (13 to 16)</p>
 <p><strong>13.</strong> <span class="math notranslate nohighlight">\(\bar C(x) = \dfrac{900 + 2.50x}{x} = \dfrac{900}{x} + 2.50\)</span>. The limit is $2.50 per cake. When the bakery makes very many cakes, the kitchen adds almost nothing to the cost of each one.</p>
 <p><strong>14.</strong> <span class="math notranslate nohighlight">\(\displaystyle\lim_{t \to 2^-} P(t) = 6\)</span> dollars, <span class="math notranslate nohighlight">\(\displaystyle\lim_{t \to 2^+} P(t) = 10\)</span> dollars, and <span class="math notranslate nohighlight">\(P(2) = 6\)</span> dollars.</p>
-<p><strong>15.</strong> <span class="math notranslate nohighlight">\(N(1) = \frac{80}{5} = 16\)</span> boxes per hour. The limit is <span class="math notranslate nohighlight">\(\frac{60}{1} = 60\)</span> boxes per hour. With a lot of practice, the worker gets close to 60 boxes per hour, but does not pass it.</p>
-<p><strong>16.</strong> <span class="math notranslate nohighlight">\(K(50) = \frac{1500}{50} = 30\)</span> and <span class="math notranslate nohighlight">\(K(90) = \frac{2700}{10} = 270\)</span>, in thousands of dollars. Near 100 the numerator is close to 3000 and the denominator is small and positive, so the limit is <span class="math notranslate nohighlight">\(\infty\)</span>. In this model, no budget is large enough to remove all the pollution.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(\displaystyle N(1) = \frac{80}{5} = 16\)</span> boxes per hour. The limit is <span class="math notranslate nohighlight">\(\displaystyle \frac{60}{1} = 60\)</span> boxes per hour. With a lot of practice, the worker gets close to 60 boxes per hour, but does not pass it.</p>
+<p><strong>16.</strong> <span class="math notranslate nohighlight">\(\displaystyle K(50) = \frac{1500}{50} = 30\)</span> and <span class="math notranslate nohighlight">\(\displaystyle K(90) = \frac{2700}{10} = 270\)</span>, in thousands of dollars. Near 100 the numerator is close to 3000 and the denominator is small and positive, so the limit is <span class="math notranslate nohighlight">\(\infty\)</span>. In this model, no budget is large enough to remove all the pollution.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
-<p><strong>17.</strong> <em>Sample answer.</em> No value of <span class="math notranslate nohighlight">\(\frac{1}{x^2}\)</span> is equal to <span class="math notranslate nohighlight">\(\infty\)</span>. For any number you name, <span class="math notranslate nohighlight">\(x\)</span> close to 0 gives a larger value. The symbol describes growth that never stops.</p>
-<p><strong>18.</strong> Factor first: <span class="math notranslate nohighlight">\(\dfrac{\enclose{box}{(x - 1)}}{\enclose{box}{(x - 1)}(x + 1)} = \dfrac{1}{x + 1}\)</span>. The factor cancels, so there is a hole at <span class="math notranslate nohighlight">\(x = 1\)</span> with height <span class="math notranslate nohighlight">\(\frac12\)</span>. The vertical asymptote is <span class="math notranslate nohighlight">\(x = -1\)</span>.</p>
-<p><strong>19.</strong> Yes. The fraction is 0 when <span class="math notranslate nohighlight">\(6x + 1 = 0\)</span>, so the graph crosses <span class="math notranslate nohighlight">\(y = 0\)</span> at <span class="math notranslate nohighlight">\(x = -\frac16\)</span>. An asymptote describes the far ends of the graph, not the middle.</p>
+<p><strong>17.</strong> <em>Sample answer.</em> No value of <span class="math notranslate nohighlight">\(\displaystyle \frac{1}{x^2}\)</span> is equal to <span class="math notranslate nohighlight">\(\infty\)</span>. For any number you name, <span class="math notranslate nohighlight">\(x\)</span> close to 0 gives a larger value. The symbol describes growth that never stops.</p>
+<p><strong>18.</strong> Factor first: <span class="math notranslate nohighlight">\(\dfrac{\enclose{box}{(x - 1)}}{\enclose{box}{(x - 1)}(x + 1)} = \dfrac{1}{x + 1}\)</span>. The factor cancels, so there is a hole at <span class="math notranslate nohighlight">\(x = 1\)</span> with height <span class="math notranslate nohighlight">\(\displaystyle \frac12\)</span>. The vertical asymptote is <span class="math notranslate nohighlight">\(x = -1\)</span>.</p>
+<p><strong>19.</strong> Yes. The fraction is 0 when <span class="math notranslate nohighlight">\(6x + 1 = 0\)</span>, so the graph crosses <span class="math notranslate nohighlight">\(y = 0\)</span> at <span class="math notranslate nohighlight">\(\displaystyle x = -\frac16\)</span>. An asymptote describes the far ends of the graph, not the middle.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
 <p><strong>20.</strong> The values are 2.5083, 2.9413 and 2.9940. The limit is 3.</p>
 <p><strong>21.</strong> (a) <span class="math notranslate nohighlight">\(-\infty\)</span>. (b) <span class="math notranslate nohighlight">\(\infty\)</span>. (c) 3. (d) <span class="math notranslate nohighlight">\(x = 1\)</span> and <span class="math notranslate nohighlight">\(y = 3\)</span>.</p>
 <p><strong>22.</strong> Answers vary. The graph must approach the height 1 on the left of <span class="math notranslate nohighlight">\(x = 2\)</span>, start again near the height 3 on the right, and get close to the <span class="math notranslate nohighlight">\(x\)</span>-axis far to the right.</p>
-<p><strong>23.</strong> <span class="math notranslate nohighlight">\(I(5) = \frac{677}{15.2} \approx 44.5\)</span> percent, and the data value is 43.1. <span class="math notranslate nohighlight">\(I(20) = \frac{2507}{30.2} \approx 83.0\)</span> percent, and the data value is 74.6. The model is close in 2000 and about 8 points too high in 2015.</p>
+<p><strong>23.</strong> <span class="math notranslate nohighlight">\(\displaystyle I(5) = \frac{677}{15.2} \approx 44.5\)</span> percent, and the data value is 43.1. <span class="math notranslate nohighlight">\(\displaystyle I(20) = \frac{2507}{30.2} \approx 83.0\)</span> percent, and the data value is 74.6. The model is close in 2000 and about 8 points too high in 2015.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Challenge (24 and 25)</p>
 <p><strong>24.</strong> Left: <span class="math notranslate nohighlight">\(2k + 1\)</span>. Right: <span class="math notranslate nohighlight">\(2^2 + 3 = 7\)</span>. The sides must agree: <span class="math notranslate nohighlight">\(2k + 1 = 7\)</span>, so <span class="math notranslate nohighlight">\(k = 3\)</span>.</p>
-<p><strong>25.</strong> The long-run value is $8. Solve <span class="math notranslate nohighlight">\(\frac{1200}{x} \le 0.50\)</span>, which gives <span class="math notranslate nohighlight">\(x \ge 2400\)</span> items.</p>
+<p><strong>25.</strong> The long-run value is $8. Solve <span class="math notranslate nohighlight">\(\displaystyle \frac{1200}{x} \le 0.50\)</span>, which gives <span class="math notranslate nohighlight">\(x \ge 2400\)</span> items.</p>
 </div>
 </section>
 </section>

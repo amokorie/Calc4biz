@@ -484,14 +484,14 @@
 </div>
 <section id="an-equation-for-a-function">
 <h2>13.7.1 An equation for a function<a class="headerlink" href="#an-equation-for-a-function" title="Link to this heading">#</a></h2>
-<p>In the equation <span class="math notranslate nohighlight">\(x + 3 = 5\)</span>, the unknown is a number. In <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 2y\)</span>, the unknown is a <em>function</em>: which function has a derivative that is two times the function itself?</p>
+<p>In the equation <span class="math notranslate nohighlight">\(x + 3 = 5\)</span>, the unknown is a number. In <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 2y\)</span>, the unknown is a <em>function</em>: which function has a derivative that is two times the function itself?</p>
 <div class="admonition-definition-13-7-1-differential-equation admonition">
 <p class="admonition-title">Definition 13.7.1 (Differential equation)</p>
 <p>A <strong>differential equation</strong> is an equation with an unknown function and its derivative. The <strong>general solution</strong> contains a constant <span class="math notranslate nohighlight">\(C\)</span>. With an <strong>initial condition</strong>, such as <span class="math notranslate nohighlight">\(y(0) = 5\)</span>, you find <span class="math notranslate nohighlight">\(C\)</span> and get one <strong>particular solution</strong>.</p>
 </div>
-<p><strong>Example 13.7.1 (Check a solution).</strong> Show that <span class="math notranslate nohighlight">\(y = 5e^{2x}\)</span> solves <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 2y\)</span> with <span class="math notranslate nohighlight">\(y(0) = 5\)</span>.</p>
-<p><em>Solution.</em> Left side: <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 10e^{2x}\)</span>. Right side: <span class="math notranslate nohighlight">\(2y = 10e^{2x}\)</span>. They are equal, and <span class="math notranslate nohighlight">\(y(0) = 5e^0 = 5\)</span>.</p>
-<p><strong>Example 13.7.2 (Only <span class="math notranslate nohighlight">\(x\)</span> on the right side).</strong> Solve <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 6x^2 - 4\)</span> with <span class="math notranslate nohighlight">\(y(1) = 3\)</span>.</p>
+<p><strong>Example 13.7.1 (Check a solution).</strong> Show that <span class="math notranslate nohighlight">\(y = 5e^{2x}\)</span> solves <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 2y\)</span> with <span class="math notranslate nohighlight">\(y(0) = 5\)</span>.</p>
+<p><em>Solution.</em> Left side: <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 10e^{2x}\)</span>. Right side: <span class="math notranslate nohighlight">\(2y = 10e^{2x}\)</span>. They are equal, and <span class="math notranslate nohighlight">\(y(0) = 5e^0 = 5\)</span>.</p>
+<p><strong>Example 13.7.2 (Only <span class="math notranslate nohighlight">\(x\)</span> on the right side).</strong> Solve <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 6x^2 - 4\)</span> with <span class="math notranslate nohighlight">\(y(1) = 3\)</span>.</p>
 <p><em>Solution.</em> You know this from Section 13.1. The general solution is <span class="math notranslate nohighlight">\(y = 2x^3 - 4x + C\)</span>. From <span class="math notranslate nohighlight">\(3 = 2 - 4 + C\)</span> you get <span class="math notranslate nohighlight">\(C = 5\)</span>. So <span class="math notranslate nohighlight">\(y = 2x^3 - 4x + 5\)</span>.</p>
 </section>
 <section id="separate-the-variables">
@@ -510,20 +510,20 @@
 <p><em>Solution.</em> Separate: <span class="math notranslate nohighlight">\(y^2\,dy = x^2\,dx\)</span>. Integrate:</p>
 <div class="math notranslate nohighlight">
 \[\frac{y^3}{3} = \frac{x^3}{3} + C\]</div>
-<p>For <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(y = 2\)</span>: <span class="math notranslate nohighlight">\(\frac83 = C\)</span>. So <span class="math notranslate nohighlight">\(y^3 = x^3 + 8\)</span>, and <span class="math notranslate nohighlight">\(y = \sqrt[3]{x^3 + 8}\)</span>.</p>
+<p>For <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(y = 2\)</span>: <span class="math notranslate nohighlight">\(\displaystyle \frac83 = C\)</span>. So <span class="math notranslate nohighlight">\(y^3 = x^3 + 8\)</span>, and <span class="math notranslate nohighlight">\(y = \sqrt[3]{x^3 + 8}\)</span>.</p>
 <p><strong>Example 13.7.4.</strong> Solve <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = 2xy\)</span> with <span class="math notranslate nohighlight">\(y(0) = 3\)</span>.</p>
-<p><em>Solution.</em> Separate: <span class="math notranslate nohighlight">\(\frac1y\,dy = 2x\,dx\)</span>. Integrate, with <span class="math notranslate nohighlight">\(y &gt; 0\)</span>:</p>
+<p><em>Solution.</em> Separate: <span class="math notranslate nohighlight">\(\displaystyle \frac1y\,dy = 2x\,dx\)</span>. Integrate, with <span class="math notranslate nohighlight">\(y &gt; 0\)</span>:</p>
 <div class="math notranslate nohighlight">
 \[\ln y = x^2 + C\]</div>
 <p>For <span class="math notranslate nohighlight">\(x = 0\)</span>: <span class="math notranslate nohighlight">\(C = \ln 3\)</span>. So <span class="math notranslate nohighlight">\(y = e^{x^2 + \ln 3} = 3e^{x^2}\)</span>.</p>
-<p><em>Check:</em> <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 3e^{x^2}\cdot 2x = 2x \cdot y\)</span>. Correct.</p>
+<p><em>Check:</em> <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 3e^{x^2}\cdot 2x = 2x \cdot y\)</span>. Correct.</p>
 <div class="warning admonition">
 <p class="admonition-title">Common Mistakes</p>
 <p><strong>Adding <span class="math notranslate nohighlight">\(C\)</span> at the end.</strong> <span class="math notranslate nohighlight">\(C\)</span> belongs to the integration. If <span class="math notranslate nohighlight">\(\ln y = x + C\)</span>, then <span class="math notranslate nohighlight">\(y = e^{x + C}\)</span>, and this is <em>not</em> <span class="math notranslate nohighlight">\(e^x + C\)</span>.</p>
-<p><strong>Separating a sum.</strong> In <span class="math notranslate nohighlight">\(\frac{dy}{dx} = x + y\)</span> you cannot separate <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span>. Separation needs a product or a quotient.</p>
+<p><strong>Separating a sum.</strong> In <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = x + y\)</span> you cannot separate <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span>. Separation needs a product or a quotient.</p>
 <p><strong>Forgetting the check.</strong> Put your solution into the equation. This always works.</p>
 </div>
-<p><strong>Quick Check 1.</strong> Can you separate the variables? (a) <span class="math notranslate nohighlight">\(\frac{dy}{dx} = xy^2\)</span> (b) <span class="math notranslate nohighlight">\(\frac{dy}{dx} = x - y\)</span></p>
+<p><strong>Quick Check 1.</strong> Can you separate the variables? (a) <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = xy^2\)</span> (b) <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = x - y\)</span></p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Quick Check 1</p>
 <p>(a) Yes: <span class="math notranslate nohighlight">\(\dfrac{1}{y^2}\,dy = x\,dx\)</span>. (b) No, it is a difference.</p>
@@ -531,14 +531,14 @@
 </section>
 <section id="growth-without-a-limit">
 <h2>13.7.3 Growth without a limit<a class="headerlink" href="#growth-without-a-limit" title="Link to this heading">#</a></h2>
-<p>“The rate is proportional to the amount” means <span class="math notranslate nohighlight">\(\frac{dy}{dt} = ky\)</span>. Separate and integrate: <span class="math notranslate nohighlight">\(\ln y = kt + C\)</span>, so <span class="math notranslate nohighlight">\(y = e^C e^{kt}\)</span>. At <span class="math notranslate nohighlight">\(t = 0\)</span> the amount is <span class="math notranslate nohighlight">\(y_0 = e^C\)</span>.</p>
+<p>“The rate is proportional to the amount” means <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = ky\)</span>. Separate and integrate: <span class="math notranslate nohighlight">\(\ln y = kt + C\)</span>, so <span class="math notranslate nohighlight">\(y = e^C e^{kt}\)</span>. At <span class="math notranslate nohighlight">\(t = 0\)</span> the amount is <span class="math notranslate nohighlight">\(y_0 = e^C\)</span>.</p>
 <div class="admonition-rule-13-7-3-exponential-growth-and-decay admonition">
 <p class="admonition-title">Rule 13.7.3 (Exponential growth and decay)</p>
 <p>The solution of <span class="math notranslate nohighlight">\(\dfrac{dy}{dt} = ky\)</span> with <span class="math notranslate nohighlight">\(y(0) = y_0\)</span> is <span class="math notranslate nohighlight">\(y = y_0e^{kt}\)</span>.</p>
 </div>
 <p>This explains why the exponential functions of Section 11.8 are everywhere: interest, populations and decay all follow this equation.</p>
 <p><strong>Example 13.7.5 (Falling sales).</strong> Without advertising, the sales <span class="math notranslate nohighlight">\(y\)</span> of a product fall at a rate of 8% of <span class="math notranslate nohighlight">\(y\)</span> per year. Now they are 500 thousand dollars per year. (The numbers are made up.) What are they after 5 years?</p>
-<p><em>Solution.</em> <span class="math notranslate nohighlight">\(\frac{dy}{dt} = -0.08y\)</span>, so <span class="math notranslate nohighlight">\(y = 500e^{-0.08t}\)</span>. After 5 years: <span class="math notranslate nohighlight">\(500e^{-0.4} \approx 335.2\)</span> thousand dollars per year.</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = -0.08y\)</span>, so <span class="math notranslate nohighlight">\(y = 500e^{-0.08t}\)</span>. After 5 years: <span class="math notranslate nohighlight">\(500e^{-0.4} \approx 335.2\)</span> thousand dollars per year.</p>
 </section>
 <section id="growth-with-a-limit">
 <h2>13.7.4 Growth with a limit<a class="headerlink" href="#growth-with-a-limit" title="Link to this heading">#</a></h2>
@@ -547,13 +547,13 @@
 <p class="admonition-title">Rule 13.7.4 (Limited growth)</p>
 <p>The solution of <span class="math notranslate nohighlight">\(\dfrac{dy}{dt} = k(M - y)\)</span> with <span class="math notranslate nohighlight">\(y(0) = y_0\)</span> is <span class="math notranslate nohighlight">\(y = M - (M - y_0)e^{-kt}\)</span>.</p>
 </div>
-<p><em>Why:</em> separate to get <span class="math notranslate nohighlight">\(\frac{1}{M - y}\,dy = k\,dt\)</span>. The substitution <span class="math notranslate nohighlight">\(u = M - y\)</span> gives <span class="math notranslate nohighlight">\(-\ln(M - y) = kt + C\)</span>, so <span class="math notranslate nohighlight">\(M - y = e^{-C}e^{-kt}\)</span>. At <span class="math notranslate nohighlight">\(t = 0\)</span> this is <span class="math notranslate nohighlight">\(M - y_0\)</span>.</p>
+<p><em>Why:</em> separate to get <span class="math notranslate nohighlight">\(\displaystyle \frac{1}{M - y}\,dy = k\,dt\)</span>. The substitution <span class="math notranslate nohighlight">\(u = M - y\)</span> gives <span class="math notranslate nohighlight">\(-\ln(M - y) = kt + C\)</span>, so <span class="math notranslate nohighlight">\(M - y = e^{-C}e^{-kt}\)</span>. At <span class="math notranslate nohighlight">\(t = 0\)</span> this is <span class="math notranslate nohighlight">\(M - y_0\)</span>.</p>
 <p><strong>Example 13.7.6 (News on campus).</strong> A university has 8,000 students. A video ad reaches them so that the rate is proportional to the number of students who have not seen it yet. At the start, nobody has seen it. After 2 days, 3,000 students have. (The numbers are made up.) When have 6,000 students seen it?</p>
 <p><img alt="A curve that starts at 0, rises fast at first and then gets closer and closer to the dashed line at 8000. The points for 3000 and 6000 students are marked" src="../_images/fig_13_17_limited.png" /></p>
 <p><em>Figure 13.17. Growth with a limit. At first many students have not seen the ad, so the number grows fast.</em></p>
 <p><em>Solution.</em> <span class="math notranslate nohighlight">\(M = 8000\)</span> and <span class="math notranslate nohighlight">\(y_0 = 0\)</span>, so <span class="math notranslate nohighlight">\(y = 8000(1 - e^{-kt})\)</span>.</p>
-<p>Find <span class="math notranslate nohighlight">\(k\)</span> from <span class="math notranslate nohighlight">\(y(2) = 3000\)</span>: <span class="math notranslate nohighlight">\(e^{-2k} = \frac58\)</span>, so <span class="math notranslate nohighlight">\(k = \frac{\ln 1.6}{2} \approx 0.235\)</span>.</p>
-<p>Then <span class="math notranslate nohighlight">\(8000(1 - e^{-kt}) = 6000\)</span> gives <span class="math notranslate nohighlight">\(e^{-kt} = \frac14\)</span>, so <span class="math notranslate nohighlight">\(t = \frac{\ln 4}{k} \approx 5.9\)</span> days.</p>
+<p>Find <span class="math notranslate nohighlight">\(k\)</span> from <span class="math notranslate nohighlight">\(y(2) = 3000\)</span>: <span class="math notranslate nohighlight">\(\displaystyle e^{-2k} = \frac58\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle k = \frac{\ln 1.6}{2} \approx 0.235\)</span>.</p>
+<p>Then <span class="math notranslate nohighlight">\(8000(1 - e^{-kt}) = 6000\)</span> gives <span class="math notranslate nohighlight">\(\displaystyle e^{-kt} = \frac14\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle t = \frac{\ln 4}{k} \approx 5.9\)</span> days.</p>
 <p><strong>Quick Check 2.</strong> How many students have not seen the ad after a very long time?</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Quick Check 2</p>
@@ -569,18 +569,18 @@
 <p class="admonition-title">Rule 13.7.5 (Loan with steady payments)</p>
 <p>The solution of <span class="math notranslate nohighlight">\(\dfrac{dB}{dt} = rB - p\)</span> with <span class="math notranslate nohighlight">\(B(0) = B_0\)</span> is <span class="math notranslate nohighlight">\(B = \dfrac{p}{r} - \left(\dfrac{p}{r} - B_0\right)e^{rt}\)</span>.</p>
 </div>
-<p><em>Check:</em> <span class="math notranslate nohighlight">\(\frac{dB}{dt} = -r\left(\frac{p}{r} - B_0\right)e^{rt}\)</span>, and <span class="math notranslate nohighlight">\(rB - p\)</span> is the same.</p>
+<p><em>Check:</em> <span class="math notranslate nohighlight">\(\displaystyle \frac{dB}{dt} = -r\left(\frac{p}{r} - B_0\right)e^{rt}\)</span>, and <span class="math notranslate nohighlight">\(rB - p\)</span> is the same.</p>
 <p><strong>Example 13.7.7 (A car loan).</strong> You borrow $24,000 for a car at 6% per year, and pay $5,400 per year. (The numbers are made up.) When is the loan paid? How much interest do you pay?</p>
-<p><em>Solution.</em> <span class="math notranslate nohighlight">\(\frac{p}{r} = \frac{5400}{0.06} = 90{,}000\)</span>, so <span class="math notranslate nohighlight">\(B = 90{,}000 - 66{,}000e^{0.06t}\)</span>.</p>
+<p><em>Solution.</em> <span class="math notranslate nohighlight">\(\displaystyle \frac{p}{r} = \frac{5400}{0.06} = 90{,}000\)</span>, so <span class="math notranslate nohighlight">\(B = 90{,}000 - 66{,}000e^{0.06t}\)</span>.</p>
 <div class="math notranslate nohighlight">
 \[B = 0 \quad\Rightarrow\quad e^{0.06t} = \frac{90}{66} \quad\Rightarrow\quad t = \frac{\ln(90/66)}{0.06} \approx 5.17 \text{ years}\]</div>
 <p>You pay <span class="math notranslate nohighlight">\(5400 \cdot 5.17 \approx 27{,}900\)</span> dollars. About $3,900 of this is interest.</p>
-<p><strong>What if you pay less?</strong> The first year’s interest is about <span class="math notranslate nohighlight">\(0.06 \cdot 24{,}000 = 1440\)</span> dollars. If you pay exactly $1,440 per year, then <span class="math notranslate nohighlight">\(\frac{dB}{dt} = 0\)</span>, and the balance never changes. If you pay less, the loan <em>grows</em>.</p>
-<p>For savings, you add money instead: <span class="math notranslate nohighlight">\(\frac{dB}{dt} = rB + p\)</span>. Use the same rule with <span class="math notranslate nohighlight">\(-p\)</span> in place of <span class="math notranslate nohighlight">\(p\)</span>.</p>
+<p><strong>What if you pay less?</strong> The first year’s interest is about <span class="math notranslate nohighlight">\(0.06 \cdot 24{,}000 = 1440\)</span> dollars. If you pay exactly $1,440 per year, then <span class="math notranslate nohighlight">\(\displaystyle \frac{dB}{dt} = 0\)</span>, and the balance never changes. If you pay less, the loan <em>grows</em>.</p>
+<p>For savings, you add money instead: <span class="math notranslate nohighlight">\(\displaystyle \frac{dB}{dt} = rB + p\)</span>. Use the same rule with <span class="math notranslate nohighlight">\(-p\)</span> in place of <span class="math notranslate nohighlight">\(p\)</span>.</p>
 </section>
 <section id="step-by-step-calculations">
 <h2>13.7.6 Step-by-step calculations<a class="headerlink" href="#step-by-step-calculations" title="Link to this heading">#</a></h2>
-<p><strong>Step-by-step 1 (Separate).</strong> Solve <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 3x^2y\)</span> with <span class="math notranslate nohighlight">\(y(0) = 4\)</span>.</p>
+<p><strong>Step-by-step 1 (Separate).</strong> Solve <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 3x^2y\)</span> with <span class="math notranslate nohighlight">\(y(0) = 4\)</span>.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p>Step</p></th>
@@ -606,7 +606,7 @@
 </tbody>
 </table>
 </div>
-<p><strong>Step-by-step 2 (With a root).</strong> Solve <span class="math notranslate nohighlight">\(\frac{dy}{dx} = \frac{2x + 1}{y}\)</span> with <span class="math notranslate nohighlight">\(y(0) = 3\)</span>.</p>
+<p><strong>Step-by-step 2 (With a root).</strong> Solve <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = \frac{2x + 1}{y}\)</span> with <span class="math notranslate nohighlight">\(y(0) = 3\)</span>.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p>Step</p></th>
@@ -857,23 +857,23 @@ day 20: 7927
 <section id="quick-check">
 <h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
 <ol class="arabic simple">
-<li><p>Which one is a differential equation? (a) <span class="math notranslate nohighlight">\(y = 3x\)</span> (b) <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 3y\)</span></p></li>
+<li><p>Which one is a differential equation? (a) <span class="math notranslate nohighlight">\(y = 3x\)</span> (b) <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 3y\)</span></p></li>
 <li><p>What do you need to find the constant <span class="math notranslate nohighlight">\(C\)</span>?</p></li>
-<li><p>Is <span class="math notranslate nohighlight">\(y = e^{3x}\)</span> a solution of <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 3y\)</span>?</p></li>
+<li><p>Is <span class="math notranslate nohighlight">\(y = e^{3x}\)</span> a solution of <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 3y\)</span>?</p></li>
 </ol>
 </section>
 <section id="basic-practice">
 <h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
 <p>Solve the differential equation with the initial condition.</p>
 <ol class="arabic simple" start="4">
-<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = 4x - 3\)</span>, <span class="math notranslate nohighlight">\(y(0) = 2\)</span></p></li>
-<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = e^{2x}\)</span>, <span class="math notranslate nohighlight">\(y(0) = 1\)</span></p></li>
-<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = 5y\)</span>, <span class="math notranslate nohighlight">\(y(0) = 2\)</span></p></li>
-<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = \frac{x}{y}\)</span>, <span class="math notranslate nohighlight">\(y(0) = 4\)</span></p></li>
-<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = xy^2\)</span>, <span class="math notranslate nohighlight">\(y(0) = 1\)</span></p></li>
-<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = \frac{y}{x}\)</span> for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>, <span class="math notranslate nohighlight">\(y(1) = 3\)</span></p></li>
-<li><p><span class="math notranslate nohighlight">\(\frac{dy}{dx} = 2(10 - y)\)</span>, <span class="math notranslate nohighlight">\(y(0) = 4\)</span></p></li>
-<li><p>Find the general solution of <span class="math notranslate nohighlight">\(\frac{dy}{dx} = e^{-y}\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 4x - 3\)</span>, <span class="math notranslate nohighlight">\(y(0) = 2\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = e^{2x}\)</span>, <span class="math notranslate nohighlight">\(y(0) = 1\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 5y\)</span>, <span class="math notranslate nohighlight">\(y(0) = 2\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = \frac{x}{y}\)</span>, <span class="math notranslate nohighlight">\(y(0) = 4\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = xy^2\)</span>, <span class="math notranslate nohighlight">\(y(0) = 1\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = \frac{y}{x}\)</span> for <span class="math notranslate nohighlight">\(x &gt; 0\)</span>, <span class="math notranslate nohighlight">\(y(1) = 3\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 2(10 - y)\)</span>, <span class="math notranslate nohighlight">\(y(0) = 4\)</span></p></li>
+<li><p>Find the general solution of <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = e^{-y}\)</span>.</p></li>
 </ol>
 </section>
 <section id="applications">
@@ -889,15 +889,15 @@ day 20: 7927
 <section id="conceptual-understanding">
 <h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
 <ol class="arabic simple" start="16">
-<li><p>In <span class="math notranslate nohighlight">\(\frac{dy}{dt} = k(M - y)\)</span>, why does the growth get slower and slower?</p></li>
-<li><p>A student solves <span class="math notranslate nohighlight">\(\frac{dy}{dx} = y\)</span> like this: “<span class="math notranslate nohighlight">\(\ln y = x\)</span>, so <span class="math notranslate nohighlight">\(y = e^x + C\)</span>.” Put this into the equation. What do you find?</p></li>
-<li><p>What happens to a loan if the payments are smaller than the interest? Use <span class="math notranslate nohighlight">\(\frac{dB}{dt} = rB - p\)</span>.</p></li>
+<li><p>In <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = k(M - y)\)</span>, why does the growth get slower and slower?</p></li>
+<li><p>A student solves <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = y\)</span> like this: “<span class="math notranslate nohighlight">\(\ln y = x\)</span>, so <span class="math notranslate nohighlight">\(y = e^x + C\)</span>.” Put this into the equation. What do you find?</p></li>
+<li><p>What happens to a loan if the payments are smaller than the interest? Use <span class="math notranslate nohighlight">\(\displaystyle \frac{dB}{dt} = rB - p\)</span>.</p></li>
 </ol>
 </section>
 <section id="explore-with-tables-and-graphs">
 <h3>Explore with tables and graphs<a class="headerlink" href="#explore-with-tables-and-graphs" title="Link to this heading">#</a></h3>
 <ol class="arabic" start="19">
-<li><p><strong>Table.</strong> You can also follow a differential equation in small steps: new value = old value + rate · step. Do this for <span class="math notranslate nohighlight">\(\frac{dy}{dt} = 0.5y\)</span> with <span class="math notranslate nohighlight">\(y(0) = 100\)</span> and steps of 1. Compare with the exact solution <span class="math notranslate nohighlight">\(100e^{0.5t}\)</span>.</p>
+<li><p><strong>Table.</strong> You can also follow a differential equation in small steps: new value = old value + rate · step. Do this for <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = 0.5y\)</span> with <span class="math notranslate nohighlight">\(y(0) = 100\)</span> and steps of 1. Compare with the exact solution <span class="math notranslate nohighlight">\(100e^{0.5t}\)</span>.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(t\)</span></p></th>
@@ -921,7 +921,7 @@ day 20: 7927
 </table>
 </div>
 </li>
-<li><p><strong>Graph.</strong> The graph shows a solution of <span class="math notranslate nohighlight">\(\frac{dy}{dt} = k(M - y)\)</span>. Read <span class="math notranslate nohighlight">\(M\)</span> and <span class="math notranslate nohighlight">\(y_0\)</span> from the graph. Use the marked point to find <span class="math notranslate nohighlight">\(k\)</span>.</p>
+<li><p><strong>Graph.</strong> The graph shows a solution of <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = k(M - y)\)</span>. Read <span class="math notranslate nohighlight">\(M\)</span> and <span class="math notranslate nohighlight">\(y_0\)</span> from the graph. Use the marked point to find <span class="math notranslate nohighlight">\(k\)</span>.</p>
 <p><img alt="A curve that starts at 10 and gets closer to the dashed line at 50. The point (3.5, 30) is marked" src="../_images/fig_13_18_read.png" /></p>
 <p><em>Figure 13.18. Growth with a limit, for Exercise 20.</em></p>
 </li>
@@ -931,7 +931,7 @@ day 20: 7927
 <section id="challenge">
 <h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
 <ol class="arabic simple" start="22">
-<li><p>Show that <span class="math notranslate nohighlight">\(y = \dfrac{100}{1 + 9e^{-0.5t}}\)</span> solves <span class="math notranslate nohighlight">\(\frac{dy}{dt} = 0.005y(100 - y)\)</span>. What is <span class="math notranslate nohighlight">\(y(0)\)</span>? What happens for large <span class="math notranslate nohighlight">\(t\)</span>?</p></li>
+<li><p>Show that <span class="math notranslate nohighlight">\(y = \dfrac{100}{1 + 9e^{-0.5t}}\)</span> solves <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = 0.005y(100 - y)\)</span>. What is <span class="math notranslate nohighlight">\(y(0)\)</span>? What happens for large <span class="math notranslate nohighlight">\(t\)</span>?</p></li>
 <li><p>You want to pay back $200,000 at 5% in exactly 15 years. How much must you pay per year? How much interest do you pay in total?</p></li>
 </ol>
 </section>
@@ -941,48 +941,48 @@ day 20: 7927
 <p class="admonition-title">Solutions to Quick Check (1 to 3)</p>
 <p><strong>1.</strong> (b). It contains an unknown function and its derivative.</p>
 <p><strong>2.</strong> An initial condition: one point of the solution.</p>
-<p><strong>3.</strong> Yes: <span class="math notranslate nohighlight">\(\frac{dy}{dx} = 3e^{3x} = 3y\)</span>.</p>
+<p><strong>3.</strong> Yes: <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = 3e^{3x} = 3y\)</span>.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Basic Practice (4 to 11)</p>
 <p><strong>4.</strong> <span class="math notranslate nohighlight">\(y = 2x^2 - 3x + 2\)</span></p>
-<p><strong>5.</strong> <span class="math notranslate nohighlight">\(y = \frac12e^{2x} + C\)</span> and <span class="math notranslate nohighlight">\(1 = \frac12 + C\)</span>: <span class="math notranslate nohighlight">\(y = \frac12e^{2x} + \frac12\)</span></p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(\displaystyle y = \frac12e^{2x} + C\)</span> and <span class="math notranslate nohighlight">\(\displaystyle 1 = \frac12 + C\)</span>: <span class="math notranslate nohighlight">\(\displaystyle y = \frac12e^{2x} + \frac12\)</span></p>
 <p><strong>6.</strong> <span class="math notranslate nohighlight">\(y = 2e^{5x}\)</span></p>
-<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\frac{y^2}{2} = \frac{x^2}{2} + 8\)</span>: <span class="math notranslate nohighlight">\(y = \sqrt{x^2 + 16}\)</span></p>
-<p><strong>8.</strong> <span class="math notranslate nohighlight">\(-\frac1y = \frac{x^2}{2} - 1\)</span>: <span class="math notranslate nohighlight">\(y = \dfrac{2}{2 - x^2}\)</span></p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{y^2}{2} = \frac{x^2}{2} + 8\)</span>: <span class="math notranslate nohighlight">\(y = \sqrt{x^2 + 16}\)</span></p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\displaystyle -\frac1y = \frac{x^2}{2} - 1\)</span>: <span class="math notranslate nohighlight">\(y = \dfrac{2}{2 - x^2}\)</span></p>
 <p><strong>9.</strong> <span class="math notranslate nohighlight">\(\ln y = \ln x + \ln 3\)</span>: <span class="math notranslate nohighlight">\(y = 3x\)</span></p>
 <p><strong>10.</strong> <span class="math notranslate nohighlight">\(M = 10\)</span>, <span class="math notranslate nohighlight">\(k = 2\)</span>: <span class="math notranslate nohighlight">\(y = 10 - 6e^{-2x}\)</span></p>
 <p><strong>11.</strong> <span class="math notranslate nohighlight">\(e^y\,dy = dx\)</span>, so <span class="math notranslate nohighlight">\(e^y = x + C\)</span> and <span class="math notranslate nohighlight">\(y = \ln(x + C)\)</span></p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Applications (12 to 15)</p>
-<p><strong>12.</strong> <span class="math notranslate nohighlight">\(\frac{dy}{dt} = 0.02y\)</span>, so <span class="math notranslate nohighlight">\(y = 50{,}000e^{0.02t}\)</span>. It has doubled when <span class="math notranslate nohighlight">\(e^{0.02t} = 2\)</span>, so <span class="math notranslate nohighlight">\(t = \frac{\ln 2}{0.02} \approx 34.7\)</span> years.</p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = 0.02y\)</span>, so <span class="math notranslate nohighlight">\(y = 50{,}000e^{0.02t}\)</span>. It has doubled when <span class="math notranslate nohighlight">\(e^{0.02t} = 2\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle t = \frac{\ln 2}{0.02} \approx 34.7\)</span> years.</p>
 <p><strong>13.</strong> <span class="math notranslate nohighlight">\(y = 40 - 30e^{-0.1t}\)</span>. After 10 days: <span class="math notranslate nohighlight">\(40 - 30e^{-1} \approx 29.0\)</span> parts per day.</p>
-<p><strong>14.</strong> <span class="math notranslate nohighlight">\(\frac{dB}{dt} = 0.05B + 2000\)</span>, so <span class="math notranslate nohighlight">\(B = -40{,}000 + 50{,}000e^{0.05t}\)</span>. After 10 years: <span class="math notranslate nohighlight">\(-40{,}000 + 50{,}000e^{0.5} \approx 42{,}436\)</span> dollars.</p>
-<p><strong>15.</strong> <span class="math notranslate nohighlight">\(\frac{p}{r} = 25{,}000\)</span>, so <span class="math notranslate nohighlight">\(B = 25{,}000 - 13{,}000e^{0.08t}\)</span>. <span class="math notranslate nohighlight">\(B = 0\)</span> for <span class="math notranslate nohighlight">\(t = \frac{\ln(25/13)}{0.08} \approx 8.17\)</span> years.</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{dB}{dt} = 0.05B + 2000\)</span>, so <span class="math notranslate nohighlight">\(B = -40{,}000 + 50{,}000e^{0.05t}\)</span>. After 10 years: <span class="math notranslate nohighlight">\(-40{,}000 + 50{,}000e^{0.5} \approx 42{,}436\)</span> dollars.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{p}{r} = 25{,}000\)</span>, so <span class="math notranslate nohighlight">\(B = 25{,}000 - 13{,}000e^{0.08t}\)</span>. <span class="math notranslate nohighlight">\(B = 0\)</span> for <span class="math notranslate nohighlight">\(\displaystyle t = \frac{\ln(25/13)}{0.08} \approx 8.17\)</span> years.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Conceptual Understanding (16 to 18)</p>
 <p><strong>16.</strong> The closer <span class="math notranslate nohighlight">\(y\)</span> is to <span class="math notranslate nohighlight">\(M\)</span>, the smaller is <span class="math notranslate nohighlight">\(M - y\)</span>. The rate is proportional to this difference, so it goes to 0.</p>
-<p><strong>17.</strong> The left side is <span class="math notranslate nohighlight">\(\frac{dy}{dx} = e^x\)</span>, but the right side is <span class="math notranslate nohighlight">\(y = e^x + C\)</span>. They are equal only for <span class="math notranslate nohighlight">\(C = 0\)</span>. The constant belongs to the integration: <span class="math notranslate nohighlight">\(\ln y = x + C\)</span>, so <span class="math notranslate nohighlight">\(y = e^C e^x\)</span>.</p>
-<p><strong>18.</strong> If <span class="math notranslate nohighlight">\(p &lt; rB\)</span>, then <span class="math notranslate nohighlight">\(\frac{dB}{dt}\)</span> is positive. The loan grows, although you pay every month.</p>
+<p><strong>17.</strong> The left side is <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = e^x\)</span>, but the right side is <span class="math notranslate nohighlight">\(y = e^x + C\)</span>. They are equal only for <span class="math notranslate nohighlight">\(C = 0\)</span>. The constant belongs to the integration: <span class="math notranslate nohighlight">\(\ln y = x + C\)</span>, so <span class="math notranslate nohighlight">\(y = e^C e^x\)</span>.</p>
+<p><strong>18.</strong> If <span class="math notranslate nohighlight">\(p &lt; rB\)</span>, then <span class="math notranslate nohighlight">\(\displaystyle \frac{dB}{dt}\)</span> is positive. The loan grows, although you pay every month.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Explore with tables and graphs (19 to 21)</p>
 <p><strong>19.</strong> <span class="math notranslate nohighlight">\(100 + 0.5(100) = 150\)</span>, and <span class="math notranslate nohighlight">\(150 + 0.5(150) = 225\)</span>. The steps are too low, because the rate grows during each step. Smaller steps give a better result.</p>
-<p><strong>20.</strong> <span class="math notranslate nohighlight">\(M = 50\)</span> and <span class="math notranslate nohighlight">\(y_0 = 10\)</span>, so <span class="math notranslate nohighlight">\(y = 50 - 40e^{-kt}\)</span>. From <span class="math notranslate nohighlight">\(30 = 50 - 40e^{-3.5k}\)</span> you get <span class="math notranslate nohighlight">\(e^{-3.5k} = \frac12\)</span>, so <span class="math notranslate nohighlight">\(k = \frac{\ln 2}{3.5} \approx 0.198\)</span>.</p>
+<p><strong>20.</strong> <span class="math notranslate nohighlight">\(M = 50\)</span> and <span class="math notranslate nohighlight">\(y_0 = 10\)</span>, so <span class="math notranslate nohighlight">\(y = 50 - 40e^{-kt}\)</span>. From <span class="math notranslate nohighlight">\(30 = 50 - 40e^{-3.5k}\)</span> you get <span class="math notranslate nohighlight">\(\displaystyle e^{-3.5k} = \frac12\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle k = \frac{\ln 2}{3.5} \approx 0.198\)</span>.</p>
 <p><strong>21.</strong> <span class="math notranslate nohighlight">\(p = \dfrac{0.0311(300{,}000)}{1 - e^{-0.933}} \approx 15{,}380\)</span> dollars per year, or about $1,282 per month.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Challenge (22 and 23)</p>
-<p><strong>22.</strong> Let <span class="math notranslate nohighlight">\(E = 9e^{-0.5t}\)</span>. Then <span class="math notranslate nohighlight">\(\frac{dy}{dt} = \frac{50E}{(1 + E)^2}\)</span>. Also <span class="math notranslate nohighlight">\(100 - y = \frac{100E}{1 + E}\)</span>, so <span class="math notranslate nohighlight">\(0.005y(100 - y) = 0.005 \cdot \frac{100}{1 + E}\cdot\frac{100E}{1 + E} = \frac{50E}{(1 + E)^2}\)</span>. They are equal. <span class="math notranslate nohighlight">\(y(0) = 10\)</span>. For large <span class="math notranslate nohighlight">\(t\)</span>, <span class="math notranslate nohighlight">\(E\)</span> goes to 0, and <span class="math notranslate nohighlight">\(y\)</span> goes to 100. This is called <em>logistic growth</em>.</p>
+<p><strong>22.</strong> Let <span class="math notranslate nohighlight">\(E = 9e^{-0.5t}\)</span>. Then <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = \frac{50E}{(1 + E)^2}\)</span>. Also <span class="math notranslate nohighlight">\(\displaystyle 100 - y = \frac{100E}{1 + E}\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle 0.005y(100 - y) = 0.005 \cdot \frac{100}{1 + E}\cdot\frac{100E}{1 + E} = \frac{50E}{(1 + E)^2}\)</span>. They are equal. <span class="math notranslate nohighlight">\(y(0) = 10\)</span>. For large <span class="math notranslate nohighlight">\(t\)</span>, <span class="math notranslate nohighlight">\(E\)</span> goes to 0, and <span class="math notranslate nohighlight">\(y\)</span> goes to 100. This is called <em>logistic growth</em>.</p>
 <p><strong>23.</strong> <span class="math notranslate nohighlight">\(p = \dfrac{0.05(200{,}000)}{1 - e^{-0.75}} \approx 18{,}953\)</span> dollars per year. In 15 years this is about $284,300, so about $84,300 is interest.</p>
 </div>
 </section>
 </section>
 <section id="summary">
 <h2>13.7.10 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>A <strong>differential equation</strong> is an equation for an unknown function and its rate. Its general solution has a constant <span class="math notranslate nohighlight">\(C\)</span>, and an <strong>initial condition</strong> fixes <span class="math notranslate nohighlight">\(C\)</span>. If the right side is a product or a quotient, <strong>separate the variables</strong> and integrate both sides. If the rate is proportional to the amount, the solution is <span class="math notranslate nohighlight">\(y_0e^{kt}\)</span>. If it is proportional to what is still missing, the solution is <span class="math notranslate nohighlight">\(M - (M - y_0)e^{-kt}\)</span>. For a loan with steady payments, <span class="math notranslate nohighlight">\(\frac{dB}{dt} = rB - p\)</span>. Always check your solution in the equation.</p>
+<p>A <strong>differential equation</strong> is an equation for an unknown function and its rate. Its general solution has a constant <span class="math notranslate nohighlight">\(C\)</span>, and an <strong>initial condition</strong> fixes <span class="math notranslate nohighlight">\(C\)</span>. If the right side is a product or a quotient, <strong>separate the variables</strong> and integrate both sides. If the rate is proportional to the amount, the solution is <span class="math notranslate nohighlight">\(y_0e^{kt}\)</span>. If it is proportional to what is still missing, the solution is <span class="math notranslate nohighlight">\(M - (M - y_0)e^{-kt}\)</span>. For a loan with steady payments, <span class="math notranslate nohighlight">\(\displaystyle \frac{dB}{dt} = rB - p\)</span>. Always check your solution in the equation.</p>
 <div class="note admonition">
 <p class="admonition-title">Say it out loud</p>
 <p>Prepare a 60-second explanation for a family that wants to buy a house: <em>Why does a higher interest rate change the payment so much?</em> Use the words <strong>balance</strong>, <strong>interest</strong> and <strong>rate of change</strong>.</p>

@@ -45,17 +45,17 @@ A house with a "Sold" sign in Ewing Township, New Jersey. Photo: [Famartin](http
 
 ## 13.7.1 An equation for a function
 
-In the equation $x + 3 = 5$, the unknown is a number. In $\frac{dy}{dx} = 2y$, the unknown is a *function*: which function has a derivative that is two times the function itself?
+In the equation $x + 3 = 5$, the unknown is a number. In $\displaystyle \frac{dy}{dx} = 2y$, the unknown is a *function*: which function has a derivative that is two times the function itself?
 
 ```{admonition} Definition 13.7.1 (Differential equation)
 A **differential equation** is an equation with an unknown function and its derivative. The **general solution** contains a constant $C$. With an **initial condition**, such as $y(0) = 5$, you find $C$ and get one **particular solution**.
 ```
 
-**Example 13.7.1 (Check a solution).** Show that $y = 5e^{2x}$ solves $\frac{dy}{dx} = 2y$ with $y(0) = 5$.
+**Example 13.7.1 (Check a solution).** Show that $y = 5e^{2x}$ solves $\displaystyle \frac{dy}{dx} = 2y$ with $y(0) = 5$.
 
-*Solution.* Left side: $\frac{dy}{dx} = 10e^{2x}$. Right side: $2y = 10e^{2x}$. They are equal, and $y(0) = 5e^0 = 5$.
+*Solution.* Left side: $\displaystyle \frac{dy}{dx} = 10e^{2x}$. Right side: $2y = 10e^{2x}$. They are equal, and $y(0) = 5e^0 = 5$.
 
-**Example 13.7.2 (Only $x$ on the right side).** Solve $\frac{dy}{dx} = 6x^2 - 4$ with $y(1) = 3$.
+**Example 13.7.2 (Only $x$ on the right side).** Solve $\displaystyle \frac{dy}{dx} = 6x^2 - 4$ with $y(1) = 3$.
 
 *Solution.* You know this from Section 13.1. The general solution is $y = 2x^3 - 4x + C$. From $3 = 2 - 4 + C$ you get $C = 5$. So $y = 2x^3 - 4x + 5$.
 
@@ -76,28 +76,28 @@ If $y$ is on the right side, you cannot integrate at once. First bring every $y$
 
 $$\frac{y^3}{3} = \frac{x^3}{3} + C$$
 
-For $x = 0$ and $y = 2$: $\frac83 = C$. So $y^3 = x^3 + 8$, and $y = \sqrt[3]{x^3 + 8}$.
+For $x = 0$ and $y = 2$: $\displaystyle \frac83 = C$. So $y^3 = x^3 + 8$, and $y = \sqrt[3]{x^3 + 8}$.
 
 **Example 13.7.4.** Solve $\dfrac{dy}{dx} = 2xy$ with $y(0) = 3$.
 
-*Solution.* Separate: $\frac1y\,dy = 2x\,dx$. Integrate, with $y > 0$:
+*Solution.* Separate: $\displaystyle \frac1y\,dy = 2x\,dx$. Integrate, with $y > 0$:
 
 $$\ln y = x^2 + C$$
 
 For $x = 0$: $C = \ln 3$. So $y = e^{x^2 + \ln 3} = 3e^{x^2}$.
 
-*Check:* $\frac{dy}{dx} = 3e^{x^2}\cdot 2x = 2x \cdot y$. Correct.
+*Check:* $\displaystyle \frac{dy}{dx} = 3e^{x^2}\cdot 2x = 2x \cdot y$. Correct.
 
 ```{admonition} Common Mistakes
 :class: warning
 **Adding $C$ at the end.** $C$ belongs to the integration. If $\ln y = x + C$, then $y = e^{x + C}$, and this is *not* $e^x + C$.
 
-**Separating a sum.** In $\frac{dy}{dx} = x + y$ you cannot separate $x$ and $y$. Separation needs a product or a quotient.
+**Separating a sum.** In $\displaystyle \frac{dy}{dx} = x + y$ you cannot separate $x$ and $y$. Separation needs a product or a quotient.
 
 **Forgetting the check.** Put your solution into the equation. This always works.
 ```
 
-**Quick Check 1.** Can you separate the variables? (a) $\frac{dy}{dx} = xy^2$ (b) $\frac{dy}{dx} = x - y$
+**Quick Check 1.** Can you separate the variables? (a) $\displaystyle \frac{dy}{dx} = xy^2$ (b) $\displaystyle \frac{dy}{dx} = x - y$
 
 ```{admonition} Answer to Quick Check 1
 :class: dropdown
@@ -106,7 +106,7 @@ For $x = 0$: $C = \ln 3$. So $y = e^{x^2 + \ln 3} = 3e^{x^2}$.
 
 ## 13.7.3 Growth without a limit
 
-"The rate is proportional to the amount" means $\frac{dy}{dt} = ky$. Separate and integrate: $\ln y = kt + C$, so $y = e^C e^{kt}$. At $t = 0$ the amount is $y_0 = e^C$.
+"The rate is proportional to the amount" means $\displaystyle \frac{dy}{dt} = ky$. Separate and integrate: $\ln y = kt + C$, so $y = e^C e^{kt}$. At $t = 0$ the amount is $y_0 = e^C$.
 
 ```{admonition} Rule 13.7.3 (Exponential growth and decay)
 The solution of $\dfrac{dy}{dt} = ky$ with $y(0) = y_0$ is $y = y_0e^{kt}$.
@@ -116,7 +116,7 @@ This explains why the exponential functions of Section 11.8 are everywhere: inte
 
 **Example 13.7.5 (Falling sales).** Without advertising, the sales $y$ of a product fall at a rate of 8% of $y$ per year. Now they are 500 thousand dollars per year. (The numbers are made up.) What are they after 5 years?
 
-*Solution.* $\frac{dy}{dt} = -0.08y$, so $y = 500e^{-0.08t}$. After 5 years: $500e^{-0.4} \approx 335.2$ thousand dollars per year.
+*Solution.* $\displaystyle \frac{dy}{dt} = -0.08y$, so $y = 500e^{-0.08t}$. After 5 years: $500e^{-0.4} \approx 335.2$ thousand dollars per year.
 
 ## 13.7.4 Growth with a limit
 
@@ -126,7 +126,7 @@ Many things cannot grow forever. A market has only so many customers, and a new 
 The solution of $\dfrac{dy}{dt} = k(M - y)$ with $y(0) = y_0$ is $y = M - (M - y_0)e^{-kt}$.
 ```
 
-*Why:* separate to get $\frac{1}{M - y}\,dy = k\,dt$. The substitution $u = M - y$ gives $-\ln(M - y) = kt + C$, so $M - y = e^{-C}e^{-kt}$. At $t = 0$ this is $M - y_0$.
+*Why:* separate to get $\displaystyle \frac{1}{M - y}\,dy = k\,dt$. The substitution $u = M - y$ gives $-\ln(M - y) = kt + C$, so $M - y = e^{-C}e^{-kt}$. At $t = 0$ this is $M - y_0$.
 
 **Example 13.7.6 (News on campus).** A university has 8,000 students. A video ad reaches them so that the rate is proportional to the number of students who have not seen it yet. At the start, nobody has seen it. After 2 days, 3,000 students have. (The numbers are made up.) When have 6,000 students seen it?
 
@@ -136,9 +136,9 @@ The solution of $\dfrac{dy}{dt} = k(M - y)$ with $y(0) = y_0$ is $y = M - (M - y
 
 *Solution.* $M = 8000$ and $y_0 = 0$, so $y = 8000(1 - e^{-kt})$.
 
-Find $k$ from $y(2) = 3000$: $e^{-2k} = \frac58$, so $k = \frac{\ln 1.6}{2} \approx 0.235$.
+Find $k$ from $y(2) = 3000$: $\displaystyle e^{-2k} = \frac58$, so $\displaystyle k = \frac{\ln 1.6}{2} \approx 0.235$.
 
-Then $8000(1 - e^{-kt}) = 6000$ gives $e^{-kt} = \frac14$, so $t = \frac{\ln 4}{k} \approx 5.9$ days.
+Then $8000(1 - e^{-kt}) = 6000$ gives $\displaystyle e^{-kt} = \frac14$, so $\displaystyle t = \frac{\ln 4}{k} \approx 5.9$ days.
 
 **Quick Check 2.** How many students have not seen the ad after a very long time?
 
@@ -157,23 +157,23 @@ $$\frac{dB}{dt} = rB - p.$$
 The solution of $\dfrac{dB}{dt} = rB - p$ with $B(0) = B_0$ is $B = \dfrac{p}{r} - \left(\dfrac{p}{r} - B_0\right)e^{rt}$.
 ```
 
-*Check:* $\frac{dB}{dt} = -r\left(\frac{p}{r} - B_0\right)e^{rt}$, and $rB - p$ is the same.
+*Check:* $\displaystyle \frac{dB}{dt} = -r\left(\frac{p}{r} - B_0\right)e^{rt}$, and $rB - p$ is the same.
 
 **Example 13.7.7 (A car loan).** You borrow \$24,000 for a car at 6% per year, and pay \$5,400 per year. (The numbers are made up.) When is the loan paid? How much interest do you pay?
 
-*Solution.* $\frac{p}{r} = \frac{5400}{0.06} = 90{,}000$, so $B = 90{,}000 - 66{,}000e^{0.06t}$.
+*Solution.* $\displaystyle \frac{p}{r} = \frac{5400}{0.06} = 90{,}000$, so $B = 90{,}000 - 66{,}000e^{0.06t}$.
 
 $$B = 0 \quad\Rightarrow\quad e^{0.06t} = \frac{90}{66} \quad\Rightarrow\quad t = \frac{\ln(90/66)}{0.06} \approx 5.17 \text{ years}$$
 
 You pay $5400 \cdot 5.17 \approx 27{,}900$ dollars. About \$3,900 of this is interest.
 
-**What if you pay less?** The first year's interest is about $0.06 \cdot 24{,}000 = 1440$ dollars. If you pay exactly \$1,440 per year, then $\frac{dB}{dt} = 0$, and the balance never changes. If you pay less, the loan *grows*.
+**What if you pay less?** The first year's interest is about $0.06 \cdot 24{,}000 = 1440$ dollars. If you pay exactly \$1,440 per year, then $\displaystyle \frac{dB}{dt} = 0$, and the balance never changes. If you pay less, the loan *grows*.
 
-For savings, you add money instead: $\frac{dB}{dt} = rB + p$. Use the same rule with $-p$ in place of $p$.
+For savings, you add money instead: $\displaystyle \frac{dB}{dt} = rB + p$. Use the same rule with $-p$ in place of $p$.
 
 ## 13.7.6 Step-by-step calculations
 
-**Step-by-step 1 (Separate).** Solve $\frac{dy}{dx} = 3x^2y$ with $y(0) = 4$.
+**Step-by-step 1 (Separate).** Solve $\displaystyle \frac{dy}{dx} = 3x^2y$ with $y(0) = 4$.
 
 | Step | Work |
 |---|---|
@@ -183,7 +183,7 @@ For savings, you add money instead: $\frac{dB}{dt} = rB + p$. Use the same rule 
 | 4. Solve for $y$. | $y = e^{x^3 + \ln 4}$ |
 | **Result** | $y = 4e^{x^3}$ |
 
-**Step-by-step 2 (With a root).** Solve $\frac{dy}{dx} = \frac{2x + 1}{y}$ with $y(0) = 3$.
+**Step-by-step 2 (With a root).** Solve $\displaystyle \frac{dy}{dx} = \frac{2x + 1}{y}$ with $y(0) = 3$.
 
 | Step | Work |
 |---|---|
@@ -392,22 +392,22 @@ plt.show()
 
 ### Quick Check
 
-1. Which one is a differential equation? (a) $y = 3x$ (b) $\frac{dy}{dx} = 3y$
+1. Which one is a differential equation? (a) $y = 3x$ (b) $\displaystyle \frac{dy}{dx} = 3y$
 2. What do you need to find the constant $C$?
-3. Is $y = e^{3x}$ a solution of $\frac{dy}{dx} = 3y$?
+3. Is $y = e^{3x}$ a solution of $\displaystyle \frac{dy}{dx} = 3y$?
 
 ### Basic Practice
 
 Solve the differential equation with the initial condition.
 
-4. $\frac{dy}{dx} = 4x - 3$, $y(0) = 2$
-5. $\frac{dy}{dx} = e^{2x}$, $y(0) = 1$
-6. $\frac{dy}{dx} = 5y$, $y(0) = 2$
-7. $\frac{dy}{dx} = \frac{x}{y}$, $y(0) = 4$
-8. $\frac{dy}{dx} = xy^2$, $y(0) = 1$
-9. $\frac{dy}{dx} = \frac{y}{x}$ for $x > 0$, $y(1) = 3$
-10. $\frac{dy}{dx} = 2(10 - y)$, $y(0) = 4$
-11. Find the general solution of $\frac{dy}{dx} = e^{-y}$.
+4. $\displaystyle \frac{dy}{dx} = 4x - 3$, $y(0) = 2$
+5. $\displaystyle \frac{dy}{dx} = e^{2x}$, $y(0) = 1$
+6. $\displaystyle \frac{dy}{dx} = 5y$, $y(0) = 2$
+7. $\displaystyle \frac{dy}{dx} = \frac{x}{y}$, $y(0) = 4$
+8. $\displaystyle \frac{dy}{dx} = xy^2$, $y(0) = 1$
+9. $\displaystyle \frac{dy}{dx} = \frac{y}{x}$ for $x > 0$, $y(1) = 3$
+10. $\displaystyle \frac{dy}{dx} = 2(10 - y)$, $y(0) = 4$
+11. Find the general solution of $\displaystyle \frac{dy}{dx} = e^{-y}$.
 
 ### Applications
 
@@ -420,20 +420,20 @@ Solve the differential equation with the initial condition.
 
 ### Conceptual Understanding
 
-16. In $\frac{dy}{dt} = k(M - y)$, why does the growth get slower and slower?
-17. A student solves $\frac{dy}{dx} = y$ like this: "$\ln y = x$, so $y = e^x + C$." Put this into the equation. What do you find?
-18. What happens to a loan if the payments are smaller than the interest? Use $\frac{dB}{dt} = rB - p$.
+16. In $\displaystyle \frac{dy}{dt} = k(M - y)$, why does the growth get slower and slower?
+17. A student solves $\displaystyle \frac{dy}{dx} = y$ like this: "$\ln y = x$, so $y = e^x + C$." Put this into the equation. What do you find?
+18. What happens to a loan if the payments are smaller than the interest? Use $\displaystyle \frac{dB}{dt} = rB - p$.
 
 ### Explore with tables and graphs
 
-19. **Table.** You can also follow a differential equation in small steps: new value = old value + rate · step. Do this for $\frac{dy}{dt} = 0.5y$ with $y(0) = 100$ and steps of 1. Compare with the exact solution $100e^{0.5t}$.
+19. **Table.** You can also follow a differential equation in small steps: new value = old value + rate · step. Do this for $\displaystyle \frac{dy}{dt} = 0.5y$ with $y(0) = 100$ and steps of 1. Compare with the exact solution $100e^{0.5t}$.
 
     | $t$ | 0 | 1 | 2 |
     |---|---|---|---|
     | Steps | 100 | ? | ? |
     | Exact | 100 | 164.9 | 271.8 |
 
-20. **Graph.** The graph shows a solution of $\frac{dy}{dt} = k(M - y)$. Read $M$ and $y_0$ from the graph. Use the marked point to find $k$.
+20. **Graph.** The graph shows a solution of $\displaystyle \frac{dy}{dt} = k(M - y)$. Read $M$ and $y_0$ from the graph. Use the marked point to find $k$.
 
     ![A curve that starts at 10 and gets closer to the dashed line at 50. The point (3.5, 30) is marked](figures/fig_13_18_read.png)
 
@@ -443,7 +443,7 @@ Solve the differential equation with the initial condition.
 
 ### Challenge
 
-22. Show that $y = \dfrac{100}{1 + 9e^{-0.5t}}$ solves $\frac{dy}{dt} = 0.005y(100 - y)$. What is $y(0)$? What happens for large $t$?
+22. Show that $y = \dfrac{100}{1 + 9e^{-0.5t}}$ solves $\displaystyle \frac{dy}{dt} = 0.005y(100 - y)$. What is $y(0)$? What happens for large $t$?
 23. You want to pay back \$200,000 at 5% in exactly 15 years. How much must you pay per year? How much interest do you pay in total?
 
 ### Solutions
@@ -454,20 +454,20 @@ Solve the differential equation with the initial condition.
 
 **2.** An initial condition: one point of the solution.
 
-**3.** Yes: $\frac{dy}{dx} = 3e^{3x} = 3y$.
+**3.** Yes: $\displaystyle \frac{dy}{dx} = 3e^{3x} = 3y$.
 ```
 
 ```{admonition} Solutions to Basic Practice (4 to 11)
 :class: dropdown
 **4.** $y = 2x^2 - 3x + 2$
 
-**5.** $y = \frac12e^{2x} + C$ and $1 = \frac12 + C$: $y = \frac12e^{2x} + \frac12$
+**5.** $\displaystyle y = \frac12e^{2x} + C$ and $\displaystyle 1 = \frac12 + C$: $\displaystyle y = \frac12e^{2x} + \frac12$
 
 **6.** $y = 2e^{5x}$
 
-**7.** $\frac{y^2}{2} = \frac{x^2}{2} + 8$: $y = \sqrt{x^2 + 16}$
+**7.** $\displaystyle \frac{y^2}{2} = \frac{x^2}{2} + 8$: $y = \sqrt{x^2 + 16}$
 
-**8.** $-\frac1y = \frac{x^2}{2} - 1$: $y = \dfrac{2}{2 - x^2}$
+**8.** $\displaystyle -\frac1y = \frac{x^2}{2} - 1$: $y = \dfrac{2}{2 - x^2}$
 
 **9.** $\ln y = \ln x + \ln 3$: $y = 3x$
 
@@ -478,43 +478,43 @@ Solve the differential equation with the initial condition.
 
 ```{admonition} Solutions to Applications (12 to 15)
 :class: dropdown
-**12.** $\frac{dy}{dt} = 0.02y$, so $y = 50{,}000e^{0.02t}$. It has doubled when $e^{0.02t} = 2$, so $t = \frac{\ln 2}{0.02} \approx 34.7$ years.
+**12.** $\displaystyle \frac{dy}{dt} = 0.02y$, so $y = 50{,}000e^{0.02t}$. It has doubled when $e^{0.02t} = 2$, so $\displaystyle t = \frac{\ln 2}{0.02} \approx 34.7$ years.
 
 **13.** $y = 40 - 30e^{-0.1t}$. After 10 days: $40 - 30e^{-1} \approx 29.0$ parts per day.
 
-**14.** $\frac{dB}{dt} = 0.05B + 2000$, so $B = -40{,}000 + 50{,}000e^{0.05t}$. After 10 years: $-40{,}000 + 50{,}000e^{0.5} \approx 42{,}436$ dollars.
+**14.** $\displaystyle \frac{dB}{dt} = 0.05B + 2000$, so $B = -40{,}000 + 50{,}000e^{0.05t}$. After 10 years: $-40{,}000 + 50{,}000e^{0.5} \approx 42{,}436$ dollars.
 
-**15.** $\frac{p}{r} = 25{,}000$, so $B = 25{,}000 - 13{,}000e^{0.08t}$. $B = 0$ for $t = \frac{\ln(25/13)}{0.08} \approx 8.17$ years.
+**15.** $\displaystyle \frac{p}{r} = 25{,}000$, so $B = 25{,}000 - 13{,}000e^{0.08t}$. $B = 0$ for $\displaystyle t = \frac{\ln(25/13)}{0.08} \approx 8.17$ years.
 ```
 
 ```{admonition} Solutions to Conceptual Understanding (16 to 18)
 :class: dropdown
 **16.** The closer $y$ is to $M$, the smaller is $M - y$. The rate is proportional to this difference, so it goes to 0.
 
-**17.** The left side is $\frac{dy}{dx} = e^x$, but the right side is $y = e^x + C$. They are equal only for $C = 0$. The constant belongs to the integration: $\ln y = x + C$, so $y = e^C e^x$.
+**17.** The left side is $\displaystyle \frac{dy}{dx} = e^x$, but the right side is $y = e^x + C$. They are equal only for $C = 0$. The constant belongs to the integration: $\ln y = x + C$, so $y = e^C e^x$.
 
-**18.** If $p < rB$, then $\frac{dB}{dt}$ is positive. The loan grows, although you pay every month.
+**18.** If $p < rB$, then $\displaystyle \frac{dB}{dt}$ is positive. The loan grows, although you pay every month.
 ```
 
 ```{admonition} Solutions to Explore with tables and graphs (19 to 21)
 :class: dropdown
 **19.** $100 + 0.5(100) = 150$, and $150 + 0.5(150) = 225$. The steps are too low, because the rate grows during each step. Smaller steps give a better result.
 
-**20.** $M = 50$ and $y_0 = 10$, so $y = 50 - 40e^{-kt}$. From $30 = 50 - 40e^{-3.5k}$ you get $e^{-3.5k} = \frac12$, so $k = \frac{\ln 2}{3.5} \approx 0.198$.
+**20.** $M = 50$ and $y_0 = 10$, so $y = 50 - 40e^{-kt}$. From $30 = 50 - 40e^{-3.5k}$ you get $\displaystyle e^{-3.5k} = \frac12$, so $\displaystyle k = \frac{\ln 2}{3.5} \approx 0.198$.
 
 **21.** $p = \dfrac{0.0311(300{,}000)}{1 - e^{-0.933}} \approx 15{,}380$ dollars per year, or about \$1,282 per month.
 ```
 
 ```{admonition} Solutions to Challenge (22 and 23)
 :class: dropdown
-**22.** Let $E = 9e^{-0.5t}$. Then $\frac{dy}{dt} = \frac{50E}{(1 + E)^2}$. Also $100 - y = \frac{100E}{1 + E}$, so $0.005y(100 - y) = 0.005 \cdot \frac{100}{1 + E}\cdot\frac{100E}{1 + E} = \frac{50E}{(1 + E)^2}$. They are equal. $y(0) = 10$. For large $t$, $E$ goes to 0, and $y$ goes to 100. This is called *logistic growth*.
+**22.** Let $E = 9e^{-0.5t}$. Then $\displaystyle \frac{dy}{dt} = \frac{50E}{(1 + E)^2}$. Also $\displaystyle 100 - y = \frac{100E}{1 + E}$, so $\displaystyle 0.005y(100 - y) = 0.005 \cdot \frac{100}{1 + E}\cdot\frac{100E}{1 + E} = \frac{50E}{(1 + E)^2}$. They are equal. $y(0) = 10$. For large $t$, $E$ goes to 0, and $y$ goes to 100. This is called *logistic growth*.
 
 **23.** $p = \dfrac{0.05(200{,}000)}{1 - e^{-0.75}} \approx 18{,}953$ dollars per year. In 15 years this is about \$284,300, so about \$84,300 is interest.
 ```
 
 ## 13.7.10 Summary
 
-A **differential equation** is an equation for an unknown function and its rate. Its general solution has a constant $C$, and an **initial condition** fixes $C$. If the right side is a product or a quotient, **separate the variables** and integrate both sides. If the rate is proportional to the amount, the solution is $y_0e^{kt}$. If it is proportional to what is still missing, the solution is $M - (M - y_0)e^{-kt}$. For a loan with steady payments, $\frac{dB}{dt} = rB - p$. Always check your solution in the equation.
+A **differential equation** is an equation for an unknown function and its rate. Its general solution has a constant $C$, and an **initial condition** fixes $C$. If the right side is a product or a quotient, **separate the variables** and integrate both sides. If the rate is proportional to the amount, the solution is $y_0e^{kt}$. If it is proportional to what is still missing, the solution is $M - (M - y_0)e^{-kt}$. For a loan with steady payments, $\displaystyle \frac{dB}{dt} = rB - p$. Always check your solution in the equation.
 
 ```{admonition} Say it out loud
 :class: note

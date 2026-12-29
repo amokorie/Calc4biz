@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
@@ -556,7 +556,7 @@
 <p>There are several ways to write a derivative. All of these mean the same for <span class="math notranslate nohighlight">\(y = f(x)\)</span>:</p>
 <div class="math notranslate nohighlight">
 \[f'(x), \qquad y', \qquad \frac{dy}{dx}, \qquad \frac{d}{dx}\,f(x).\]</div>
-<p>The notation <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span> reminds us of “change in <span class="math notranslate nohighlight">\(y\)</span> over change in <span class="math notranslate nohighlight">\(x\)</span>.” It also shows the units: units of <span class="math notranslate nohighlight">\(y\)</span> per unit of <span class="math notranslate nohighlight">\(x\)</span>. It is one symbol, and not a fraction.</p>
+<p>The notation <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx}\)</span> reminds us of “change in <span class="math notranslate nohighlight">\(y\)</span> over change in <span class="math notranslate nohighlight">\(x\)</span>.” It also shows the units: units of <span class="math notranslate nohighlight">\(y\)</span> per unit of <span class="math notranslate nohighlight">\(x\)</span>. It is one symbol, and not a fraction.</p>
 <p><strong>Example 11.4.3.</strong> Find the derivative of <span class="math notranslate nohighlight">\(f(x) = x^2\)</span>. Then find the slopes at <span class="math notranslate nohighlight">\(x = -1\)</span>, <span class="math notranslate nohighlight">\(0\)</span>, <span class="math notranslate nohighlight">\(1\)</span> and <span class="math notranslate nohighlight">\(3\)</span>.</p>
 <p><em>Solution.</em> In the limit, <span class="math notranslate nohighlight">\(x\)</span> stays fixed and only <span class="math notranslate nohighlight">\(h\)</span> moves.</p>
 <ol class="arabic simple">
@@ -603,7 +603,7 @@
 <p><strong>Quick Check 2.</strong> Find the derivative of <span class="math notranslate nohighlight">\(f(x) = 7x + 2\)</span> with the definition. Why is the answer no surprise?</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Quick Check 2</p>
-<p><span class="math notranslate nohighlight">\(f(x + h) - f(x) = 7x + 7h + 2 - 7x - 2 = 7h\)</span>, and <span class="math notranslate nohighlight">\(\frac{7h}{h} = 7\)</span>. So <span class="math notranslate nohighlight">\(f'(x) = 7\)</span>. The graph is a line with slope 7, and its slope is the same everywhere.</p>
+<p><span class="math notranslate nohighlight">\(f(x + h) - f(x) = 7x + 7h + 2 - 7x - 2 = 7h\)</span>, and <span class="math notranslate nohighlight">\(\displaystyle \frac{7h}{h} = 7\)</span>. So <span class="math notranslate nohighlight">\(f'(x) = 7\)</span>. The graph is a line with slope 7, and its slope is the same everywhere.</p>
 </div>
 </section>
 <section id="what-the-derivative-says-about-a-graph">
@@ -806,7 +806,7 @@
 <p>The calculator can estimate the derivative <em>at one point</em>. Check Step-by-step 1.</p>
 <ol class="arabic simple">
 <li><p>Press <kbd>math</kbd> and then <kbd>8</kbd> for <code class="docutils literal notranslate"><span class="pre">nDeriv(</span></code>.</p></li>
-<li><p>Fill in the template so that it reads <span class="math notranslate nohighlight">\(\frac{d}{dX}(X^2 - 3X)\big|_{X = 4}\)</span>. On an older model, type <code class="docutils literal notranslate"><span class="pre">nDeriv(X²-3X,X,4)</span></code>.</p></li>
+<li><p>Fill in the template so that it reads <span class="math notranslate nohighlight">\(\displaystyle \frac{d}{dX}(X^2 - 3X)\big|_{X = 4}\)</span>. On an older model, type <code class="docutils literal notranslate"><span class="pre">nDeriv(X²-3X,X,4)</span></code>.</p></li>
 <li><p>Press <kbd>enter</kbd>. The result is 5.</p></li>
 </ol>
 <p>To see the tangent line, graph the function in <code class="docutils literal notranslate"><span class="pre">Y1</span></code>, press <kbd>2nd</kbd> <kbd>prgm</kbd> (<strong>DRAW</strong>), choose <strong>5:Tangent(</strong>, type <code class="docutils literal notranslate"><span class="pre">4</span></code> and press <kbd>enter</kbd>.</p>
@@ -1097,22 +1097,22 @@ t = 8: the rate is -0.22 dollars per month
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
-<p><strong>4.</strong> <span class="math notranslate nohighlight">\(\frac{4h}{h} = 4\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = 4\)</span>.</p>
-<p><strong>5.</strong> <span class="math notranslate nohighlight">\(\frac{2xh + h^2 + 6h}{h} = 2x + h + 6\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = 2x + 6\)</span>.</p>
-<p><strong>6.</strong> <span class="math notranslate nohighlight">\(\frac{-4xh - 2h^2}{h} = -4x - 2h\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = -4x\)</span>.</p>
-<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\frac{4xh + 2h^2 - 3h}{h} = 4x + 2h - 3\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = 4x - 3\)</span>.</p>
-<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\dfrac{\frac{3}{x + h} - \frac3x}{h} = \dfrac{-3}{x(x + h)}\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = -\dfrac{3}{x^2}\)</span>.</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{4h}{h} = 4\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = 4\)</span>.</p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{2xh + h^2 + 6h}{h} = 2x + h + 6\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = 2x + 6\)</span>.</p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{-4xh - 2h^2}{h} = -4x - 2h\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = -4x\)</span>.</p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{4xh + 2h^2 - 3h}{h} = 4x + 2h - 3\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = 4x - 3\)</span>.</p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\displaystyle \dfrac{\frac{3}{x + h} - \frac3x}{h} = \dfrac{-3}{x(x + h)}\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = -\dfrac{3}{x^2}\)</span>.</p>
 <p><strong>9.</strong> <span class="math notranslate nohighlight">\(f(3) = 9\)</span> and <span class="math notranslate nohighlight">\(f'(3) = 6\)</span>: <span class="math notranslate nohighlight">\(y = 9 + 6(x - 3) = 6x - 9\)</span>.</p>
 <p><strong>10.</strong> <span class="math notranslate nohighlight">\(f(-1) = -5\)</span> and <span class="math notranslate nohighlight">\(f'(-1) = 4\)</span>: <span class="math notranslate nohighlight">\(y = -5 + 4(x + 1) = 4x - 1\)</span>.</p>
-<p><strong>11.</strong> <span class="math notranslate nohighlight">\(f(2) = \frac12\)</span> and <span class="math notranslate nohighlight">\(f'(2) = -\frac14\)</span>: <span class="math notranslate nohighlight">\(y = \frac12 - \frac14(x - 2) = -\frac14 x + 1\)</span>.</p>
-<p><strong>12.</strong> <span class="math notranslate nohighlight">\(f(9) = 3\)</span> and <span class="math notranslate nohighlight">\(f'(9) = \frac16\)</span>: <span class="math notranslate nohighlight">\(y = 3 + \frac16(x - 9) = \frac16 x + \frac32\)</span>.</p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(\displaystyle f(2) = \frac12\)</span> and <span class="math notranslate nohighlight">\(\displaystyle f'(2) = -\frac14\)</span>: <span class="math notranslate nohighlight">\(\displaystyle y = \frac12 - \frac14(x - 2) = -\frac14 x + 1\)</span>.</p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(f(9) = 3\)</span> and <span class="math notranslate nohighlight">\(\displaystyle f'(9) = \frac16\)</span>: <span class="math notranslate nohighlight">\(\displaystyle y = 3 + \frac16(x - 9) = \frac16 x + \frac32\)</span>.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Applications (13 to 16)</p>
-<p><strong>13.</strong> <span class="math notranslate nohighlight">\(\frac{80h - 0.4xh - 0.2h^2}{h} = 80 - 0.4x - 0.2h\)</span>, so <span class="math notranslate nohighlight">\(R'(x) = 80 - 0.4x\)</span>. <span class="math notranslate nohighlight">\(R'(50) = 60\)</span> dollars per lamp. At 50 lamps, one more lamp adds about $60 to the revenue.</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{80h - 0.4xh - 0.2h^2}{h} = 80 - 0.4x - 0.2h\)</span>, so <span class="math notranslate nohighlight">\(R'(x) = 80 - 0.4x\)</span>. <span class="math notranslate nohighlight">\(R'(50) = 60\)</span> dollars per lamp. At 50 lamps, one more lamp adds about $60 to the revenue.</p>
 <p><strong>14.</strong> <span class="math notranslate nohighlight">\(C(305) \approx 1450 + 3.20(5) = 1466\)</span> dollars.</p>
 <p><strong>15.</strong> After 10 minutes the tea is at 140 degrees. At that moment it is cooling by 2.5 degrees per minute. <span class="math notranslate nohighlight">\(T(12) \approx 140 - 2.5(2) = 135\)</span> degrees.</p>
-<p><strong>16.</strong> <span class="math notranslate nohighlight">\(\frac{6th + 3h^2 + 40h}{h} = 6t + 3h + 40\)</span>, so <span class="math notranslate nohighlight">\(D'(t) = 6t + 40\)</span>. At <span class="math notranslate nohighlight">\(t = 10\)</span>: 100 downloads per day.</p>
+<p><strong>16.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{6th + 3h^2 + 40h}{h} = 6t + 3h + 40\)</span>, so <span class="math notranslate nohighlight">\(D'(t) = 6t + 40\)</span>. At <span class="math notranslate nohighlight">\(t = 10\)</span>: 100 downloads per day.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
@@ -1123,7 +1123,7 @@ t = 8: the rate is -0.22 dollars per month
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
 <p><strong>20.</strong> Positive for <span class="math notranslate nohighlight">\(x &lt; 3\)</span> and negative for <span class="math notranslate nohighlight">\(x &gt; 3\)</span>. <span class="math notranslate nohighlight">\(f'(2)\)</span> is smaller than <span class="math notranslate nohighlight">\(f'(1)\)</span>, because the graph becomes flatter near the top.</p>
-<p><strong>21.</strong> The values are 0.2485, 0.2498 and 0.2500. <span class="math notranslate nohighlight">\(f'(4) = \frac{1}{2\sqrt4} = 0.25\)</span>.</p>
+<p><strong>21.</strong> The values are 0.2485, 0.2498 and 0.2500. <span class="math notranslate nohighlight">\(\displaystyle f'(4) = \frac{1}{2\sqrt4} = 0.25\)</span>.</p>
 <p><strong>22.</strong> <span class="math notranslate nohighlight">\(G'(0) = 0.42\)</span>: in January the price was rising by about 42 cents per month. <span class="math notranslate nohighlight">\(G'(10) = -0.38\)</span>: in November it was falling by about 38 cents per month.</p>
 <p><strong>23.</strong> Answers vary. The graph falls to the point <span class="math notranslate nohighlight">\((2, 1)\)</span>, is flat there, and then rises.</p>
 </div>
@@ -1136,7 +1136,7 @@ t = 8: the rate is -0.22 dollars per month
 </section>
 <section id="summary">
 <h2>11.4.11 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>The <strong>tangent line</strong> at a point is the limit of secant lines. Its slope is the <strong>derivative</strong> <span class="math notranslate nohighlight">\(f'(a)\)</span>, which is also the instantaneous rate of change. With <span class="math notranslate nohighlight">\(x\)</span> in place of <span class="math notranslate nohighlight">\(a\)</span>, the derivative <span class="math notranslate nohighlight">\(f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}\)</span> is a new function that gives the slope at every point. We also write it as <span class="math notranslate nohighlight">\(\frac{dy}{dx}\)</span>. A positive derivative means a rising graph, a negative one means a falling graph, and zero means a horizontal tangent line. There is no derivative at a corner, a jump, a hole or a vertical tangent. The tangent line <span class="math notranslate nohighlight">\(y = f(a) + f'(a)(x - a)\)</span> also gives good estimates near <span class="math notranslate nohighlight">\(a\)</span>.</p>
+<p>The <strong>tangent line</strong> at a point is the limit of secant lines. Its slope is the <strong>derivative</strong> <span class="math notranslate nohighlight">\(f'(a)\)</span>, which is also the instantaneous rate of change. With <span class="math notranslate nohighlight">\(x\)</span> in place of <span class="math notranslate nohighlight">\(a\)</span>, the derivative <span class="math notranslate nohighlight">\(\displaystyle f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}\)</span> is a new function that gives the slope at every point. We also write it as <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx}\)</span>. A positive derivative means a rising graph, a negative one means a falling graph, and zero means a horizontal tangent line. There is no derivative at a corner, a jump, a hole or a vertical tangent. The tangent line <span class="math notranslate nohighlight">\(y = f(a) + f'(a)(x - a)\)</span> also gives good estimates near <span class="math notranslate nohighlight">\(a\)</span>.</p>
 <div class="note admonition">
 <p class="admonition-title">Say it out loud</p>
 <p>Prepare a 60-second explanation for the owner of a delivery company: <em>The price of fuel is high, but its derivative is negative. Is that good news?</em> Use the words <strong>price</strong>, <strong>rate</strong> and <strong>per month</strong>.</p>

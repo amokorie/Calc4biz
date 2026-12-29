@@ -584,7 +584,7 @@ Use the Second-Derivative Test to find the local extrema.
 
 **21.** At $x = 6$. $S'(4) = 48$ and $S'(9) = 40.5$, so the slope is larger at 4.
 
-**22.** $\frac{101.8 \cdot 0.279}{4} \approx 7.10$ subscriptions per 100 people, per year. From 2002 to 2006 the average rate was $\frac{76.9 - 49.4}{4} \approx 6.88$, a little less.
+**22.** $\displaystyle \frac{101.8 \cdot 0.279}{4} \approx 7.10$ subscriptions per 100 people, per year. From 2002 to 2006 the average rate was $\displaystyle \frac{76.9 - 49.4}{4} \approx 6.88$, a little less.
 
 **23.** Answers vary. One example is $y = \ln x$.
 ```

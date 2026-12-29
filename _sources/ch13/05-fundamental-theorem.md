@@ -87,7 +87,7 @@ In Section 13.4.3, you needed 1,000 rectangles to come close to this number.
 
 ```{admonition} Common Mistakes
 :class: warning
-**Thinking that the value at 0 is always 0.** In (b), $e^0 = 1$, so the bottom limit gives $\frac13$. Always put it in.
+**Thinking that the value at 0 is always 0.** In (b), $e^0 = 1$, so the bottom limit gives $\displaystyle \frac13$. Always put it in.
 
 **Losing a minus sign.** Write $F(a)$ in parentheses: $F(b) - \big(F(a)\big)$.
 
@@ -113,7 +113,7 @@ If you substitute, the limits must change too. The limits 0 and 2 below are valu
 
 **Example 13.5.3.** Find $\displaystyle\int_0^2 x(x^2 + 1)^3\,dx$.
 
-*Solution.* Let $u = x^2 + 1$. Then $du = 2x\,dx$, so $x\,dx = \frac12\,du$.
+*Solution.* Let $u = x^2 + 1$. Then $du = 2x\,dx$, so $\displaystyle x\,dx = \frac12\,du$.
 
 New limits: $x = 0$ gives $u = 1$, and $x = 2$ gives $u = 5$.
 
@@ -125,7 +125,7 @@ Both ways are right. Just do not mix them.
 
 ```{admonition} Common Mistakes
 :class: warning
-**Old limits with the new variable.** $\frac12\Big[\frac{u^4}{4}\Big]_0^2 = 2$ is wrong. The numbers 0 and 2 belong to $x$, not to $u$.
+**Old limits with the new variable.** $\displaystyle \frac12\Big[\frac{u^4}{4}\Big]_0^2 = 2$ is wrong. The numbers 0 and 2 belong to $x$, not to $u$.
 ```
 
 **Quick Check 2.** For $\displaystyle\int_1^3 (2x - 1)^5\,dx$ with $u = 2x - 1$, what are the new limits?
@@ -217,11 +217,11 @@ $\Big[6t - t^2\Big]_0^4 = 24 - 16 = 8$ degrees warmer.
 
 | Step | Work |
 |---|---|
-| 1. Choose $u$. | $u = x^2 + 1$, so $x\,dx = \frac12\,du$ |
+| 1. Choose $u$. | $u = x^2 + 1$, so $\displaystyle x\,dx = \frac12\,du$ |
 | 2. New limits. | $x = 0 \to u = 1$ and $x = 3 \to u = 10$ |
-| 3. Integral in $u$. | $\dfrac12\displaystyle\int_1^{10} \dfrac1u\,du$ |
+| 3. Integral in $u$. | $\displaystyle \dfrac12\displaystyle\int_1^{10} \dfrac1u\,du$ |
 | 4. Integrate. | $\dfrac12(\ln 10 - \ln 1)$ |
-| **Result** | $\frac12\ln 10 \approx 1.151$ |
+| **Result** | $\displaystyle \frac12\ln 10 \approx 1.151$ |
 
 **Step-by-step 4 (Area).** Find the area between $f(x) = 6x - 3x^2$ and the $x$-axis from 0 to 3.
 
@@ -346,7 +346,7 @@ area:     7.667
 
 ![Python graph of the curve. The part below the axis is red and the part above the axis is blue](figures/python/py_13_5_3.png)
 
-*Read it:* the numbers agree with Example 13.5.4: $-3$ and $\frac{23}{3} \approx 7.667$.
+*Read it:* the numbers agree with Example 13.5.4: $-3$ and $\displaystyle \frac{23}{3} \approx 7.667$.
 
 **Try it.** In Python Example 1, change the function to `12/x` and the limits to 1 and 4. Why does the result look strange?
 
@@ -472,7 +472,7 @@ Find the definite integral.
 ### Challenge
 
 24. Find the number $b > 0$ with $\displaystyle\int_0^b (2x + 1)\,dx = 12$.
-25. Let $A(x) = \displaystyle\int_1^x (t^3 + 2)\,dt$. Find a formula for $A(x)$, and show that $A'(x) = x^3 + 2$.
+25. Let $\displaystyle A(x) = \displaystyle\int_1^x (t^3 + 2)\,dt$. Find a formula for $A(x)$, and show that $A'(x) = x^3 + 2$.
 
 ### Solutions
 
@@ -493,17 +493,17 @@ Find the definite integral.
 
 **6.** $\big[12\sqrt{x}\big]_1^4 = 24 - 12 = 12$
 
-**7.** $\left[\frac{e^{2x}}{2}\right]_0^1 = \frac{e^2 - 1}{2} \approx 3.19$
+**7.** $\displaystyle \left[\frac{e^{2x}}{2}\right]_0^1 = \frac{e^2 - 1}{2} \approx 3.19$
 
 **8.** $\big[5\ln|x|\big]_1^e = 5 - 0 = 5$
 
-**9.** $\left[\frac{x^3}{3} - \frac{x^2}{2}\right]_{-1}^2 = \frac23 - \left(-\frac56\right) = \frac32$
+**9.** $\displaystyle \left[\frac{x^3}{3} - \frac{x^2}{2}\right]_{-1}^2 = \frac23 - \left(-\frac56\right) = \frac32$
 
-**10.** $u = x^2 + 1$, limits 1 and 2: $\frac12\left[\frac{u^3}{3}\right]_1^2 = \frac{8 - 1}{6} = \frac76$
+**10.** $u = x^2 + 1$, limits 1 and 2: $\displaystyle \frac12\left[\frac{u^3}{3}\right]_1^2 = \frac{8 - 1}{6} = \frac76$
 
 **11.** $u = x^3$, limits 0 and 1: $\big[e^u\big]_0^1 = e - 1 \approx 1.72$
 
-**12.** $u = 2x + 1$, limits 1 and 9: $\frac12\ln 9 = \ln 3 \approx 1.10$
+**12.** $u = 2x + 1$, limits 1 and 9: $\displaystyle \frac12\ln 9 = \ln 3 \approx 1.10$
 ```
 
 ```{admonition} Solutions to Applications (13 to 16)
@@ -519,9 +519,9 @@ Find the definite integral.
 
 ```{admonition} Solutions to Conceptual Understanding (17 to 19)
 :class: dropdown
-**17.** If $x$ grows by a small $h$, the area grows by a strip with height about $f(x)$ and width $h$. So the area grows at the rate $\frac{f(x) \cdot h}{h} = f(x)$.
+**17.** If $x$ grows by a small $h$, the area grows by a strip with height about $f(x)$ and width $h$. So the area grows at the rate $\displaystyle \frac{f(x) \cdot h}{h} = f(x)$.
 
-**18.** $\frac{1}{x^2}$ is always positive, so the result cannot be negative. The function is not continuous at $x = 0$, between the limits. So the Fundamental Theorem does not work here.
+**18.** $\displaystyle \frac{1}{x^2}$ is always positive, so the result cannot be negative. The function is not continuous at $x = 0$, between the limits. So the Fundamental Theorem does not work here.
 
 **19.** You can find only the *change* from 0 to 10. You also need the number of customers at one time, for example at $t = 0$.
 ```
@@ -530,23 +530,23 @@ Find the definite integral.
 :class: dropdown
 **20.** $4 - 2 = 2$, $\;9 - 5 = 4$ and $2 - 9 = -7$.
 
-**21.** $F(x) = \frac{x^3}{3} - 2x^2 + 3x$, with $F(0) = 0$, $F(1) = \frac43$ and $F(3) = 0$. The integral is 0. The area is $\frac43 + \frac43 = \frac83$.
+**21.** $\displaystyle F(x) = \frac{x^3}{3} - 2x^2 + 3x$, with $F(0) = 0$, $\displaystyle F(1) = \frac43$ and $F(3) = 0$. The integral is 0. The area is $\displaystyle \frac43 + \frac43 = \frac83$.
 
 **22.** These are the years from $t = 1$ to $t = 4$: $\big[371t + 64t^2\big]_1^4 = 2508 - 435 = 2073$ billion dollars. The table gives $587 + 666 + 779 = 2032$ billion, about 2% less.
 
-**23.** The area is a triangle: $A(x) = \frac12 \cdot x \cdot 2x = x^2$. Its graph is a parabola from $(0, 0)$ to $(3, 9)$, and its slope is $2x$, the height of the first graph.
+**23.** The area is a triangle: $\displaystyle A(x) = \frac12 \cdot x \cdot 2x = x^2$. Its graph is a parabola from $(0, 0)$ to $(3, 9)$, and its slope is $2x$, the height of the first graph.
 ```
 
 ```{admonition} Solutions to Challenge (24 and 25)
 :class: dropdown
 **24.** $b^2 + b = 12$, so $(b + 4)(b - 3) = 0$. Because $b > 0$, $b = 3$.
 
-**25.** $A(x) = \left[\frac{t^4}{4} + 2t\right]_1^x = \frac{x^4}{4} + 2x - \frac94$. Then $A'(x) = x^3 + 2$, the function inside the integral.
+**25.** $\displaystyle A(x) = \left[\frac{t^4}{4} + 2t\right]_1^x = \frac{x^4}{4} + 2x - \frac94$. Then $A'(x) = x^3 + 2$, the function inside the integral.
 ```
 
 ## 13.5.10 Summary
 
-The **Fundamental Theorem of Calculus** says $\int_a^b f(x)\,dx = F(b) - F(a)$, where $F$ is any antiderivative of $f$. The constant $C$ cancels. In a substitution, change the limits, or go back to $x$ first, but do not mix the two ways. The integral of a rate is the **total change**. For the *area* between a graph and the axis, split the integral at the zeros and make every part positive. The function must be continuous between the limits.
+The **Fundamental Theorem of Calculus** says $\displaystyle \int_a^b f(x)\,dx = F(b) - F(a)$, where $F$ is any antiderivative of $f$. The constant $C$ cancels. In a substitution, change the limits, or go back to $x$ first, but do not mix the two ways. The integral of a rate is the **total change**. For the *area* between a graph and the axis, split the integral at the zeros and make every part positive. The function must be continuous between the limits.
 
 ```{admonition} Say it out loud
 :class: note

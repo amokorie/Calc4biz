@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
@@ -608,7 +608,7 @@
 <p><em>Algebra you need: take out the common factor.</em> Both parts have the factor <span class="math notranslate nohighlight">\(2x(3x - 2)^3\)</span>. Take the <em>lower</em> power of <span class="math notranslate nohighlight">\((3x - 2)\)</span>.</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}\begin{aligned} f'(x) &amp;= \enclose{box}{2x(3x - 2)^3} \cdot 6x + \enclose{box}{2x(3x - 2)^3} \cdot (3x - 2) \\ &amp;= 2x(3x - 2)^3 (6x + 3x - 2) \\ &amp;= 2x(3x - 2)^3 (9x - 2) \end{aligned}\end{split}\]</div>
-<p>The product form is useful. We see at once that <span class="math notranslate nohighlight">\(f'(x) = 0\)</span> at <span class="math notranslate nohighlight">\(x = 0\)</span>, <span class="math notranslate nohighlight">\(x = \frac23\)</span> and <span class="math notranslate nohighlight">\(x = \frac29\)</span>. We will need this in Chapter 12.</p>
+<p>The product form is useful. We see at once that <span class="math notranslate nohighlight">\(f'(x) = 0\)</span> at <span class="math notranslate nohighlight">\(x = 0\)</span>, <span class="math notranslate nohighlight">\(\displaystyle x = \frac23\)</span> and <span class="math notranslate nohighlight">\(\displaystyle x = \frac29\)</span>. We will need this in Chapter 12.</p>
 <p><strong>Example 11.7.8 (Quotient inside a power).</strong> Find <span class="math notranslate nohighlight">\(f'(x)\)</span> for <span class="math notranslate nohighlight">\(f(x) = \left(\dfrac{x + 1}{x + 4}\right)^2\)</span>.</p>
 <p><em>Solution.</em> The last step is the square, so start with the chain rule. The inside needs the quotient rule: its derivative is <span class="math notranslate nohighlight">\(\dfrac{(x + 4)(1) - (x + 1)(1)}{(x + 4)^2} = \dfrac{3}{(x + 4)^2}\)</span>.</p>
 <div class="math notranslate nohighlight">
@@ -707,10 +707,10 @@
 <td><p><span class="math notranslate nohighlight">\(f(x) = (5x + 6)^{1/2}\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>2. Differentiate the outside.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac12 (5x + 6)^{-1/2}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac12 (5x + 6)^{-1/2}\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. Multiply by the derivative of the inside.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac12 (5x + 6)^{-1/2} \cdot 5\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac12 (5x + 6)^{-1/2} \cdot 5\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Write a root again.</p></td>
 <td><p><span class="math notranslate nohighlight">\(f'(x) = \dfrac{5}{2\sqrt{5x + 6}}\)</span></p></td>
@@ -904,7 +904,7 @@ Difference from Python's own answer: 0
 <p><strong>Try it.</strong> In Python Example 3, the pay rises to $400 per day. What is the last line with “True”?</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Try it</p>
-<p>7 workers. There <span class="math notranslate nohighlight">\(\frac{dR}{dn} = 540\)</span> dollars. At 8 workers it is 360 dollars, less than the pay.</p>
+<p>7 workers. There <span class="math notranslate nohighlight">\(\displaystyle \frac{dR}{dn} = 540\)</span> dollars. At 8 workers it is 360 dollars, less than the pay.</p>
 </div>
 </section>
 <section id="explore-real-data-people-and-driving">
@@ -1111,21 +1111,21 @@ V(N) = 0.0388 N^0.759
 <p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
 <p><strong>4.</strong> <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = 3(5x - 2)^2 \cdot 5 = 15(5x - 2)^2\)</span></p>
 <p><strong>5.</strong> <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = 4(x^2 + 3x)^3 (2x + 3)\)</span></p>
-<p><strong>6.</strong> <span class="math notranslate nohighlight">\(f'(x) = \frac12 (8x + 1)^{-1/2} \cdot 8 = \dfrac{4}{\sqrt{8x + 1}}\)</span></p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(\displaystyle f'(x) = \frac12 (8x + 1)^{-1/2} \cdot 8 = \dfrac{4}{\sqrt{8x + 1}}\)</span></p>
 <p><strong>7.</strong> <span class="math notranslate nohighlight">\(f(x) = 4(x^2 + 1)^{-2}\)</span>, so <span class="math notranslate nohighlight">\(f'(x) = -8(x^2 + 1)^{-3} \cdot 2x = \dfrac{-16x}{(x^2 + 1)^3}\)</span></p>
-<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\dfrac{dy}{dx} = \frac23 (x^3 + 2)^{-1/3} \cdot 3x^2 = \dfrac{2x^2}{(x^3 + 2)^{1/3}}\)</span></p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\displaystyle \dfrac{dy}{dx} = \frac23 (x^3 + 2)^{-1/3} \cdot 3x^2 = \dfrac{2x^2}{(x^3 + 2)^{1/3}}\)</span></p>
 <p><strong>9.</strong> <span class="math notranslate nohighlight">\(f'(x) = x \cdot 4(x - 5)^3 + (x - 5)^4 = (x - 5)^3 (4x + x - 5) = 5(x - 1)(x - 5)^3\)</span></p>
 <p><strong>10.</strong> Quotient rule first. The derivative of <span class="math notranslate nohighlight">\(\sqrt{x^2 + 1}\)</span> is <span class="math notranslate nohighlight">\(\dfrac{x}{\sqrt{x^2 + 1}}\)</span>.</p>
 <div class="math notranslate nohighlight">
 \[f'(x) = \frac{\sqrt{x^2 + 1} - x \cdot \frac{x}{\sqrt{x^2 + 1}}}{x^2 + 1} = \frac{(x^2 + 1) - x^2}{(x^2 + 1)\sqrt{x^2 + 1}} = \frac{1}{(x^2 + 1)^{3/2}}\]</div>
 <p><strong>11.</strong> The derivative of the inside is <span class="math notranslate nohighlight">\(\dfrac{(x + 3)(2) - 2x(1)}{(x + 3)^2} = \dfrac{6}{(x + 3)^2}\)</span>. So <span class="math notranslate nohighlight">\(f'(x) = 2 \cdot \dfrac{2x}{x + 3} \cdot \dfrac{6}{(x + 3)^2} = \dfrac{24x}{(x + 3)^3}\)</span></p>
-<p><strong>12.</strong> <span class="math notranslate nohighlight">\(f(1) = 3\)</span>. <span class="math notranslate nohighlight">\(f'(x) = \dfrac{1}{\sqrt{2x + 7}}\)</span>, so <span class="math notranslate nohighlight">\(f'(1) = \frac13\)</span>. The line is <span class="math notranslate nohighlight">\(y = 3 + \frac13(x - 1) = \frac13 x + \frac83\)</span>.</p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(f(1) = 3\)</span>. <span class="math notranslate nohighlight">\(f'(x) = \dfrac{1}{\sqrt{2x + 7}}\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle f'(1) = \frac13\)</span>. The line is <span class="math notranslate nohighlight">\(\displaystyle y = 3 + \frac13(x - 1) = \frac13 x + \frac83\)</span>.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Applications (13 to 16)</p>
 <p><strong>13.</strong> At <span class="math notranslate nohighlight">\(t = 2\)</span>, <span class="math notranslate nohighlight">\(x = 100\)</span>. <span class="math notranslate nohighlight">\(\dfrac{dC}{dx} = 12 - 0.02x = 10\)</span> dollars per box, and <span class="math notranslate nohighlight">\(\dfrac{dx}{dt} = 50\)</span> boxes per hour. The cost grows by <span class="math notranslate nohighlight">\(10 \cdot 50 = 500\)</span> dollars per hour.</p>
 <p><strong>14.</strong> With 10 workers, <span class="math notranslate nohighlight">\(x = 40\)</span>. <span class="math notranslate nohighlight">\(\dfrac{dR}{dn} = (90 - x) \cdot 4 = 50 \cdot 4 = 200\)</span>. One more worker adds about $200 of revenue per day.</p>
-<p><strong>15.</strong> <span class="math notranslate nohighlight">\(\dfrac{dq}{dp} = 2400 \cdot \left(-\frac12\right)(p + 5)^{-3/2} = \dfrac{-1200}{(p + 5)^{3/2}}\)</span>. At <span class="math notranslate nohighlight">\(p = 4\)</span>: <span class="math notranslate nohighlight">\(\dfrac{-1200}{27} \approx -44.4\)</span> pens per dollar. Times 0.10 dollars per month: the monthly sales fall by about 4.4 pens each month.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(\displaystyle \dfrac{dq}{dp} = 2400 \cdot \left(-\frac12\right)(p + 5)^{-3/2} = \dfrac{-1200}{(p + 5)^{3/2}}\)</span>. At <span class="math notranslate nohighlight">\(p = 4\)</span>: <span class="math notranslate nohighlight">\(\dfrac{-1200}{27} \approx -44.4\)</span> pens per dollar. Times 0.10 dollars per month: the monthly sales fall by about 4.4 pens each month.</p>
 <p><strong>16.</strong> <span class="math notranslate nohighlight">\(\dfrac{dA}{dt} = 2\pi r \cdot \dfrac{dr}{dt} = 2\pi (30)(2) = 120\pi \approx 377\)</span> square feet per minute.</p>
 </div>
 <div class="dropdown admonition">
@@ -1144,13 +1144,13 @@ V(N) = 0.0388 N^0.759
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Challenge (24 and 25)</p>
 <p><strong>24.</strong> The derivative of <span class="math notranslate nohighlight">\(v^{-1}\)</span> is <span class="math notranslate nohighlight">\(-v^{-2} \cdot v'\)</span>. By the product rule, the derivative of <span class="math notranslate nohighlight">\(u \cdot v^{-1}\)</span> is <span class="math notranslate nohighlight">\(u \cdot (-v^{-2} v') + v^{-1} u' = \dfrac{-u v'}{v^2} + \dfrac{u'}{v} = \dfrac{v u' - u v'}{v^2}\)</span>.</p>
-<p><strong>25.</strong> <span class="math notranslate nohighlight">\(f'(x) = \frac12 \left(1 + (2x + 1)^3\right)^{-1/2} \cdot 3(2x + 1)^2 \cdot 2 = \dfrac{3(2x + 1)^2}{\sqrt{1 + (2x + 1)^3}}\)</span>.</p>
+<p><strong>25.</strong> <span class="math notranslate nohighlight">\(\displaystyle f'(x) = \frac12 \left(1 + (2x + 1)^3\right)^{-1/2} \cdot 3(2x + 1)^2 \cdot 2 = \dfrac{3(2x + 1)^2}{\sqrt{1 + (2x + 1)^3}}\)</span>.</p>
 </div>
 </section>
 </section>
 <section id="summary">
 <h2>11.7.11 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>A <strong>composite function</strong> <span class="math notranslate nohighlight">\(f(g(x))\)</span> has an inside and an outside. The <strong>chain rule</strong> says <span class="math notranslate nohighlight">\(\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}\)</span>: the derivative of the outside, with the inside unchanged, times the derivative of the inside. For powers it becomes the <strong>generalized power rule</strong>, <span class="math notranslate nohighlight">\(n\,(g(x))^{n - 1} \cdot g'(x)\)</span>. If the last step of a function is a multiplication or a division, start with the product or the quotient rule. In business, rates in a chain multiply, and the units show it. The <strong>marginal revenue product</strong> <span class="math notranslate nohighlight">\(\frac{dR}{dn}\)</span> is the revenue from one more worker.</p>
+<p>A <strong>composite function</strong> <span class="math notranslate nohighlight">\(f(g(x))\)</span> has an inside and an outside. The <strong>chain rule</strong> says <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}\)</span>: the derivative of the outside, with the inside unchanged, times the derivative of the inside. For powers it becomes the <strong>generalized power rule</strong>, <span class="math notranslate nohighlight">\(n\,(g(x))^{n - 1} \cdot g'(x)\)</span>. If the last step of a function is a multiplication or a division, start with the product or the quotient rule. In business, rates in a chain multiply, and the units show it. The <strong>marginal revenue product</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{dR}{dn}\)</span> is the revenue from one more worker.</p>
 <div class="note admonition">
 <p class="admonition-title">Say it out loud</p>
 <p>Prepare a 60-second explanation for the city council: <em>How can we find the growth of pollution if we only know the growth of the population?</em> Use the words <strong>chain</strong>, <strong>rate</strong> and <strong>multiply</strong>.</p>

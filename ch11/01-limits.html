@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
@@ -410,7 +410,7 @@
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#read-a-limit-from-a-graph">11.1.2 Read a limit from a graph</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#properties-of-limits">11.1.3 Properties of limits</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#algebra-you-need-factoring">11.1.4 Algebra you need: factoring</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-substitution-gives-frac-0-0">11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-substitution-gives-displaystyle-frac-0-0">11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-a-limit-does-not-exist">11.1.6 When a limit does not exist</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-limit-in-business-the-cost-of-a-few-more-items">11.1.7 A limit in business: the cost of a few more items</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">11.1.8 Step-by-step calculations</a><ul class="nav section-nav flex-column">
@@ -459,7 +459,7 @@
 <li><p>11.1.2 Read a limit from a graph</p></li>
 <li><p>11.1.3 Properties of limits</p></li>
 <li><p>11.1.4 Algebra you need: factoring</p></li>
-<li><p>11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span></p></li>
+<li><p>11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span></p></li>
 <li><p>11.1.6 When a limit does not exist</p></li>
 <li><p>11.1.7 A limit in business: the cost of a few more items</p></li>
 <li><p>11.1.8 Step-by-step calculations</p></li>
@@ -474,13 +474,13 @@
 <ul class="simple">
 <li><p>that a limit describes the values of a function <em>near</em> a point, not <em>at</em> the point;</p></li>
 <li><p>why a limit can exist where the function has no value;</p></li>
-<li><p>what <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span> tells you, and what it does not tell you.</p></li>
+<li><p>what <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span> tells you, and what it does not tell you.</p></li>
 </ul>
 <p><strong>You will be able to:</strong></p>
 <ul class="simple">
 <li><p>estimate a limit from a table or a graph;</p></li>
 <li><p>find limits of polynomial and rational functions with algebra;</p></li>
-<li><p>find a limit by factoring when substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span>;</p></li>
+<li><p>find a limit by factoring when substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span>;</p></li>
 <li><p>decide when a limit does not exist, and say why;</p></li>
 <li><p>run a short Python program and read its table, graph or limit.</p></li>
 </ul>
@@ -532,7 +532,7 @@
 </div>
 <p>The words “with <span class="math notranslate nohighlight">\(x \neq a\)</span>” matter. The limit does not use the value <span class="math notranslate nohighlight">\(f(a)\)</span>. That value may be equal to <span class="math notranslate nohighlight">\(L\)</span>, it may be a different number, or it may not exist.</p>
 <p><strong>Example 11.1.2 (A limit we can only estimate, for now).</strong> Estimate <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 0} \frac{2^x - 1}{x}\)</span> to three decimal places.</p>
-<p><em>Solution.</em> Substituting <span class="math notranslate nohighlight">\(x = 0\)</span> gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span>, and there is nothing to factor. Use a table.</p>
+<p><em>Solution.</em> Substituting <span class="math notranslate nohighlight">\(x = 0\)</span> gives <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span>, and there is nothing to factor. Use a table.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
@@ -669,12 +669,12 @@
 <p>(b) <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} \sqrt{5x + 16} = \lim_{x \to 4} (5x + 16)^{1/2}\)</span></p>
 <div class="math notranslate nohighlight">
 \[= (5 \cdot 4 + 16)^{1/2} = 36^{1/2} = 6.\]</div>
-<p>Part (b) uses the power property, because a square root is the power <span class="math notranslate nohighlight">\(\frac12\)</span>.</p>
+<p>Part (b) uses the power property, because a square root is the power <span class="math notranslate nohighlight">\(\displaystyle \frac12\)</span>.</p>
 <p><strong>Quick Check 2.</strong> Find (a) <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -1} (x^2 - 6x)\)</span> and (b) <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 5} \frac{x + 1}{x - 2}\)</span>.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Quick Check 2</p>
 <p>(a) <span class="math notranslate nohighlight">\((-1)^2 - 6(-1) = 1 + 6 = 7\)</span>.</p>
-<p>(b) <span class="math notranslate nohighlight">\(\frac{5 + 1}{5 - 2} = \frac{6}{3} = 2\)</span>.</p>
+<p>(b) <span class="math notranslate nohighlight">\(\displaystyle \frac{5 + 1}{5 - 2} = \frac{6}{3} = 2\)</span>.</p>
 </div>
 </section>
 <section id="algebra-you-need-factoring">
@@ -710,31 +710,31 @@
 <p><strong>A useful shortcut.</strong> If a polynomial is 0 at <span class="math notranslate nohighlight">\(x = a\)</span>, then <span class="math notranslate nohighlight">\((x - a)\)</span> is one of its factors. For example, <span class="math notranslate nohighlight">\(x^2 - 3x - 10\)</span> is 0 at <span class="math notranslate nohighlight">\(x = 5\)</span>, so <span class="math notranslate nohighlight">\((x - 5)\)</span> must be a factor.</p>
 <div class="warning admonition">
 <p class="admonition-title">Common Mistakes</p>
-<p><strong>Canceling terms.</strong> You may cancel <em>factors</em>, which are multiplied. You may not cancel <em>terms</em>, which are added. In <span class="math notranslate nohighlight">\(\frac{x^2 + 3}{x + 3}\)</span> nothing cancels.</p>
+<p><strong>Canceling terms.</strong> You may cancel <em>factors</em>, which are multiplied. You may not cancel <em>terms</em>, which are added. In <span class="math notranslate nohighlight">\(\displaystyle \frac{x^2 + 3}{x + 3}\)</span> nothing cancels.</p>
 </div>
 </section>
-<section id="when-substitution-gives-frac-0-0">
-<h2>11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span><a class="headerlink" href="#when-substitution-gives-frac-0-0" title="Link to this heading">#</a></h2>
-<p>If substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span>, the limit is not decided yet. The numerator and the denominator are both 0 at <span class="math notranslate nohighlight">\(a\)</span>, so <span class="math notranslate nohighlight">\((x - a)\)</span> is a factor of both. Cancel it. This is allowed because in a limit <span class="math notranslate nohighlight">\(x \neq a\)</span>, so <span class="math notranslate nohighlight">\(x - a\)</span> is not 0.</p>
+<section id="when-substitution-gives-displaystyle-frac-0-0">
+<h2>11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span><a class="headerlink" href="#when-substitution-gives-displaystyle-frac-0-0" title="Link to this heading">#</a></h2>
+<p>If substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span>, the limit is not decided yet. The numerator and the denominator are both 0 at <span class="math notranslate nohighlight">\(a\)</span>, so <span class="math notranslate nohighlight">\((x - a)\)</span> is a factor of both. Cancel it. This is allowed because in a limit <span class="math notranslate nohighlight">\(x \neq a\)</span>, so <span class="math notranslate nohighlight">\(x - a\)</span> is not 0.</p>
 <p>In these notes, the common factor is always in a box.</p>
 <p><strong>Example 11.1.6.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 5} \frac{x^2 - 25}{x^2 - 3x - 10}\)</span>.</p>
-<p><em>Solution.</em> Substitution gives <span class="math notranslate nohighlight">\(\frac{25 - 25}{25 - 15 - 10} = \frac{0}{0}\)</span>. Factor, cancel and substitute again:</p>
+<p><em>Solution.</em> Substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac{25 - 25}{25 - 15 - 10} = \frac{0}{0}\)</span>. Factor, cancel and substitute again:</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}\begin{aligned} \lim_{x \to 5} \frac{x^2 - 25}{x^2 - 3x - 10} &amp;= \lim_{x \to 5} \frac{\enclose{box}{(x - 5)}(x + 5)}{\enclose{box}{(x - 5)}(x + 2)} &amp;&amp; \text{factor} \\[4pt] &amp;= \lim_{x \to 5} \frac{x + 5}{x + 2} &amp;&amp; \text{cancel the common factor} \\[4pt] &amp;= \frac{5 + 5}{5 + 2} = \frac{10}{7}. &amp;&amp; \text{substitute} \end{aligned}\end{split}\]</div>
 <p><strong>Example 11.1.7.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to -2} \frac{x^2 + 2x}{x^2 - 4}\)</span>.</p>
-<p><em>Solution.</em> Substitution gives <span class="math notranslate nohighlight">\(\frac{4 - 4}{4 - 4} = \frac{0}{0}\)</span>. Since <span class="math notranslate nohighlight">\(a = -2\)</span>, the common factor is <span class="math notranslate nohighlight">\(x - (-2) = x + 2\)</span>:</p>
+<p><em>Solution.</em> Substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac{4 - 4}{4 - 4} = \frac{0}{0}\)</span>. Since <span class="math notranslate nohighlight">\(a = -2\)</span>, the common factor is <span class="math notranslate nohighlight">\(x - (-2) = x + 2\)</span>:</p>
 <div class="math notranslate nohighlight">
 \[\lim_{x \to -2} \frac{x\,\enclose{box}{(x + 2)}}{(x - 2)\,\enclose{box}{(x + 2)}} = \lim_{x \to -2} \frac{x}{x - 2} = \frac{-2}{-4} = \frac12.\]</div>
 <div class="warning admonition">
 <p class="admonition-title">Common Mistakes</p>
-<p><strong>Saying <span class="math notranslate nohighlight">\(\frac{0}{0} = 0\)</span> or <span class="math notranslate nohighlight">\(\frac{0}{0} = 1\)</span>.</strong> The symbol <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span> is not a number. In Example 11.1.6 it led to <span class="math notranslate nohighlight">\(\frac{10}{7}\)</span>, and in Example 11.1.7 it led to <span class="math notranslate nohighlight">\(\frac12\)</span>.</p>
-<p><strong>Saying <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span> means “does not exist.”</strong> It means “not decided yet.” Do more algebra.</p>
-<p><strong>Dropping the limit sign too early.</strong> Write <span class="math notranslate nohighlight">\(\lim\)</span> on every line until you substitute.</p>
+<p><strong>Saying <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0} = 0\)</span> or <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0} = 1\)</span>.</strong> The symbol <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span> is not a number. In Example 11.1.6 it led to <span class="math notranslate nohighlight">\(\displaystyle \frac{10}{7}\)</span>, and in Example 11.1.7 it led to <span class="math notranslate nohighlight">\(\displaystyle \frac12\)</span>.</p>
+<p><strong>Saying <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span> means “does not exist.”</strong> It means “not decided yet.” Do more algebra.</p>
+<p><strong>Dropping the limit sign too early.</strong> Write <span class="math notranslate nohighlight">\(\displaystyle \lim\)</span> on every line until you substitute.</p>
 </div>
 <p><strong>Quick Check 3.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 1} \frac{x^2 + 4x - 5}{x - 1}\)</span>.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Quick Check 3</p>
-<p>Substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span>. Factor and cancel:</p>
+<p>Substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span>. Factor and cancel:</p>
 <div class="math notranslate nohighlight">
 \[\lim_{x \to 1} \frac{\enclose{box}{(x - 1)}(x + 5)}{\enclose{box}{(x - 1)}} = \lim_{x \to 1} (x + 5) = 6.\]</div>
 </div>
@@ -743,7 +743,7 @@
 <h2>11.1.6 When a limit does not exist<a class="headerlink" href="#when-a-limit-does-not-exist" title="Link to this heading">#</a></h2>
 <p>A limit fails to exist when the values of <span class="math notranslate nohighlight">\(f(x)\)</span> do not approach one single number. Two cases are common in this course.</p>
 <p><strong>Example 11.1.8 (The values grow without bound).</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 3} \frac{x + 2}{x - 3}\)</span>, if it exists.</p>
-<p><em>Solution.</em> Substitution gives <span class="math notranslate nohighlight">\(\frac{5}{0}\)</span>. The numerator is not 0, so there is no common factor to cancel. Look at a table.</p>
+<p><em>Solution.</em> Substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac{5}{0}\)</span>. The numerator is not 0, so there is no common factor to cancel. Look at a table.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
@@ -790,11 +790,11 @@
 <td><p>That number is the limit.</p></td>
 <td><p>Stop.</p></td>
 </tr>
-<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\frac{0}{0}\)</span></p></td>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span></p></td>
 <td><p>Not decided yet.</p></td>
 <td><p>Go to step 3.</p></td>
 </tr>
-<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\frac{\text{nonzero}}{0}\)</span></p></td>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\displaystyle \frac{\text{nonzero}}{0}\)</span></p></td>
 <td><p>The limit does not exist.</p></td>
 <td><p>Stop, and say why.</p></td>
 </tr>
@@ -817,7 +817,7 @@
 <div class="math notranslate nohighlight">
 \[\frac{C(x) - C(50)}{x - 50} \quad \text{dollars per shirt.}\]</div>
 <p>What does this approach when <span class="math notranslate nohighlight">\(x\)</span> is close to 50?</p>
-<p><em>Solution.</em> First, <span class="math notranslate nohighlight">\(C(50) = 0.02(2500) + 250 + 400 = 700\)</span>. Substituting <span class="math notranslate nohighlight">\(x = 50\)</span> gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span>: no extra shirts and no extra cost. Factor the numerator:</p>
+<p><em>Solution.</em> First, <span class="math notranslate nohighlight">\(C(50) = 0.02(2500) + 250 + 400 = 700\)</span>. Substituting <span class="math notranslate nohighlight">\(x = 50\)</span> gives <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span>: no extra shirts and no extra cost. Factor the numerator:</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}\begin{aligned} C(x) - 700 &amp;= 0.02x^2 + 5x - 300 \\ &amp;= 0.02(x^2 + 250x - 15{,}000) \\ &amp;= 0.02(x - 50)(x + 300). \end{aligned}\end{split}\]</div>
 <p>So</p>
@@ -863,10 +863,10 @@
 <td><p><span class="math notranslate nohighlight">\(2 + 3 = 5\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. Read the result.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac{6}{5}\)</span> is a number, so we are done.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac{6}{5}\)</span> is a number, so we are done.</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Limit</strong></p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac65 = 1.2\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac65 = 1.2\)</span></p></td>
 </tr>
 </tbody>
 </table>
@@ -886,7 +886,7 @@
 <td><p><span class="math notranslate nohighlight">\(-3 + 3 = 0\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. Read the result.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac00\)</span>: not decided yet.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>: not decided yet.</p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Name the common factor.</p></td>
 <td><p><span class="math notranslate nohighlight">\(x - (-3) = x + 3\)</span></p></td>
@@ -919,25 +919,25 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>1. Substitute.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac14 - \frac14 = 0\)</span> and <span class="math notranslate nohighlight">\(4 - 4 = 0\)</span>, so <span class="math notranslate nohighlight">\(\frac00\)</span>: not decided yet.</p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac14 - \frac14 = 0\)</span> and <span class="math notranslate nohighlight">\(4 - 4 = 0\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>: not decided yet.</p></td>
 </tr>
 <tr class="row-odd"><td><p>2. Write the numerator with one denominator.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac1x - \frac14 = \frac{4}{4x} - \frac{x}{4x} = \frac{4 - x}{4x}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac1x - \frac14 = \frac{4}{4x} - \frac{x}{4x} = \frac{4 - x}{4x}\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. Take out <span class="math notranslate nohighlight">\(-1\)</span>.</p></td>
 <td><p><span class="math notranslate nohighlight">\(4 - x = -(x - 4)\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Divide by <span class="math notranslate nohighlight">\(x - 4\)</span>.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac{-(x - 4)}{4x} \cdot \frac{1}{x - 4}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac{-(x - 4)}{4x} \cdot \frac{1}{x - 4}\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>5. Cancel.</p></td>
 <td><p><span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} \frac{-\enclose{box}{(x - 4)}}{4x\,\enclose{box}{(x - 4)}} = \lim_{x \to 4} \frac{-1}{4x}\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>6. Substitute again.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac{-1}{4(4)} = -\frac{1}{16}\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac{-1}{4(4)} = -\frac{1}{16}\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Limit</strong></p></td>
-<td><p><span class="math notranslate nohighlight">\(-\frac{1}{16} = -0.0625\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle -\frac{1}{16} = -0.0625\)</span></p></td>
 </tr>
 </tbody>
 </table>
@@ -995,7 +995,7 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>Values that do not settle near the limit</p></td>
-<td><p>Missing parentheses: <code class="docutils literal notranslate"><span class="pre">X²-25/X-5</span></code> means <span class="math notranslate nohighlight">\(x^2 - \frac{25}{x} - 5\)</span></p></td>
+<td><p>Missing parentheses: <code class="docutils literal notranslate"><span class="pre">X²-25/X-5</span></code> means <span class="math notranslate nohighlight">\(\displaystyle x^2 - \frac{25}{x} - 5\)</span></p></td>
 <td><p>Put the whole numerator and the whole denominator in parentheses</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">ERROR</span></code> in the table at <span class="math notranslate nohighlight">\(x = a\)</span></p></td>
@@ -1265,7 +1265,7 @@ Limit of the model as t approaches 0: 4.45 percent
 </table>
 </div>
 </li>
-<li><p>You substitute <span class="math notranslate nohighlight">\(x = a\)</span> and get <span class="math notranslate nohighlight">\(\frac00\)</span>. What do you know about the limit?</p></li>
+<li><p>You substitute <span class="math notranslate nohighlight">\(x = a\)</span> and get <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>. What do you know about the limit?</p></li>
 </ol>
 </section>
 <section id="basic-practice">
@@ -1288,7 +1288,7 @@ Limit of the model as t approaches 0: 4.45 percent
 <h3>Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h3>
 <p>The functions and prices in this part are made up.</p>
 <ol class="arabic simple" start="14">
-<li><p><strong>Average cost.</strong> The cost of <span class="math notranslate nohighlight">\(x\)</span> candles is <span class="math notranslate nohighlight">\(C(x) = 0.1x^2 + 4x + 150\)</span> dollars. The average cost is <span class="math notranslate nohighlight">\(\bar{C}(x) = \frac{C(x)}{x}\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 50} \bar{C}(x)\)</span>, with units.</p></li>
+<li><p><strong>Average cost.</strong> The cost of <span class="math notranslate nohighlight">\(x\)</span> candles is <span class="math notranslate nohighlight">\(C(x) = 0.1x^2 + 4x + 150\)</span> dollars. The average cost is <span class="math notranslate nohighlight">\(\displaystyle \bar{C}(x) = \frac{C(x)}{x}\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 50} \bar{C}(x)\)</span>, with units.</p></li>
 <li><p><strong>A few more candles.</strong> For the same <span class="math notranslate nohighlight">\(C(x)\)</span>, find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 10} \frac{C(x) - C(10)}{x - 10}\)</span>. Give the units, and say in one sentence what the number means.</p></li>
 <li><p><strong>Parking.</strong> A garage charges $4 for up to 1 hour, and $7 for more than 1 hour and up to 2 hours. Let <span class="math notranslate nohighlight">\(G(t)\)</span> be the price for <span class="math notranslate nohighlight">\(t\)</span> hours. Find each limit, if it exists: (a) <span class="math notranslate nohighlight">\(\displaystyle\lim_{t \to 0.5} G(t)\)</span>, (b) <span class="math notranslate nohighlight">\(\displaystyle\lim_{t \to 1} G(t)\)</span>, (c) <span class="math notranslate nohighlight">\(\displaystyle\lim_{t \to 1.5} G(t)\)</span>.</p></li>
 <li><p><strong>Profit.</strong> The profit from <span class="math notranslate nohighlight">\(x\)</span> items is <span class="math notranslate nohighlight">\(P(x) = -0.2x^2 + 30x - 400\)</span> dollars. Find <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 40} P(x)\)</span>, with units.</p></li>
@@ -1299,7 +1299,7 @@ Limit of the model as t approaches 0: 4.45 percent
 <ol class="arabic simple" start="18">
 <li><p><strong>Valid or invalid?</strong> “The value <span class="math notranslate nohighlight">\(f(4)\)</span> is undefined, so <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} f(x)\)</span> does not exist.”</p></li>
 <li><p><strong>Find the mistake.</strong> A student writes <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 4} \frac{x^2 - 16}{x - 4} = \frac00 = 0\)</span>. What is wrong?</p></li>
-<li><p><strong>Find the mistake.</strong> For <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} \frac{x^2 + 3}{x + 3}\)</span>, a student cancels the 3s, gets <span class="math notranslate nohighlight">\(\frac{x^2}{x} = x\)</span>, and answers 2. Find the correct limit.</p></li>
+<li><p><strong>Find the mistake.</strong> For <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} \frac{x^2 + 3}{x + 3}\)</span>, a student cancels the 3s, gets <span class="math notranslate nohighlight">\(\displaystyle \frac{x^2}{x} = x\)</span>, and answers 2. Find the correct limit.</p></li>
 <li><p>Explain why we may cancel <span class="math notranslate nohighlight">\(x - a\)</span> in a limit, even though <span class="math notranslate nohighlight">\(x - a = 0\)</span> when <span class="math notranslate nohighlight">\(x = a\)</span>.</p></li>
 </ol>
 </section>
@@ -1356,27 +1356,27 @@ Limit of the model as t approaches 0: 4.45 percent
 <p><strong>4.</strong> <span class="math notranslate nohighlight">\(2(9) - 4(3) + 1 = 18 - 12 + 1 = 7\)</span>.</p>
 <p><strong>5.</strong> <span class="math notranslate nohighlight">\((-1)^3 + 5(-1) = -1 - 5 = -6\)</span>.</p>
 <p><strong>6.</strong> <span class="math notranslate nohighlight">\(\sqrt{2(6) + 4} = \sqrt{16} = 4\)</span>.</p>
-<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\frac{4 + 6}{2 + 8} = \frac{10}{10} = 1\)</span>.</p>
-<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>, so factor:</p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{4 + 6}{2 + 8} = \frac{10}{10} = 1\)</span>.</p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>, so factor:</p>
 <div class="math notranslate nohighlight">
 \[\lim_{x \to 4} \frac{\enclose{box}{(x - 4)}(x + 4)}{\enclose{box}{(x - 4)}} = \lim_{x \to 4} (x + 4) = 8.\]</div>
-<p><strong>9.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>, so factor:</p>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>, so factor:</p>
 <div class="math notranslate nohighlight">
 \[\lim_{x \to -5} \frac{\enclose{box}{(x + 5)}(x - 2)}{\enclose{box}{(x + 5)}} = \lim_{x \to -5} (x - 2) = -7.\]</div>
-<p><strong>10.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>, so factor:</p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>, so factor:</p>
 <div class="math notranslate nohighlight">
 \[\lim_{x \to 1} \frac{\enclose{box}{(x - 1)}(x - 5)}{\enclose{box}{(x - 1)}(x + 1)} = \lim_{x \to 1} \frac{x - 5}{x + 1} = \frac{-4}{2} = -2.\]</div>
-<p><strong>11.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>, so factor:</p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>, so factor:</p>
 <div class="math notranslate nohighlight">
 \[\lim_{x \to 0} \frac{\enclose{box}{x}\,(x + 7)}{3\,\enclose{box}{x}} = \lim_{x \to 0} \frac{x + 7}{3} = \frac73.\]</div>
-<p><strong>12.</strong> Substitution gives <span class="math notranslate nohighlight">\(\frac60\)</span>. The limit does not exist. The values are large and negative on the left of 2, and large and positive on the right.</p>
-<p><strong>13.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>, so factor:</p>
+<p><strong>12.</strong> Substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac60\)</span>. The limit does not exist. The values are large and negative on the left of 2, and large and positive on the right.</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>, so factor:</p>
 <div class="math notranslate nohighlight">
 \[\lim_{x \to 3} \frac{(3x + 1)\enclose{box}{(x - 3)}}{\enclose{box}{(x - 3)}} = \lim_{x \to 3} (3x + 1) = 10.\]</div>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Applications</p>
-<p><strong>14.</strong> <span class="math notranslate nohighlight">\(C(50) = 0.1(2500) + 200 + 150 = 600\)</span>, so <span class="math notranslate nohighlight">\(\bar{C}(50) = \frac{600}{50} = 12\)</span>. The limit is $12 per candle.</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(C(50) = 0.1(2500) + 200 + 150 = 600\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle \bar{C}(50) = \frac{600}{50} = 12\)</span>. The limit is $12 per candle.</p>
 <p><strong>15.</strong> <span class="math notranslate nohighlight">\(C(10) = 10 + 40 + 150 = 200\)</span>. Then</p>
 <div class="math notranslate nohighlight">
 \[C(x) - 200 = 0.1x^2 + 4x - 50 = 0.1(x^2 + 40x - 500) = 0.1(x - 10)(x + 50),\]</div>
@@ -1389,23 +1389,23 @@ Limit of the model as t approaches 0: 4.45 percent
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Conceptual Understanding</p>
 <p><strong>18.</strong> Invalid. The limit does not use <span class="math notranslate nohighlight">\(f(4)\)</span>. In Example 11.1.1, <span class="math notranslate nohighlight">\(f(3)\)</span> is undefined and the limit is 7.</p>
-<p><strong>19.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span> is not a number, so it is not equal to 0. It means that more algebra is needed. The limit is 8 (Exercise 8).</p>
-<p><strong>20.</strong> The 3s are terms, not factors, so they do not cancel. Substitute: <span class="math notranslate nohighlight">\(\frac{2^2 + 3}{2 + 3} = \frac75\)</span>.</p>
+<p><strong>19.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span> is not a number, so it is not equal to 0. It means that more algebra is needed. The limit is 8 (Exercise 8).</p>
+<p><strong>20.</strong> The 3s are terms, not factors, so they do not cancel. Substitute: <span class="math notranslate nohighlight">\(\displaystyle \frac{2^2 + 3}{2 + 3} = \frac75\)</span>.</p>
 <p><strong>21.</strong> In a limit as <span class="math notranslate nohighlight">\(x \to a\)</span> we use only values with <span class="math notranslate nohighlight">\(x \neq a\)</span>. For these, <span class="math notranslate nohighlight">\(x - a\)</span> is not 0, so dividing by it is allowed.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Explore with tables and graphs</p>
 <p><strong>22.</strong> The values are 1.09260, 1.09801, 1.09922 and 1.10467. The limit is about 1.10. (The exact value is <span class="math notranslate nohighlight">\(\ln 3 \approx 1.0986\)</span>.)</p>
 <p><strong>23.</strong> (a) 2. (b) Undefined: there is an open circle and no dot. (c) 1. (d) Does not exist: the left side leads to <span class="math notranslate nohighlight">\(-1\)</span> and the right side to 1. (e) 1.</p>
-<p><strong>24.</strong> The slope is <span class="math notranslate nohighlight">\(\frac{4.4 - 4.3}{2 - (-2)} = 0.025\)</span>. The midpoint of the two points is at <span class="math notranslate nohighlight">\(t = 0\)</span>, so the line is <span class="math notranslate nohighlight">\(4.35 + 0.025t\)</span> and the limit is 4.35. The answer changed because a different model was used. September and November are closer to October, so 4.45 uses better evidence for a limit. Neither number is the October rate.</p>
+<p><strong>24.</strong> The slope is <span class="math notranslate nohighlight">\(\displaystyle \frac{4.4 - 4.3}{2 - (-2)} = 0.025\)</span>. The midpoint of the two points is at <span class="math notranslate nohighlight">\(t = 0\)</span>, so the line is <span class="math notranslate nohighlight">\(4.35 + 0.025t\)</span> and the limit is 4.35. The answer changed because a different model was used. September and November are closer to October, so 4.45 uses better evidence for a limit. Neither number is the October rate.</p>
 <p><strong>25.</strong> Answers vary. The curve must lead to height 4 from both sides of <span class="math notranslate nohighlight">\(x = 2\)</span>, with an open circle at <span class="math notranslate nohighlight">\((2, 4)\)</span> and a filled dot at <span class="math notranslate nohighlight">\((2, 1)\)</span>.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Challenge</p>
-<p><strong>26.</strong> <span class="math notranslate nohighlight">\(\frac00\)</span>. Multiply as suggested:</p>
+<p><strong>26.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>. Multiply as suggested:</p>
 <div class="math notranslate nohighlight">
 \[\frac{\sqrt{x + 5} - 3}{x - 4} \cdot \frac{\sqrt{x + 5} + 3}{\sqrt{x + 5} + 3} = \frac{(x + 5) - 9}{(x - 4)(\sqrt{x + 5} + 3)} = \frac{\enclose{box}{(x - 4)}}{\enclose{box}{(x - 4)}(\sqrt{x + 5} + 3)}.\]</div>
-<p>The limit is <span class="math notranslate nohighlight">\(\frac{1}{\sqrt9 + 3} = \frac16\)</span>.</p>
+<p>The limit is <span class="math notranslate nohighlight">\(\displaystyle \frac{1}{\sqrt9 + 3} = \frac16\)</span>.</p>
 <p><strong>27.</strong> The denominator is 0 at <span class="math notranslate nohighlight">\(x = 4\)</span>, so the numerator must also be 0 there: <span class="math notranslate nohighlight">\(16 + 4k - 12 = 0\)</span>, which gives <span class="math notranslate nohighlight">\(k = -1\)</span>. Then</p>
 <div class="math notranslate nohighlight">
 \[\lim_{x \to 4} \frac{\enclose{box}{(x - 4)}(x + 3)}{\enclose{box}{(x - 4)}} = 7.\]</div>
@@ -1417,7 +1417,7 @@ Limit of the model as t approaches 0: 4.45 percent
 </section>
 <section id="summary">
 <h2>11.1.12 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>The <strong>limit</strong> of <span class="math notranslate nohighlight">\(f(x)\)</span> as <span class="math notranslate nohighlight">\(x\)</span> approaches <span class="math notranslate nohighlight">\(a\)</span> is the one number that <span class="math notranslate nohighlight">\(f(x)\)</span> approaches from both sides. It does not depend on <span class="math notranslate nohighlight">\(f(a)\)</span>. You can estimate a limit with a <strong>table</strong> or a <strong>graph</strong>, and you can often find it exactly with <strong>algebra</strong>. Substitute first. If you get a number, that is the limit. If you get <span class="math notranslate nohighlight">\(\frac00\)</span>, factor, cancel the common factor and substitute again. If you get a nonzero number over 0, the limit does not exist. A limit also fails to exist when the two sides approach different numbers.</p>
+<p>The <strong>limit</strong> of <span class="math notranslate nohighlight">\(f(x)\)</span> as <span class="math notranslate nohighlight">\(x\)</span> approaches <span class="math notranslate nohighlight">\(a\)</span> is the one number that <span class="math notranslate nohighlight">\(f(x)\)</span> approaches from both sides. It does not depend on <span class="math notranslate nohighlight">\(f(a)\)</span>. You can estimate a limit with a <strong>table</strong> or a <strong>graph</strong>, and you can often find it exactly with <strong>algebra</strong>. Substitute first. If you get a number, that is the limit. If you get <span class="math notranslate nohighlight">\(\displaystyle \frac00\)</span>, factor, cancel the common factor and substitute again. If you get a nonzero number over 0, the limit does not exist. A limit also fails to exist when the two sides approach different numbers.</p>
 <div class="note admonition">
 <p class="admonition-title">Say it out loud</p>
 <p>Prepare a 60-second explanation for a classmate: <em>How can a function have a limit at a point where it has no value?</em> Use the words <strong>near</strong>, <strong>both sides</strong> and <strong>hole</strong>.</p>
@@ -1497,7 +1497,7 @@ Limit of the model as t approaches 0: 4.45 percent
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#read-a-limit-from-a-graph">11.1.2 Read a limit from a graph</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#properties-of-limits">11.1.3 Properties of limits</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#algebra-you-need-factoring">11.1.4 Algebra you need: factoring</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-substitution-gives-frac-0-0">11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-substitution-gives-displaystyle-frac-0-0">11.1.5 When substitution gives <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#when-a-limit-does-not-exist">11.1.6 When a limit does not exist</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-limit-in-business-the-cost-of-a-few-more-items">11.1.7 A limit in business: the cost of a few more items</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-by-step-calculations">11.1.8 Step-by-step calculations</a><ul class="nav section-nav flex-column">

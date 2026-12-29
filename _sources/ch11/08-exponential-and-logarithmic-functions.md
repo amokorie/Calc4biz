@@ -90,7 +90,7 @@ For $a > 0$, $b > 0$ and any number $n$:
 
 *Solution.* A product becomes a sum, a quotient becomes a difference, and a power comes to the front:
 
-$$3 \ln x + \tfrac12 \ln(x + 1) - \ln(2x + 5)$$
+$$3 \ln x + \frac12 \ln(x + 1) - \ln(2x + 5)$$
 
 **Example 11.8.3 (Solve for an exponent).** Solve $e^{0.05t} = 2$.
 
@@ -125,7 +125,7 @@ In words: *copy the function, and multiply by the derivative of the exponent.*
 
 $$f'(x) = x^2 \cdot 3e^{3x} + e^{3x} \cdot 2x = x e^{3x}(3x + 2)$$
 
-An exponential is never 0. So $f'(x) = 0$ only at $x = 0$ and $x = -\frac23$.
+An exponential is never 0. So $f'(x) = 0$ only at $x = 0$ and $\displaystyle x = -\frac23$.
 
 **Example 11.8.6 (A new product).** After $t$ months, a store sells $S(t) = \dfrac{900}{1 + 8e^{-0.5t}}$ units of a new product per month (made up). How fast do the sales grow at $t = 0$?
 
@@ -172,7 +172,7 @@ They hold for $x > 0$, and where $g(x) > 0$.
 
 **Example 11.8.8 (Break it up first).** Find $f'(x)$ for $f(x) = \ln\left(\dfrac{x^3 \sqrt{x + 1}}{2x + 5}\right)$.
 
-*Solution.* Example 11.8.2 gives $f(x) = 3 \ln x + \frac12 \ln(x + 1) - \ln(2x + 5)$. Now each term is easy.
+*Solution.* Example 11.8.2 gives $\displaystyle f(x) = 3 \ln x + \frac12 \ln(x + 1) - \ln(2x + 5)$. Now each term is easy.
 
 $$f'(x) = \frac3x + \frac{1}{2(x + 1)} - \frac{2}{2x + 5}$$
 
@@ -571,7 +571,7 @@ Find the derivative.
 
 **10.** $\dfrac{dy}{dx} = \dfrac{1}{x \ln 2}$
 
-**11.** $y = \frac12 \ln(4x + 3)$, so $\dfrac{dy}{dx} = \dfrac12 \cdot \dfrac{4}{4x + 3} = \dfrac{2}{4x + 3}$
+**11.** $\displaystyle y = \frac12 \ln(4x + 3)$, so $\dfrac{dy}{dx} = \dfrac12 \cdot \dfrac{4}{4x + 3} = \dfrac{2}{4x + 3}$
 
 **12.** $f(0) = 1$ and $f'(0) = 2$. The line is $y = 2x + 1$.
 ```
@@ -598,7 +598,7 @@ Find the derivative.
 
 ```{admonition} Solutions to Explore with tables and graphs (20 to 23)
 :class: dropdown
-**20.** $f'(x) = \frac1x$: 2, 1, 0.5, 0.1. The slope gets closer to 0, but it stays positive.
+**20.** $\displaystyle f'(x) = \frac1x$: 2, 1, 0.5, 0.1. The slope gets closer to 0, but it stays positive.
 
 **21.** The slope is also 5. $e^x = 5$ gives $x = \ln 5 \approx 1.61$.
 
@@ -616,7 +616,7 @@ Find the derivative.
 
 ## 11.8.11 Summary
 
-The function $e^x$ is **its own derivative**. With an inside function, copy it and multiply: $\frac{d}{dx}\left(e^{g(x)}\right) = e^{g(x)} \cdot g'(x)$. For logarithms, $\frac{d}{dx}(\ln x) = \frac1x$ and $\frac{d}{dx}(\ln g(x)) = \frac{g'(x)}{g(x)}$. The properties of logarithms turn products into sums, so use them first. For another base $a$, there is an additional factor $\ln a$ or $\frac{1}{\ln a}$. If $y = y_0 e^{kt}$, the rate of change is always the same percent of the amount: $\frac{dy}{dt} = ky$.
+The function $e^x$ is **its own derivative**. With an inside function, copy it and multiply: $\displaystyle \frac{d}{dx}\left(e^{g(x)}\right) = e^{g(x)} \cdot g'(x)$. For logarithms, $\displaystyle \frac{d}{dx}(\ln x) = \frac1x$ and $\displaystyle \frac{d}{dx}(\ln g(x)) = \frac{g'(x)}{g(x)}$. The properties of logarithms turn products into sums, so use them first. For another base $a$, there is an additional factor $\ln a$ or $\displaystyle \frac{1}{\ln a}$. If $y = y_0 e^{kt}$, the rate of change is always the same percent of the amount: $\displaystyle \frac{dy}{dt} = ky$.
 
 ```{admonition} Say it out loud
 :class: note

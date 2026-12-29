@@ -500,7 +500,7 @@
 <p><strong>Example 12.5.1 (An oil spill).</strong> Oil spreads on water in a circle. The radius grows by 0.5 meters per minute. How fast does the area grow when the radius is 20 meters?</p>
 <p><img alt="Two circles with the same center. The ring between them is thin and shows the growth of the area" src="../_images/fig_12_18_spill.png" /></p>
 <p><em>Figure 12.18. When the radius grows a little, the new area is a thin ring. A larger circle has a longer ring.</em></p>
-<p><em>Solution.</em> Known: <span class="math notranslate nohighlight">\(\frac{dr}{dt} = 0.5\)</span>. Wanted: <span class="math notranslate nohighlight">\(\frac{dA}{dt}\)</span> when <span class="math notranslate nohighlight">\(r = 20\)</span>. The link is <span class="math notranslate nohighlight">\(A = \pi r^2\)</span>.</p>
+<p><em>Solution.</em> Known: <span class="math notranslate nohighlight">\(\displaystyle \frac{dr}{dt} = 0.5\)</span>. Wanted: <span class="math notranslate nohighlight">\(\displaystyle \frac{dA}{dt}\)</span> when <span class="math notranslate nohighlight">\(r = 20\)</span>. The link is <span class="math notranslate nohighlight">\(A = \pi r^2\)</span>.</p>
 <div class="math notranslate nohighlight">
 \[\frac{dA}{dt} = 2\pi r\,\frac{dr}{dt} = 2\pi(20)(0.5) = 20\pi \approx 62.8\]</div>
 <p>The area grows by about 62.8 square meters per minute.</p>
@@ -514,8 +514,8 @@
 <div class="warning admonition">
 <p class="admonition-title">Common Mistakes</p>
 <p><strong>Putting in the numbers too early.</strong> If you write <span class="math notranslate nohighlight">\(A = \pi(20)^2\)</span> first, the area is a constant, and its rate is 0. Differentiate first.</p>
-<p><strong>Forgetting a rate.</strong> Each letter that changes needs its own <span class="math notranslate nohighlight">\(\frac{d\,\cdot}{dt}\)</span>.</p>
-<p><strong>The wrong sign.</strong> If a price <em>falls</em> by $2 per month, then <span class="math notranslate nohighlight">\(\frac{dp}{dt} = -2\)</span>.</p>
+<p><strong>Forgetting a rate.</strong> Each letter that changes needs its own <span class="math notranslate nohighlight">\(\displaystyle \frac{d\,\cdot}{dt}\)</span>.</p>
+<p><strong>The wrong sign.</strong> If a price <em>falls</em> by $2 per month, then <span class="math notranslate nohighlight">\(\displaystyle \frac{dp}{dt} = -2\)</span>.</p>
 <p><strong>Mixing units.</strong> Do not use hours and minutes in the same equation.</p>
 </div>
 <p><strong>Quick Check 1.</strong> The side <span class="math notranslate nohighlight">\(s\)</span> of a square grows by 3 cm per second. How fast does the area grow when <span class="math notranslate nohighlight">\(s = 10\)</span> cm?</p>
@@ -758,7 +758,7 @@ foot at 12 feet: the top moves at -4.80 feet per second
 <p><strong>Try it.</strong> In Python Example 2, how much must the sales grow per month, so that the revenue does not change?</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Try it</p>
-<p><span class="math notranslate nohighlight">\(12\,\frac{dq}{dt} = 400\)</span>, so <span class="math notranslate nohighlight">\(\frac{dq}{dt} \approx 33.3\)</span> notebooks per month. Enter <code class="docutils literal notranslate"><span class="pre">400/12</span></code>, and the result is 0 (or a tiny number close to 0).</p>
+<p><span class="math notranslate nohighlight">\(\displaystyle 12\,\frac{dq}{dt} = 400\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle \frac{dq}{dt} \approx 33.3\)</span> notebooks per month. Enter <code class="docutils literal notranslate"><span class="pre">400/12</span></code>, and the result is 0 (or a tiny number close to 0).</p>
 </div>
 </section>
 <section id="explore-real-data-what-one-hour-of-work-can-buy">
@@ -804,7 +804,7 @@ foot at 12 feet: the top moves at -4.80 feet per second
 <div class="math notranslate nohighlight">
 \[\frac{dW}{dt} = 100 \cdot \frac{P\,\frac{dN}{dt} - N\,\frac{dP}{dt}}{P^2} = 100 \cdot \frac{292.6(1.545) - 32.26(16.85)}{292.6^2} \approx -0.107\]</div>
 <p>The real wage was about $11.03, and it <em>fell</em> by about 11 cents per year. That is about 1% per year, although the wage in dollars went up.</p>
-<p><em>Check with percents:</em> the wage grew by <span class="math notranslate nohighlight">\(\frac{1.545}{32.26} \approx 4.8\%\)</span>, and the prices by <span class="math notranslate nohighlight">\(\frac{16.85}{292.6} \approx 5.8\%\)</span>. For a quotient, the percent rates are <em>subtracted</em>: <span class="math notranslate nohighlight">\(4.8\% - 5.8\% = -1.0\%\)</span>.</p>
+<p><em>Check with percents:</em> the wage grew by <span class="math notranslate nohighlight">\(\displaystyle \frac{1.545}{32.26} \approx 4.8\%\)</span>, and the prices by <span class="math notranslate nohighlight">\(\displaystyle \frac{16.85}{292.6} \approx 5.8\%\)</span>. For a quotient, the percent rates are <em>subtracted</em>: <span class="math notranslate nohighlight">\(4.8\% - 5.8\% = -1.0\%\)</span>.</p>
 <p><strong>What the numbers do and do not say.</strong> They are averages. Some workers got a large raise, and some got none. The average can also change because different people work: in 2020 many people with low wages lost their jobs, and the average went up. And your own basket is not the typical basket.</p>
 <p><strong>Python Example 4 (Two rates and the real wage).</strong> <code class="docutils literal notranslate"><span class="pre">np.gradient</span></code> estimates the rate of each year from the year before and the year after.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
@@ -842,7 +842,7 @@ foot at 12 feet: the top moves at -4.80 feet per second
 <section id="quick-check">
 <h3>Quick Check<a class="headerlink" href="#quick-check" title="Link to this heading">#</a></h3>
 <ol class="arabic simple">
-<li><p><span class="math notranslate nohighlight">\(A = s^2\)</span>, and <span class="math notranslate nohighlight">\(s\)</span> changes with time. What is <span class="math notranslate nohighlight">\(\frac{dA}{dt}\)</span>?</p></li>
+<li><p><span class="math notranslate nohighlight">\(A = s^2\)</span>, and <span class="math notranslate nohighlight">\(s\)</span> changes with time. What is <span class="math notranslate nohighlight">\(\displaystyle \frac{dA}{dt}\)</span>?</p></li>
 <li><p>A price falls by $3 per week. Write this as a rate.</p></li>
 <li><p>What do you do first: put in the numbers, or differentiate?</p></li>
 </ol>
@@ -851,12 +851,12 @@ foot at 12 feet: the top moves at -4.80 feet per second
 <h3>Basic Practice<a class="headerlink" href="#basic-practice" title="Link to this heading">#</a></h3>
 <p><span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span> change with time. Find the rate.</p>
 <ol class="arabic simple" start="4">
-<li><p><span class="math notranslate nohighlight">\(y = x^3\)</span>. Find <span class="math notranslate nohighlight">\(\frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 2\)</span> and <span class="math notranslate nohighlight">\(\frac{dx}{dt} = 3\)</span>.</p></li>
-<li><p><span class="math notranslate nohighlight">\(x^2 + y^2 = 25\)</span>. Find <span class="math notranslate nohighlight">\(\frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 3\)</span>, <span class="math notranslate nohighlight">\(y = 4\)</span> and <span class="math notranslate nohighlight">\(\frac{dx}{dt} = 8\)</span>.</p></li>
-<li><p><span class="math notranslate nohighlight">\(xy = 24\)</span>. Find <span class="math notranslate nohighlight">\(\frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 4\)</span> and <span class="math notranslate nohighlight">\(\frac{dx}{dt} = 2\)</span>.</p></li>
-<li><p><span class="math notranslate nohighlight">\(y = \sqrt{x}\)</span>. Find <span class="math notranslate nohighlight">\(\frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 16\)</span> and <span class="math notranslate nohighlight">\(\frac{dx}{dt} = 4\)</span>.</p></li>
-<li><p><span class="math notranslate nohighlight">\(y = e^{2x}\)</span>. Find <span class="math notranslate nohighlight">\(\frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(\frac{dx}{dt} = 5\)</span>.</p></li>
-<li><p><span class="math notranslate nohighlight">\(y = \ln x\)</span>. Find <span class="math notranslate nohighlight">\(\frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 50\)</span> and <span class="math notranslate nohighlight">\(\frac{dx}{dt} = 2\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(y = x^3\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 2\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac{dx}{dt} = 3\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(x^2 + y^2 = 25\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 3\)</span>, <span class="math notranslate nohighlight">\(y = 4\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac{dx}{dt} = 8\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(xy = 24\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 4\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac{dx}{dt} = 2\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(y = \sqrt{x}\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 16\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac{dx}{dt} = 4\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(y = e^{2x}\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 0\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac{dx}{dt} = 5\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(y = \ln x\)</span>. Find <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt}\)</span> when <span class="math notranslate nohighlight">\(x = 50\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac{dx}{dt} = 2\)</span>.</p></li>
 <li><p>The side of a cube is 10 cm and grows by 0.2 cm per minute. How fast does the volume grow?</p></li>
 </ol>
 </section>
@@ -874,7 +874,7 @@ foot at 12 feet: the top moves at -4.80 feet per second
 <section id="conceptual-understanding">
 <h3>Conceptual Understanding<a class="headerlink" href="#conceptual-understanding" title="Link to this heading">#</a></h3>
 <ol class="arabic simple" start="16">
-<li><p>A student solves Example 12.5.1 like this: “<span class="math notranslate nohighlight">\(A = \pi(20)^2 = 400\pi\)</span>, so <span class="math notranslate nohighlight">\(\frac{dA}{dt} = 0\)</span>.” What went wrong?</p></li>
+<li><p>A student solves Example 12.5.1 like this: “<span class="math notranslate nohighlight">\(A = \pi(20)^2 = 400\pi\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle \frac{dA}{dt} = 0\)</span>.” What went wrong?</p></li>
 <li><p>The price and the sales of a product both grow by 2% per year. By what percent does the revenue grow now?</p></li>
 <li><p>The area of an oil spill grows at a constant rate. Does the radius also grow at a constant rate? Explain.</p></li>
 </ol>
@@ -910,14 +910,14 @@ foot at 12 feet: the top moves at -4.80 feet per second
 <p><img alt="Two graphs. The price falls on a line from 20 to 12 dollars in 8 weeks. The sales rise on a line from 100 to 180 items in 8 weeks" src="../_images/fig_12_19_two.png" /></p>
 <p><em>Figure 12.19. The price (left) and the sales (right) for Exercise 20.</em></p>
 </li>
-<li><p><strong>Real data.</strong> Use the table in Section 12.5.6 to find <span class="math notranslate nohighlight">\(\frac{dN}{dt}\)</span>, <span class="math notranslate nohighlight">\(\frac{dP}{dt}\)</span> and <span class="math notranslate nohighlight">\(\frac{dW}{dt}\)</span> for 2021.</p></li>
+<li><p><strong>Real data.</strong> Use the table in Section 12.5.6 to find <span class="math notranslate nohighlight">\(\displaystyle \frac{dN}{dt}\)</span>, <span class="math notranslate nohighlight">\(\displaystyle \frac{dP}{dt}\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac{dW}{dt}\)</span> for 2021.</p></li>
 </ol>
 </section>
 <section id="challenge">
 <h3>Challenge<a class="headerlink" href="#challenge" title="Link to this heading">#</a></h3>
 <ol class="arabic simple" start="22">
 <li><p>The foot of the ladder moves at 2 feet per second. Where is it when the top moves down at the same speed?</p></li>
-<li><p>The debt ratio of a country is <span class="math notranslate nohighlight">\(r = \frac{D}{G}\)</span>, with the debt <span class="math notranslate nohighlight">\(D\)</span> and the yearly income <span class="math notranslate nohighlight">\(G\)</span>. Show that <span class="math notranslate nohighlight">\(\dfrac{dr/dt}{r} = \dfrac{dD/dt}{D} - \dfrac{dG/dt}{G}\)</span>. The debt grows by 7% and the income by 5% per year. What happens to the ratio?</p></li>
+<li><p>The debt ratio of a country is <span class="math notranslate nohighlight">\(\displaystyle r = \frac{D}{G}\)</span>, with the debt <span class="math notranslate nohighlight">\(D\)</span> and the yearly income <span class="math notranslate nohighlight">\(G\)</span>. Show that <span class="math notranslate nohighlight">\(\dfrac{dr/dt}{r} = \dfrac{dD/dt}{D} - \dfrac{dG/dt}{G}\)</span>. The debt grows by 7% and the income by 5% per year. What happens to the ratio?</p></li>
 </ol>
 </section>
 <section id="solutions">
@@ -930,44 +930,44 @@ foot at 12 feet: the top moves at -4.80 feet per second
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Basic Practice (4 to 10)</p>
-<p><strong>4.</strong> <span class="math notranslate nohighlight">\(3x^2\,\frac{dx}{dt} = 12 \cdot 3 = 36\)</span></p>
-<p><strong>5.</strong> <span class="math notranslate nohighlight">\(\frac{dy}{dt} = -\frac{x}{y}\,\frac{dx}{dt} = -\frac34 \cdot 8 = -6\)</span></p>
-<p><strong>6.</strong> <span class="math notranslate nohighlight">\(y = 6\)</span>, and <span class="math notranslate nohighlight">\(\frac{dy}{dt} = -\frac{y}{x}\,\frac{dx}{dt} = -\frac64 \cdot 2 = -3\)</span></p>
-<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\frac{1}{2\sqrt{x}}\,\frac{dx}{dt} = \frac18 \cdot 4 = 0.5\)</span></p>
-<p><strong>8.</strong> <span class="math notranslate nohighlight">\(2e^{2x}\,\frac{dx}{dt} = 2 \cdot 5 = 10\)</span></p>
-<p><strong>9.</strong> <span class="math notranslate nohighlight">\(\frac1x\,\frac{dx}{dt} = \frac{2}{50} = 0.04\)</span></p>
-<p><strong>10.</strong> <span class="math notranslate nohighlight">\(V = s^3\)</span>: <span class="math notranslate nohighlight">\(3s^2\,\frac{ds}{dt} = 300(0.2) = 60\)</span> cubic centimeters per minute</p>
+<p><strong>4.</strong> <span class="math notranslate nohighlight">\(\displaystyle 3x^2\,\frac{dx}{dt} = 12 \cdot 3 = 36\)</span></p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = -\frac{x}{y}\,\frac{dx}{dt} = -\frac34 \cdot 8 = -6\)</span></p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(y = 6\)</span>, and <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = -\frac{y}{x}\,\frac{dx}{dt} = -\frac64 \cdot 2 = -3\)</span></p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{1}{2\sqrt{x}}\,\frac{dx}{dt} = \frac18 \cdot 4 = 0.5\)</span></p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(\displaystyle 2e^{2x}\,\frac{dx}{dt} = 2 \cdot 5 = 10\)</span></p>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac1x\,\frac{dx}{dt} = \frac{2}{50} = 0.04\)</span></p>
+<p><strong>10.</strong> <span class="math notranslate nohighlight">\(V = s^3\)</span>: <span class="math notranslate nohighlight">\(\displaystyle 3s^2\,\frac{ds}{dt} = 300(0.2) = 60\)</span> cubic centimeters per minute</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Applications (11 to 15)</p>
-<p><strong>11.</strong> <span class="math notranslate nohighlight">\((12 + 0.02x)\,\frac{dx}{dt} = 18 \cdot 20 = 360\)</span> dollars per month</p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(\displaystyle (12 + 0.02x)\,\frac{dx}{dt} = 18 \cdot 20 = 360\)</span> dollars per month</p>
 <p><strong>12.</strong> <span class="math notranslate nohighlight">\(1 \cdot 600 + 25(-15) = 225\)</span>. The monthly revenue grows by $225 per month.</p>
-<p><strong>13.</strong> <span class="math notranslate nohighlight">\(90 = 2\pi(15)\,\frac{dr}{dt}\)</span>, so <span class="math notranslate nohighlight">\(\frac{dr}{dt} = \frac{3}{\pi} \approx 0.95\)</span> meters per hour</p>
-<p><strong>14.</strong> <span class="math notranslate nohighlight">\(4p\,\frac{dp}{dt} + 2x\,\frac{dx}{dt} = 0\)</span>, so <span class="math notranslate nohighlight">\(\frac{dx}{dt} = -\frac{2p}{x}\,\frac{dp}{dt} = -\frac{40}{10}(-0.20) = 0.8\)</span>. The demand grows by about 80 shirts per week.</p>
-<p><strong>15.</strong> <span class="math notranslate nohighlight">\(Q = 10\sqrt{2500} = 500\)</span>. <span class="math notranslate nohighlight">\(\frac{dQ}{dt} = 5\sqrt{\frac{L}{K}}\,\frac{dK}{dt} + 5\sqrt{\frac{K}{L}}\,\frac{dL}{dt} = 2.5(-4) + 10(2) = 10\)</span>. The output grows by 10 items per day, every year.</p>
+<p><strong>13.</strong> <span class="math notranslate nohighlight">\(\displaystyle 90 = 2\pi(15)\,\frac{dr}{dt}\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle \frac{dr}{dt} = \frac{3}{\pi} \approx 0.95\)</span> meters per hour</p>
+<p><strong>14.</strong> <span class="math notranslate nohighlight">\(\displaystyle 4p\,\frac{dp}{dt} + 2x\,\frac{dx}{dt} = 0\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle \frac{dx}{dt} = -\frac{2p}{x}\,\frac{dp}{dt} = -\frac{40}{10}(-0.20) = 0.8\)</span>. The demand grows by about 80 shirts per week.</p>
+<p><strong>15.</strong> <span class="math notranslate nohighlight">\(Q = 10\sqrt{2500} = 500\)</span>. <span class="math notranslate nohighlight">\(\displaystyle \frac{dQ}{dt} = 5\sqrt{\frac{L}{K}}\,\frac{dK}{dt} + 5\sqrt{\frac{K}{L}}\,\frac{dL}{dt} = 2.5(-4) + 10(2) = 10\)</span>. The output grows by 10 items per day, every year.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Conceptual Understanding (16 to 18)</p>
-<p><strong>16.</strong> The student put in <span class="math notranslate nohighlight">\(r = 20\)</span> too early. Then nothing changes any more. First differentiate: <span class="math notranslate nohighlight">\(\frac{dA}{dt} = 2\pi r\,\frac{dr}{dt}\)</span>. Then use <span class="math notranslate nohighlight">\(r = 20\)</span>.</p>
+<p><strong>16.</strong> The student put in <span class="math notranslate nohighlight">\(r = 20\)</span> too early. Then nothing changes any more. First differentiate: <span class="math notranslate nohighlight">\(\displaystyle \frac{dA}{dt} = 2\pi r\,\frac{dr}{dt}\)</span>. Then use <span class="math notranslate nohighlight">\(r = 20\)</span>.</p>
 <p><strong>17.</strong> 4%. For a product, the percent rates add up.</p>
-<p><strong>18.</strong> No. <span class="math notranslate nohighlight">\(\frac{dr}{dt} = \frac{dA/dt}{2\pi r}\)</span>. The larger the radius, the slower it grows, because the same new area is spread over a longer ring.</p>
+<p><strong>18.</strong> No. <span class="math notranslate nohighlight">\(\displaystyle \frac{dr}{dt} = \frac{dA/dt}{2\pi r}\)</span>. The larger the radius, the slower it grows, because the same new area is spread over a longer ring.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Explore with tables and graphs (19 to 21)</p>
-<p><strong>19.</strong> <span class="math notranslate nohighlight">\(\frac{dy}{dt} = -\frac{2x}{y}\)</span>: <span class="math notranslate nohighlight">\(0\)</span>, <span class="math notranslate nohighlight">\(-0.83\)</span> and <span class="math notranslate nohighlight">\(-4.8\)</span>. The top gets faster and faster.</p>
-<p><strong>20.</strong> At <span class="math notranslate nohighlight">\(t = 4\)</span>: <span class="math notranslate nohighlight">\(p = 16\)</span> and <span class="math notranslate nohighlight">\(q = 140\)</span>. The slopes are <span class="math notranslate nohighlight">\(\frac{dp}{dt} = -1\)</span> and <span class="math notranslate nohighlight">\(\frac{dq}{dt} = 10\)</span>. So <span class="math notranslate nohighlight">\(\frac{dR}{dt} = (-1)(140) + 16(10) = 20\)</span>. Yes, the weekly revenue grows by $20 per week.</p>
-<p><strong>21.</strong> <span class="math notranslate nohighlight">\(\frac{dN}{dt} \approx \frac{32.26 - 29.36}{2} = 1.45\)</span>, and <span class="math notranslate nohighlight">\(\frac{dP}{dt} \approx \frac{292.6 - 258.9}{2} = 16.85\)</span>. So <span class="math notranslate nohighlight">\(\frac{dW}{dt} \approx 100 \cdot \frac{271.0(1.45) - 30.61(16.85)}{271.0^2} \approx -0.167\)</span>. The real wage fell by about 17 cents per year.</p>
+<p><strong>19.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{dy}{dt} = -\frac{2x}{y}\)</span>: <span class="math notranslate nohighlight">\(0\)</span>, <span class="math notranslate nohighlight">\(-0.83\)</span> and <span class="math notranslate nohighlight">\(-4.8\)</span>. The top gets faster and faster.</p>
+<p><strong>20.</strong> At <span class="math notranslate nohighlight">\(t = 4\)</span>: <span class="math notranslate nohighlight">\(p = 16\)</span> and <span class="math notranslate nohighlight">\(q = 140\)</span>. The slopes are <span class="math notranslate nohighlight">\(\displaystyle \frac{dp}{dt} = -1\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac{dq}{dt} = 10\)</span>. So <span class="math notranslate nohighlight">\(\displaystyle \frac{dR}{dt} = (-1)(140) + 16(10) = 20\)</span>. Yes, the weekly revenue grows by $20 per week.</p>
+<p><strong>21.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{dN}{dt} \approx \frac{32.26 - 29.36}{2} = 1.45\)</span>, and <span class="math notranslate nohighlight">\(\displaystyle \frac{dP}{dt} \approx \frac{292.6 - 258.9}{2} = 16.85\)</span>. So <span class="math notranslate nohighlight">\(\displaystyle \frac{dW}{dt} \approx 100 \cdot \frac{271.0(1.45) - 30.61(16.85)}{271.0^2} \approx -0.167\)</span>. The real wage fell by about 17 cents per year.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Challenge (22 and 23)</p>
-<p><strong>22.</strong> <span class="math notranslate nohighlight">\(\frac{x}{y} \cdot 2 = 2\)</span> gives <span class="math notranslate nohighlight">\(x = y\)</span>. Then <span class="math notranslate nohighlight">\(2x^2 = 169\)</span>, so <span class="math notranslate nohighlight">\(x = \frac{13}{\sqrt2} \approx 9.19\)</span> feet.</p>
-<p><strong>23.</strong> <span class="math notranslate nohighlight">\(\frac{dr}{dt} = \dfrac{G\,\frac{dD}{dt} - D\,\frac{dG}{dt}}{G^2}\)</span>. Divide by <span class="math notranslate nohighlight">\(r = \frac{D}{G}\)</span>: <span class="math notranslate nohighlight">\(\dfrac{dr/dt}{r} = \dfrac{dD/dt}{D} - \dfrac{dG/dt}{G}\)</span>. The ratio grows by <span class="math notranslate nohighlight">\(7\% - 5\% = 2\%\)</span> per year. It would be stable if the income grew as fast as the debt.</p>
+<p><strong>22.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{x}{y} \cdot 2 = 2\)</span> gives <span class="math notranslate nohighlight">\(x = y\)</span>. Then <span class="math notranslate nohighlight">\(2x^2 = 169\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle x = \frac{13}{\sqrt2} \approx 9.19\)</span> feet.</p>
+<p><strong>23.</strong> <span class="math notranslate nohighlight">\(\displaystyle \frac{dr}{dt} = \dfrac{G\,\frac{dD}{dt} - D\,\frac{dG}{dt}}{G^2}\)</span>. Divide by <span class="math notranslate nohighlight">\(\displaystyle r = \frac{D}{G}\)</span>: <span class="math notranslate nohighlight">\(\dfrac{dr/dt}{r} = \dfrac{dD/dt}{D} - \dfrac{dG/dt}{G}\)</span>. The ratio grows by <span class="math notranslate nohighlight">\(7\% - 5\% = 2\%\)</span> per year. It would be stable if the income grew as fast as the debt.</p>
 </div>
 </section>
 </section>
 <section id="summary">
 <h2>12.5.8 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>If an equation links two quantities, then its derivative with respect to the time <span class="math notranslate nohighlight">\(t\)</span> links their <strong>rates</strong>. Give each quantity a letter, write the link, differentiate, and only then put in the numbers. Growing quantities have positive rates, and falling ones have negative rates. If the price and the sales both change, then <span class="math notranslate nohighlight">\(\frac{dR}{dt} = \frac{dp}{dt}\,q + p\,\frac{dq}{dt}\)</span>. In percent, the rates of a product add up, and the rates of a quotient are subtracted.</p>
+<p>If an equation links two quantities, then its derivative with respect to the time <span class="math notranslate nohighlight">\(t\)</span> links their <strong>rates</strong>. Give each quantity a letter, write the link, differentiate, and only then put in the numbers. Growing quantities have positive rates, and falling ones have negative rates. If the price and the sales both change, then <span class="math notranslate nohighlight">\(\displaystyle \frac{dR}{dt} = \frac{dp}{dt}\,q + p\,\frac{dq}{dt}\)</span>. In percent, the rates of a product add up, and the rates of a quotient are subtracted.</p>
 <div class="note admonition">
 <p class="admonition-title">Say it out loud</p>
 <p>Prepare a 60-second explanation for a friend: <em>I got a raise. Why can I buy less than before?</em> Use the words <strong>rate</strong>, <strong>prices</strong> and <strong>real wage</strong>.</p>

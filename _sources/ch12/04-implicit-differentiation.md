@@ -33,11 +33,11 @@ A job fair in Delaware in 2011. Photo: [Office of Senator Chris Coons](https://c
 **You will understand:**
 
 - the difference between an explicit and an implicit equation;
-- why the derivative of $y^2$ is $2y \cdot \frac{dy}{dx}$, and not only $2y$.
+- why the derivative of $y^2$ is $\displaystyle 2y \cdot \frac{dy}{dx}$, and not only $2y$.
 
 **You will be able to:**
 
-- find $\frac{dy}{dx}$ from an equation with $x$ and $y$ mixed;
+- find $\displaystyle \frac{dy}{dx}$ from an equation with $x$ and $y$ mixed;
 - find the tangent line to a curve that is not a function;
 - find how a price or an input must change when the other quantity changes.
 ```
@@ -59,24 +59,24 @@ The idea: $y$ depends on $x$, although we do not know the formula. So treat $y$ 
 $$\frac{d}{dx}\,x^2 = 2x \qquad\text{but}\qquad \frac{d}{dx}\,y^2 = 2y \cdot \frac{dy}{dx}$$
 
 ```{admonition} Rule 12.4.1 (Implicit differentiation)
-1. Differentiate both sides with respect to $x$. Every time you differentiate a term with $y$, multiply by $\frac{dy}{dx}$.
-2. Bring all terms with $\frac{dy}{dx}$ to one side, and the rest to the other side.
-3. Factor out $\frac{dy}{dx}$, and divide.
+1. Differentiate both sides with respect to $x$. Every time you differentiate a term with $y$, multiply by $\displaystyle \frac{dy}{dx}$.
+2. Bring all terms with $\displaystyle \frac{dy}{dx}$ to one side, and the rest to the other side.
+3. Factor out $\displaystyle \frac{dy}{dx}$, and divide.
 ```
 
-**Example 12.4.1 (A circle).** Find $\frac{dy}{dx}$ for $x^2 + y^2 = 25$, and the slope at $(3, 4)$.
+**Example 12.4.1 (A circle).** Find $\displaystyle \frac{dy}{dx}$ for $x^2 + y^2 = 25$, and the slope at $(3, 4)$.
 
 *Solution.*
 
 $$2x + 2y\,\frac{dy}{dx} = 0 \quad\Rightarrow\quad 2y\,\frac{dy}{dx} = -2x \quad\Rightarrow\quad \frac{dy}{dx} = -\frac{x}{y}$$
 
-At $(3, 4)$ the slope is $-\frac34$.
+At $(3, 4)$ the slope is $\displaystyle -\frac34$.
 
-*Check with the explicit form:* the upper half is $y = \sqrt{25 - x^2}$. Its derivative is $\dfrac{-x}{\sqrt{25 - x^2}}$, and at $x = 3$ this is $-\frac34$. The implicit way is shorter, and it also works for the lower half.
+*Check with the explicit form:* the upper half is $y = \sqrt{25 - x^2}$. Its derivative is $\dfrac{-x}{\sqrt{25 - x^2}}$, and at $x = 3$ this is $\displaystyle -\frac34$. The implicit way is shorter, and it also works for the lower half.
 
-**Example 12.4.2 (A product).** Find $\frac{dy}{dx}$ for $xy + y^3 = 10$, and the slope at $(1, 2)$.
+**Example 12.4.2 (A product).** Find $\displaystyle \frac{dy}{dx}$ for $xy + y^3 = 10$, and the slope at $(1, 2)$.
 
-*Solution.* $xy$ is a product, so use the product rule: its derivative is $1 \cdot y + x \cdot \frac{dy}{dx}$.
+*Solution.* $xy$ is a product, so use the product rule: its derivative is $\displaystyle 1 \cdot y + x \cdot \frac{dy}{dx}$.
 
 $$y + x\,\frac{dy}{dx} + 3y^2\,\frac{dy}{dx} = 0 \quad\Rightarrow\quad (x + 3y^2)\,\frac{dy}{dx} = -y \quad\Rightarrow\quad \frac{dy}{dx} = -\frac{y}{x + 3y^2}$$
 
@@ -84,7 +84,7 @@ At $(1, 2)$ the slope is $-\dfrac{2}{1 + 12} = -\dfrac{2}{13} \approx -0.154$.
 
 ```{admonition} Common Mistakes
 :class: warning
-**Forgetting $\frac{dy}{dx}$.** The derivative of $y^3$ with respect to $x$ is $3y^2\,\frac{dy}{dx}$, not $3y^2$.
+**Forgetting $\displaystyle \frac{dy}{dx}$.** The derivative of $y^3$ with respect to $x$ is $\displaystyle 3y^2\,\frac{dy}{dx}$, not $3y^2$.
 
 **Forgetting the product rule.** The derivative of $xy$ has two terms.
 
@@ -112,7 +112,7 @@ At $(1, 2)$ the slope is $-\dfrac{2}{1 + 12} = -\dfrac{2}{13} \approx -0.154$.
 
 $$2x + y + x\,\frac{dy}{dx} + 2y\,\frac{dy}{dx} = 0 \quad\Rightarrow\quad \frac{dy}{dx} = -\frac{2x + y}{x + 2y}$$
 
-At $(1, 2)$ the slope is $-\frac45$. The tangent line is $y = 2 - \frac45(x - 1)$, or $y = -0.8x + 2.8$.
+At $(1, 2)$ the slope is $\displaystyle -\frac45$. The tangent line is $\displaystyle y = 2 - \frac45(x - 1)$, or $y = -0.8x + 2.8$.
 
 **Quick Check 2.** What is the slope of the circle $x^2 + y^2 = 25$ at $(3, -4)$?
 
@@ -125,13 +125,13 @@ $-\dfrac{x}{y} = -\dfrac{3}{-4} = \dfrac34$. On the lower half, the circle goes 
 
 Sometimes there is no other way.
 
-**Example 12.4.4.** Find $\frac{dy}{dx}$ for $y + \ln y = x$, and the slope at $(1, 1)$.
+**Example 12.4.4.** Find $\displaystyle \frac{dy}{dx}$ for $y + \ln y = x$, and the slope at $(1, 1)$.
 
 *Solution.* You cannot solve this equation for $y$ with algebra. But you can differentiate it:
 
 $$\frac{dy}{dx} + \frac1y\,\frac{dy}{dx} = 1 \quad\Rightarrow\quad \frac{dy}{dx}\left(1 + \frac1y\right) = 1 \quad\Rightarrow\quad \frac{dy}{dx} = \frac{y}{y + 1}$$
 
-At $(1, 1)$ the slope is $\frac12$.
+At $(1, 1)$ the slope is $\displaystyle \frac12$.
 
 ## 12.4.5 Implicit equations in business
 
@@ -151,7 +151,7 @@ The other question is: how do the sales react to the price? Turn the fraction ar
 
 $$\frac14K^{-3/4}\,\frac{dK}{dL}\,L^{3/4} + \frac34K^{1/4}L^{-1/4} = 0 \quad\Rightarrow\quad \frac{dK}{dL} = -\frac{3K}{L} = -\frac{48}{81} \approx -0.59$$
 
-**Meaning:** one more worker replaces about 0.59 of a machine. If a machine costs more than about $\frac{81}{48} \approx 1.7$ times as much as a worker, it is cheaper to hire. Economists call $-\frac{dK}{dL}$ the *marginal rate of technical substitution*.
+**Meaning:** one more worker replaces about 0.59 of a machine. If a machine costs more than about $\displaystyle \frac{81}{48} \approx 1.7$ times as much as a worker, it is cheaper to hire. Economists call $\displaystyle -\frac{dK}{dL}$ the *marginal rate of technical substitution*.
 
 **Quick Check 3.** Why are both answers in this part negative?
 
@@ -180,7 +180,7 @@ The total must stay the same. If one quantity goes up, the other one must go dow
 | 3. Slope. | $-\dfrac{2 \cdot 3}{2} = -3$ |
 | **Result** | $y = 3 - 3(x - 2) = -3x + 9$ |
 
-**Step-by-step 3 (Demand with roots).** The price $p$ (dollars) and the demand $x$ (thousand items) follow $\sqrt{x} + \sqrt{p} = 10$ (made up). Find $\frac{dp}{dx}$ for $x = 36$.
+**Step-by-step 3 (Demand with roots).** The price $p$ (dollars) and the demand $x$ (thousand items) follow $\sqrt{x} + \sqrt{p} = 10$ (made up). Find $\displaystyle \frac{dp}{dx}$ for $x = 36$.
 
 | Step | Work |
 |---|---|
@@ -261,7 +261,7 @@ differentiate: x*Derivative(y(x), x) + 3*y(x)**2*Derivative(y(x), x) + y(x) = 0
 solve:  dy/dx = -y(x)/(x + 3*y(x)**2)
 ```
 
-*Read it:* `Derivative(y(x), x)` is Python's way to write $\frac{dy}{dx}$. The result is the one from Example 12.4.2.
+*Read it:* `Derivative(y(x), x)` is Python's way to write $\displaystyle \frac{dy}{dx}$. The result is the one from Example 12.4.2.
 
 **Python Example 3 (Draw the curve).** `contour` draws all the points where a formula with $x$ and $y$ has the value 0. So you do not need two halves.
 
@@ -302,7 +302,7 @@ value at the point: 0
 
 ```{admonition} Answer to Try it
 :class: dropdown
-Yes: $4 + 2 + 1 = 7$. The slope is $-\frac54$. The curve is symmetric in $x$ and $y$, so the slope is 1 divided by the slope at $(1, 2)$.
+Yes: $4 + 2 + 1 = 7$. The slope is $\displaystyle -\frac54$. The curve is symmetric in $x$ and $y$, so the slope is 1 divided by the slope at $(1, 2)$.
 ```
 
 ## 12.4.8 Explore real data: open jobs and unemployment
@@ -318,7 +318,7 @@ Economists call this pattern the *Beveridge curve*. For the years 2010 to 2019 i
 
 $$u^{0.7}\,v = 11.7.$$
 
-**Example 12.4.7 (How strong is the link?).** Find $\frac{dv}{du}$. Compare 2010 and 2019.
+**Example 12.4.7 (How strong is the link?).** Find $\displaystyle \frac{dv}{du}$. Compare 2010 and 2019.
 
 *Solution.* Use the product rule:
 
@@ -382,7 +382,7 @@ slope dv/du in 2010 and 2019: [-0.16 -0.85]
 
 ### Basic Practice
 
-Find $\frac{dy}{dx}$.
+Find $\displaystyle \frac{dy}{dx}$.
 
 4. $x^2 + y^2 = 100$
 5. $2x^2 + 3y^2 = 30$
@@ -403,14 +403,14 @@ Find the slope at the given point.
 
 *The situations and numbers in Exercises 15 to 17 are made up.*
 
-15. **Demand.** For $x$ hundred shirts at $p$ dollars, $2p^2 + x^2 = 900$. Find $\frac{dp}{dx}$ when $p = 20$ and $x = 10$. What does it mean?
+15. **Demand.** For $x$ hundred shirts at $p$ dollars, $2p^2 + x^2 = 900$. Find $\displaystyle \frac{dp}{dx}$ when $p = 20$ and $x = 10$. What does it mean?
 16. **Same output.** A bakery makes $K^{1/2}L^{1/2} = 60$ hundred loaves with $K$ ovens and $L$ workers. It has 40 ovens and 90 workers. How many ovens can one more worker replace?
-17. **Cost.** The cost $C$ (hundred dollars) of $x$ hundred items follows $C^2 = 400 + 9x^2$ for $C > 0$. Find $\frac{dC}{dx}$ when $x = 5$. What is the unit?
+17. **Cost.** The cost $C$ (hundred dollars) of $x$ hundred items follows $C^2 = 400 + 9x^2$ for $C > 0$. Find $\displaystyle \frac{dC}{dx}$ when $x = 5$. What is the unit?
 
 ### Conceptual Understanding
 
-18. A student writes: "The derivative of $xy = 8$ is $\frac{dy}{dx} = 0$." What went wrong?
-19. What happens to $\frac{dy}{dx} = -\frac{x}{y}$ at the point $(5, 0)$ of the circle? What does the tangent line look like?
+18. A student writes: "The derivative of $xy = 8$ is $\displaystyle \frac{dy}{dx} = 0$." What went wrong?
+19. What happens to $\displaystyle \frac{dy}{dx} = -\frac{x}{y}$ at the point $(5, 0)$ of the circle? What does the tangent line look like?
 20. The answer to Exercise 4 contains $y$. Why is this useful for a circle?
 
 ### Explore with tables and graphs
@@ -427,12 +427,12 @@ Find the slope at the given point.
 
     *Figure 12.17. The curve $x^2 + 4y^2 = 100$ with its tangent line at $(6, 4)$.*
 
-23. **Real data.** In 2015 the rates were $u = 5.3$ and $v = 3.8$. Use $\frac{dv}{du} = -\frac{0.7v}{u}$ to find the slope. Is it between the slopes for 2010 and 2019?
+23. **Real data.** In 2015 the rates were $u = 5.3$ and $v = 3.8$. Use $\displaystyle \frac{dv}{du} = -\frac{0.7v}{u}$ to find the slope. Is it between the slopes for 2010 and 2019?
 
 ### Challenge
 
 24. At which points does $x^2 + xy + y^2 = 7$ have a horizontal tangent line?
-25. The power rule says that the derivative of $x^{2/3}$ is $\frac23x^{-1/3}$. Show that this is right: write $y = x^{2/3}$ as $y^3 = x^2$, and use implicit differentiation.
+25. The power rule says that the derivative of $x^{2/3}$ is $\displaystyle \frac23x^{-1/3}$. Show that this is right: write $y = x^{2/3}$ as $y^3 = x^2$, and use implicit differentiation.
 
 ### Solutions
 
@@ -442,46 +442,46 @@ Find the slope at the given point.
 
 **2.** (a) explicit (b) implicit
 
-**3.** Both $x$ and $y$ change, so it is a product of two functions: $y + x\,\frac{dy}{dx}$.
+**3.** Both $x$ and $y$ change, so it is a product of two functions: $\displaystyle y + x\,\frac{dy}{dx}$.
 ```
 
 ```{admonition} Solutions to Basic Practice (4 to 14)
 :class: dropdown
-**4.** $2x + 2y\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = -\dfrac{x}{y}$
+**4.** $\displaystyle 2x + 2y\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = -\dfrac{x}{y}$
 
-**5.** $4x + 6y\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = -\dfrac{2x}{3y}$
+**5.** $\displaystyle 4x + 6y\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = -\dfrac{2x}{3y}$
 
-**6.** $y + x\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = -\dfrac{y}{x}$
+**6.** $\displaystyle y + x\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = -\dfrac{y}{x}$
 
-**7.** $3y^2\,\frac{dy}{dx} + 1 = 8x$, so $\dfrac{dy}{dx} = \dfrac{8x - 1}{3y^2}$
+**7.** $\displaystyle 3y^2\,\frac{dy}{dx} + 1 = 8x$, so $\dfrac{dy}{dx} = \dfrac{8x - 1}{3y^2}$
 
-**8.** $2xy^3 + 3x^2y^2\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = -\dfrac{2y}{3x}$
+**8.** $\displaystyle 2xy^3 + 3x^2y^2\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = -\dfrac{2y}{3x}$
 
-**9.** $2x + 3y + 3x\,\frac{dy}{dx} - 2y\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = \dfrac{2x + 3y}{2y - 3x}$
+**9.** $\displaystyle 2x + 3y + 3x\,\frac{dy}{dx} - 2y\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = \dfrac{2x + 3y}{2y - 3x}$
 
-**10.** $e^y\,\frac{dy}{dx} = 1 + \frac{dy}{dx}$, so $\dfrac{dy}{dx} = \dfrac{1}{e^y - 1}$
+**10.** $\displaystyle e^y\,\frac{dy}{dx} = 1 + \frac{dy}{dx}$, so $\dfrac{dy}{dx} = \dfrac{1}{e^y - 1}$
 
-**11.** $\frac1y\,\frac{dy}{dx} + 2x = 0$, so $\dfrac{dy}{dx} = -2xy$
+**11.** $\displaystyle \frac1y\,\frac{dy}{dx} + 2x = 0$, so $\dfrac{dy}{dx} = -2xy$
 
 **12.** $-\dfrac{x}{y} = -\dfrac23$
 
-**13.** $2y\,\frac{dy}{dx} - y - x\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = \dfrac{y}{2y - x} = \dfrac35$
+**13.** $\displaystyle 2y\,\frac{dy}{dx} - y - x\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = \dfrac{y}{2y - x} = \dfrac35$
 
 **14.** $\dfrac{dy}{dx} = -\dfrac{3x^2}{2y} = -\dfrac{12}{6} = -2$. The line is $y = 3 - 2(x - 2) = -2x + 7$.
 ```
 
 ```{admonition} Solutions to Applications (15 to 17)
 :class: dropdown
-**15.** $4p\,\frac{dp}{dx} + 2x = 0$, so $\dfrac{dp}{dx} = -\dfrac{x}{2p} = -\dfrac{10}{40} = -0.25$. To sell one hundred shirts more, the price must fall by about 25 cents.
+**15.** $\displaystyle 4p\,\frac{dp}{dx} + 2x = 0$, so $\dfrac{dp}{dx} = -\dfrac{x}{2p} = -\dfrac{10}{40} = -0.25$. To sell one hundred shirts more, the price must fall by about 25 cents.
 
-**16.** $\frac12K^{-1/2}\,\frac{dK}{dL}\,L^{1/2} + \frac12K^{1/2}L^{-1/2} = 0$, so $\dfrac{dK}{dL} = -\dfrac{K}{L} = -\dfrac{40}{90} \approx -0.44$. One more worker replaces about 0.44 of an oven.
+**16.** $\displaystyle \frac12K^{-1/2}\,\frac{dK}{dL}\,L^{1/2} + \frac12K^{1/2}L^{-1/2} = 0$, so $\dfrac{dK}{dL} = -\dfrac{K}{L} = -\dfrac{40}{90} \approx -0.44$. One more worker replaces about 0.44 of an oven.
 
-**17.** For $x = 5$: $C^2 = 625$, so $C = 25$. $2C\,\frac{dC}{dx} = 18x$, so $\dfrac{dC}{dx} = \dfrac{9x}{C} = \dfrac{45}{25} = 1.8$. The unit is hundred dollars per hundred items, so \$1.80 per item.
+**17.** For $x = 5$: $C^2 = 625$, so $C = 25$. $\displaystyle 2C\,\frac{dC}{dx} = 18x$, so $\dfrac{dC}{dx} = \dfrac{9x}{C} = \dfrac{45}{25} = 1.8$. The unit is hundred dollars per hundred items, so \$1.80 per item.
 ```
 
 ```{admonition} Solutions to Conceptual Understanding (18 to 20)
 :class: dropdown
-**18.** The right side is correct: the derivative of 8 is 0. But the derivative of the left side is $y + x\,\frac{dy}{dx}$, not $\frac{dy}{dx}$. So $\frac{dy}{dx} = -\frac{y}{x}$.
+**18.** The right side is correct: the derivative of 8 is 0. But the derivative of the left side is $\displaystyle y + x\,\frac{dy}{dx}$, not $\displaystyle \frac{dy}{dx}$. So $\displaystyle \frac{dy}{dx} = -\frac{y}{x}$.
 
 **19.** You would divide by 0, so the slope does not exist. The tangent line at $(5, 0)$ is vertical: $x = 5$.
 
@@ -490,23 +490,23 @@ Find the slope at the given point.
 
 ```{admonition} Solutions to Explore with tables and graphs (21 to 23)
 :class: dropdown
-**21.** $0$, $-\frac34$ and $-\frac43$. The upper half of the circle gets steeper and steeper as you go to the right.
+**21.** $0$, $\displaystyle -\frac34$ and $\displaystyle -\frac43$. The upper half of the circle gets steeper and steeper as you go to the right.
 
-**22.** The line goes through $(2, 5.5)$ and $(10, 2.5)$, so the slope is $-\frac{3}{8}$. With the formula: $2x + 8y\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = -\dfrac{x}{4y} = -\dfrac{6}{16} = -0.375$.
+**22.** The line goes through $(2, 5.5)$ and $(10, 2.5)$, so the slope is $\displaystyle -\frac{3}{8}$. With the formula: $\displaystyle 2x + 8y\,\frac{dy}{dx} = 0$, so $\dfrac{dy}{dx} = -\dfrac{x}{4y} = -\dfrac{6}{16} = -0.375$.
 
 **23.** $-\dfrac{0.7(3.8)}{5.3} \approx -0.50$. Yes, it is between $-0.16$ and $-0.85$.
 ```
 
 ```{admonition} Solutions to Challenge (24 and 25)
 :class: dropdown
-**24.** The slope $-\frac{2x + y}{x + 2y}$ is 0 for $y = -2x$. Put this in the equation: $x^2 - 2x^2 + 4x^2 = 3x^2 = 7$, so $x = \pm\sqrt{\frac73} \approx \pm 1.53$. The points are about $(1.53, -3.06)$ and $(-1.53, 3.06)$.
+**24.** The slope $\displaystyle -\frac{2x + y}{x + 2y}$ is 0 for $y = -2x$. Put this in the equation: $x^2 - 2x^2 + 4x^2 = 3x^2 = 7$, so $\displaystyle x = \pm\sqrt{\frac73} \approx \pm 1.53$. The points are about $(1.53, -3.06)$ and $(-1.53, 3.06)$.
 
 **25.** $3y^2\,\dfrac{dy}{dx} = 2x$, so $\dfrac{dy}{dx} = \dfrac{2x}{3y^2} = \dfrac{2x}{3x^{4/3}} = \dfrac23x^{-1/3}$. This is what the power rule gives.
 ```
 
 ## 12.4.10 Summary
 
-In an **implicit** equation, $x$ and $y$ are mixed. To find $\frac{dy}{dx}$, differentiate both sides with respect to $x$. Treat $y$ as a function of $x$: each time you differentiate a $y$, the chain rule gives a factor $\frac{dy}{dx}$. Then solve for $\frac{dy}{dx}$. The answer often contains both $x$ and $y$, so you need a point to get a number. In business, the method shows how one quantity must change so that an equation stays true: a price and a demand, or workers and machines.
+In an **implicit** equation, $x$ and $y$ are mixed. To find $\displaystyle \frac{dy}{dx}$, differentiate both sides with respect to $x$. Treat $y$ as a function of $x$: each time you differentiate a $y$, the chain rule gives a factor $\displaystyle \frac{dy}{dx}$. Then solve for $\displaystyle \frac{dy}{dx}$. The answer often contains both $x$ and $y$, so you need a point to get a number. In business, the method shows how one quantity must change so that an equation stays true: a price and a demand, or workers and machines.
 
 ```{admonition} Say it out loud
 :class: note

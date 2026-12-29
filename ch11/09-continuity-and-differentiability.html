@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
@@ -604,7 +604,7 @@
 <tr class="row-even"><td><p>Polynomial</p></td>
 <td><p>Everywhere</p></td>
 </tr>
-<tr class="row-odd"><td><p>Rational function <span class="math notranslate nohighlight">\(\frac{p(x)}{q(x)}\)</span></p></td>
+<tr class="row-odd"><td><p>Rational function <span class="math notranslate nohighlight">\(\displaystyle \frac{p(x)}{q(x)}\)</span></p></td>
 <td><p>Everywhere, except where <span class="math notranslate nohighlight">\(q(x) = 0\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>Even root <span class="math notranslate nohighlight">\(\sqrt{g(x)}\)</span></p></td>
@@ -649,8 +649,8 @@
 <p>(c) <span class="math notranslate nohighlight">\(f(x) = \sqrt[3]{x}\)</span> at <span class="math notranslate nohighlight">\(x = 0\)</span></p>
 <p><em>Solution.</em></p>
 <p>(a) For <span class="math notranslate nohighlight">\(x &gt; 3\)</span>, <span class="math notranslate nohighlight">\(f(x) = x - 3\)</span> and the slope is 1. For <span class="math notranslate nohighlight">\(x &lt; 3\)</span>, <span class="math notranslate nohighlight">\(f(x) = 3 - x\)</span> and the slope is <span class="math notranslate nohighlight">\(-1\)</span>. The slopes are different, so there is a corner.</p>
-<p>(b) <span class="math notranslate nohighlight">\(f'(x) = \frac23 x^{-1/3} = \dfrac{2}{3\sqrt[3]{x}}\)</span>. As <span class="math notranslate nohighlight">\(x \to 0^+\)</span> it goes to <span class="math notranslate nohighlight">\(\infty\)</span>, and as <span class="math notranslate nohighlight">\(x \to 0^-\)</span> it goes to <span class="math notranslate nohighlight">\(-\infty\)</span>. This is a cusp.</p>
-<p>(c) <span class="math notranslate nohighlight">\(f'(x) = \frac13 x^{-2/3} = \dfrac{1}{3\sqrt[3]{x^2}}\)</span>. It goes to <span class="math notranslate nohighlight">\(\infty\)</span> on both sides. This is a vertical tangent.</p>
+<p>(b) <span class="math notranslate nohighlight">\(\displaystyle f'(x) = \frac23 x^{-1/3} = \dfrac{2}{3\sqrt[3]{x}}\)</span>. As <span class="math notranslate nohighlight">\(x \to 0^+\)</span> it goes to <span class="math notranslate nohighlight">\(\infty\)</span>, and as <span class="math notranslate nohighlight">\(x \to 0^-\)</span> it goes to <span class="math notranslate nohighlight">\(-\infty\)</span>. This is a cusp.</p>
+<p>(c) <span class="math notranslate nohighlight">\(\displaystyle f'(x) = \frac13 x^{-2/3} = \dfrac{1}{3\sqrt[3]{x^2}}\)</span>. It goes to <span class="math notranslate nohighlight">\(\infty\)</span> on both sides. This is a vertical tangent.</p>
 <p><strong>Example 11.9.8 (The marginal tax rate).</strong> Does <span class="math notranslate nohighlight">\(T'(50{,}400)\)</span> exist?</p>
 <p><em>Solution.</em> On the left the slope is 0.12, and on the right it is 0.22. The slopes are different, so <span class="math notranslate nohighlight">\(T'(50{,}400)\)</span> does not exist. The graph has a corner. The tax does not jump, but the <strong>marginal tax rate</strong> <span class="math notranslate nohighlight">\(T'(x)\)</span> does.</p>
 <p><strong>Quick Check 2.</strong> Where does <span class="math notranslate nohighlight">\(f(x) = |2x + 6|\)</span> have no derivative? What kind of point is it?</p>
@@ -840,7 +840,7 @@
 <td><p>The tangent is vertical, and the points are not at 0</p></td>
 <td><p>A very large value is a warning. Find the limit</p></td>
 </tr>
-<tr class="row-even"><td><p>1 for <span class="math notranslate nohighlight">\(\frac{x^2 - 4}{x - 2}\)</span> at 2</p></td>
+<tr class="row-even"><td><p>1 for <span class="math notranslate nohighlight">\(\displaystyle \frac{x^2 - 4}{x - 2}\)</span> at 2</p></td>
 <td><p>The calculator never tries <span class="math notranslate nohighlight">\(x = 2\)</span> itself</p></td>
 <td><p>Find <span class="math notranslate nohighlight">\(f(2)\)</span> first: <code class="docutils literal notranslate"><span class="pre">ERROR:</span> <span class="pre">DIVIDE</span> <span class="pre">BY</span> <span class="pre">0</span></code></p></td>
 </tr>

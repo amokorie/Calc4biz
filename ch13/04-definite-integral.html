@@ -565,7 +565,7 @@
 \[\int_a^b f(x)\,dx = \lim_{n \to \infty}\big(f(x_1) + f(x_2) + \cdots + f(x_n)\big) \cdot \Delta x\]</div>
 <p>The numbers <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span> are the <strong>limits of integration</strong>.</p>
 </div>
-<p>The sign <span class="math notranslate nohighlight">\(\int\)</span> is an old letter S, for “sum”. And <span class="math notranslate nohighlight">\(dx\)</span> reminds you of <span class="math notranslate nohighlight">\(\Delta x\)</span>, the width of a very thin rectangle.</p>
+<p>The sign <span class="math notranslate nohighlight">\(\displaystyle \int\)</span> is an old letter S, for “sum”. And <span class="math notranslate nohighlight">\(dx\)</span> reminds you of <span class="math notranslate nohighlight">\(\Delta x\)</span>, the width of a very thin rectangle.</p>
 <p>From the table, <span class="math notranslate nohighlight">\(\displaystyle\int_0^4 (x^2 + 1)\,dx \approx 25.33\)</span>. The exact value is <span class="math notranslate nohighlight">\(\dfrac{76}{3}\)</span>. Section 13.5 shows how to find it in one line.</p>
 <p><strong>Do not mix up the two kinds of integrals.</strong></p>
 <div class="pst-scrollable-table-container"><table class="table">
@@ -577,8 +577,8 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>Looks like</p></td>
-<td><p><span class="math notranslate nohighlight">\(\int 2x\,dx\)</span></p></td>
-<td><p><span class="math notranslate nohighlight">\(\int_0^3 2x\,dx\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \int 2x\,dx\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \int_0^3 2x\,dx\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>Is</p></td>
 <td><p>a family of functions, <span class="math notranslate nohighlight">\(x^2 + C\)</span></p></td>
@@ -616,7 +616,7 @@
 <p><strong>Example 13.4.3 (Money in an account).</strong> Money goes into an account at the rate <span class="math notranslate nohighlight">\(f(t) = 4 - 2t\)</span> thousand dollars per month. When the rate is negative, money goes out. (The numbers are made up.) Find <span class="math notranslate nohighlight">\(\displaystyle\int_0^5 (4 - 2t)\,dt\)</span>, and explain it.</p>
 <p><img alt="A falling line from 4 to minus 6. The triangle above the axis from 0 to 2 is marked plus 4. The triangle below the axis from 2 to 5 is marked minus 9" src="../_images/fig_13_6_signed.png" /></p>
 <p><em>Figure 13.6. The part above the axis counts as plus, and the part below as minus.</em></p>
-<p><em>Solution.</em> The line crosses the axis at <span class="math notranslate nohighlight">\(t = 2\)</span>. The first triangle has the area <span class="math notranslate nohighlight">\(\frac12 \cdot 2 \cdot 4 = 4\)</span>. The second one has the area <span class="math notranslate nohighlight">\(\frac12 \cdot 3 \cdot 6 = 9\)</span> and is below the axis.</p>
+<p><em>Solution.</em> The line crosses the axis at <span class="math notranslate nohighlight">\(t = 2\)</span>. The first triangle has the area <span class="math notranslate nohighlight">\(\displaystyle \frac12 \cdot 2 \cdot 4 = 4\)</span>. The second one has the area <span class="math notranslate nohighlight">\(\displaystyle \frac12 \cdot 3 \cdot 6 = 9\)</span> and is below the axis.</p>
 <div class="math notranslate nohighlight">
 \[\int_0^5 (4 - 2t)\,dt = 4 - 9 = -5\]</div>
 <p>After 5 months, the account has $5,000 less than at the start.</p>
@@ -741,10 +741,10 @@
 <td><p>At <span class="math notranslate nohighlight">\(x = 2\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>2. From 0 to 2.</p></td>
-<td><p>Below the axis: <span class="math notranslate nohighlight">\(\frac12 \cdot 2 \cdot 2 = 2\)</span></p></td>
+<td><p>Below the axis: <span class="math notranslate nohighlight">\(\displaystyle \frac12 \cdot 2 \cdot 2 = 2\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. From 2 to 6.</p></td>
-<td><p>Above the axis: <span class="math notranslate nohighlight">\(\frac12 \cdot 4 \cdot 4 = 8\)</span></p></td>
+<td><p>Above the axis: <span class="math notranslate nohighlight">\(\displaystyle \frac12 \cdot 4 \cdot 4 = 8\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Above minus below.</p></td>
 <td><p><span class="math notranslate nohighlight">\(8 - 2\)</span></p></td>
@@ -880,7 +880,7 @@
 </div>
 <p><img alt="Python graph of a falling curve with six rectangles. Every rectangle goes a little above the curve" src="../_images/py_13_4_2.png" /></p>
 <p><em>Read it:</em> this is Step-by-step 1. The parts of the rectangles above the curve are the error.</p>
-<p><strong>Python Example 3 (An integral without a formula).</strong> In Section 13.2 you learned that <span class="math notranslate nohighlight">\(\int e^{x^2}\,dx\)</span> has no simple formula. But the definite integral from 0 to 1 is an area, so it is a number.</p>
+<p><strong>Python Example 3 (An integral without a formula).</strong> In Section 13.2 you learned that <span class="math notranslate nohighlight">\(\displaystyle \int e^{x^2}\,dx\)</span> has no simple formula. But the definite integral from 0 to 1 is an area, so it is a number.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">scipy.integrate</span><span class="w"> </span><span class="kn">import</span> <span class="n">quad</span>
 
@@ -1099,17 +1099,17 @@ strips of 1: left 138.21, right 137.23, average 137.72
 <p><strong>6.</strong> <span class="math notranslate nohighlight">\((0.25 + 2.25 + 6.25) \cdot 1 = 8.75\)</span></p>
 <p><strong>7.</strong> <span class="math notranslate nohighlight">\(\Delta x = 0.5\)</span>, left ends 1, 1.5, 2, 2.5: <span class="math notranslate nohighlight">\((3 + 4 + 5 + 6) \cdot 0.5 = 9\)</span></p>
 <p><strong>8.</strong> Rectangle: <span class="math notranslate nohighlight">\(5 \cdot 4 = 20\)</span></p>
-<p><strong>9.</strong> Triangle: <span class="math notranslate nohighlight">\(\frac12 \cdot 4 \cdot 12 = 24\)</span></p>
+<p><strong>9.</strong> Triangle: <span class="math notranslate nohighlight">\(\displaystyle \frac12 \cdot 4 \cdot 12 = 24\)</span></p>
 <p><strong>10.</strong> Two equal triangles, one above and one below: <span class="math notranslate nohighlight">\(4.5 - 4.5 = 0\)</span></p>
-<p><strong>11.</strong> Half a circle with radius 2: <span class="math notranslate nohighlight">\(\frac12\pi \cdot 4 = 2\pi \approx 6.28\)</span></p>
+<p><strong>11.</strong> Half a circle with radius 2: <span class="math notranslate nohighlight">\(\displaystyle \frac12\pi \cdot 4 = 2\pi \approx 6.28\)</span></p>
 <p><strong>12.</strong> <span class="math notranslate nohighlight">\(10 - 4 = 6\)</span> and <span class="math notranslate nohighlight">\(2 \cdot 10 = 20\)</span></p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Applications (13 to 16)</p>
-<p><strong>13.</strong> The rate is 0 at <span class="math notranslate nohighlight">\(t = 10\)</span>. The triangle has the area <span class="math notranslate nohighlight">\(\frac12 \cdot 10 \cdot 20 = 100\)</span> liters.</p>
+<p><strong>13.</strong> The rate is 0 at <span class="math notranslate nohighlight">\(t = 10\)</span>. The triangle has the area <span class="math notranslate nohighlight">\(\displaystyle \frac12 \cdot 10 \cdot 20 = 100\)</span> liters.</p>
 <p><strong>14.</strong> <span class="math notranslate nohighlight">\(P'(200) = 10\)</span> and <span class="math notranslate nohighlight">\(P'(300) = -10\)</span>. The two triangles from 200 to 250 and from 250 to 300 are equal: <span class="math notranslate nohighlight">\(250 - 250 = 0\)</span> dollars. The profit first rises by $250, and then it falls by $250.</p>
 <p><strong>15.</strong> Left: <span class="math notranslate nohighlight">\((1.2 + 1.6 + 3.4 + 2.8) \cdot 3 = 27\)</span>. Right: <span class="math notranslate nohighlight">\((1.6 + 3.4 + 2.8 + 0.8) \cdot 3 = 25.8\)</span>. Average: 26.4 kilowatt-hours.</p>
-<p><strong>16.</strong> The car stops at <span class="math notranslate nohighlight">\(t = 4\)</span>. The triangle has the area <span class="math notranslate nohighlight">\(\frac12 \cdot 4 \cdot 88 = 176\)</span> feet.</p>
+<p><strong>16.</strong> The car stops at <span class="math notranslate nohighlight">\(t = 4\)</span>. The triangle has the area <span class="math notranslate nohighlight">\(\displaystyle \frac12 \cdot 4 \cdot 88 = 176\)</span> feet.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
@@ -1120,20 +1120,20 @@ strips of 1: left 138.21, right 137.23, average 137.72
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
 <p><strong>20.</strong> Left: <span class="math notranslate nohighlight">\((3 + 5 + 6 + 4) \cdot 2 = 36\)</span>. Right: <span class="math notranslate nohighlight">\((5 + 6 + 4 + 1) \cdot 2 = 32\)</span>.</p>
-<p><strong>21.</strong> From 0 to 2: a rectangle, 4. From 2 to 3: a triangle, 1. So <span class="math notranslate nohighlight">\(\int_0^3 = 5\)</span>. From 3 to 4 the triangle counts <span class="math notranslate nohighlight">\(-1\)</span>, and from 4 to 6 it counts <span class="math notranslate nohighlight">\(-2\)</span>. So <span class="math notranslate nohighlight">\(\int_0^6 = 5 - 3 = 2\)</span>.</p>
+<p><strong>21.</strong> From 0 to 2: a rectangle, 4. From 2 to 3: a triangle, 1. So <span class="math notranslate nohighlight">\(\displaystyle \int_0^3 = 5\)</span>. From 3 to 4 the triangle counts <span class="math notranslate nohighlight">\(-1\)</span>, and from 4 to 6 it counts <span class="math notranslate nohighlight">\(-2\)</span>. So <span class="math notranslate nohighlight">\(\displaystyle \int_0^6 = 5 - 3 = 2\)</span>.</p>
 <p><strong>22.</strong> Left: <span class="math notranslate nohighlight">\(4.69 + 5.02 + 5.07 + 4.92 + 4.91 = 24.61\)</span>. Right: <span class="math notranslate nohighlight">\(5.02 + 5.07 + 4.92 + 4.91 + 5.04 = 24.96\)</span>. The average is about 24.8 billion tonnes.</p>
-<p><strong>23.</strong> Too small, because the function is decreasing. <span class="math notranslate nohighlight">\(\left(4 + \frac83 + 2 + 1.6\right) \cdot 1 \approx 10.27\)</span>.</p>
+<p><strong>23.</strong> Too small, because the function is decreasing. <span class="math notranslate nohighlight">\(\displaystyle \left(4 + \frac83 + 2 + 1.6\right) \cdot 1 \approx 10.27\)</span>.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Challenge (24 and 25)</p>
 <p><strong>24.</strong> <span class="math notranslate nohighlight">\(n = 3\)</span>: <span class="math notranslate nohighlight">\(\dfrac{9 \cdot 4 \cdot 7}{18} = 14\)</span>, the same as in Exercise 5. For large <span class="math notranslate nohighlight">\(n\)</span>, the top is close to <span class="math notranslate nohighlight">\(18n^2\)</span> and the bottom is <span class="math notranslate nohighlight">\(2n^2\)</span>, so the limit is 9. This is the exact area: <span class="math notranslate nohighlight">\(\displaystyle\int_0^3 x^2\,dx = 9\)</span>.</p>
-<p><strong>25.</strong> The graph is a V that touches the axis at 1. Two triangles: <span class="math notranslate nohighlight">\(\frac12 \cdot 1 \cdot 1 + \frac12 \cdot 3 \cdot 3 = 0.5 + 4.5 = 5\)</span>.</p>
+<p><strong>25.</strong> The graph is a V that touches the axis at 1. Two triangles: <span class="math notranslate nohighlight">\(\displaystyle \frac12 \cdot 1 \cdot 1 + \frac12 \cdot 3 \cdot 3 = 0.5 + 4.5 = 5\)</span>.</p>
 </div>
 </section>
 </section>
 <section id="summary">
 <h2>13.4.13 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p>The area under the graph of a rate is a <strong>total</strong>. You can estimate it with rectangles: a <strong>Riemann sum</strong> is the sum of the heights times the width <span class="math notranslate nohighlight">\(\Delta x\)</span>. More rectangles give a better estimate, and the limit is the <strong>definite integral</strong> <span class="math notranslate nohighlight">\(\int_a^b f(x)\,dx\)</span>. It is a number, not a function. Area below the axis counts as minus. For simple shapes, use geometry. For a table, use the left sum, the right sum, or their average. The unit is always the unit of the rate times the unit of <span class="math notranslate nohighlight">\(x\)</span>.</p>
+<p>The area under the graph of a rate is a <strong>total</strong>. You can estimate it with rectangles: a <strong>Riemann sum</strong> is the sum of the heights times the width <span class="math notranslate nohighlight">\(\Delta x\)</span>. More rectangles give a better estimate, and the limit is the <strong>definite integral</strong> <span class="math notranslate nohighlight">\(\displaystyle \int_a^b f(x)\,dx\)</span>. It is a number, not a function. Area below the axis counts as minus. For simple shapes, use geometry. For a table, use the left sum, the right sum, or their average. The unit is always the unit of the rate times the unit of <span class="math notranslate nohighlight">\(x\)</span>.</p>
 <div class="note admonition">
 <p class="admonition-title">Say it out loud</p>
 <p>Prepare a 60-second explanation for a classmate: <em>Emissions per year are going down. Why is the total still going up?</em> Use the words <strong>rate</strong>, <strong>area</strong> and <strong>definite integral</strong>.</p>

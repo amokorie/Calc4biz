@@ -18,7 +18,7 @@ Who is working and who is looking for work? A monthly survey answers this, excep
 - 11.1.2 Read a limit from a graph
 - 11.1.3 Properties of limits
 - 11.1.4 Algebra you need: factoring
-- 11.1.5 When substitution gives $\frac{0}{0}$
+- 11.1.5 When substitution gives $\displaystyle \frac{0}{0}$
 - 11.1.6 When a limit does not exist
 - 11.1.7 A limit in business: the cost of a few more items
 - 11.1.8 Step-by-step calculations
@@ -32,13 +32,13 @@ Who is working and who is looking for work? A monthly survey answers this, excep
 
 - that a limit describes the values of a function *near* a point, not *at* the point;
 - why a limit can exist where the function has no value;
-- what $\frac{0}{0}$ tells you, and what it does not tell you.
+- what $\displaystyle \frac{0}{0}$ tells you, and what it does not tell you.
 
 **You will be able to:**
 
 - estimate a limit from a table or a graph;
 - find limits of polynomial and rational functions with algebra;
-- find a limit by factoring when substitution gives $\frac{0}{0}$;
+- find a limit by factoring when substitution gives $\displaystyle \frac{0}{0}$;
 - decide when a limit does not exist, and say why;
 - run a short Python program and read its table, graph or limit.
 ```
@@ -79,7 +79,7 @@ The words "with $x \neq a$" matter. The limit does not use the value $f(a)$. Tha
 
 **Example 11.1.2 (A limit we can only estimate, for now).** Estimate $\displaystyle\lim_{x \to 0} \frac{2^x - 1}{x}$ to three decimal places.
 
-*Solution.* Substituting $x = 0$ gives $\frac{0}{0}$, and there is nothing to factor. Use a table.
+*Solution.* Substituting $x = 0$ gives $\displaystyle \frac{0}{0}$, and there is nothing to factor. Use a table.
 
 | $x$ | $-0.01$ | $-0.001$ | $-0.0001$ | $0.0001$ | $0.001$ | $0.01$ |
 |---|---|---|---|---|---|---|
@@ -163,7 +163,7 @@ The answer is what you get when you substitute 2 for $x$. This always works for 
 
 $$= (5 \cdot 4 + 16)^{1/2} = 36^{1/2} = 6.$$
 
-Part (b) uses the power property, because a square root is the power $\frac12$.
+Part (b) uses the power property, because a square root is the power $\displaystyle \frac12$.
 
 **Quick Check 2.** Find (a) $\displaystyle\lim_{x \to -1} (x^2 - 6x)$ and (b) $\displaystyle\lim_{x \to 5} \frac{x + 1}{x - 2}$.
 
@@ -171,7 +171,7 @@ Part (b) uses the power property, because a square root is the power $\frac12$.
 :class: dropdown
 (a) $(-1)^2 - 6(-1) = 1 + 6 = 7$.
 
-(b) $\frac{5 + 1}{5 - 2} = \frac{6}{3} = 2$.
+(b) $\displaystyle \frac{5 + 1}{5 - 2} = \frac{6}{3} = 2$.
 ```
 
 ## 11.1.4 Algebra you need: factoring
@@ -189,41 +189,41 @@ In the next part we simplify fractions. To simplify a fraction, factor first and
 
 ```{admonition} Common Mistakes
 :class: warning
-**Canceling terms.** You may cancel *factors*, which are multiplied. You may not cancel *terms*, which are added. In $\frac{x^2 + 3}{x + 3}$ nothing cancels.
+**Canceling terms.** You may cancel *factors*, which are multiplied. You may not cancel *terms*, which are added. In $\displaystyle \frac{x^2 + 3}{x + 3}$ nothing cancels.
 ```
 
-## 11.1.5 When substitution gives $\frac{0}{0}$
+## 11.1.5 When substitution gives $\displaystyle \frac{0}{0}$
 
-If substitution gives $\frac{0}{0}$, the limit is not decided yet. The numerator and the denominator are both 0 at $a$, so $(x - a)$ is a factor of both. Cancel it. This is allowed because in a limit $x \neq a$, so $x - a$ is not 0.
+If substitution gives $\displaystyle \frac{0}{0}$, the limit is not decided yet. The numerator and the denominator are both 0 at $a$, so $(x - a)$ is a factor of both. Cancel it. This is allowed because in a limit $x \neq a$, so $x - a$ is not 0.
 
 In these notes, the common factor is always in a box.
 
 **Example 11.1.6.** Find $\displaystyle\lim_{x \to 5} \frac{x^2 - 25}{x^2 - 3x - 10}$.
 
-*Solution.* Substitution gives $\frac{25 - 25}{25 - 15 - 10} = \frac{0}{0}$. Factor, cancel and substitute again:
+*Solution.* Substitution gives $\displaystyle \frac{25 - 25}{25 - 15 - 10} = \frac{0}{0}$. Factor, cancel and substitute again:
 
 $$\begin{aligned} \lim_{x \to 5} \frac{x^2 - 25}{x^2 - 3x - 10} &= \lim_{x \to 5} \frac{\enclose{box}{(x - 5)}(x + 5)}{\enclose{box}{(x - 5)}(x + 2)} && \text{factor} \\[4pt] &= \lim_{x \to 5} \frac{x + 5}{x + 2} && \text{cancel the common factor} \\[4pt] &= \frac{5 + 5}{5 + 2} = \frac{10}{7}. && \text{substitute} \end{aligned}$$
 
 **Example 11.1.7.** Find $\displaystyle\lim_{x \to -2} \frac{x^2 + 2x}{x^2 - 4}$.
 
-*Solution.* Substitution gives $\frac{4 - 4}{4 - 4} = \frac{0}{0}$. Since $a = -2$, the common factor is $x - (-2) = x + 2$:
+*Solution.* Substitution gives $\displaystyle \frac{4 - 4}{4 - 4} = \frac{0}{0}$. Since $a = -2$, the common factor is $x - (-2) = x + 2$:
 
 $$\lim_{x \to -2} \frac{x\,\enclose{box}{(x + 2)}}{(x - 2)\,\enclose{box}{(x + 2)}} = \lim_{x \to -2} \frac{x}{x - 2} = \frac{-2}{-4} = \frac12.$$
 
 ```{admonition} Common Mistakes
 :class: warning
-**Saying $\frac{0}{0} = 0$ or $\frac{0}{0} = 1$.** The symbol $\frac{0}{0}$ is not a number. In Example 11.1.6 it led to $\frac{10}{7}$, and in Example 11.1.7 it led to $\frac12$.
+**Saying $\displaystyle \frac{0}{0} = 0$ or $\displaystyle \frac{0}{0} = 1$.** The symbol $\displaystyle \frac{0}{0}$ is not a number. In Example 11.1.6 it led to $\displaystyle \frac{10}{7}$, and in Example 11.1.7 it led to $\displaystyle \frac12$.
 
-**Saying $\frac{0}{0}$ means "does not exist."** It means "not decided yet." Do more algebra.
+**Saying $\displaystyle \frac{0}{0}$ means "does not exist."** It means "not decided yet." Do more algebra.
 
-**Dropping the limit sign too early.** Write $\lim$ on every line until you substitute.
+**Dropping the limit sign too early.** Write $\displaystyle \lim$ on every line until you substitute.
 ```
 
 **Quick Check 3.** Find $\displaystyle\lim_{x \to 1} \frac{x^2 + 4x - 5}{x - 1}$.
 
 ```{admonition} Answer to Quick Check 3
 :class: dropdown
-Substitution gives $\frac{0}{0}$. Factor and cancel:
+Substitution gives $\displaystyle \frac{0}{0}$. Factor and cancel:
 
 $$\lim_{x \to 1} \frac{\enclose{box}{(x - 1)}(x + 5)}{\enclose{box}{(x - 1)}} = \lim_{x \to 1} (x + 5) = 6.$$
 ```
@@ -234,7 +234,7 @@ A limit fails to exist when the values of $f(x)$ do not approach one single numb
 
 **Example 11.1.8 (The values grow without bound).** Find $\displaystyle\lim_{x \to 3} \frac{x + 2}{x - 3}$, if it exists.
 
-*Solution.* Substitution gives $\frac{5}{0}$. The numerator is not 0, so there is no common factor to cancel. Look at a table.
+*Solution.* Substitution gives $\displaystyle \frac{5}{0}$. The numerator is not 0, so there is no common factor to cancel. Look at a table.
 
 | $x$ | 2.9 | 2.99 | 2.999 | 3.001 | 3.01 | 3.1 |
 |---|---|---|---|---|---|---|
@@ -257,8 +257,8 @@ From the left the values become large and negative. From the right they become l
 | Substitution gives | What it means | What to do |
 |---|---|---|
 | a number | That number is the limit. | Stop. |
-| $\frac{0}{0}$ | Not decided yet. | Go to step 3. |
-| $\frac{\text{nonzero}}{0}$ | The limit does not exist. | Stop, and say why. |
+| $\displaystyle \frac{0}{0}$ | Not decided yet. | Go to step 3. |
+| $\displaystyle \frac{\text{nonzero}}{0}$ | The limit does not exist. | Stop, and say why. |
 
 3. **Factor** the top and the bottom, and **cancel** the common factor.
 4. **Substitute again**, starting at step 1.
@@ -277,7 +277,7 @@ $$\frac{C(x) - C(50)}{x - 50} \quad \text{dollars per shirt.}$$
 
 What does this approach when $x$ is close to 50?
 
-*Solution.* First, $C(50) = 0.02(2500) + 250 + 400 = 700$. Substituting $x = 50$ gives $\frac{0}{0}$: no extra shirts and no extra cost. Factor the numerator:
+*Solution.* First, $C(50) = 0.02(2500) + 250 + 400 = 700$. Substituting $x = 50$ gives $\displaystyle \frac{0}{0}$: no extra shirts and no extra cost. Factor the numerator:
 
 $$\begin{aligned} C(x) - 700 &= 0.02x^2 + 5x - 300 \\ &= 0.02(x^2 + 250x - 15{,}000) \\ &= 0.02(x - 50)(x + 300). \end{aligned}$$
 
@@ -303,8 +303,8 @@ Each example follows Method 11.1.4, with every step shown.
 |---|---|
 | 1. Substitute in the numerator. | $2^3 - 4(2) + 6 = 8 - 8 + 6 = 6$ |
 | 2. Substitute in the denominator. | $2 + 3 = 5$ |
-| 3. Read the result. | $\frac{6}{5}$ is a number, so we are done. |
-| **Limit** | $\frac65 = 1.2$ |
+| 3. Read the result. | $\displaystyle \frac{6}{5}$ is a number, so we are done. |
+| **Limit** | $\displaystyle \frac65 = 1.2$ |
 
 **Step-by-step 2 (Factor and cancel).** Find $\displaystyle\lim_{x \to -3} \frac{2x^2 + 5x - 3}{x + 3}$.
 
@@ -312,7 +312,7 @@ Each example follows Method 11.1.4, with every step shown.
 |---|---|
 | 1. Substitute in the numerator. | $2(-3)^2 + 5(-3) - 3 = 18 - 15 - 3 = 0$ |
 | 2. Substitute in the denominator. | $-3 + 3 = 0$ |
-| 3. Read the result. | $\frac00$: not decided yet. |
+| 3. Read the result. | $\displaystyle \frac00$: not decided yet. |
 | 4. Name the common factor. | $x - (-3) = x + 3$ |
 | 5. Factor the numerator. | $2x^2 + 5x - 3 = (2x - 1)\enclose{box}{(x + 3)}$ |
 | 6. Multiply to check. | $2x^2 + 6x - x - 3 = 2x^2 + 5x - 3$ |
@@ -326,13 +326,13 @@ Each example follows Method 11.1.4, with every step shown.
 
 | Step | Work |
 |---|---|
-| 1. Substitute. | $\frac14 - \frac14 = 0$ and $4 - 4 = 0$, so $\frac00$: not decided yet. |
-| 2. Write the numerator with one denominator. | $\frac1x - \frac14 = \frac{4}{4x} - \frac{x}{4x} = \frac{4 - x}{4x}$ |
+| 1. Substitute. | $\displaystyle \frac14 - \frac14 = 0$ and $4 - 4 = 0$, so $\displaystyle \frac00$: not decided yet. |
+| 2. Write the numerator with one denominator. | $\displaystyle \frac1x - \frac14 = \frac{4}{4x} - \frac{x}{4x} = \frac{4 - x}{4x}$ |
 | 3. Take out $-1$. | $4 - x = -(x - 4)$ |
-| 4. Divide by $x - 4$. | $\frac{-(x - 4)}{4x} \cdot \frac{1}{x - 4}$ |
+| 4. Divide by $x - 4$. | $\displaystyle \frac{-(x - 4)}{4x} \cdot \frac{1}{x - 4}$ |
 | 5. Cancel. | $\displaystyle\lim_{x \to 4} \frac{-\enclose{box}{(x - 4)}}{4x\,\enclose{box}{(x - 4)}} = \lim_{x \to 4} \frac{-1}{4x}$ |
-| 6. Substitute again. | $\frac{-1}{4(4)} = -\frac{1}{16}$ |
-| **Limit** | $-\frac{1}{16} = -0.0625$ |
+| 6. Substitute again. | $\displaystyle \frac{-1}{4(4)} = -\frac{1}{16}$ |
+| **Limit** | $\displaystyle -\frac{1}{16} = -0.0625$ |
 
 **Step-by-step 4 (Revenue).** The revenue from $x$ items is $R(x) = 60x - 0.5x^2$ dollars (a made-up function). Find $\displaystyle\lim_{x \to 20} \frac{R(x) - R(20)}{x - 20}$ and give its units.
 
@@ -362,7 +362,7 @@ The table shows $-7.02$, $-7.002$, $-6.998$ and $-6.98$, which approach $-7$.
 :class: warning
 | What you see | Likely cause | Fix |
 |---|---|---|
-| Values that do not settle near the limit | Missing parentheses: `X²-25/X-5` means $x^2 - \frac{25}{x} - 5$ | Put the whole numerator and the whole denominator in parentheses |
+| Values that do not settle near the limit | Missing parentheses: `X²-25/X-5` means $\displaystyle x^2 - \frac{25}{x} - 5$ | Put the whole numerator and the whole denominator in parentheses |
 | `ERROR` in the table at $x = a$ | The function is not defined there | Nothing is wrong. Use values near $a$ |
 | `ERROR: SYNTAX` | The subtraction key was used for a negative number | Use <kbd>(−)</kbd> for a negative number |
 | Values that settle, then jump or become 0 | $x$ is too close to $a$, and the calculator has rounded | Stop at about 0.001 or 0.0001 from $a$ |
@@ -582,7 +582,7 @@ Limit of the model as t approaches 0: 4.45 percent
    |---|---|---|---|---|
    | $k(x)$ | 10.7 | 10.97 | 11.03 | 11.3 |
 
-3. You substitute $x = a$ and get $\frac00$. What do you know about the limit?
+3. You substitute $x = a$ and get $\displaystyle \frac00$. What do you know about the limit?
 
 ### Basic Practice
 
@@ -603,7 +603,7 @@ Find each limit. If it does not exist, say why.
 
 The functions and prices in this part are made up.
 
-14. **Average cost.** The cost of $x$ candles is $C(x) = 0.1x^2 + 4x + 150$ dollars. The average cost is $\bar{C}(x) = \frac{C(x)}{x}$. Find $\displaystyle\lim_{x \to 50} \bar{C}(x)$, with units.
+14. **Average cost.** The cost of $x$ candles is $C(x) = 0.1x^2 + 4x + 150$ dollars. The average cost is $\displaystyle \bar{C}(x) = \frac{C(x)}{x}$. Find $\displaystyle\lim_{x \to 50} \bar{C}(x)$, with units.
 15. **A few more candles.** For the same $C(x)$, find $\displaystyle\lim_{x \to 10} \frac{C(x) - C(10)}{x - 10}$. Give the units, and say in one sentence what the number means.
 16. **Parking.** A garage charges \$4 for up to 1 hour, and \$7 for more than 1 hour and up to 2 hours. Let $G(t)$ be the price for $t$ hours. Find each limit, if it exists: (a) $\displaystyle\lim_{t \to 0.5} G(t)$, (b) $\displaystyle\lim_{t \to 1} G(t)$, (c) $\displaystyle\lim_{t \to 1.5} G(t)$.
 17. **Profit.** The profit from $x$ items is $P(x) = -0.2x^2 + 30x - 400$ dollars. Find $\displaystyle\lim_{x \to 40} P(x)$, with units.
@@ -612,7 +612,7 @@ The functions and prices in this part are made up.
 
 18. **Valid or invalid?** "The value $f(4)$ is undefined, so $\displaystyle\lim_{x \to 4} f(x)$ does not exist."
 19. **Find the mistake.** A student writes $\displaystyle\lim_{x \to 4} \frac{x^2 - 16}{x - 4} = \frac00 = 0$. What is wrong?
-20. **Find the mistake.** For $\displaystyle\lim_{x \to 2} \frac{x^2 + 3}{x + 3}$, a student cancels the 3s, gets $\frac{x^2}{x} = x$, and answers 2. Find the correct limit.
+20. **Find the mistake.** For $\displaystyle\lim_{x \to 2} \frac{x^2 + 3}{x + 3}$, a student cancels the 3s, gets $\displaystyle \frac{x^2}{x} = x$, and answers 2. Find the correct limit.
 21. Explain why we may cancel $x - a$ in a limit, even though $x - a = 0$ when $x = a$.
 
 ### Explore with tables and graphs
@@ -657,34 +657,34 @@ The functions and prices in this part are made up.
 
 **6.** $\sqrt{2(6) + 4} = \sqrt{16} = 4$.
 
-**7.** $\frac{4 + 6}{2 + 8} = \frac{10}{10} = 1$.
+**7.** $\displaystyle \frac{4 + 6}{2 + 8} = \frac{10}{10} = 1$.
 
-**8.** $\frac00$, so factor:
+**8.** $\displaystyle \frac00$, so factor:
 
 $$\lim_{x \to 4} \frac{\enclose{box}{(x - 4)}(x + 4)}{\enclose{box}{(x - 4)}} = \lim_{x \to 4} (x + 4) = 8.$$
 
-**9.** $\frac00$, so factor:
+**9.** $\displaystyle \frac00$, so factor:
 
 $$\lim_{x \to -5} \frac{\enclose{box}{(x + 5)}(x - 2)}{\enclose{box}{(x + 5)}} = \lim_{x \to -5} (x - 2) = -7.$$
 
-**10.** $\frac00$, so factor:
+**10.** $\displaystyle \frac00$, so factor:
 
 $$\lim_{x \to 1} \frac{\enclose{box}{(x - 1)}(x - 5)}{\enclose{box}{(x - 1)}(x + 1)} = \lim_{x \to 1} \frac{x - 5}{x + 1} = \frac{-4}{2} = -2.$$
 
-**11.** $\frac00$, so factor:
+**11.** $\displaystyle \frac00$, so factor:
 
 $$\lim_{x \to 0} \frac{\enclose{box}{x}\,(x + 7)}{3\,\enclose{box}{x}} = \lim_{x \to 0} \frac{x + 7}{3} = \frac73.$$
 
-**12.** Substitution gives $\frac60$. The limit does not exist. The values are large and negative on the left of 2, and large and positive on the right.
+**12.** Substitution gives $\displaystyle \frac60$. The limit does not exist. The values are large and negative on the left of 2, and large and positive on the right.
 
-**13.** $\frac00$, so factor:
+**13.** $\displaystyle \frac00$, so factor:
 
 $$\lim_{x \to 3} \frac{(3x + 1)\enclose{box}{(x - 3)}}{\enclose{box}{(x - 3)}} = \lim_{x \to 3} (3x + 1) = 10.$$
 ```
 
 ```{admonition} Solutions to Applications
 :class: dropdown
-**14.** $C(50) = 0.1(2500) + 200 + 150 = 600$, so $\bar{C}(50) = \frac{600}{50} = 12$. The limit is \$12 per candle.
+**14.** $C(50) = 0.1(2500) + 200 + 150 = 600$, so $\displaystyle \bar{C}(50) = \frac{600}{50} = 12$. The limit is \$12 per candle.
 
 **15.** $C(10) = 10 + 40 + 150 = 200$. Then
 
@@ -703,9 +703,9 @@ The limit is \$6 per candle. When about 10 candles are made, one more candle cos
 :class: dropdown
 **18.** Invalid. The limit does not use $f(4)$. In Example 11.1.1, $f(3)$ is undefined and the limit is 7.
 
-**19.** $\frac00$ is not a number, so it is not equal to 0. It means that more algebra is needed. The limit is 8 (Exercise 8).
+**19.** $\displaystyle \frac00$ is not a number, so it is not equal to 0. It means that more algebra is needed. The limit is 8 (Exercise 8).
 
-**20.** The 3s are terms, not factors, so they do not cancel. Substitute: $\frac{2^2 + 3}{2 + 3} = \frac75$.
+**20.** The 3s are terms, not factors, so they do not cancel. Substitute: $\displaystyle \frac{2^2 + 3}{2 + 3} = \frac75$.
 
 **21.** In a limit as $x \to a$ we use only values with $x \neq a$. For these, $x - a$ is not 0, so dividing by it is allowed.
 ```
@@ -716,18 +716,18 @@ The limit is \$6 per candle. When about 10 candles are made, one more candle cos
 
 **23.** (a) 2. (b) Undefined: there is an open circle and no dot. (c) 1. (d) Does not exist: the left side leads to $-1$ and the right side to 1. (e) 1.
 
-**24.** The slope is $\frac{4.4 - 4.3}{2 - (-2)} = 0.025$. The midpoint of the two points is at $t = 0$, so the line is $4.35 + 0.025t$ and the limit is 4.35. The answer changed because a different model was used. September and November are closer to October, so 4.45 uses better evidence for a limit. Neither number is the October rate.
+**24.** The slope is $\displaystyle \frac{4.4 - 4.3}{2 - (-2)} = 0.025$. The midpoint of the two points is at $t = 0$, so the line is $4.35 + 0.025t$ and the limit is 4.35. The answer changed because a different model was used. September and November are closer to October, so 4.45 uses better evidence for a limit. Neither number is the October rate.
 
 **25.** Answers vary. The curve must lead to height 4 from both sides of $x = 2$, with an open circle at $(2, 4)$ and a filled dot at $(2, 1)$.
 ```
 
 ```{admonition} Solutions to Challenge
 :class: dropdown
-**26.** $\frac00$. Multiply as suggested:
+**26.** $\displaystyle \frac00$. Multiply as suggested:
 
 $$\frac{\sqrt{x + 5} - 3}{x - 4} \cdot \frac{\sqrt{x + 5} + 3}{\sqrt{x + 5} + 3} = \frac{(x + 5) - 9}{(x - 4)(\sqrt{x + 5} + 3)} = \frac{\enclose{box}{(x - 4)}}{\enclose{box}{(x - 4)}(\sqrt{x + 5} + 3)}.$$
 
-The limit is $\frac{1}{\sqrt9 + 3} = \frac16$.
+The limit is $\displaystyle \frac{1}{\sqrt9 + 3} = \frac16$.
 
 **27.** The denominator is 0 at $x = 4$, so the numerator must also be 0 there: $16 + 4k - 12 = 0$, which gives $k = -1$. Then
 
@@ -740,7 +740,7 @@ $$\lim_{h \to 0} \frac{25 + 10h + h^2 - 25}{h} = \lim_{h \to 0} \frac{\enclose{b
 
 ## 11.1.12 Summary
 
-The **limit** of $f(x)$ as $x$ approaches $a$ is the one number that $f(x)$ approaches from both sides. It does not depend on $f(a)$. You can estimate a limit with a **table** or a **graph**, and you can often find it exactly with **algebra**. Substitute first. If you get a number, that is the limit. If you get $\frac00$, factor, cancel the common factor and substitute again. If you get a nonzero number over 0, the limit does not exist. A limit also fails to exist when the two sides approach different numbers.
+The **limit** of $f(x)$ as $x$ approaches $a$ is the one number that $f(x)$ approaches from both sides. It does not depend on $f(a)$. You can estimate a limit with a **table** or a **graph**, and you can often find it exactly with **algebra**. Substitute first. If you get a number, that is the limit. If you get $\displaystyle \frac00$, factor, cancel the common factor and substitute again. If you get a nonzero number over 0, the limit does not exist. A limit also fails to exist when the two sides approach different numbers.
 
 ```{admonition} Say it out loud
 :class: note

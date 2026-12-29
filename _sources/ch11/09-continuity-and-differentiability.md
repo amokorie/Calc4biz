@@ -145,7 +145,7 @@ You do not need to test every point. Most functions of this course are continuou
 | Function | Continuous |
 |---|---|
 | Polynomial | Everywhere |
-| Rational function $\frac{p(x)}{q(x)}$ | Everywhere, except where $q(x) = 0$ |
+| Rational function $\displaystyle \frac{p(x)}{q(x)}$ | Everywhere, except where $q(x) = 0$ |
 | Even root $\sqrt{g(x)}$ | Where $g(x) \ge 0$ (at an end point, from one side) |
 | Exponential function $a^x$ | Everywhere |
 | Logarithm $\ln g(x)$ | Where $g(x) > 0$ |
@@ -194,9 +194,9 @@ The derivative $f'(c)$ does not exist if
 
 (a) For $x > 3$, $f(x) = x - 3$ and the slope is 1. For $x < 3$, $f(x) = 3 - x$ and the slope is $-1$. The slopes are different, so there is a corner.
 
-(b) $f'(x) = \frac23 x^{-1/3} = \dfrac{2}{3\sqrt[3]{x}}$. As $x \to 0^+$ it goes to $\infty$, and as $x \to 0^-$ it goes to $-\infty$. This is a cusp.
+(b) $\displaystyle f'(x) = \frac23 x^{-1/3} = \dfrac{2}{3\sqrt[3]{x}}$. As $x \to 0^+$ it goes to $\infty$, and as $x \to 0^-$ it goes to $-\infty$. This is a cusp.
 
-(c) $f'(x) = \frac13 x^{-2/3} = \dfrac{1}{3\sqrt[3]{x^2}}$. It goes to $\infty$ on both sides. This is a vertical tangent.
+(c) $\displaystyle f'(x) = \frac13 x^{-2/3} = \dfrac{1}{3\sqrt[3]{x^2}}$. It goes to $\infty$ on both sides. This is a vertical tangent.
 
 **Example 11.9.8 (The marginal tax rate).** Does $T'(50{,}400)$ exist?
 
@@ -302,7 +302,7 @@ But $|x|$ has a corner at 0, and *no* derivative there. The slopes $-1$ and $1$ 
 |---|---|---|
 | 0 for $\lvert x \rvert$ or for $x^{2/3}$ at 0 | `nDeriv` takes the average of both sides at a corner or cusp | Look at the graph, and find each side by hand |
 | 100 for $\sqrt[3]{x}$ at 0 | The tangent is vertical, and the points are not at 0 | A very large value is a warning. Find the limit |
-| 1 for $\frac{x^2 - 4}{x - 2}$ at 2 | The calculator never tries $x = 2$ itself | Find $f(2)$ first: `ERROR: DIVIDE BY 0` |
+| 1 for $\displaystyle \frac{x^2 - 4}{x - 2}$ at 2 | The calculator never tries $x = 2$ itself | Find $f(2)$ first: `ERROR: DIVIDE BY 0` |
 | A steep line at a jump | Some calculators join the two sides | Use the dot style, or read the formula |
 ```
 

@@ -519,7 +519,7 @@
 <p><strong>Quick Check 1.</strong> Find <span class="math notranslate nohighlight">\(\displaystyle\int 3x^2 e^{x^3}\,dx\)</span>.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Quick Check 1</p>
-<p><span class="math notranslate nohighlight">\(u = x^3\)</span> and <span class="math notranslate nohighlight">\(du = 3x^2\,dx\)</span>. The integral is <span class="math notranslate nohighlight">\(\int e^u\,du = e^{x^3} + C\)</span>.</p>
+<p><span class="math notranslate nohighlight">\(u = x^3\)</span> and <span class="math notranslate nohighlight">\(du = 3x^2\,dx\)</span>. The integral is <span class="math notranslate nohighlight">\(\displaystyle \int e^u\,du = e^{x^3} + C\)</span>.</p>
 </div>
 </section>
 <section id="when-a-number-is-missing">
@@ -537,10 +537,10 @@
 \[-\frac12\int e^u\,du = -\frac12 e^{-x^2} + C\]</div>
 <div class="warning admonition">
 <p class="admonition-title">Common Mistakes</p>
-<p><strong>Fixing a missing variable like a missing number.</strong> You can move a constant out of the integral, but never an <span class="math notranslate nohighlight">\(x\)</span>. In <span class="math notranslate nohighlight">\(\int e^{x^2}\,dx\)</span> the factor <span class="math notranslate nohighlight">\(x\)</span> is missing, and substitution does not work.</p>
+<p><strong>Fixing a missing variable like a missing number.</strong> You can move a constant out of the integral, but never an <span class="math notranslate nohighlight">\(x\)</span>. In <span class="math notranslate nohighlight">\(\displaystyle \int e^{x^2}\,dx\)</span> the factor <span class="math notranslate nohighlight">\(x\)</span> is missing, and substitution does not work.</p>
 <p><strong>Mixing <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(u\)</span>.</strong> In step 3, <em>all</em> of the <span class="math notranslate nohighlight">\(x\)</span> must go away before you integrate.</p>
 <p><strong>Forgetting to go back.</strong> The question is in <span class="math notranslate nohighlight">\(x\)</span>, so the answer must be in <span class="math notranslate nohighlight">\(x\)</span>.</p>
-<p><strong>Losing <span class="math notranslate nohighlight">\(du\)</span>.</strong> If you just write <span class="math notranslate nohighlight">\(\int \sqrt{u}\,dx\)</span>, the factor <span class="math notranslate nohighlight">\(\frac13\)</span> gets lost.</p>
+<p><strong>Losing <span class="math notranslate nohighlight">\(du\)</span>.</strong> If you just write <span class="math notranslate nohighlight">\(\displaystyle \int \sqrt{u}\,dx\)</span>, the factor <span class="math notranslate nohighlight">\(\displaystyle \frac13\)</span> gets lost.</p>
 </div>
 <p><strong>Quick Check 2.</strong> If <span class="math notranslate nohighlight">\(u = 5x^2 - 3\)</span>, what is <span class="math notranslate nohighlight">\(x\,dx\)</span> in terms of <span class="math notranslate nohighlight">\(du\)</span>?</p>
 <div class="dropdown admonition">
@@ -564,7 +564,7 @@
 <p><strong>Example 13.2.5.</strong> Choose <span class="math notranslate nohighlight">\(u\)</span>: (a) <span class="math notranslate nohighlight">\(\displaystyle\int \frac{x}{(x^2 - 4)^3}\,dx\)</span> (b) <span class="math notranslate nohighlight">\(\displaystyle\int \frac{(\ln x)^2}{x}\,dx\)</span> (c) <span class="math notranslate nohighlight">\(\displaystyle\int \frac{e^x}{e^x + 7}\,dx\)</span></p>
 <p><em>Solution.</em></p>
 <p>(a) <span class="math notranslate nohighlight">\(u = x^2 - 4\)</span>, the inside of the power. <span class="math notranslate nohighlight">\(du = 2x\,dx\)</span> fits, except for the 2.</p>
-<p>(b) <span class="math notranslate nohighlight">\(u = \ln x\)</span>. <span class="math notranslate nohighlight">\(du = \dfrac1x\,dx\)</span> is there. The result is <span class="math notranslate nohighlight">\(\int u^2\,du = \dfrac{(\ln x)^3}{3} + C\)</span>.</p>
+<p>(b) <span class="math notranslate nohighlight">\(u = \ln x\)</span>. <span class="math notranslate nohighlight">\(du = \dfrac1x\,dx\)</span> is there. The result is <span class="math notranslate nohighlight">\(\displaystyle \int u^2\,du = \dfrac{(\ln x)^3}{3} + C\)</span>.</p>
 <p>(c) <span class="math notranslate nohighlight">\(u = e^x + 7\)</span>, the bottom. <span class="math notranslate nohighlight">\(du = e^x\,dx\)</span> is the top. The result is <span class="math notranslate nohighlight">\(\ln(e^x + 7) + C\)</span>.</p>
 <p>If your first choice does not work, try another one. A wrong choice is not a disaster. You just cannot finish step 3.</p>
 </section>
@@ -593,7 +593,7 @@
 <div class="math notranslate nohighlight">
 \[\int (u - 1)\sqrt{u}\,du = \int \left(u^{3/2} - u^{1/2}\right)du = \frac25u^{5/2} - \frac23u^{3/2} + C\]</div>
 <p>Go back to <span class="math notranslate nohighlight">\(x\)</span>: <span class="math notranslate nohighlight">\(\dfrac25(x + 1)^{5/2} - \dfrac23(x + 1)^{3/2} + C\)</span>.</p>
-<p><strong>Some integrals do not work at all.</strong> For <span class="math notranslate nohighlight">\(\int e^{x^2}\,dx\)</span> there is no formula made of the functions that you know. It is not your fault. In Section 13.4 you will see how to work with such functions anyway.</p>
+<p><strong>Some integrals do not work at all.</strong> For <span class="math notranslate nohighlight">\(\displaystyle \int e^{x^2}\,dx\)</span> there is no formula made of the functions that you know. It is not your fault. In Section 13.4 you will see how to work with such functions anyway.</p>
 </section>
 <section id="applications">
 <h2>13.2.7 Applications<a class="headerlink" href="#applications" title="Link to this heading">#</a></h2>
@@ -632,10 +632,10 @@
 <td><p><span class="math notranslate nohighlight">\(u = x^2 - 3\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>2. Differentiate.</p></td>
-<td><p><span class="math notranslate nohighlight">\(du = 2x\,dx\)</span>, so <span class="math notranslate nohighlight">\(x\,dx = \frac12\,du\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(du = 2x\,dx\)</span>, so <span class="math notranslate nohighlight">\(\displaystyle x\,dx = \frac12\,du\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. Replace.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac12\displaystyle\int u^5\,du\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac12\displaystyle\int u^5\,du\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Integrate.</p></td>
 <td><p><span class="math notranslate nohighlight">\(\dfrac12 \cdot \dfrac{u^6}{6} + C\)</span></p></td>
@@ -664,7 +664,7 @@
 <td><p><span class="math notranslate nohighlight">\(du = \dfrac{1}{2\sqrt{x}}\,dx\)</span>, so <span class="math notranslate nohighlight">\(\dfrac{1}{\sqrt{x}}\,dx = 2\,du\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. Replace.</p></td>
-<td><p><span class="math notranslate nohighlight">\(2\displaystyle\int e^u\,du\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle 2\displaystyle\int e^u\,du\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Integrate and go back.</p></td>
 <td><p><span class="math notranslate nohighlight">\(2e^{\sqrt{x}} + C\)</span></p></td>
@@ -690,10 +690,10 @@
 <td><p><span class="math notranslate nohighlight">\(du = (2x + 2)\,dx = 2(x + 1)\,dx\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p>3. Replace.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac12\displaystyle\int \dfrac1u\,du\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac12\displaystyle\int \dfrac1u\,du\)</span></p></td>
 </tr>
 <tr class="row-odd"><td><p>4. Integrate and go back.</p></td>
-<td><p><span class="math notranslate nohighlight">\(\frac12\ln(x^2 + 2x + 5) + C\)</span></p></td>
+<td><p><span class="math notranslate nohighlight">\(\displaystyle \frac12\ln(x^2 + 2x + 5) + C\)</span></p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Check</strong></p></td>
 <td><p><span class="math notranslate nohighlight">\(\dfrac12 \cdot \dfrac{2x + 2}{x^2 + 2x + 5} = \dfrac{x + 1}{x^2 + 2x + 5}\)</span></p></td>
@@ -814,7 +814,7 @@ good choice
 log(x**2 + 2*x + 5) -&gt; wrong by the factor 2
 </pre></div>
 </div>
-<p><em>Read it:</em> the third answer is wrong on purpose. It misses the factor <span class="math notranslate nohighlight">\(\frac12\)</span> from <span class="math notranslate nohighlight">\(du\)</span>.</p>
+<p><em>Read it:</em> the third answer is wrong on purpose. It misses the factor <span class="math notranslate nohighlight">\(\displaystyle \frac12\)</span> from <span class="math notranslate nohighlight">\(du\)</span>.</p>
 <p><strong>Python Example 3 (From the rate to the total).</strong> This block draws the rate of the movie in Step-by-step 4 and the money it has earned.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
@@ -988,17 +988,17 @@ model total A(9) = 1536, data total = 1542 terawatt-hours
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\int 4x^3(x^4 - 2)^5\,dx\)</span></p></td>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\displaystyle \int 4x^3(x^4 - 2)^5\,dx\)</span></p></td>
 <td><p><span class="math notranslate nohighlight">\(x^4 - 2\)</span></p></td>
 <td><p></p></td>
 <td><p></p></td>
 </tr>
-<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\int \frac{2x + 3}{x^2 + 3x}\,dx\)</span></p></td>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\displaystyle \int \frac{2x + 3}{x^2 + 3x}\,dx\)</span></p></td>
 <td><p></p></td>
 <td><p><span class="math notranslate nohighlight">\((2x + 3)\,dx\)</span></p></td>
 <td><p></p></td>
 </tr>
-<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\int e^{7x}\,dx\)</span></p></td>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\displaystyle \int e^{7x}\,dx\)</span></p></td>
 <td><p><span class="math notranslate nohighlight">\(7x\)</span></p></td>
 <td><p></p></td>
 <td><p></p></td>
@@ -1033,14 +1033,14 @@ model total A(9) = 1536, data total = 1542 terawatt-hours
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Basic Practice (4 to 12)</p>
 <p><strong>4.</strong> <span class="math notranslate nohighlight">\(u = x^3 + 2\)</span>: <span class="math notranslate nohighlight">\(\dfrac{(x^3 + 2)^5}{5} + C\)</span></p>
-<p><strong>5.</strong> <span class="math notranslate nohighlight">\(u = x^2 + 9\)</span>, <span class="math notranslate nohighlight">\(x\,dx = \frac12\,du\)</span>: <span class="math notranslate nohighlight">\(\dfrac13(x^2 + 9)^{3/2} + C\)</span></p>
-<p><strong>6.</strong> <span class="math notranslate nohighlight">\(u = x^3 + 1\)</span>, <span class="math notranslate nohighlight">\(x^2\,dx = \frac13\,du\)</span>: <span class="math notranslate nohighlight">\(\dfrac13\ln|x^3 + 1| + C\)</span></p>
-<p><strong>7.</strong> <span class="math notranslate nohighlight">\(u = x^4\)</span>, <span class="math notranslate nohighlight">\(x^3\,dx = \frac14\,du\)</span>: <span class="math notranslate nohighlight">\(\dfrac14e^{x^4} + C\)</span></p>
-<p><strong>8.</strong> <span class="math notranslate nohighlight">\(u = \ln x\)</span>, <span class="math notranslate nohighlight">\(du = \frac1x\,dx\)</span>: <span class="math notranslate nohighlight">\(\dfrac{(\ln x)^2}{2} + C\)</span></p>
-<p><strong>9.</strong> <span class="math notranslate nohighlight">\(u = 3x + 7\)</span>, <span class="math notranslate nohighlight">\(dx = \frac13\,du\)</span>: <span class="math notranslate nohighlight">\(\dfrac{(3x + 7)^9}{27} + C\)</span></p>
+<p><strong>5.</strong> <span class="math notranslate nohighlight">\(u = x^2 + 9\)</span>, <span class="math notranslate nohighlight">\(\displaystyle x\,dx = \frac12\,du\)</span>: <span class="math notranslate nohighlight">\(\dfrac13(x^2 + 9)^{3/2} + C\)</span></p>
+<p><strong>6.</strong> <span class="math notranslate nohighlight">\(u = x^3 + 1\)</span>, <span class="math notranslate nohighlight">\(\displaystyle x^2\,dx = \frac13\,du\)</span>: <span class="math notranslate nohighlight">\(\dfrac13\ln|x^3 + 1| + C\)</span></p>
+<p><strong>7.</strong> <span class="math notranslate nohighlight">\(u = x^4\)</span>, <span class="math notranslate nohighlight">\(\displaystyle x^3\,dx = \frac14\,du\)</span>: <span class="math notranslate nohighlight">\(\dfrac14e^{x^4} + C\)</span></p>
+<p><strong>8.</strong> <span class="math notranslate nohighlight">\(u = \ln x\)</span>, <span class="math notranslate nohighlight">\(\displaystyle du = \frac1x\,dx\)</span>: <span class="math notranslate nohighlight">\(\dfrac{(\ln x)^2}{2} + C\)</span></p>
+<p><strong>9.</strong> <span class="math notranslate nohighlight">\(u = 3x + 7\)</span>, <span class="math notranslate nohighlight">\(\displaystyle dx = \frac13\,du\)</span>: <span class="math notranslate nohighlight">\(\dfrac{(3x + 7)^9}{27} + C\)</span></p>
 <p><strong>10.</strong> <span class="math notranslate nohighlight">\(u = -0.5x\)</span>, <span class="math notranslate nohighlight">\(dx = -2\,du\)</span>: <span class="math notranslate nohighlight">\(-12e^{-0.5x} + C\)</span></p>
-<p><strong>11.</strong> <span class="math notranslate nohighlight">\(u = x^2 + 1\)</span>, <span class="math notranslate nohighlight">\(x\,dx = \frac12\,du\)</span>: <span class="math notranslate nohighlight">\(-\dfrac{1}{2(x^2 + 1)} + C\)</span></p>
-<p><strong>12.</strong> <span class="math notranslate nohighlight">\(u = e^{2x} + 5\)</span>, <span class="math notranslate nohighlight">\(e^{2x}\,dx = \frac12\,du\)</span>: <span class="math notranslate nohighlight">\(\dfrac12\ln(e^{2x} + 5) + C\)</span></p>
+<p><strong>11.</strong> <span class="math notranslate nohighlight">\(u = x^2 + 1\)</span>, <span class="math notranslate nohighlight">\(\displaystyle x\,dx = \frac12\,du\)</span>: <span class="math notranslate nohighlight">\(-\dfrac{1}{2(x^2 + 1)} + C\)</span></p>
+<p><strong>12.</strong> <span class="math notranslate nohighlight">\(u = e^{2x} + 5\)</span>, <span class="math notranslate nohighlight">\(\displaystyle e^{2x}\,dx = \frac12\,du\)</span>: <span class="math notranslate nohighlight">\(\dfrac12\ln(e^{2x} + 5) + C\)</span></p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Applications (13 to 16)</p>
@@ -1053,11 +1053,11 @@ model total A(9) = 1536, data total = 1542 terawatt-hours
 <p class="admonition-title">Solutions to Conceptual Understanding (17 to 19)</p>
 <p><strong>17.</strong> With <span class="math notranslate nohighlight">\(u = x^2\)</span>, <span class="math notranslate nohighlight">\(du = 2x\,dx\)</span>. The first integral has the factor <span class="math notranslate nohighlight">\(x\)</span>, so only the constant 2 is missing. In the second one the variable <span class="math notranslate nohighlight">\(x\)</span> is missing, and this cannot be fixed.</p>
 <p><strong>18.</strong> The derivative of the answer is <span class="math notranslate nohighlight">\(2x(x^2 + 1)^3\)</span>, not <span class="math notranslate nohighlight">\((x^2 + 1)^3\)</span>. The factor <span class="math notranslate nohighlight">\(2x\)</span> is not in the integral. Multiply out: <span class="math notranslate nohighlight">\(\displaystyle\int (x^6 + 3x^4 + 3x^2 + 1)\,dx = \frac{x^7}{7} + \frac{3x^5}{5} + x^3 + x + C\)</span>.</p>
-<p><strong>19.</strong> Substitution: <span class="math notranslate nohighlight">\(\dfrac{(x^2 + 3)^2}{2} + C\)</span>. Multiplying: <span class="math notranslate nohighlight">\(\displaystyle\int (2x^3 + 6x)\,dx = \frac{x^4}{2} + 3x^2 + C\)</span>. The first one is <span class="math notranslate nohighlight">\(\frac{x^4}{2} + 3x^2 + \frac92 + C\)</span>. The two answers differ only by a constant, so both are right.</p>
+<p><strong>19.</strong> Substitution: <span class="math notranslate nohighlight">\(\dfrac{(x^2 + 3)^2}{2} + C\)</span>. Multiplying: <span class="math notranslate nohighlight">\(\displaystyle\int (2x^3 + 6x)\,dx = \frac{x^4}{2} + 3x^2 + C\)</span>. The first one is <span class="math notranslate nohighlight">\(\displaystyle \frac{x^4}{2} + 3x^2 + \frac92 + C\)</span>. The two answers differ only by a constant, so both are right.</p>
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Explore with tables and graphs (20 to 23)</p>
-<p><strong>20.</strong> Row 1: <span class="math notranslate nohighlight">\(du = 4x^3\,dx\)</span> and <span class="math notranslate nohighlight">\(\int u^5\,du\)</span>. Row 2: <span class="math notranslate nohighlight">\(u = x^2 + 3x\)</span> and <span class="math notranslate nohighlight">\(\int \frac1u\,du\)</span>. Row 3: <span class="math notranslate nohighlight">\(du = 7\,dx\)</span> and <span class="math notranslate nohighlight">\(\frac17\int e^u\,du\)</span>.</p>
+<p><strong>20.</strong> Row 1: <span class="math notranslate nohighlight">\(du = 4x^3\,dx\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \int u^5\,du\)</span>. Row 2: <span class="math notranslate nohighlight">\(u = x^2 + 3x\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \int \frac1u\,du\)</span>. Row 3: <span class="math notranslate nohighlight">\(du = 7\,dx\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \frac17\int e^u\,du\)</span>.</p>
 <p><strong>21.</strong> <span class="math notranslate nohighlight">\(R(t)\)</span> is steepest where the rate is highest, at about 2.2 weeks (exactly <span class="math notranslate nohighlight">\(t = \sqrt5\)</span>). The rate is never negative for <span class="math notranslate nohighlight">\(t &gt; 0\)</span>, so the total never decreases.</p>
 <p><strong>22.</strong> <span class="math notranslate nohighlight">\(A(4) = 270.6(e^{0.844} - 1) \approx 358.7\)</span> terawatt-hours. Data: <span class="math notranslate nohighlight">\(27.45 + 77.3 + 93.4 + 106.9 + 65.35 = 370.4\)</span>. The model is about 3% too low.</p>
 <p><strong>23.</strong> The height of <span class="math notranslate nohighlight">\(f\)</span> is the slope of <span class="math notranslate nohighlight">\(F\)</span>. For example, <span class="math notranslate nohighlight">\(f(0) = 1\)</span>, and <span class="math notranslate nohighlight">\(F\)</span> starts with the slope 1. Later <span class="math notranslate nohighlight">\(f\)</span> is larger, so <span class="math notranslate nohighlight">\(F\)</span> is steeper.</p>
@@ -1065,13 +1065,13 @@ model total A(9) = 1536, data total = 1542 terawatt-hours
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Challenge (24 and 25)</p>
 <p><strong>24.</strong> <span class="math notranslate nohighlight">\(x = u - 3\)</span>: <span class="math notranslate nohighlight">\(\displaystyle\int \frac{u - 3}{u}\,du = \int \left(1 - \frac3u\right)du = u - 3\ln|u| + C = x - 3\ln|x + 3| + C\)</span>. The 3 in <span class="math notranslate nohighlight">\(u = x + 3\)</span> goes into the constant.</p>
-<p><strong>25.</strong> <span class="math notranslate nohighlight">\(u = \ln x\)</span> and <span class="math notranslate nohighlight">\(du = \frac1x\,dx\)</span>: <span class="math notranslate nohighlight">\(\displaystyle\int \frac1u\,du = \ln(\ln x) + C\)</span>, because <span class="math notranslate nohighlight">\(\ln x &gt; 0\)</span> for <span class="math notranslate nohighlight">\(x &gt; 1\)</span>.</p>
+<p><strong>25.</strong> <span class="math notranslate nohighlight">\(u = \ln x\)</span> and <span class="math notranslate nohighlight">\(\displaystyle du = \frac1x\,dx\)</span>: <span class="math notranslate nohighlight">\(\displaystyle\int \frac1u\,du = \ln(\ln x) + C\)</span>, because <span class="math notranslate nohighlight">\(\ln x &gt; 0\)</span> for <span class="math notranslate nohighlight">\(x &gt; 1\)</span>.</p>
 </div>
 </section>
 </section>
 <section id="summary">
 <h2>13.2.12 Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
-<p><strong>Substitution</strong> is the chain rule backwards. Choose <span class="math notranslate nohighlight">\(u\)</span>, usually the inside function. Write <span class="math notranslate nohighlight">\(du = u'\,dx\)</span>. Replace everything, integrate in <span class="math notranslate nohighlight">\(u\)</span>, and go back to <span class="math notranslate nohighlight">\(x\)</span>. A missing <em>constant</em> can be fixed, but a missing <em>variable</em> cannot. The three main patterns are <span class="math notranslate nohighlight">\(\int u^n\,du\)</span>, <span class="math notranslate nohighlight">\(\int e^u\,du\)</span> and <span class="math notranslate nohighlight">\(\int \frac1u\,du\)</span>. Check every answer by differentiating. In an application, use the initial condition to find <span class="math notranslate nohighlight">\(C\)</span>, and do not guess it.</p>
+<p><strong>Substitution</strong> is the chain rule backwards. Choose <span class="math notranslate nohighlight">\(u\)</span>, usually the inside function. Write <span class="math notranslate nohighlight">\(du = u'\,dx\)</span>. Replace everything, integrate in <span class="math notranslate nohighlight">\(u\)</span>, and go back to <span class="math notranslate nohighlight">\(x\)</span>. A missing <em>constant</em> can be fixed, but a missing <em>variable</em> cannot. The three main patterns are <span class="math notranslate nohighlight">\(\displaystyle \int u^n\,du\)</span>, <span class="math notranslate nohighlight">\(\displaystyle \int e^u\,du\)</span> and <span class="math notranslate nohighlight">\(\displaystyle \int \frac1u\,du\)</span>. Check every answer by differentiating. In an application, use the initial condition to find <span class="math notranslate nohighlight">\(C\)</span>, and do not guess it.</p>
 <div class="note admonition">
 <p class="admonition-title">Say it out loud</p>
 <p>Prepare a 60-second explanation for a classmate: <em>How do you see that substitution will work, before you start?</em> Use the words <strong>inside function</strong>, <strong>derivative</strong> and <strong>constant</strong>.</p>

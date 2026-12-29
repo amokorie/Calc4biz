@@ -181,7 +181,7 @@ $$f'(x) = x^2 \cdot 12(3x - 2)^3 + (3x - 2)^4 \cdot 2x$$
 
 $$\begin{aligned} f'(x) &= \enclose{box}{2x(3x - 2)^3} \cdot 6x + \enclose{box}{2x(3x - 2)^3} \cdot (3x - 2) \\ &= 2x(3x - 2)^3 (6x + 3x - 2) \\ &= 2x(3x - 2)^3 (9x - 2) \end{aligned}$$
 
-The product form is useful. We see at once that $f'(x) = 0$ at $x = 0$, $x = \frac23$ and $x = \frac29$. We will need this in Chapter 12.
+The product form is useful. We see at once that $f'(x) = 0$ at $x = 0$, $\displaystyle x = \frac23$ and $\displaystyle x = \frac29$. We will need this in Chapter 12.
 
 **Example 11.7.8 (Quotient inside a power).** Find $f'(x)$ for $f(x) = \left(\dfrac{x + 1}{x + 4}\right)^2$.
 
@@ -256,8 +256,8 @@ $\dfrac{dC}{dt} = \dfrac{dC}{dx} \cdot \dfrac{dx}{dt} = 1.50 \cdot 20 = 30$ doll
 | Step | Work |
 |---|---|
 | 1. Write a power. | $f(x) = (5x + 6)^{1/2}$ |
-| 2. Differentiate the outside. | $\frac12 (5x + 6)^{-1/2}$ |
-| 3. Multiply by the derivative of the inside. | $\frac12 (5x + 6)^{-1/2} \cdot 5$ |
+| 2. Differentiate the outside. | $\displaystyle \frac12 (5x + 6)^{-1/2}$ |
+| 3. Multiply by the derivative of the inside. | $\displaystyle \frac12 (5x + 6)^{-1/2} \cdot 5$ |
 | 4. Write a root again. | $f'(x) = \dfrac{5}{2\sqrt{5x + 6}}$ |
 | 5. Put $x = 2$. | $\dfrac{5}{2\sqrt{16}} = \dfrac58$ |
 | **Value** | $f'(2) = 0.625$ |
@@ -403,7 +403,7 @@ print(table.round(2).to_string(index=False))
 
 ```{admonition} Answer to Try it
 :class: dropdown
-7 workers. There $\frac{dR}{dn} = 540$ dollars. At 8 workers it is 360 dollars, less than the pay.
+7 workers. There $\displaystyle \frac{dR}{dn} = 540$ dollars. At 8 workers it is 360 dollars, less than the pay.
 ```
 
 ## 11.7.9 Explore real data: people and driving
@@ -559,11 +559,11 @@ Find the derivative.
 
 **5.** $\dfrac{dy}{dx} = 4(x^2 + 3x)^3 (2x + 3)$
 
-**6.** $f'(x) = \frac12 (8x + 1)^{-1/2} \cdot 8 = \dfrac{4}{\sqrt{8x + 1}}$
+**6.** $\displaystyle f'(x) = \frac12 (8x + 1)^{-1/2} \cdot 8 = \dfrac{4}{\sqrt{8x + 1}}$
 
 **7.** $f(x) = 4(x^2 + 1)^{-2}$, so $f'(x) = -8(x^2 + 1)^{-3} \cdot 2x = \dfrac{-16x}{(x^2 + 1)^3}$
 
-**8.** $\dfrac{dy}{dx} = \frac23 (x^3 + 2)^{-1/3} \cdot 3x^2 = \dfrac{2x^2}{(x^3 + 2)^{1/3}}$
+**8.** $\displaystyle \dfrac{dy}{dx} = \frac23 (x^3 + 2)^{-1/3} \cdot 3x^2 = \dfrac{2x^2}{(x^3 + 2)^{1/3}}$
 
 **9.** $f'(x) = x \cdot 4(x - 5)^3 + (x - 5)^4 = (x - 5)^3 (4x + x - 5) = 5(x - 1)(x - 5)^3$
 
@@ -573,7 +573,7 @@ $$f'(x) = \frac{\sqrt{x^2 + 1} - x \cdot \frac{x}{\sqrt{x^2 + 1}}}{x^2 + 1} = \f
 
 **11.** The derivative of the inside is $\dfrac{(x + 3)(2) - 2x(1)}{(x + 3)^2} = \dfrac{6}{(x + 3)^2}$. So $f'(x) = 2 \cdot \dfrac{2x}{x + 3} \cdot \dfrac{6}{(x + 3)^2} = \dfrac{24x}{(x + 3)^3}$
 
-**12.** $f(1) = 3$. $f'(x) = \dfrac{1}{\sqrt{2x + 7}}$, so $f'(1) = \frac13$. The line is $y = 3 + \frac13(x - 1) = \frac13 x + \frac83$.
+**12.** $f(1) = 3$. $f'(x) = \dfrac{1}{\sqrt{2x + 7}}$, so $\displaystyle f'(1) = \frac13$. The line is $\displaystyle y = 3 + \frac13(x - 1) = \frac13 x + \frac83$.
 ```
 
 ```{admonition} Solutions to Applications (13 to 16)
@@ -582,7 +582,7 @@ $$f'(x) = \frac{\sqrt{x^2 + 1} - x \cdot \frac{x}{\sqrt{x^2 + 1}}}{x^2 + 1} = \f
 
 **14.** With 10 workers, $x = 40$. $\dfrac{dR}{dn} = (90 - x) \cdot 4 = 50 \cdot 4 = 200$. One more worker adds about \$200 of revenue per day.
 
-**15.** $\dfrac{dq}{dp} = 2400 \cdot \left(-\frac12\right)(p + 5)^{-3/2} = \dfrac{-1200}{(p + 5)^{3/2}}$. At $p = 4$: $\dfrac{-1200}{27} \approx -44.4$ pens per dollar. Times 0.10 dollars per month: the monthly sales fall by about 4.4 pens each month.
+**15.** $\displaystyle \dfrac{dq}{dp} = 2400 \cdot \left(-\frac12\right)(p + 5)^{-3/2} = \dfrac{-1200}{(p + 5)^{3/2}}$. At $p = 4$: $\dfrac{-1200}{27} \approx -44.4$ pens per dollar. Times 0.10 dollars per month: the monthly sales fall by about 4.4 pens each month.
 
 **16.** $\dfrac{dA}{dt} = 2\pi r \cdot \dfrac{dr}{dt} = 2\pi (30)(2) = 120\pi \approx 377$ square feet per minute.
 ```
@@ -611,12 +611,12 @@ $$f'(x) = \frac{\sqrt{x^2 + 1} - x \cdot \frac{x}{\sqrt{x^2 + 1}}}{x^2 + 1} = \f
 :class: dropdown
 **24.** The derivative of $v^{-1}$ is $-v^{-2} \cdot v'$. By the product rule, the derivative of $u \cdot v^{-1}$ is $u \cdot (-v^{-2} v') + v^{-1} u' = \dfrac{-u v'}{v^2} + \dfrac{u'}{v} = \dfrac{v u' - u v'}{v^2}$.
 
-**25.** $f'(x) = \frac12 \left(1 + (2x + 1)^3\right)^{-1/2} \cdot 3(2x + 1)^2 \cdot 2 = \dfrac{3(2x + 1)^2}{\sqrt{1 + (2x + 1)^3}}$.
+**25.** $\displaystyle f'(x) = \frac12 \left(1 + (2x + 1)^3\right)^{-1/2} \cdot 3(2x + 1)^2 \cdot 2 = \dfrac{3(2x + 1)^2}{\sqrt{1 + (2x + 1)^3}}$.
 ```
 
 ## 11.7.11 Summary
 
-A **composite function** $f(g(x))$ has an inside and an outside. The **chain rule** says $\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}$: the derivative of the outside, with the inside unchanged, times the derivative of the inside. For powers it becomes the **generalized power rule**, $n\,(g(x))^{n - 1} \cdot g'(x)$. If the last step of a function is a multiplication or a division, start with the product or the quotient rule. In business, rates in a chain multiply, and the units show it. The **marginal revenue product** $\frac{dR}{dn}$ is the revenue from one more worker.
+A **composite function** $f(g(x))$ has an inside and an outside. The **chain rule** says $\displaystyle \frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}$: the derivative of the outside, with the inside unchanged, times the derivative of the inside. For powers it becomes the **generalized power rule**, $n\,(g(x))^{n - 1} \cdot g'(x)$. If the last step of a function is a multiplication or a division, start with the product or the quotient rule. In business, rates in a chain multiply, and the units show it. The **marginal revenue product** $\displaystyle \frac{dR}{dn}$ is the revenue from one more worker.
 
 ```{admonition} Say it out loud
 :class: note
