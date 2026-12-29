@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Section 12.1</title><link rel="icon" href="data:,"><link rel="stylesheet" href="figure.css"></head>
+<body><script src="plotly.min.js"></script><script src="figure.js"></script>
+<script>figure(Object.assign({section: "12.1"}, {title: "The sign of the derivative", about: "The graph of f(x) = x\u00b3 \u2212 6x\u00b2 + 9x + 1 with its tangent line at one point.",
+ controls: [{id: "x", label: "Point x", min: 0, max: 4, step: 0.25, value: 0.5}],
+ draw({x}) { const f = t => t ** 3 - 6 * t * t + 9 * t + 1, m = 3 * (x - 1) * (x - 3), c = Math.abs(m) < 1e-9 ? GOLD : m > 0 ? GREEN : RED; return {traces: [curve(f, -0.3, 4.4), line([x - 0.8, x + 0.8], [f(x) - 0.8 * m, f(x) + 0.8 * m], {color: c, width: 4, name: "tangent line"}), dot(x, f(x), {color: c})], layout: {xaxis: axis("x", -0.3, 4.4), yaxis: axis("f(x)", -3, 9)},
+  read: [`At x = ${num(x)}: height f(x) = <b>${num(f(x), 3)}</b>.`, `Derivative: f \u2032(x) = <b>${num(m, 4)}</b>. The tangent line ${m > 1e-9 ? "rises" : m < -1e-9 ? "falls" : "is horizontal"}.`]}; }}));</script></body></html>

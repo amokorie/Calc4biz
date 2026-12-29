@@ -37,7 +37,8 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=1d8e8377" />
+    <link rel="stylesheet" type="text/css" href="../_static/interactive/figure.css?v=40eb0dd9" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -65,6 +66,8 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'ch13/01-antiderivatives';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../_static/interactive/figure.js?v=00aad27c"></script>
+    <script src="../_static/interactive/plotly.min.js?v=fa5fb0ee"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="13.2 Integration by Substitution" href="02-substitution.html" />
@@ -254,6 +257,10 @@
 <li class="toctree-l1"><a class="reference internal" href="04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
 <li class="toctree-l1"><a class="reference internal" href="05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
 <li class="toctree-l1"><a class="reference internal" href="06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tools</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../interactive-figures.html">Interactive Figures</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Extra sections</span></p>
 <ul class="nav bd-sidenav">
@@ -494,6 +501,16 @@
 </div>
 <p><img alt="Four parabolas with the same shape, one above the other. At x = 1 the four tangent lines are parallel" src="../_images/fig_13_1_family.png" /></p>
 <p><em>Figure 13.1. Four antiderivatives of <span class="math notranslate nohighlight">\(f(x) = 2x\)</span>. At each <span class="math notranslate nohighlight">\(x\)</span> they all have the same slope.</em></p>
+<!-- live -->
+<p><strong>Interactive figure for Section 13.1: One derivative, many antiderivatives.</strong> Move a slider with the mouse, with a finger, or with the arrow keys.</p>
+<iframe class="live-figure" src="../_static/interactive/13-1.html" title="Interactive figure: One derivative, many antiderivatives" loading="lazy"></iframe>
+<p><a href="../_static/interactive/13-1.html" target="_blank" rel="noopener">Open this figure in a new tab</a></p>
+<p><strong>Explore.</strong> Which <span class="math notranslate nohighlight">\(C\)</span> moves the curve through the gold point <span class="math notranslate nohighlight">\((3, 5)\)</span>?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer</p>
+<p><span class="math notranslate nohighlight">\(C = 2\)</span>, because <span class="math notranslate nohighlight">\(9 - 6 + C = 5\)</span>.</p>
+</div>
+<!-- /live -->
 <p><strong>Example 13.1.1.</strong> Is <span class="math notranslate nohighlight">\(F(x) = x^3 - 4x + 7\)</span> an antiderivative of <span class="math notranslate nohighlight">\(f(x) = 3x^2 - 4\)</span>?</p>
 <p><em>Solution.</em> Differentiate: <span class="math notranslate nohighlight">\(F'(x) = 3x^2 - 4 = f(x)\)</span>. Yes.</p>
 <p>This check always works. You never need to be unsure about an antiderivative.</p>

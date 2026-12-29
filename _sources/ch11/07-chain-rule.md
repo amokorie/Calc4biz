@@ -53,6 +53,21 @@ Suppose that the city has these numbers (made up):
 
 *Figure 11.19. Each arrow is a rate. The rate for the whole chain is the product.*
 
+<!-- live -->
+**Interactive figure for Section 11.7: Two rates in a chain.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/11-7.html" title="Interactive figure: Two rates in a chain" loading="lazy"></iframe>
+
+<a href="../_static/interactive/11-7.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Set $x = 1$. Read the two rates. What is $\displaystyle \frac{dy}{dx}$?
+
+```{admonition} Answer
+:class: dropdown
+The rates are 2 and 4, so $\displaystyle \frac{dy}{dx} = 4 \cdot 2 = 8$.
+```
+<!-- /live -->
+
 In one year the city gets 3 thousand people. They bring $3 \cdot 0.6 = 1.8$ thousand cars. These cars produce $1.8 \cdot 12 = 21.6$ tons of CO₂ per day. So
 
 $$3 \cdot 0.6 \cdot 12 = 21.6.$$

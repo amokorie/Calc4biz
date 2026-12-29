@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Section 13.5</title><link rel="icon" href="data:,"><link rel="stylesheet" href="figure.css"></head>
+<body><script src="plotly.min.js"></script><script src="figure.js"></script>
+<script>figure(Object.assign({section: "13.5"}, {title: "The integral from 0 to b", about: "Above, f(x) = 4 \u2212 2x with the region from 0 to b. Area above the axis counts as plus, and area below as minus. Below, the antiderivative F(x) = 4x \u2212 x\u00b2.", height: 550,
+ controls: [{id: "b", label: "Upper limit b", min: 0, max: 5, step: 0.5, value: 1}],
+ draw({b}) { const f = t => 4 - 2 * t, F = t => 4 * t - t * t, z = t => 0, p = Math.min(b, 2); return {traces: [between(f, z, 0, p, "rgba(27,122,61,.40)", {name: "plus"}), ...(b > 2 ? [between(f, z, 2, b, "rgba(192,0,0,.40)", {name: "minus"})] : []), curve(f, 0, 5), curve(F, 0, 5, {color: GOLD, name: "F", more: second()}), dot(b, F(b), {color: GOLD, more: second()})],
+  layout: {xaxis: axis("", 0, 5.2, {anchor: "y"}), yaxis: axis("f(x)", -7, 5, {domain: [0.54, 1]}), xaxis2: axis("x", 0, 5.2, {anchor: "y2"}), yaxis2: axis("F(x)", -6, 5, {domain: [0, 0.44]})},
+  read: [`Area above the axis: <b>${num(F(p))}</b>. Area below the axis: <b>${num(F(p) - F(b))}</b>.`, `F(${num(b)}) \u2212 F(0) = ${num(F(b))} \u2212 0 = <b>${num(F(b))}</b>.`]}; }}));</script></body></html>

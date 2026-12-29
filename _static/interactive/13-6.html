@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Section 13.6</title><link rel="icon" href="data:,"><link rel="stylesheet" href="figure.css"></head>
+<body><script src="plotly.min.js"></script><script src="figure.js"></script>
+<script>figure(Object.assign({section: "13.6"}, {title: "What buyers and sellers gain", about: "The demand 50 \u2212 3x and the supply 10 + x, both in dollars, for x thousand items. The price is 20 dollars. The numbers are made up.",
+ controls: [{id: "x", label: "Items sold x (thousand)", min: 0, max: 14, step: 1, value: 6}],
+ draw({x}) { const D = t => 50 - 3 * t, S = t => 10 + t, P = t => 20, p = Math.min(x, 10), cs = 30 * x - 1.5 * x * x, ps = 10 * x - x * x / 2; return {traces: [...(p > 0 ? [between(D, P, 0, p, "rgba(31,58,107,.30)", {name: "buyers gain"}), between(P, S, 0, p, "rgba(179,107,0,.35)", {name: "sellers gain"})] : []), ...(x > 10 ? [between(S, D, 10, x, "rgba(192,0,0,.40)", {name: "loss"})] : []), curve(D, 0, 14.5), curve(S, 0, 14.5, {color: RED}), line([0, 14.5], [20, 20], {dash: "dash"}), line([x, x], [D(x), S(x)], {color: "#111", width: 3})],
+  layout: {xaxis: axis("x (thousand items)", 0, 14.8), yaxis: axis("price (dollars)", 0, 52), annotations: [{x: 2.2, y: 47, text: "demand", showarrow: false, font: {color: NAVY}}, {x: 12.6, y: 26, text: "supply", showarrow: false, font: {color: RED}}]},
+  read: [`At x = ${num(x)}: demand ${num(D(x))}, supply ${num(S(x))}. Demand minus supply: <b>${num(D(x) - S(x))}</b> dollars.`, `Buyers gain <b>${num(cs)}</b> and sellers gain <b>${num(ps)}</b> thousand dollars. Together: <b>${num(cs + ps)}</b>.`]}; }}));</script></body></html>

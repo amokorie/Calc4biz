@@ -179,6 +179,21 @@ Up to \$6,000, each additional thousand dollars brings *more* new sales than the
 
 *Figure 12.6. The sales curve is steepest at the inflection point.*
 
+<!-- live -->
+**Interactive figure for Section 12.2: Sales, and how fast they grow.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/12-2.html" title="Interactive figure: Sales, and how fast they grow" loading="lazy"></iframe>
+
+<a href="../_static/interactive/12-2.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** In which month do the sales grow fastest? What is $S''(t)$ there?
+
+```{admonition} Answer
+:class: dropdown
+The rate $S'(t)$ is highest at $t = 3$, with 27 hundred items per month. There $S''(3) = 0$.
+```
+<!-- /live -->
+
 ```{admonition} Definition 12.2.6 (Point of diminishing returns)
 If a function changes from concave up to concave down at an inflection point, while it is increasing, this point is called the **point of diminishing returns**. The rate $f'$ has a local maximum there.
 ```

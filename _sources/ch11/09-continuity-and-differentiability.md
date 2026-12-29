@@ -182,6 +182,21 @@ The derivative $f'(c)$ does not exist if
 
 *Figure 11.24. Four ways to have no derivative at $x = 0$. Only the first graph is discontinuous.*
 
+<!-- live -->
+**Interactive figure for Section 11.9: Close the gap, then remove the corner.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/11-9.html" title="Interactive figure: Close the gap, then remove the corner" loading="lazy"></iframe>
+
+<a href="../_static/interactive/11-9.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Find the values of $c$ and $m$ for which $f$ has a derivative at $x = 2$.
+
+```{admonition} Answer
+:class: dropdown
+$c = 3$ closes the gap, and $m = 2$ removes the corner. Then the graph is smooth at $x = 2$.
+```
+<!-- /live -->
+
 **Example 11.9.7 (Find the kind).** Show that each function has no derivative at the given point.
 
 (a) $f(x) = |x - 3|$ at $x = 3$

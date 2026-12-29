@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Section 11.2</title><link rel="icon" href="data:,"><link rel="stylesheet" href="figure.css"></head>
+<body><script src="plotly.min.js"></script><script src="figure.js"></script>
+<script>figure(Object.assign({section: "11.2"}, {title: "One side at a time, and far to the right", about: "The first graph has a vertical asymptote at x = 2. The second graph shows an average cost that comes closer to a horizontal line. The numbers of the average cost are made up.",
+ controls: [{id: "f", label: "Graph", options: ["Near x = 2: f(x) = 1 / (x \u2212 2)", "Far to the right: average cost"]}, {id: "d", label: "Distance from x = 2 (first graph)", list: [1, 0.5, 0.2, 0.1, 0.01, 0.001], value: 1}, {id: "x", label: "Number of items x (second graph)", list: [50, 100, 200, 500, 1000, 5000, 10000], value: 50, format: v => num(v)}],
+ draw({f, d, x}) {
+  if (f === 0) { const g = t => 1 / (t - 2), m = Math.max(12, 1.25 / d); return {traces: [curve(g, -1, 2 - 0.8 / m), curve(g, 2 + 0.8 / m, 5), line([2, 2], [-m, m], {dash: "dash", name: "x = 2"}), dot(2 - d, g(2 - d), {name: "left point"}), dot(2 + d, g(2 + d), {color: GREEN, name: "right point"})],
+    layout: {xaxis: axis("x", -1, 5), yaxis: axis("f(x)", -m, m)}, read: [`Left point: x = ${num(2 - d, 3)}, height <b>${num(g(2 - d))}</b>.`, `Right point: x = ${num(2 + d, 3)}, height <b>${num(g(2 + d))}</b>.`]}; }
+  const c = t => 5 + 800 / t; return {traces: [curve(c, Math.max(10, x / 400), 1.25 * x, {n: 900}), line([0, 1.25 * x], [5, 5], {dash: "dash", name: "height 5"}), dot(x, c(x), {name: "x items"})], layout: {xaxis: axis("x (items)", 0, 1.25 * x), yaxis: axis("average cost (dollars)", 0, 30)},
+    read: ["The cost of x items is 800 + 5x dollars. The average cost is (800 + 5x) / x dollars per item.", `For ${num(x)} items the average cost is <b>${num(c(x))}</b> dollars per item.`]}; }}));</script></body></html>

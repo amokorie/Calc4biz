@@ -37,7 +37,8 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=1d8e8377" />
+    <link rel="stylesheet" type="text/css" href="../_static/interactive/figure.css?v=40eb0dd9" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -65,6 +66,8 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'ch12/02-second-derivative';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../_static/interactive/figure.js?v=00aad27c"></script>
+    <script src="../_static/interactive/plotly.min.js?v=fa5fb0ee"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="12.3 Optimization Applications" href="03-optimization.html" />
@@ -254,6 +257,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tools</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../interactive-figures.html">Interactive Figures</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Extra sections</span></p>
 <ul class="nav bd-sidenav">
@@ -634,6 +641,16 @@
 <p>Up to $6,000, each additional thousand dollars brings <em>more</em> new sales than the one before. After $6,000, each additional thousand still brings new sales, but <em>less</em> than the one before.</p>
 <p><img alt="An S-shaped curve of sales. It is concave up on the left and concave down on the right. The point (6, 236) is marked, and the curve is steepest there" src="../_images/fig_12_6_returns.png" /></p>
 <p><em>Figure 12.6. The sales curve is steepest at the inflection point.</em></p>
+<!-- live -->
+<p><strong>Interactive figure for Section 12.2: Sales, and how fast they grow.</strong> Move a slider with the mouse, with a finger, or with the arrow keys.</p>
+<iframe class="live-figure" src="../_static/interactive/12-2.html" title="Interactive figure: Sales, and how fast they grow" loading="lazy"></iframe>
+<p><a href="../_static/interactive/12-2.html" target="_blank" rel="noopener">Open this figure in a new tab</a></p>
+<p><strong>Explore.</strong> In which month do the sales grow fastest? What is <span class="math notranslate nohighlight">\(S''(t)\)</span> there?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer</p>
+<p>The rate <span class="math notranslate nohighlight">\(S'(t)\)</span> is highest at <span class="math notranslate nohighlight">\(t = 3\)</span>, with 27 hundred items per month. There <span class="math notranslate nohighlight">\(S''(3) = 0\)</span>.</p>
+</div>
+<!-- /live -->
 <div class="admonition-definition-12-2-6-point-of-diminishing-returns admonition">
 <p class="admonition-title">Definition 12.2.6 (Point of diminishing returns)</p>
 <p>If a function changes from concave up to concave down at an inflection point, while it is increasing, this point is called the <strong>point of diminishing returns</strong>. The rate <span class="math notranslate nohighlight">\(f'\)</span> has a local maximum there.</p>

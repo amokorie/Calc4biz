@@ -131,6 +131,21 @@ $$\text{Producers' surplus} = \int_0^{x_0} \big(p_0 - S(x)\big)\,dx$$
 
 *Figure 13.13. The market of Example 13.6.4. The buyers gain the upper area, and the sellers gain the lower one.*
 
+<!-- live -->
+**Interactive figure for Section 13.6: What buyers and sellers gain.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/13-6.html" title="Interactive figure: What buyers and sellers gain" loading="lazy"></iframe>
+
+<a href="../_static/interactive/13-6.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Move $x$ from 6 to 14. When is the gain of buyers and sellers together the largest?
+
+```{admonition} Answer
+:class: dropdown
+At $x = 10$, where demand and supply are equal. Together they gain 200 thousand dollars.
+```
+<!-- /live -->
+
 **Example 13.6.4 (Consumers).** For $x$ thousand tickets, the demand is $D(x) = 100 - x^2$ dollars, and the supply is $S(x) = 4x + 40$ dollars. (The numbers are made up.) Find the equilibrium and the consumers' surplus.
 
 *Solution.* $100 - x^2 = 4x + 40$ gives $x^2 + 4x - 60 = (x - 6)(x + 10) = 0$. Only $x_0 = 6$ makes sense. The price is $p_0 = 4(6) + 40 = 64$ dollars.

@@ -8,6 +8,7 @@ These notes cover MTSC 225. Section numbers match the course: Differential Calcu
 - A short opening situation from real life.
 - Numbered definitions, rules and worked examples.
 - Common Mistakes and Quick Checks.
+- One **interactive figure** in each section of Modules 1 to 7. Move a slider and see what changes. All figures are also on one page, [Interactive Figures](interactive-figures.md).
 - **Step-by-step calculations**, with every step shown, and a short guide to common calculator errors.
 - **Explore real data**, one short example that uses the mathematics of the section.
 - Exercises with fold-out solutions, a *Say it out loud* prompt and a summary.

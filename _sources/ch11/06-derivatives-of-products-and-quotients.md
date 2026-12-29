@@ -48,6 +48,21 @@ Draw the revenue of the festival as a rectangle. Its width is the price, and its
 
 *Figure 11.17. A higher price adds the green strip and loses the red strip.*
 
+<!-- live -->
+**Interactive figure for Section 11.6: A higher price: what you gain and what you lose.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/11-6.html" title="Interactive figure: A higher price: what you gain and what you lose" loading="lazy"></iframe>
+
+<a href="../_static/interactive/11-6.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Raise the price from 20 to 40 dollars. When is the loss larger than the gain?
+
+```{admonition} Answer
+:class: dropdown
+The gain is $120 - 2p$ and the loss is $2p$. They are equal at 30 dollars. At a higher price the loss is larger.
+```
+<!-- /live -->
+
 When the price rises by \$1:
 
 - **Gain:** about 2,000 buyers pay \$1 more. This adds about $1 \cdot 2000 = 2000$ dollars.

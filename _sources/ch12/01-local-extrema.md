@@ -48,6 +48,21 @@ A new house under construction in Michigan. Photo: [Dwight Burdette](https://com
 
 *Figure 12.1. The graph of $f(x) = x^3 - 6x^2 + 9x + 1$. Green: rising. Red: falling.*
 
+<!-- live -->
+**Interactive figure for Section 12.1: The sign of the derivative.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/12-1.html" title="Interactive figure: The sign of the derivative" loading="lazy"></iframe>
+
+<a href="../_static/interactive/12-1.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Move the point through $x = 3$. How does the sign of $f'(x)$ change, and what does the graph do?
+
+```{admonition} Answer
+:class: dropdown
+The sign changes from minus to plus. The graph falls and then rises, so there is a local minimum at $x = 3$.
+```
+<!-- /live -->
+
 Follow the curve from left to right. It rises, turns at $x = 1$, falls, turns at $x = 3$, and rises again. At both turning points the tangent line is horizontal, so the derivative is 0.
 
 ```{admonition} Definition 12.1.1 (Local extrema)

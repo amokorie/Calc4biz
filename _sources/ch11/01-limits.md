@@ -107,6 +107,21 @@ To read $\displaystyle\lim_{x \to a} f(x)$ from a graph, follow the curve toward
 
 *Figure 11.2. The function $g$ for Example 11.1.3.*
 
+<!-- live -->
+**Interactive figure for Section 11.1: Move toward a point from both sides.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/11-1.html" title="Interactive figure: Move toward a point from both sides" loading="lazy"></iframe>
+
+<a href="../_static/interactive/11-1.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Choose Function 3 and make the distance small. Which number do both points approach? Is it the value at $x = 3$?
+
+```{admonition} Answer
+:class: dropdown
+Both heights approach 1, so the limit is 1. The value at $x = 3$ is 3. They are different.
+```
+<!-- /live -->
+
 | At | From the left | From the right | Limit | Value |
 |---|---|---|---|---|
 | $x = 1$ | 3 | 3 | $\displaystyle\lim_{x \to 1} g(x) = 3$ | $g(1) = 1$ |

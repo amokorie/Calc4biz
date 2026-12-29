@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Section 13.4</title><link rel="icon" href="data:,"><link rel="stylesheet" href="figure.css"></head>
+<body><script src="plotly.min.js"></script><script src="figure.js"></script>
+<script>figure(Object.assign({section: "13.4"}, {title: "More rectangles", about: "The area under f(x) = x\u00b2 + 1 from 0 to 3, with rectangles of the same width.",
+ controls: [{id: "f", label: "Height of a rectangle", options: ["at its left end", "at its right end", "in its middle"]}, {id: "n", label: "Number of rectangles n", list: [1, 2, 3, 6, 10, 20, 50, 100], value: 3}],
+ draw({f, n}) { const g = t => t * t + 1, w = 3 / n, X = [], Y = []; let S = 0; for (let i = 0; i < n; i++) { const a = i * w, y = g(a + [0, w, w / 2][f]); S += y * w; X.push(a, a, a + w, a + w, a, null); Y.push(0, y, y, 0, 0, null); }
+  return {traces: [{x: X, y: Y, mode: "lines", fill: "toself", fillcolor: "rgba(31,58,107,.22)", line: {color: NAVY, width: n > 30 ? 0.6 : 1.4}, hoverinfo: "skip", showlegend: false}, curve(g, 0, 3, {color: RED})], layout: {xaxis: axis("x", 0, 3.1), yaxis: axis("f(x)", 0, 10.5)}, read: [`${n} rectangle${n > 1 ? "s" : ""}, each ${num(w, 3)} wide.`, `Sum of the areas: <b>${num(S, 3)}</b>.`]}; }}));</script></body></html>

@@ -37,7 +37,8 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=1d8e8377" />
+    <link rel="stylesheet" type="text/css" href="../_static/interactive/figure.css?v=40eb0dd9" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -65,6 +66,8 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'ch11/05-techniques-for-finding-derivatives';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../_static/interactive/figure.js?v=00aad27c"></script>
+    <script src="../_static/interactive/plotly.min.js?v=fa5fb0ee"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="11.6 Derivatives of Products and Quotients" href="06-derivatives-of-products-and-quotients.html" />
@@ -254,6 +257,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tools</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../interactive-figures.html">Interactive Figures</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Extra sections</span></p>
 <ul class="nav bd-sidenav">
@@ -625,6 +632,16 @@
 <p>The heights are <span class="math notranslate nohighlight">\(f(-2) = -8 + 24 + 5 = 21\)</span> and <span class="math notranslate nohighlight">\(f(2) = 8 - 24 + 5 = -11\)</span>. The points are <span class="math notranslate nohighlight">\((-2, 21)\)</span> and <span class="math notranslate nohighlight">\((2, -11)\)</span>.</p>
 <p><img alt="The graph of a cubic function with horizontal tangent lines at its high point (-2, 21) and its low point (2, -11)" src="../_images/fig_11_15_cubic.png" /></p>
 <p><em>Figure 11.15. The graph of <span class="math notranslate nohighlight">\(f(x) = x^3 - 12x + 5\)</span> has two horizontal tangent lines.</em></p>
+<!-- live -->
+<p><strong>Interactive figure for Section 11.5: A function and its derivative.</strong> Move a slider with the mouse, with a finger, or with the arrow keys.</p>
+<iframe class="live-figure" src="../_static/interactive/11-5.html" title="Interactive figure: A function and its derivative" loading="lazy"></iframe>
+<p><a href="../_static/interactive/11-5.html" target="_blank" rel="noopener">Open this figure in a new tab</a></p>
+<p><strong>Explore.</strong> Move the point from left to right. Where is the graph of <span class="math notranslate nohighlight">\(f'\)</span> below the axis? What does <span class="math notranslate nohighlight">\(f\)</span> do there?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer</p>
+<p><span class="math notranslate nohighlight">\(f'(x)\)</span> is negative between <span class="math notranslate nohighlight">\(-2\)</span> and 2. There the graph of <span class="math notranslate nohighlight">\(f\)</span> falls.</p>
+</div>
+<!-- /live -->
 <div class="warning admonition">
 <p class="admonition-title">Common Mistakes</p>
 <p><strong>Multiplying derivatives.</strong> The derivative of <span class="math notranslate nohighlight">\(x^2(3x + 1)\)</span> is <em>not</em> <span class="math notranslate nohighlight">\(2x \cdot 3 = 6x\)</span>. The rule for sums does not work for products.</p>

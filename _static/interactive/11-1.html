@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Section 11.1</title><link rel="icon" href="data:,"><link rel="stylesheet" href="figure.css"></head>
+<body><script src="plotly.min.js"></script><script src="figure.js"></script>
+<script>figure(Object.assign({section: "11.1"}, {title: "Move toward a point from both sides", about: "The graph of a function near x = 3, with one point on the left and one point on the right. The slider brings both points closer to x = 3.",
+ controls: [{id: "f", label: "Function", options: ["Function 1: a hole", "Function 2: a jump", "Function 3: a separate dot"]}, {id: "d", label: "Distance from x = 3", list: [2, 1, 0.5, 0.1, 0.01, 0.001], value: 2}],
+ draw({f, d}) {
+  const F = [{L: x => x + 4, R: x => x + 4, v: null, y: [0, 11], open: [[3, 7]], t: "f(x) = (x\u00b2 + x \u2212 12) / (x \u2212 3)"}, {L: x => x - 1, R: x => 4 + 0.5 * (x - 3), v: 4, y: [-2, 7], open: [[3, 2]], t: "a function with a jump"}, {L: x => 4 - x, R: x => 4 - x, v: 3, y: [-3, 5], open: [[3, 1]], t: "a function with a separate dot"}][f];
+  const a = 3 - d, b = 3 + d, T = [curve(F.L, 0, 3), curve(F.R, 3, 6), dot(F.open.map(p => p[0]), F.open.map(p => p[1]), {open: true, color: NAVY})]; if (F.v !== null) T.push(dot(3, F.v, {color: NAVY}));
+  T.push(dot(a, F.L(a), {color: RED, name: "left point"}), dot(b, F.R(b), {color: GREEN, name: "right point"}));
+  return {traces: T, layout: {xaxis: axis("x", 0, 6), yaxis: axis("f(x)", ...F.y)}, read: ["The graph shows " + F.t + ".", `Left point: x = ${num(a, 3)}, height <b>${num(F.L(a), 4)}</b>. Right point: x = ${num(b, 3)}, height <b>${num(F.R(b), 4)}</b>.`, F.v === null ? "The function has no value at x = 3." : `The value of the function at x = 3 is ${num(F.v)}.`]}; }}));</script></body></html>

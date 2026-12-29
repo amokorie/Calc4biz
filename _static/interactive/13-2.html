@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Section 13.2</title><link rel="icon" href="data:,"><link rel="stylesheet" href="figure.css"></head>
+<body><script src="plotly.min.js"></script><script src="figure.js"></script>
+<script>figure(Object.assign({section: "13.2"}, {title: "Check an antiderivative with its derivative", about: "The blue curve is the function under the integral sign, x(x\u00b2 + 1). The red curve is the derivative of the answer that you choose. For a correct answer the two curves are the same.",
+ controls: [{id: "f", label: "Answer to the integral of x(x\u00b2 + 1)", options: ["Answer A: (x\u00b2 + 1)\u00b2 / 2 + C", "Answer B: (x\u00b2 + 1)\u00b2 / 4 + C", "Answer C: (x\u00b2 / 2)(x\u00b2 + 1) + C"]}, {id: "x", label: "Point x", min: 0, max: 2, step: 0.5, value: 1.5}],
+ draw({f, x}) { const g = t => t * (t * t + 1), d = [t => 2 * t * (t * t + 1), g, t => 2 * t ** 3 + t][f]; return {traces: [curve(g, 0, 2.1, {width: 6, name: "x(x\u00b2 + 1)"}), curve(d, 0, 2.1, {color: RED, dash: "dash", name: "derivative of the answer"}), dot(x, g(x), {color: NAVY}), dot(x, d(x))], layout: {xaxis: axis("x", 0, 2.1), yaxis: axis("height", 0, 22)},
+  read: [`At x = ${num(x)}: the function under the integral is <b>${num(g(x), 3)}</b>.`, `The derivative of the answer is <b>${num(d(x), 3)}</b>.`]}; }}));</script></body></html>

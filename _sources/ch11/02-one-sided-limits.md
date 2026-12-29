@@ -126,6 +126,21 @@ Divide 1 by a very small positive number and you get a very large one: $\display
 
 *Figure 11.7. Left: $\displaystyle \frac1x$ goes to $-\infty$ on one side of 0 and to $\infty$ on the other. Right: $\displaystyle \frac{1}{x^2}$ goes to $\infty$ on both sides.*
 
+<!-- live -->
+**Interactive figure for Section 11.2: One side at a time, and far to the right.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/11-2.html" title="Interactive figure: One side at a time, and far to the right" loading="lazy"></iframe>
+
+<a href="../_static/interactive/11-2.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Set the distance to 0.01. What are the two heights? Then choose the average cost and move $x$ far to the right.
+
+```{admonition} Answer
+:class: dropdown
+The heights are $-100$ and 100: one side falls without bound and the other rises. The average cost comes closer to 5 dollars.
+```
+<!-- /live -->
+
 ```{admonition} Definition 11.2.3 (Infinite limits and vertical asymptotes)
 $\displaystyle\lim_{x \to a^+} f(x) = \infty$ means that $f(x)$ becomes larger than any number we choose when $x$ gets close enough to $a$ from the right. For $-\infty$, the values become less than any negative number we choose. The left side works in the same way.
 

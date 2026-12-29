@@ -56,6 +56,21 @@ If $F$ is one antiderivative of $f$ on an interval, then every antiderivative of
 
 *Figure 13.1. Four antiderivatives of $f(x) = 2x$. At each $x$ they all have the same slope.*
 
+<!-- live -->
+**Interactive figure for Section 13.1: One derivative, many antiderivatives.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/13-1.html" title="Interactive figure: One derivative, many antiderivatives" loading="lazy"></iframe>
+
+<a href="../_static/interactive/13-1.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Which $C$ moves the curve through the gold point $(3, 5)$?
+
+```{admonition} Answer
+:class: dropdown
+$C = 2$, because $9 - 6 + C = 5$.
+```
+<!-- /live -->
+
 **Example 13.1.1.** Is $F(x) = x^3 - 4x + 7$ an antiderivative of $f(x) = 3x^2 - 4$?
 
 *Solution.* Differentiate: $F'(x) = 3x^2 - 4 = f(x)$. Yes.

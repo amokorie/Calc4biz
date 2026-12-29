@@ -92,6 +92,21 @@ $$y = 1 + 2(x - 1) = 2x - 1.$$
 
 *Figure 11.12. The graph of $y = x^2$ and its tangent line at $(1, 1)$.*
 
+<!-- live -->
+**Interactive figure for Section 11.4: From a secant line to the tangent line.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/11-4.html" title="Interactive figure: From a secant line to the tangent line" loading="lazy"></iframe>
+
+<a href="../_static/interactive/11-4.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Choose Function 1 and set $x = 1$. Move $h$ from 2 to 0.01. Which slope do the secant lines approach?
+
+```{admonition} Answer
+:class: dropdown
+The slopes are 4, 3, 2.5, 2.1 and 2.01. They approach 2, the slope of the tangent line.
+```
+<!-- /live -->
+
 ```{admonition} Common Mistakes
 :class: warning
 **Using the slope as the height.** The point on the graph is $(a, f(a))$. Its height is $f(a)$, not $f'(a)$.

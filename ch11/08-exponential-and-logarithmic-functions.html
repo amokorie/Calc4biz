@@ -37,7 +37,8 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=1d8e8377" />
+    <link rel="stylesheet" type="text/css" href="../_static/interactive/figure.css?v=40eb0dd9" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -65,6 +66,8 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'ch11/08-exponential-and-logarithmic-functions';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../_static/interactive/figure.js?v=00aad27c"></script>
+    <script src="../_static/interactive/plotly.min.js?v=fa5fb0ee"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="11.9 Continuity and Differentiability" href="09-continuity-and-differentiability.html" />
@@ -254,6 +257,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tools</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../interactive-figures.html">Interactive Figures</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Extra sections</span></p>
 <ul class="nav bd-sidenav">
@@ -509,6 +516,16 @@
 <p>For the base <span class="math notranslate nohighlight">\(e\)</span>, the number is exactly 1. So the function <span class="math notranslate nohighlight">\(e^x\)</span> is its own derivative.</p>
 <p><img alt="The curve y = e to the x with three points and their tangent lines. At each point, the slope is equal to the height" src="../_images/fig_11_21_exp.png" /></p>
 <p><em>Figure 11.21. On the curve <span class="math notranslate nohighlight">\(y = e^x\)</span>, the slope at every point is equal to the height.</em></p>
+<!-- live -->
+<p><strong>Interactive figure for Section 11.8: Slope and height of an exponential function.</strong> Move a slider with the mouse, with a finger, or with the arrow keys.</p>
+<iframe class="live-figure" src="../_static/interactive/11-8.html" title="Interactive figure: Slope and height of an exponential function" loading="lazy"></iframe>
+<p><a href="../_static/interactive/11-8.html" target="_blank" rel="noopener">Open this figure in a new tab</a></p>
+<p><strong>Explore.</strong> Change the base. For which base on the slider is the slope almost equal to the height?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer</p>
+<p>For <span class="math notranslate nohighlight">\(b = 2.7\)</span> the quotient is 0.993, very close to 1. The exact base is <span class="math notranslate nohighlight">\(e \approx 2.718\)</span>.</p>
+</div>
+<!-- /live -->
 <div class="admonition-rule-11-8-1-derivative-of-e-x admonition">
 <p class="admonition-title">Rule 11.8.1 (Derivative of <span class="math notranslate nohighlight">\(e^x\)</span>)</p>
 <div class="math notranslate nohighlight">

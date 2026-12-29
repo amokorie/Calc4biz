@@ -141,6 +141,21 @@ Both sides approach 7. We say that the cost rises at an **instantaneous rate** o
 
 *Figure 11.11. The second point moves toward the first. The secant lines turn toward one line, the tangent line. (To make the picture clear, this curve bends more than the cost function.)*
 
+<!-- live -->
+**Interactive figure for Section 11.3: The average rate of change between two weeks.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/11-3.html" title="Interactive figure: The average rate of change between two weeks" loading="lazy"></iframe>
+
+<a href="../_static/interactive/11-3.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Set $a = 4$. Then move $b$ from 7 down to 4.1. Which number does the average rate approach?
+
+```{admonition} Answer
+:class: dropdown
+The rates go from 1 to 3.9. They approach 4 thousand items per week.
+```
+<!-- /live -->
+
 ## 11.3.4 Algebra you need: powers of a sum
 
 Next we use algebra in place of a table. If the second point is $h$ units from $a$, then it is at $a + h$. We need to expand powers of $a + h$.

@@ -37,7 +37,8 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=1d8e8377" />
+    <link rel="stylesheet" type="text/css" href="../_static/interactive/figure.css?v=40eb0dd9" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -65,6 +66,8 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'ch12/01-local-extrema';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../_static/interactive/figure.js?v=00aad27c"></script>
+    <script src="../_static/interactive/plotly.min.js?v=fa5fb0ee"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="12.2 The Second Derivative" href="02-second-derivative.html" />
@@ -254,6 +257,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tools</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../interactive-figures.html">Interactive Figures</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Extra sections</span></p>
 <ul class="nav bd-sidenav">
@@ -488,6 +495,16 @@
 <h2>12.1.1 Tops, bottoms and the derivative<a class="headerlink" href="#tops-bottoms-and-the-derivative" title="Link to this heading">#</a></h2>
 <p><img alt="A curve that rises to a top at (1, 5), falls to a bottom at (3, 1), and rises again. The tangent lines at the top and the bottom are horizontal" src="../_images/fig_12_1_turning.png" /></p>
 <p><em>Figure 12.1. The graph of <span class="math notranslate nohighlight">\(f(x) = x^3 - 6x^2 + 9x + 1\)</span>. Green: rising. Red: falling.</em></p>
+<!-- live -->
+<p><strong>Interactive figure for Section 12.1: The sign of the derivative.</strong> Move a slider with the mouse, with a finger, or with the arrow keys.</p>
+<iframe class="live-figure" src="../_static/interactive/12-1.html" title="Interactive figure: The sign of the derivative" loading="lazy"></iframe>
+<p><a href="../_static/interactive/12-1.html" target="_blank" rel="noopener">Open this figure in a new tab</a></p>
+<p><strong>Explore.</strong> Move the point through <span class="math notranslate nohighlight">\(x = 3\)</span>. How does the sign of <span class="math notranslate nohighlight">\(f'(x)\)</span> change, and what does the graph do?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer</p>
+<p>The sign changes from minus to plus. The graph falls and then rises, so there is a local minimum at <span class="math notranslate nohighlight">\(x = 3\)</span>.</p>
+</div>
+<!-- /live -->
 <p>Follow the curve from left to right. It rises, turns at <span class="math notranslate nohighlight">\(x = 1\)</span>, falls, turns at <span class="math notranslate nohighlight">\(x = 3\)</span>, and rises again. At both turning points the tangent line is horizontal, so the derivative is 0.</p>
 <div class="admonition-definition-12-1-1-local-extrema admonition">
 <p class="admonition-title">Definition 12.1.1 (Local extrema)</p>

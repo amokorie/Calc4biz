@@ -131,6 +131,21 @@ The reason: after a minimum the graph rises. To go lower again, it would have to
 
 *Figure 12.8. The sheet with the cuts, and the volume of the box.*
 
+<!-- live -->
+**Interactive figure for Section 12.3: Fold the best box.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/12-3.html" title="Interactive figure: Fold the best box" loading="lazy"></iframe>
+
+<a href="../_static/interactive/12-3.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** This sheet is 18 inches wide. Find the best cut with the slider. Then find it with a derivative.
+
+```{admonition} Answer
+:class: dropdown
+The best cut is 3 inches, and the volume is 432 cubic inches. $V(x) = x(18 - 2x)^2$ has the derivative $12(x - 3)(x - 9)$, and only 3 is inside the domain.
+```
+<!-- /live -->
+
 *Solution.*
 
 1. We want the largest volume $V$. The cut $x$ is also the height of the box.

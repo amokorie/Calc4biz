@@ -58,6 +58,21 @@ For the base $e$, the number is exactly 1. So the function $e^x$ is its own deri
 
 *Figure 11.21. On the curve $y = e^x$, the slope at every point is equal to the height.*
 
+<!-- live -->
+**Interactive figure for Section 11.8: Slope and height of an exponential function.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/11-8.html" title="Interactive figure: Slope and height of an exponential function" loading="lazy"></iframe>
+
+<a href="../_static/interactive/11-8.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Change the base. For which base on the slider is the slope almost equal to the height?
+
+```{admonition} Answer
+:class: dropdown
+For $b = 2.7$ the quotient is 0.993, very close to 1. The exact base is $e \approx 2.718$.
+```
+<!-- /live -->
+
 ```{admonition} Rule 11.8.1 (Derivative of $e^x$)
 $$\frac{d}{dx}\left(e^x\right) = e^x$$
 ```

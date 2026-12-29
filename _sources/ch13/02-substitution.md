@@ -124,6 +124,21 @@ $$-\frac12\int e^u\,du = -\frac12 e^{-x^2} + C$$
 $du = 10x\,dx$, so $x\,dx = \dfrac{1}{10}\,du$.
 ```
 
+<!-- live -->
+**Interactive figure for Section 13.2: Check an antiderivative with its derivative.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/13-2.html" title="Interactive figure: Check an antiderivative with its derivative" loading="lazy"></iframe>
+
+<a href="../_static/interactive/13-2.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Compare the three answers. Which one has the correct derivative? What is wrong with Answer A?
+
+```{admonition} Answer
+:class: dropdown
+Answer B is correct. The derivative of Answer A is $2x(x^2 + 1)$, which is 2 times too large at every point.
+```
+<!-- /live -->
+
 ## 13.2.4 How to choose $u$
 
 ```{admonition} Rule 13.2.2 (Good choices for $u$)

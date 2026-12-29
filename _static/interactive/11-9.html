@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Section 11.9</title><link rel="icon" href="data:,"><link rel="stylesheet" href="figure.css"></head>
+<body><script src="plotly.min.js"></script><script src="figure.js"></script>
+<script>figure(Object.assign({section: "11.9"}, {title: "Close the gap, then remove the corner", about: "A function with two pieces that meet at x = 2. One slider moves the right piece up and down. The other slider turns it.",
+ controls: [{id: "c", label: "Height c where the right piece starts", min: 0, max: 6, step: 0.5, value: 5}, {id: "m", label: "Slope m of the right piece", min: -3, max: 4, step: 0.5, value: -1}],
+ draw({c, m}) { const L = x => x * x / 2 + 1, ok = c === 3; return {traces: [curve(L, -2, 2, {name: "left piece"}), curve(x => c + m * (x - 2), 2, 5, {color: GREEN, name: "right piece"}), ...(ok ? [] : [dot(2, c, {open: true, color: GREEN})]), dot(2, 3, {color: NAVY})], layout: {xaxis: axis("x", -2, 5), yaxis: axis("f(x)", -5, 12)},
+  read: [`Limit from the left: 3. Limit from the right: <b>${num(c)}</b>. Value: f(2) = 3.`, `Slope just left of 2: 2. Slope of the right piece: <b>${num(m)}</b>.`]}; }}));</script></body></html>

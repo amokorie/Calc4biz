@@ -37,7 +37,8 @@
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=240fec56" />
+    <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=1d8e8377" />
+    <link rel="stylesheet" type="text/css" href="../_static/interactive/figure.css?v=40eb0dd9" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -65,6 +66,8 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'ch11/01-limits';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../_static/interactive/figure.js?v=00aad27c"></script>
+    <script src="../_static/interactive/plotly.min.js?v=fa5fb0ee"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="11.2 One-Sided Limits and Limits Involving Infinity" href="02-one-sided-limits.html" />
@@ -254,6 +257,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../ch13/04-definite-integral.html">13.4 Area and the Definite Integral</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch13/05-fundamental-theorem.html">13.5 The Fundamental Theorem of Calculus</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch13/06-applications-of-integrals.html">13.6 Applications of Integrals</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Tools</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../interactive-figures.html">Interactive Figures</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Extra sections</span></p>
 <ul class="nav bd-sidenav">
@@ -573,6 +580,16 @@
 <p><strong>Example 11.1.3.</strong> Figure 11.2 shows a function <span class="math notranslate nohighlight">\(g\)</span>. Find each limit and each value.</p>
 <p><img alt="The graph of g: two line segments meet at an open circle at (1, 3), with a filled dot at (1, 1). At x = 4 the graph jumps from an open circle at (4, 0) to a filled dot at (4, 2)" src="../_images/fig_11_2_read.png" /></p>
 <p><em>Figure 11.2. The function <span class="math notranslate nohighlight">\(g\)</span> for Example 11.1.3.</em></p>
+<!-- live -->
+<p><strong>Interactive figure for Section 11.1: Move toward a point from both sides.</strong> Move a slider with the mouse, with a finger, or with the arrow keys.</p>
+<iframe class="live-figure" src="../_static/interactive/11-1.html" title="Interactive figure: Move toward a point from both sides" loading="lazy"></iframe>
+<p><a href="../_static/interactive/11-1.html" target="_blank" rel="noopener">Open this figure in a new tab</a></p>
+<p><strong>Explore.</strong> Choose Function 3 and make the distance small. Which number do both points approach? Is it the value at <span class="math notranslate nohighlight">\(x = 3\)</span>?</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Answer</p>
+<p>Both heights approach 1, so the limit is 1. The value at <span class="math notranslate nohighlight">\(x = 3\)</span> is 3. They are different.</p>
+</div>
+<!-- /live -->
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p>At</p></th>

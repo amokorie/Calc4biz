@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Section 11.7</title><link rel="icon" href="data:,"><link rel="stylesheet" href="figure.css"></head>
+<body><script src="plotly.min.js"></script><script src="figure.js"></script>
+<script>figure(Object.assign({section: "11.7"}, {title: "Two rates in a chain", about: "Left, the inside function u = x\u00b2 + 1. Right, the outside function y = u\u00b2. The result u of the left graph is the input of the right graph.",
+ controls: [{id: "x", label: "Input x", min: 0, max: 2.5, step: 0.25, value: 2}],
+ draw({x}) { const u = x * x + 1, y = u * u, a = 2 * x, b = 2 * u; return {traces: [curve(t => t * t + 1, 0, 3, {name: "inside: u"}), line([x - 0.7, x + 0.7], [u - 0.7 * a, u + 0.7 * a], {color: RED, width: 3}), line([x, x, 0], [0, u, u], {dash: "dot"}), dot(x, u), curve(t => t * t, 0, 8, {color: GREEN, name: "outside: y", more: second()}), line([u - 1, u + 1], [y - b, y + b], {color: RED, width: 3, more: second()}), line([u, u, 0], [0, y, y], {dash: "dot", more: second()}), dot(u, y, {more: second()})],
+  layout: {xaxis: axis("x", 0, 3, {domain: [0, 0.42], anchor: "y"}), yaxis: axis("u", 0, 8), xaxis2: axis("u", 0, 8, {domain: [0.58, 1], anchor: "y2"}), yaxis2: axis("y", 0, 60, {anchor: "x2"})},
+  read: [`x = ${num(x, 4)} gives u = ${num(u, 4)}, and u gives y = ${num(y, 4)}.`, `Inside rate: du/dx = <b>${num(a, 4)}</b>. Outside rate: dy/du = <b>${num(b, 4)}</b>.`, "For the rate of the whole chain, dy/dx, multiply the two rates."]}; }}));</script></body></html>

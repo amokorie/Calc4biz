@@ -113,6 +113,21 @@ Vertical: $x = -3$ (the top is $-14$ there). Horizontal: $y = 5$.
 
 *Figure 12.10. The sketch of $f(x) = x^4 - 4x^3$. Each color is one column of the table. The white points are the inflection points.*
 
+<!-- live -->
+**Interactive figure for Section 12.6: Read f ′ and f ″ along a curve.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/12-6.html" title="Interactive figure: Read f ′ and f ″ along a curve" loading="lazy"></iframe>
+
+<a href="../_static/interactive/12-6.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Find $f'(x)$ and $f''(x)$ at $x = -0.5$ and at $x = 0.5$. What happens at $x = 0$?
+
+```{admonition} Answer
+:class: dropdown
+$f'$ is negative on both sides, so there is no turn. $f''$ changes from 15 to $-9$, so $x = 0$ is an inflection point with a horizontal tangent line.
+```
+<!-- /live -->
+
 ```{admonition} Common Mistakes
 :class: warning
 **Drawing a turn at every critical number.** At $x = 0$ the graph is flat, but it goes on falling.

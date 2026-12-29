@@ -151,6 +151,21 @@ The definite integral counts area below the axis as minus. If you want the real 
 
 *Figure 13.9. A large part below the axis and a small part above it.*
 
+<!-- live -->
+**Interactive figure for Section 13.5: The integral from 0 to b.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/13-5.html" title="Interactive figure: The integral from 0 to b" loading="lazy"></iframe>
+
+<a href="../_static/interactive/13-5.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** For which $b > 0$ is the integral 0? Is the area 0 there?
+
+```{admonition} Answer
+:class: dropdown
+At $b = 4$. The integral is $4 - 4 = 0$, but the total area is $4 + 4 = 8$.
+```
+<!-- /live -->
+
 *Solution.* An antiderivative is $F(x) = \dfrac{x^3}{3} - 4x$.
 
 (a) $F(3) - F(0) = (9 - 12) - 0 = -3$.

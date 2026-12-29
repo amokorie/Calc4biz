@@ -110,6 +110,21 @@ The table shows the sums for $f(x) = x^2 + 1$ from 0 to 4 with more and more rec
 
 Both rows come closer to the same number, about 25.33. This number is the exact area. It is a *limit*, just as the derivative is a limit.
 
+<!-- live -->
+**Interactive figure for Section 13.4: More rectangles.** Move a slider with the mouse, with a finger, or with the arrow keys.
+
+<iframe class="live-figure" src="../_static/interactive/13-4.html" title="Interactive figure: More rectangles" loading="lazy"></iframe>
+
+<a href="../_static/interactive/13-4.html" target="_blank" rel="noopener">Open this figure in a new tab</a>
+
+**Explore.** Use left ends and right ends with $n = 10$, 50 and 100. Between which two numbers is the area?
+
+```{admonition} Answer
+:class: dropdown
+With $n = 100$ the sums are 11.865 and 12.135. The exact area is 12.
+```
+<!-- /live -->
+
 ## 13.4.4 The definite integral
 
 ```{admonition} Definition 13.4.2 (Definite integral)

@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Section 11.6</title><link rel="icon" href="data:,"><link rel="stylesheet" href="figure.css"></head>
+<body><script src="plotly.min.js"></script><script src="figure.js"></script>
+<script>figure(Object.assign({section: "11.6"}, {title: "A higher price: what you gain and what you lose", about: "The revenue is the area of a rectangle: price times quantity. A higher price adds the green strip at the top and loses the red strip on the right. The numbers are made up.",
+ controls: [{id: "p", label: "Price p (dollars)", min: 5, max: 55, step: 5, value: 20}],
+ draw({p}) { const q = 120 - 2 * p, R = (a, b, c, d) => [[a, b, b, a, a], [c, c, d, d, c]]; return {traces: [fill(...R(0, q, 0, p), "rgba(31,58,107,.18)", {width: 2, edge: NAVY, name: "revenue"}), fill(...R(0, q, p, p + 2), "rgba(27,122,61,.55)", {name: "gain"}), fill(...R(q - 4, q, 0, p), "rgba(192,0,0,.45)", {name: "loss"}), line([120, 0], [0, 60], {color: GREY, dash: "dash", name: "demand"}), dot(q, p)],
+  layout: {xaxis: axis("quantity (tickets)", 0, 125), yaxis: axis("price (dollars)", 0, 65)},
+  read: [`At ${num(p)} dollars, ${num(q)} people buy a ticket. The revenue is ${num(p * q)} dollars.`, `The price rises: ${num(q)} tickets bring more. Gain: <b>${num(q)}</b> dollars for each dollar of price.`, `2 people fewer buy a ticket for each dollar. Loss: 2 \u00b7 ${num(p)} = <b>${num(2 * p)}</b> dollars for each dollar of price.`, "The strips show an increase of 2 dollars. The derivative of the revenue is the gain minus the loss."]}; }}));</script></body></html>
