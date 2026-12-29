@@ -8,6 +8,14 @@ When many people look for work, companies have few open jobs. When few people lo
 
 In this equation, $u$ and $v$ are mixed. No side says "$v =$". How fast does $v$ fall when $u$ rises by one point? You can answer this *without* solving the equation first. The method is called **implicit differentiation**.
 
+<!-- photo -->
+```{figure} figures/photos/job-fair.jpg
+:alt: Many people at a job fair, next to a sign with the workshops of the day
+
+A job fair in Delaware in 2011. Photo: [Office of Senator Chris Coons](https://commons.wikimedia.org/wiki/File:Sen._Coons_Job_Fair.jpg), public domain.
+```
+<!-- /photo -->
+
 **Contents**
 
 - 12.4.1 Explicit and implicit

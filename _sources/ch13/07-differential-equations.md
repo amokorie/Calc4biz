@@ -8,6 +8,14 @@ Two families buy a house. Each borrows \$300,000 for 30 years. The first family 
 
 The balance of a loan changes for two reasons. The interest makes it larger, and the payments make it smaller. The interest depends on the balance itself. So we do not know the balance, but we know an equation for its *rate of change*. This is a **differential equation**.
 
+<!-- photo -->
+```{figure} figures/photos/sold-house.jpg
+:alt: A white house with a large lawn and a SOLD sign
+
+A house with a "Sold" sign in Ewing Township, New Jersey. Photo: [Famartin](https://commons.wikimedia.org/wiki/File:2022-05-23_14_14_30_A_house_with_a_%27Sold%27_sign_in_front_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+```
+<!-- /photo -->
+
 **Contents**
 
 - 13.7.1 An equation for a function

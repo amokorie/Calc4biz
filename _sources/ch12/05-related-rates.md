@@ -8,6 +8,14 @@ In 2021, workers in the United States earned \$30.61 per hour on average. In 202
 
 In the same two years, the prices rose by about 12%. What you can *buy* with one hour of work depends on two quantities, the wage and the prices, and both change at the same time. When two or more quantities belong together and change with time, their rates also belong together. They are **related rates**.
 
+<!-- photo -->
+```{figure} figures/photos/produce.jpg
+:alt: Shoppers in front of high shelves with fruit and vegetables in a supermarket
+
+Fruit and vegetables in a supermarket. How much can you buy with one hour of work? Photo: [Dean Hochman](https://commons.wikimedia.org/wiki/File:Supermarket_%2814961829054%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+```
+<!-- /photo -->
+
 **Contents**
 
 - 12.5.1 Everything depends on time

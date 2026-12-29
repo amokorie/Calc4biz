@@ -8,6 +8,14 @@ In March 2020, the COVID-19 pandemic closed many businesses in the United States
 
 A curve that jumps up fast and comes down slowly often looks like $t\,e^{-kt}$. To find the *total* number of claims, you need the integral of this function. It is a product, and substitution does not work. In this section you will learn a method for products: **integration by parts**.
 
+<!-- photo -->
+```{figure} figures/photos/closed.jpg
+:alt: A white sign with the word CLOSED on the door of a store
+
+A store that is closed because of the COVID-19 rules. Photo: [Ivan Radic](https://commons.wikimedia.org/wiki/File:Close-up_of_%22closed%22_sign_on_a_store_door._Store_closed_due_to_COVID-19_restrictions_%2851010589167%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+```
+<!-- /photo -->
+
 **Contents**
 
 - 13.3.1 The product rule backwards
