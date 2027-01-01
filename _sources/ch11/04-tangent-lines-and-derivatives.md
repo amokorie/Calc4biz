@@ -93,7 +93,7 @@ $$y = 1 + 2(x - 1) = 2x - 1.$$
 *Figure 11.12. The graph of $y = x^2$ and its tangent line at $(1, 1)$.*
 
 <!-- live -->
-**Interactive figure for Section 11.4: From a secant line to the tangent line.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 11.4: From a secant line to the tangent line.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/11-4.html" title="Interactive figure: From a secant line to the tangent line" loading="lazy"></iframe>
 

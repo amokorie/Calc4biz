@@ -59,7 +59,7 @@ For the base $e$, the number is exactly 1. So the function $e^x$ is its own deri
 *Figure 11.21. On the curve $y = e^x$, the slope at every point is equal to the height.*
 
 <!-- live -->
-**Interactive figure for Section 11.8: Slope and height of an exponential function.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 11.8: Slope and height of an exponential function.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/11-8.html" title="Interactive figure: Slope and height of an exponential function" loading="lazy"></iframe>
 

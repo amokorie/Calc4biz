@@ -55,9 +55,9 @@ What happens to $f(x)$ when $x$ is close to 3?
 
 | $x$ | 2.9 | 2.99 | 2.999 | 3 | 3.001 | 3.01 | 3.1 |
 |---|---|---|---|---|---|---|---|
-| $f(x)$ | 6.9 | 6.99 | 6.999 | undefined | 7.001 | 7.01 | 7.1 |
+| $f(x)$ | 6.9 | 6.99 | 6.999 | – | 7.001 | 7.01 | 7.1 |
 
-From both sides, the values of $f(x)$ get closer and closer to 7. We write
+The dash says that we do not use $x = 3$. From both sides, the values of $f(x)$ get closer and closer to 7. We write
 
 $$\lim_{x \to 3} \frac{x^2 + x - 12}{x - 3} = 7,$$
 
@@ -77,21 +77,39 @@ if the values of $f(x)$ get as close as we like to the one number $L$ whenever $
 
 The words "with $x \neq a$" matter. The limit does not use the value $f(a)$. That value may be equal to $L$, it may be a different number, or it may not exist.
 
+```{admonition} How to Estimate a Limit with a Table
+To estimate $\displaystyle\lim_{x \to a} f(x)$:
+
+1. Choose three numbers on the left of $a$ and three numbers on the right. Use the distances 0.1, 0.01 and 0.001.
+2. Find the value of $f$ at each number. Put a dash under $a$, because the limit does not use the value at $a$.
+
+| $x$ | $a-0.1$ | $a-0.01$ | $a-0.001$ | $a$ | $a+0.001$ | $a+0.01$ | $a+0.1$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $f(x)$ | $f(a-0.1)$ | $f(a-0.01)$ | $f(a-0.001)$ | – | $f(a+0.001)$ | $f(a+0.01)$ | $f(a+0.1)$ |
+
+3. Read the second row from both ends toward the middle. If both sides approach the same number $L$, the limit is about $L$. If they do not, the limit does not exist.
+4. Check the answer with a graph or with algebra, when you can.
+```
+
 **Example 11.1.2 (A limit we can only estimate, for now).** Estimate $\displaystyle\lim_{x \to 0} \frac{2^x - 1}{x}$ to three decimal places.
 
 *Solution.* Substituting $x = 0$ gives $\displaystyle \frac{0}{0}$, and there is nothing to factor. Use a table.
 
-| $x$ | $-0.01$ | $-0.001$ | $-0.0001$ | $0.0001$ | $0.001$ | $0.01$ |
-|---|---|---|---|---|---|---|
-| $\dfrac{2^x - 1}{x}$ | 0.69075 | 0.69291 | 0.69312 | 0.69317 | 0.69339 | 0.69556 |
+| $x$ | $-0.1$ | $-0.01$ | $-0.001$ | 0 | $0.001$ | $0.01$ | $0.1$ |
+|---|---|---|---|---|---|---|---|
+| $\dfrac{2^x - 1}{x}$ | 0.66967 | 0.69075 | 0.69291 | – | 0.69339 | 0.69556 | 0.71773 |
 
 The values from both sides approach a number near 0.693. A table is good evidence, but it is not a proof. In Section 11.8 you will see that the exact limit is $\ln 2$.
 
-**Quick Check 1.** Use $x = 1.9$, $1.99$, $2.01$ and $2.1$ to estimate $\displaystyle\lim_{x \to 2} \frac{x^2 - 4}{x - 2}$.
+**Quick Check 1.** Use $x = 1.9$, $1.99$, $1.999$, $2.001$, $2.01$ and $2.1$ to estimate $\displaystyle\lim_{x \to 2} \frac{x^2 - 4}{x - 2}$.
 
 ```{admonition} Answer to Quick Check 1
 :class: dropdown
-The values are 3.9, 3.99, 4.01 and 4.1. The limit appears to be 4.
+| $x$ | 1.9 | 1.99 | 1.999 | 2 | 2.001 | 2.01 | 2.1 |
+|---|---|---|---|---|---|---|---|
+| $\dfrac{x^2 - 4}{x - 2}$ | 3.9 | 3.99 | 3.999 | – | 4.001 | 4.01 | 4.1 |
+
+The limit appears to be 4.
 ```
 
 ## 11.1.2 Read a limit from a graph
@@ -108,7 +126,7 @@ To read $\displaystyle\lim_{x \to a} f(x)$ from a graph, follow the curve toward
 *Figure 11.2. The function $g$ for Example 11.1.3.*
 
 <!-- live -->
-**Interactive figure for Section 11.1: Move toward a point from both sides.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 11.1: Move toward a point from both sides.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/11-1.html" title="Interactive figure: Move toward a point from both sides" loading="lazy"></iframe>
 
@@ -251,9 +269,9 @@ A limit fails to exist when the values of $f(x)$ do not approach one single numb
 
 *Solution.* Substitution gives $\displaystyle \frac{5}{0}$. The numerator is not 0, so there is no common factor to cancel. Look at a table.
 
-| $x$ | 2.9 | 2.99 | 2.999 | 3.001 | 3.01 | 3.1 |
-|---|---|---|---|---|---|---|
-| $\dfrac{x + 2}{x - 3}$ | $-49$ | $-499$ | $-4999$ | 5001 | 501 | 51 |
+| $x$ | 2.9 | 2.99 | 2.999 | 3 | 3.001 | 3.01 | 3.1 |
+|---|---|---|---|---|---|---|---|
+| $\dfrac{x + 2}{x - 3}$ | $-49$ | $-499$ | $-4999$ | – | 5001 | 501 | 51 |
 
 From the left the values become large and negative. From the right they become large and positive. They do not approach a number, so the limit does not exist.
 
@@ -302,9 +320,9 @@ $$\lim_{x \to 50} \frac{0.02\,\enclose{box}{(x - 50)}(x + 300)}{\enclose{box}{(x
 
 Near an order of 50 shirts, each additional shirt costs about \$7. A table agrees.
 
-| $x$ | 45 | 49 | 51 | 55 |
-|---|---|---|---|---|
-| Dollars per additional shirt | 6.90 | 6.98 | 7.02 | 7.10 |
+| $x$ | 49.9 | 49.99 | 49.999 | 50 | 50.001 | 50.01 | 50.1 |
+|---|---|---|---|---|---|---|---|
+| Dollars per additional shirt | 6.998 | 6.9998 | 6.99998 | – | 7.00002 | 7.0002 | 7.002 |
 
 Remember this fraction. In Section 11.3 it becomes a rate of change, and in Section 11.4 its limit becomes the *derivative*, $C'(50)$.
 
@@ -369,9 +387,9 @@ Check Step-by-step 2 with a table.
 
 1. Press <kbd>y=</kbd>. For `Y1` type <kbd>(</kbd> `2` <kbd>X,T,θ,n</kbd> <kbd>x<sup>2</sup></kbd> <kbd>+</kbd> `5` <kbd>X,T,θ,n</kbd> <kbd>-</kbd> `3` <kbd>)</kbd> <kbd>÷</kbd> <kbd>(</kbd> <kbd>X,T,θ,n</kbd> <kbd>+</kbd> `3` <kbd>)</kbd>.
 2. Press <kbd>2nd</kbd> <kbd>window</kbd> (**TBLSET**). Beside `Indpnt`, choose **Ask**.
-3. Press <kbd>2nd</kbd> <kbd>graph</kbd> (**TABLE**). Type `-3.01`, `-3.001`, `-2.999` and `-2.99`, with <kbd>enter</kbd> after each one. Use the <kbd>(−)</kbd> key for the negative sign.
+3. Press <kbd>2nd</kbd> <kbd>graph</kbd> (**TABLE**). Type `-3.1`, `-3.01`, `-3.001`, `-2.999`, `-2.99` and `-2.9`, with <kbd>enter</kbd> after each one. Use the <kbd>(−)</kbd> key for the negative sign.
 
-The table shows $-7.02$, $-7.002$, $-6.998$ and $-6.98$, which approach $-7$.
+The table shows $-7.2$, $-7.02$, $-7.002$, $-6.998$, $-6.98$ and $-6.8$. From both sides the values approach $-7$.
 
 ```{admonition} Common calculator errors
 :class: warning
@@ -405,26 +423,19 @@ def f(x):
 
 a = 3                                    # CHANGE the number x approaches
 
-distance = [0.1, 0.01, 0.001]
-table = pd.DataFrame({
-    "x on the left":  [a - d for d in distance],
-    "f(x), left":     [f(a - d) for d in distance],
-    "x on the right": [a + d for d in distance],
-    "f(x), right":    [f(a + d) for d in distance],
-})
-print(table.round(5).to_string(index=False))
+points = [a - 0.1, a - 0.01, a - 0.001, a + 0.001, a + 0.01, a + 0.1]
+table = pd.DataFrame([points, [f(x) for x in points]], index=["x", "f(x)"])
+print(table.round(5).to_string(header=False))
 ```
 
 *Result:*
 
 ```text
- x on the left  f(x), left  x on the right  f(x), right
-         2.900       6.900           3.100        7.100
-         2.990       6.990           3.010        7.010
-         2.999       6.999           3.001        7.001
+x     2.9  2.99  2.999  3.001  3.01  3.1
+f(x)  6.9  6.99  6.999  7.001  7.01  7.1
 ```
 
-*Read it:* go down the table, and $x$ gets closer to 3. Both columns of values approach 7. In Python, `**` means a power and `*` means multiply.
+*Read it:* the first three columns are on the left of 3, and the last three are on the right. From both ends toward the middle, the values approach 7. The program leaves out $x = 3$, because the denominator would be 0. In Python, `**` means a power and `*` means multiply.
 
 **Python Example 2 (A graph with a hole).** This block draws the same function and puts an open circle where $f$ has no value.
 
@@ -593,9 +604,9 @@ Limit of the model as t approaches 0: 4.45 percent
 1. True or false: if $\displaystyle\lim_{x \to 2} f(x) = 5$, then $f(2) = 5$.
 2. Use the table to estimate $\displaystyle\lim_{x \to 3} k(x)$.
 
-   | $x$ | 2.9 | 2.99 | 3.01 | 3.1 |
-   |---|---|---|---|---|
-   | $k(x)$ | 10.7 | 10.97 | 11.03 | 11.3 |
+   | $x$ | 2.9 | 2.99 | 2.999 | 3 | 3.001 | 3.01 | 3.1 |
+   |---|---|---|---|---|---|---|---|
+   | $k(x)$ | 10.7 | 10.97 | 10.997 | – | 11.003 | 11.03 | 11.3 |
 
 3. You substitute $x = a$ and get $\displaystyle \frac00$. What do you know about the limit?
 
@@ -634,9 +645,9 @@ The functions and prices in this part are made up.
 
 22. **Table.** Use Python Example 1 or a calculator to complete the table to five decimal places. Then estimate $\displaystyle\lim_{x \to 0} \frac{3^x - 1}{x}$ to two decimal places.
 
-    | $x$ | $-0.01$ | $-0.001$ | $0.001$ | $0.01$ |
-    |---|---|---|---|---|
-    | $\dfrac{3^x - 1}{x}$ | | | | |
+    | $x$ | $-0.1$ | $-0.01$ | $-0.001$ | 0 | $0.001$ | $0.01$ | $0.1$ |
+    |---|---|---|---|---|---|---|---|
+    | $\dfrac{3^x - 1}{x}$ | | | | – | | | |
 
 23. **Graph.** Use Figure 11.5 to find (a) $\displaystyle\lim_{x \to -1} q(x)$, (b) $q(-1)$, (c) $\displaystyle\lim_{x \to 0} q(x)$, (d) $\displaystyle\lim_{x \to 2} q(x)$, and (e) $q(2)$.
 
@@ -727,7 +738,7 @@ The limit is \$6 per candle. When about 10 candles are made, one more candle cos
 
 ```{admonition} Solutions to Explore with tables and graphs
 :class: dropdown
-**22.** The values are 1.09260, 1.09801, 1.09922 and 1.10467. The limit is about 1.10. (The exact value is $\ln 3 \approx 1.0986$.)
+**22.** The values are 1.04042, 1.09260, 1.09801, 1.09922, 1.10467 and 1.16123. The limit is about 1.10. (The exact value is $\ln 3 \approx 1.0986$.)
 
 **23.** (a) 2. (b) Undefined: there is an open circle and no dot. (c) 1. (d) Does not exist: the left side leads to $-1$ and the right side to 1. (e) 1.
 

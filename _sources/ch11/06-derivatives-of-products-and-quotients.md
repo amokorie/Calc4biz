@@ -49,7 +49,7 @@ Draw the revenue of the festival as a rectangle. Its width is the price, and its
 *Figure 11.17. A higher price adds the green strip and loses the red strip.*
 
 <!-- live -->
-**Interactive figure for Section 11.6: A higher price: what you gain and what you lose.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 11.6: A higher price: what you gain and what you lose.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/11-6.html" title="Interactive figure: A higher price: what you gain and what you lose" loading="lazy"></iframe>
 

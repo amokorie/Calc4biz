@@ -38,7 +38,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=1d8e8377" />
-    <link rel="stylesheet" type="text/css" href="../_static/interactive/figure.css?v=40eb0dd9" />
+    <link rel="stylesheet" type="text/css" href="../_static/interactive/figure.css?v=e1fb04c1" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -66,7 +66,8 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'ch11/02-one-sided-limits';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="../_static/interactive/figure.js?v=00aad27c"></script>
+    <script src="../_static/interactive/figure.js?v=2941f2f7"></script>
+    <script src="../_static/interactive/functions.js?v=fbb2d701"></script>
     <script src="../_static/interactive/plotly.min.js?v=fa5fb0ee"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -531,7 +532,33 @@
 <div class="math notranslate nohighlight">
 \[\begin{split}B(x) = \begin{cases} 12x &amp; \text{if } 0 \le x &lt; 50 \\ 10x &amp; \text{if } x \ge 50. \end{cases}\end{split}\]</div>
 <p>Find the one-sided limits at 50. What do they tell a customer?</p>
-<p><em>Solution.</em> <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 50^-} B(x) = 12(50) = 600\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 50^+} B(x) = 10(50) = 500\)</span>. The sides are different, so <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 50} B(x)\)</span> does not exist. The bill drops by about $100 at 50 shirts. A customer who needs 45 shirts would pay <span class="math notranslate nohighlight">\(12(45) = 540\)</span> dollars, and 50 shirts cost only $500.</p>
+<p><em>Solution.</em> A table shows the two sides.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p>49.9</p></th>
+<th class="head"><p>49.99</p></th>
+<th class="head"><p>49.999</p></th>
+<th class="head"><p>50</p></th>
+<th class="head"><p>50.001</p></th>
+<th class="head"><p>50.01</p></th>
+<th class="head"><p>50.1</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(B(x)\)</span></p></td>
+<td><p>598.80</p></td>
+<td><p>599.88</p></td>
+<td><p>599.988</p></td>
+<td><p>–</p></td>
+<td><p>500.01</p></td>
+<td><p>500.10</p></td>
+<td><p>501.00</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The left side approaches 600, and the right side approaches 500. The formulas give the same numbers. <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 50^-} B(x) = 12(50) = 600\)</span> and <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 50^+} B(x) = 10(50) = 500\)</span>. The sides are different, so <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 50} B(x)\)</span> does not exist. The bill drops by about $100 at 50 shirts. A customer who needs 45 shirts would pay <span class="math notranslate nohighlight">\(12(45) = 540\)</span> dollars, and 50 shirts cost only $500.</p>
 <div class="warning admonition">
 <p class="admonition-title">Common Mistakes</p>
 <p><strong>Using the wrong formula.</strong> For the left side, use the formula for <span class="math notranslate nohighlight">\(x &lt; a\)</span>, even if the formula for <span class="math notranslate nohighlight">\(x = a\)</span> is the other one.</p>
@@ -552,7 +579,7 @@
 <p><img alt="Left, the graph of 1 over x falls without bound on the left of 0 and rises without bound on the right of 0. Right, the graph of 1 over x squared rises without bound on both sides of 0" src="../_images/fig_11_7_infinite.png" /></p>
 <p><em>Figure 11.7. Left: <span class="math notranslate nohighlight">\(\displaystyle \frac1x\)</span> goes to <span class="math notranslate nohighlight">\(-\infty\)</span> on one side of 0 and to <span class="math notranslate nohighlight">\(\infty\)</span> on the other. Right: <span class="math notranslate nohighlight">\(\displaystyle \frac{1}{x^2}\)</span> goes to <span class="math notranslate nohighlight">\(\infty\)</span> on both sides.</em></p>
 <!-- live -->
-<p><strong>Interactive figure for Section 11.2: One side at a time, and far to the right.</strong> Move a slider with the mouse, with a finger, or with the arrow keys.</p>
+<p><strong>Interactive figure for Section 11.2: One side at a time, and far to the right.</strong> Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose <strong>Your own</strong> at the end of the menu.</p>
 <iframe class="live-figure" src="../_static/interactive/11-2.html" title="Interactive figure: One side at a time, and far to the right" loading="lazy"></iframe>
 <p><a href="../_static/interactive/11-2.html" target="_blank" rel="noopener">Open this figure in a new tab</a></p>
 <p><strong>Explore.</strong> Set the distance to 0.01. What are the two heights? Then choose the average cost and move <span class="math notranslate nohighlight">\(x\)</span> far to the right.</p>
@@ -937,25 +964,17 @@
 
 <span class="n">a</span> <span class="o">=</span> <span class="mi">50</span>                                   <span class="c1"># CHANGE the number x approaches</span>
 
-<span class="n">distance</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.001</span><span class="p">]</span>
-<span class="n">table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
-    <span class="s2">"x on the left"</span><span class="p">:</span>  <span class="p">[</span><span class="n">a</span> <span class="o">-</span> <span class="n">d</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
-    <span class="s2">"B(x), left"</span><span class="p">:</span>     <span class="p">[</span><span class="n">B</span><span class="p">(</span><span class="n">a</span> <span class="o">-</span> <span class="n">d</span><span class="p">)</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
-    <span class="s2">"x on the right"</span><span class="p">:</span> <span class="p">[</span><span class="n">a</span> <span class="o">+</span> <span class="n">d</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
-    <span class="s2">"B(x), right"</span><span class="p">:</span>    <span class="p">[</span><span class="n">B</span><span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">d</span><span class="p">)</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
-<span class="p">})</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">table</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+<span class="n">points</span> <span class="o">=</span> <span class="p">[</span><span class="n">a</span> <span class="o">-</span> <span class="mf">0.1</span><span class="p">,</span> <span class="n">a</span> <span class="o">-</span> <span class="mf">0.01</span><span class="p">,</span> <span class="n">a</span> <span class="o">-</span> <span class="mf">0.001</span><span class="p">,</span> <span class="n">a</span> <span class="o">+</span> <span class="mf">0.001</span><span class="p">,</span> <span class="n">a</span> <span class="o">+</span> <span class="mf">0.01</span><span class="p">,</span> <span class="n">a</span> <span class="o">+</span> <span class="mf">0.1</span><span class="p">]</span>
+<span class="n">table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span><span class="n">points</span><span class="p">,</span> <span class="p">[</span><span class="n">B</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">points</span><span class="p">]],</span> <span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"B(x)"</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">table</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">header</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
 </pre></div>
 </div>
 <p><em>Result:</em></p>
-<div class="highlight-text notranslate"><div class="highlight"><pre><span></span> x on the left  B(x), left  x on the right  B(x), right
-        49.000     588.000          51.000       510.00
-        49.900     598.800          50.100       501.00
-        49.990     599.880          50.010       500.10
-        49.999     599.988          50.001       500.01
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>x      49.9   49.99   49.999   50.001   50.01   50.1
+B(x)  598.8  599.88  599.988  500.010  500.10  501.0
 </pre></div>
 </div>
-<p><em>Read it:</em> the left column approaches 600 and the right column approaches 500. The words <code class="docutils literal notranslate"><span class="pre">if</span></code> and <code class="docutils literal notranslate"><span class="pre">else</span></code> choose the formula, just like the two lines of a piecewise function.</p>
+<p><em>Read it:</em> the first three columns are on the left of 50, and their values approach 600. The last three are on the right, and their values approach 500. The words <code class="docutils literal notranslate"><span class="pre">if</span></code> and <code class="docutils literal notranslate"><span class="pre">else</span></code> choose the formula, just like the two lines of a piecewise function.</p>
 <p><strong>Python Example 2 (Limits with infinity).</strong> This block checks several answers from this section. In <code class="docutils literal notranslate"><span class="pre">sympy</span></code>, <code class="docutils literal notranslate"><span class="pre">oo</span></code> (two small letters o) means <span class="math notranslate nohighlight">\(\infty\)</span>.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sympy</span><span class="w"> </span><span class="kn">import</span> <span class="n">symbols</span><span class="p">,</span> <span class="n">limit</span><span class="p">,</span> <span class="n">oo</span>
 

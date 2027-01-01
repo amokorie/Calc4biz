@@ -183,7 +183,7 @@ The derivative $f'(c)$ does not exist if
 *Figure 11.24. Four ways to have no derivative at $x = 0$. Only the first graph is discontinuous.*
 
 <!-- live -->
-**Interactive figure for Section 11.9: Close the gap, then remove the corner.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 11.9: Close the gap, then remove the corner.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/11-9.html" title="Interactive figure: Close the gap, then remove the corner" loading="lazy"></iframe>
 

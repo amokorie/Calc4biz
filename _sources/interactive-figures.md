@@ -1,6 +1,6 @@
 # Interactive Figures
 
-Each figure opens in a new tab. Move a slider with the mouse, with a finger, or with the arrow keys. The figures work on a computer, a tablet or a phone. You need no account and no calculator.
+Each figure opens in a new tab. Move a slider with the mouse, with a finger, or with the arrow keys. Each menu has more functions, and at its end you can choose to type your own, such as `x^2 - 3x` or `sqrt(x)`. The figures work on a computer, a tablet or a phone. You need no account and no calculator.
 
 | Section | Lecture Notes | Interactive figure |
 |---|---|---|

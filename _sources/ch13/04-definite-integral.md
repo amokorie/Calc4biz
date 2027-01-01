@@ -111,7 +111,7 @@ The table shows the sums for $f(x) = x^2 + 1$ from 0 to 4 with more and more rec
 Both rows come closer to the same number, about 25.33. This number is the exact area. It is a *limit*, just as the derivative is a limit.
 
 <!-- live -->
-**Interactive figure for Section 13.4: More rectangles.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 13.4: More rectangles.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/13-4.html" title="Interactive figure: More rectangles" loading="lazy"></iframe>
 

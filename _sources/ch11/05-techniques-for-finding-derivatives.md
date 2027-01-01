@@ -165,7 +165,7 @@ The heights are $f(-2) = -8 + 24 + 5 = 21$ and $f(2) = 8 - 24 + 5 = -11$. The po
 *Figure 11.15. The graph of $f(x) = x^3 - 12x + 5$ has two horizontal tangent lines.*
 
 <!-- live -->
-**Interactive figure for Section 11.5: A function and its derivative.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 11.5: A function and its derivative.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/11-5.html" title="Interactive figure: A function and its derivative" loading="lazy"></iframe>
 

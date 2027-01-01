@@ -125,7 +125,7 @@ $du = 10x\,dx$, so $x\,dx = \dfrac{1}{10}\,du$.
 ```
 
 <!-- live -->
-**Interactive figure for Section 13.2: Check an antiderivative with its derivative.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 13.2: Check an antiderivative with its derivative.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/13-2.html" title="Interactive figure: Check an antiderivative with its derivative" loading="lazy"></iframe>
 

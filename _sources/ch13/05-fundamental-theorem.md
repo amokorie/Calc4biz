@@ -152,7 +152,7 @@ The definite integral counts area below the axis as minus. If you want the real 
 *Figure 13.9. A large part below the axis and a small part above it.*
 
 <!-- live -->
-**Interactive figure for Section 13.5: The integral from 0 to b.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 13.5: The integral from 0 to b.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/13-5.html" title="Interactive figure: The integral from 0 to b" loading="lazy"></iframe>
 

@@ -57,7 +57,7 @@ If $F$ is one antiderivative of $f$ on an interval, then every antiderivative of
 *Figure 13.1. Four antiderivatives of $f(x) = 2x$. At each $x$ they all have the same slope.*
 
 <!-- live -->
-**Interactive figure for Section 13.1: One derivative, many antiderivatives.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 13.1: One derivative, many antiderivatives.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/13-1.html" title="Interactive figure: One derivative, many antiderivatives" loading="lazy"></iframe>
 

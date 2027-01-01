@@ -38,7 +38,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/lecture-notes.css?v=1d8e8377" />
-    <link rel="stylesheet" type="text/css" href="../_static/interactive/figure.css?v=40eb0dd9" />
+    <link rel="stylesheet" type="text/css" href="../_static/interactive/figure.css?v=e1fb04c1" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -66,7 +66,8 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'ch11/01-limits';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="../_static/interactive/figure.js?v=00aad27c"></script>
+    <script src="../_static/interactive/figure.js?v=2941f2f7"></script>
+    <script src="../_static/interactive/functions.js?v=fbb2d701"></script>
     <script src="../_static/interactive/plotly.min.js?v=fa5fb0ee"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -516,7 +517,7 @@
 <td><p>6.9</p></td>
 <td><p>6.99</p></td>
 <td><p>6.999</p></td>
-<td><p>undefined</p></td>
+<td><p>–</p></td>
 <td><p>7.001</p></td>
 <td><p>7.01</p></td>
 <td><p>7.1</p></td>
@@ -524,7 +525,7 @@
 </tbody>
 </table>
 </div>
-<p>From both sides, the values of <span class="math notranslate nohighlight">\(f(x)\)</span> get closer and closer to 7. We write</p>
+<p>The dash says that we do not use <span class="math notranslate nohighlight">\(x = 3\)</span>. From both sides, the values of <span class="math notranslate nohighlight">\(f(x)\)</span> get closer and closer to 7. We write</p>
 <div class="math notranslate nohighlight">
 \[\lim_{x \to 3} \frac{x^2 + x - 12}{x - 3} = 7,\]</div>
 <p>and we say “the limit of <span class="math notranslate nohighlight">\(f(x)\)</span> as <span class="math notranslate nohighlight">\(x\)</span> approaches 3 is 7.”</p>
@@ -538,36 +539,100 @@
 <p>if the values of <span class="math notranslate nohighlight">\(f(x)\)</span> get as close as we like to the one number <span class="math notranslate nohighlight">\(L\)</span> whenever <span class="math notranslate nohighlight">\(x\)</span> is close enough to <span class="math notranslate nohighlight">\(a\)</span>, on both sides of <span class="math notranslate nohighlight">\(a\)</span>, with <span class="math notranslate nohighlight">\(x \neq a\)</span>.</p>
 </div>
 <p>The words “with <span class="math notranslate nohighlight">\(x \neq a\)</span>” matter. The limit does not use the value <span class="math notranslate nohighlight">\(f(a)\)</span>. That value may be equal to <span class="math notranslate nohighlight">\(L\)</span>, it may be a different number, or it may not exist.</p>
+<div class="admonition-how-to-estimate-a-limit-with-a-table admonition">
+<p class="admonition-title">How to Estimate a Limit with a Table</p>
+<p>To estimate <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to a} f(x)\)</span>:</p>
+<ol class="arabic simple">
+<li><p>Choose three numbers on the left of <span class="math notranslate nohighlight">\(a\)</span> and three numbers on the right. Use the distances 0.1, 0.01 and 0.001.</p></li>
+<li><p>Find the value of <span class="math notranslate nohighlight">\(f\)</span> at each number. Put a dash under <span class="math notranslate nohighlight">\(a\)</span>, because the limit does not use the value at <span class="math notranslate nohighlight">\(a\)</span>.</p></li>
+</ol>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head text-center"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(a-0.1\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(a-0.01\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(a-0.001\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(a\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(a+0.001\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(a+0.01\)</span></p></th>
+<th class="head text-center"><p><span class="math notranslate nohighlight">\(a+0.1\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-center"><p><span class="math notranslate nohighlight">\(f(x)\)</span></p></td>
+<td class="text-center"><p><span class="math notranslate nohighlight">\(f(a-0.1)\)</span></p></td>
+<td class="text-center"><p><span class="math notranslate nohighlight">\(f(a-0.01)\)</span></p></td>
+<td class="text-center"><p><span class="math notranslate nohighlight">\(f(a-0.001)\)</span></p></td>
+<td class="text-center"><p>–</p></td>
+<td class="text-center"><p><span class="math notranslate nohighlight">\(f(a+0.001)\)</span></p></td>
+<td class="text-center"><p><span class="math notranslate nohighlight">\(f(a+0.01)\)</span></p></td>
+<td class="text-center"><p><span class="math notranslate nohighlight">\(f(a+0.1)\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ol class="arabic simple" start="3">
+<li><p>Read the second row from both ends toward the middle. If both sides approach the same number <span class="math notranslate nohighlight">\(L\)</span>, the limit is about <span class="math notranslate nohighlight">\(L\)</span>. If they do not, the limit does not exist.</p></li>
+<li><p>Check the answer with a graph or with algebra, when you can.</p></li>
+</ol>
+</div>
 <p><strong>Example 11.1.2 (A limit we can only estimate, for now).</strong> Estimate <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 0} \frac{2^x - 1}{x}\)</span> to three decimal places.</p>
 <p><em>Solution.</em> Substituting <span class="math notranslate nohighlight">\(x = 0\)</span> gives <span class="math notranslate nohighlight">\(\displaystyle \frac{0}{0}\)</span>, and there is nothing to factor. Use a table.</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(-0.1\)</span></p></th>
 <th class="head"><p><span class="math notranslate nohighlight">\(-0.01\)</span></p></th>
 <th class="head"><p><span class="math notranslate nohighlight">\(-0.001\)</span></p></th>
-<th class="head"><p><span class="math notranslate nohighlight">\(-0.0001\)</span></p></th>
-<th class="head"><p><span class="math notranslate nohighlight">\(0.0001\)</span></p></th>
+<th class="head"><p>0</p></th>
 <th class="head"><p><span class="math notranslate nohighlight">\(0.001\)</span></p></th>
 <th class="head"><p><span class="math notranslate nohighlight">\(0.01\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0.1\)</span></p></th>
 </tr>
 </thead>
 <tbody>
 <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\dfrac{2^x - 1}{x}\)</span></p></td>
+<td><p>0.66967</p></td>
 <td><p>0.69075</p></td>
 <td><p>0.69291</p></td>
-<td><p>0.69312</p></td>
-<td><p>0.69317</p></td>
+<td><p>–</p></td>
 <td><p>0.69339</p></td>
 <td><p>0.69556</p></td>
+<td><p>0.71773</p></td>
 </tr>
 </tbody>
 </table>
 </div>
 <p>The values from both sides approach a number near 0.693. A table is good evidence, but it is not a proof. In Section 11.8 you will see that the exact limit is <span class="math notranslate nohighlight">\(\ln 2\)</span>.</p>
-<p><strong>Quick Check 1.</strong> Use <span class="math notranslate nohighlight">\(x = 1.9\)</span>, <span class="math notranslate nohighlight">\(1.99\)</span>, <span class="math notranslate nohighlight">\(2.01\)</span> and <span class="math notranslate nohighlight">\(2.1\)</span> to estimate <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} \frac{x^2 - 4}{x - 2}\)</span>.</p>
+<p><strong>Quick Check 1.</strong> Use <span class="math notranslate nohighlight">\(x = 1.9\)</span>, <span class="math notranslate nohighlight">\(1.99\)</span>, <span class="math notranslate nohighlight">\(1.999\)</span>, <span class="math notranslate nohighlight">\(2.001\)</span>, <span class="math notranslate nohighlight">\(2.01\)</span> and <span class="math notranslate nohighlight">\(2.1\)</span> to estimate <span class="math notranslate nohighlight">\(\displaystyle\lim_{x \to 2} \frac{x^2 - 4}{x - 2}\)</span>.</p>
 <div class="dropdown admonition">
 <p class="admonition-title">Answer to Quick Check 1</p>
-<p>The values are 3.9, 3.99, 4.01 and 4.1. The limit appears to be 4.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p>1.9</p></th>
+<th class="head"><p>1.99</p></th>
+<th class="head"><p>1.999</p></th>
+<th class="head"><p>2</p></th>
+<th class="head"><p>2.001</p></th>
+<th class="head"><p>2.01</p></th>
+<th class="head"><p>2.1</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\dfrac{x^2 - 4}{x - 2}\)</span></p></td>
+<td><p>3.9</p></td>
+<td><p>3.99</p></td>
+<td><p>3.999</p></td>
+<td><p>–</p></td>
+<td><p>4.001</p></td>
+<td><p>4.01</p></td>
+<td><p>4.1</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The limit appears to be 4.</p>
 </div>
 </section>
 <section id="read-a-limit-from-a-graph">
@@ -581,7 +646,7 @@
 <p><img alt="The graph of g: two line segments meet at an open circle at (1, 3), with a filled dot at (1, 1). At x = 4 the graph jumps from an open circle at (4, 0) to a filled dot at (4, 2)" src="../_images/fig_11_2_read.png" /></p>
 <p><em>Figure 11.2. The function <span class="math notranslate nohighlight">\(g\)</span> for Example 11.1.3.</em></p>
 <!-- live -->
-<p><strong>Interactive figure for Section 11.1: Move toward a point from both sides.</strong> Move a slider with the mouse, with a finger, or with the arrow keys.</p>
+<p><strong>Interactive figure for Section 11.1: Move toward a point from both sides.</strong> Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose <strong>Your own</strong> at the end of the menu.</p>
 <iframe class="live-figure" src="../_static/interactive/11-1.html" title="Interactive figure: Move toward a point from both sides" loading="lazy"></iframe>
 <p><a href="../_static/interactive/11-1.html" target="_blank" rel="noopener">Open this figure in a new tab</a></p>
 <p><strong>Explore.</strong> Choose Function 3 and make the distance small. Which number do both points approach? Is it the value at <span class="math notranslate nohighlight">\(x = 3\)</span>?</p>
@@ -767,6 +832,7 @@
 <th class="head"><p>2.9</p></th>
 <th class="head"><p>2.99</p></th>
 <th class="head"><p>2.999</p></th>
+<th class="head"><p>3</p></th>
 <th class="head"><p>3.001</p></th>
 <th class="head"><p>3.01</p></th>
 <th class="head"><p>3.1</p></th>
@@ -777,6 +843,7 @@
 <td><p><span class="math notranslate nohighlight">\(-49\)</span></p></td>
 <td><p><span class="math notranslate nohighlight">\(-499\)</span></p></td>
 <td><p><span class="math notranslate nohighlight">\(-4999\)</span></p></td>
+<td><p>–</p></td>
 <td><p>5001</p></td>
 <td><p>501</p></td>
 <td><p>51</p></td>
@@ -844,18 +911,24 @@
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
-<th class="head"><p>45</p></th>
-<th class="head"><p>49</p></th>
-<th class="head"><p>51</p></th>
-<th class="head"><p>55</p></th>
+<th class="head"><p>49.9</p></th>
+<th class="head"><p>49.99</p></th>
+<th class="head"><p>49.999</p></th>
+<th class="head"><p>50</p></th>
+<th class="head"><p>50.001</p></th>
+<th class="head"><p>50.01</p></th>
+<th class="head"><p>50.1</p></th>
 </tr>
 </thead>
 <tbody>
 <tr class="row-even"><td><p>Dollars per additional shirt</p></td>
-<td><p>6.90</p></td>
-<td><p>6.98</p></td>
-<td><p>7.02</p></td>
-<td><p>7.10</p></td>
+<td><p>6.998</p></td>
+<td><p>6.9998</p></td>
+<td><p>6.99998</p></td>
+<td><p>–</p></td>
+<td><p>7.00002</p></td>
+<td><p>7.0002</p></td>
+<td><p>7.002</p></td>
 </tr>
 </tbody>
 </table>
@@ -998,9 +1071,9 @@
 <ol class="arabic simple">
 <li><p>Press <kbd>y=</kbd>. For <code class="docutils literal notranslate"><span class="pre">Y1</span></code> type <kbd>(</kbd> <code class="docutils literal notranslate"><span class="pre">2</span></code> <kbd>X,T,θ,n</kbd> <kbd>x<sup>2</sup></kbd> <kbd>+</kbd> <code class="docutils literal notranslate"><span class="pre">5</span></code> <kbd>X,T,θ,n</kbd> <kbd>-</kbd> <code class="docutils literal notranslate"><span class="pre">3</span></code> <kbd>)</kbd> <kbd>÷</kbd> <kbd>(</kbd> <kbd>X,T,θ,n</kbd> <kbd>+</kbd> <code class="docutils literal notranslate"><span class="pre">3</span></code> <kbd>)</kbd>.</p></li>
 <li><p>Press <kbd>2nd</kbd> <kbd>window</kbd> (<strong>TBLSET</strong>). Beside <code class="docutils literal notranslate"><span class="pre">Indpnt</span></code>, choose <strong>Ask</strong>.</p></li>
-<li><p>Press <kbd>2nd</kbd> <kbd>graph</kbd> (<strong>TABLE</strong>). Type <code class="docutils literal notranslate"><span class="pre">-3.01</span></code>, <code class="docutils literal notranslate"><span class="pre">-3.001</span></code>, <code class="docutils literal notranslate"><span class="pre">-2.999</span></code> and <code class="docutils literal notranslate"><span class="pre">-2.99</span></code>, with <kbd>enter</kbd> after each one. Use the <kbd>(−)</kbd> key for the negative sign.</p></li>
+<li><p>Press <kbd>2nd</kbd> <kbd>graph</kbd> (<strong>TABLE</strong>). Type <code class="docutils literal notranslate"><span class="pre">-3.1</span></code>, <code class="docutils literal notranslate"><span class="pre">-3.01</span></code>, <code class="docutils literal notranslate"><span class="pre">-3.001</span></code>, <code class="docutils literal notranslate"><span class="pre">-2.999</span></code>, <code class="docutils literal notranslate"><span class="pre">-2.99</span></code> and <code class="docutils literal notranslate"><span class="pre">-2.9</span></code>, with <kbd>enter</kbd> after each one. Use the <kbd>(−)</kbd> key for the negative sign.</p></li>
 </ol>
-<p>The table shows <span class="math notranslate nohighlight">\(-7.02\)</span>, <span class="math notranslate nohighlight">\(-7.002\)</span>, <span class="math notranslate nohighlight">\(-6.998\)</span> and <span class="math notranslate nohighlight">\(-6.98\)</span>, which approach <span class="math notranslate nohighlight">\(-7\)</span>.</p>
+<p>The table shows <span class="math notranslate nohighlight">\(-7.2\)</span>, <span class="math notranslate nohighlight">\(-7.02\)</span>, <span class="math notranslate nohighlight">\(-7.002\)</span>, <span class="math notranslate nohighlight">\(-6.998\)</span>, <span class="math notranslate nohighlight">\(-6.98\)</span> and <span class="math notranslate nohighlight">\(-6.8\)</span>. From both sides the values approach <span class="math notranslate nohighlight">\(-7\)</span>.</p>
 <div class="warning admonition">
 <p class="admonition-title">Common calculator errors</p>
 <div class="pst-scrollable-table-container"><table class="table">
@@ -1051,24 +1124,17 @@
 
 <span class="n">a</span> <span class="o">=</span> <span class="mi">3</span>                                    <span class="c1"># CHANGE the number x approaches</span>
 
-<span class="n">distance</span> <span class="o">=</span> <span class="p">[</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.001</span><span class="p">]</span>
-<span class="n">table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
-    <span class="s2">"x on the left"</span><span class="p">:</span>  <span class="p">[</span><span class="n">a</span> <span class="o">-</span> <span class="n">d</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
-    <span class="s2">"f(x), left"</span><span class="p">:</span>     <span class="p">[</span><span class="n">f</span><span class="p">(</span><span class="n">a</span> <span class="o">-</span> <span class="n">d</span><span class="p">)</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
-    <span class="s2">"x on the right"</span><span class="p">:</span> <span class="p">[</span><span class="n">a</span> <span class="o">+</span> <span class="n">d</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
-    <span class="s2">"f(x), right"</span><span class="p">:</span>    <span class="p">[</span><span class="n">f</span><span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">d</span><span class="p">)</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distance</span><span class="p">],</span>
-<span class="p">})</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">table</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+<span class="n">points</span> <span class="o">=</span> <span class="p">[</span><span class="n">a</span> <span class="o">-</span> <span class="mf">0.1</span><span class="p">,</span> <span class="n">a</span> <span class="o">-</span> <span class="mf">0.01</span><span class="p">,</span> <span class="n">a</span> <span class="o">-</span> <span class="mf">0.001</span><span class="p">,</span> <span class="n">a</span> <span class="o">+</span> <span class="mf">0.001</span><span class="p">,</span> <span class="n">a</span> <span class="o">+</span> <span class="mf">0.01</span><span class="p">,</span> <span class="n">a</span> <span class="o">+</span> <span class="mf">0.1</span><span class="p">]</span>
+<span class="n">table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span><span class="n">points</span><span class="p">,</span> <span class="p">[</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">points</span><span class="p">]],</span> <span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"f(x)"</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">table</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">header</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
 </pre></div>
 </div>
 <p><em>Result:</em></p>
-<div class="highlight-text notranslate"><div class="highlight"><pre><span></span> x on the left  f(x), left  x on the right  f(x), right
-         2.900       6.900           3.100        7.100
-         2.990       6.990           3.010        7.010
-         2.999       6.999           3.001        7.001
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>x     2.9  2.99  2.999  3.001  3.01  3.1
+f(x)  6.9  6.99  6.999  7.001  7.01  7.1
 </pre></div>
 </div>
-<p><em>Read it:</em> go down the table, and <span class="math notranslate nohighlight">\(x\)</span> gets closer to 3. Both columns of values approach 7. In Python, <code class="docutils literal notranslate"><span class="pre">**</span></code> means a power and <code class="docutils literal notranslate"><span class="pre">*</span></code> means multiply.</p>
+<p><em>Read it:</em> the first three columns are on the left of 3, and the last three are on the right. From both ends toward the middle, the values approach 7. The program leaves out <span class="math notranslate nohighlight">\(x = 3\)</span>, because the denominator would be 0. In Python, <code class="docutils literal notranslate"><span class="pre">**</span></code> means a power and <code class="docutils literal notranslate"><span class="pre">*</span></code> means multiply.</p>
 <p><strong>Python Example 2 (A graph with a hole).</strong> This block draws the same function and puts an open circle where <span class="math notranslate nohighlight">\(f\)</span> has no value.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
@@ -1267,6 +1333,9 @@ Limit of the model as t approaches 0: 4.45 percent
 <tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
 <th class="head"><p>2.9</p></th>
 <th class="head"><p>2.99</p></th>
+<th class="head"><p>2.999</p></th>
+<th class="head"><p>3</p></th>
+<th class="head"><p>3.001</p></th>
 <th class="head"><p>3.01</p></th>
 <th class="head"><p>3.1</p></th>
 </tr>
@@ -1275,6 +1344,9 @@ Limit of the model as t approaches 0: 4.45 percent
 <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(k(x)\)</span></p></td>
 <td><p>10.7</p></td>
 <td><p>10.97</p></td>
+<td><p>10.997</p></td>
+<td><p>–</p></td>
+<td><p>11.003</p></td>
 <td><p>11.03</p></td>
 <td><p>11.3</p></td>
 </tr>
@@ -1327,15 +1399,21 @@ Limit of the model as t approaches 0: 4.45 percent
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(x\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(-0.1\)</span></p></th>
 <th class="head"><p><span class="math notranslate nohighlight">\(-0.01\)</span></p></th>
 <th class="head"><p><span class="math notranslate nohighlight">\(-0.001\)</span></p></th>
+<th class="head"><p>0</p></th>
 <th class="head"><p><span class="math notranslate nohighlight">\(0.001\)</span></p></th>
 <th class="head"><p><span class="math notranslate nohighlight">\(0.01\)</span></p></th>
+<th class="head"><p><span class="math notranslate nohighlight">\(0.1\)</span></p></th>
 </tr>
 </thead>
 <tbody>
 <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\dfrac{3^x - 1}{x}\)</span></p></td>
 <td><p></p></td>
+<td><p></p></td>
+<td><p></p></td>
+<td><p>–</p></td>
 <td><p></p></td>
 <td><p></p></td>
 <td><p></p></td>
@@ -1412,7 +1490,7 @@ Limit of the model as t approaches 0: 4.45 percent
 </div>
 <div class="dropdown admonition">
 <p class="admonition-title">Solutions to Explore with tables and graphs</p>
-<p><strong>22.</strong> The values are 1.09260, 1.09801, 1.09922 and 1.10467. The limit is about 1.10. (The exact value is <span class="math notranslate nohighlight">\(\ln 3 \approx 1.0986\)</span>.)</p>
+<p><strong>22.</strong> The values are 1.04042, 1.09260, 1.09801, 1.09922, 1.10467 and 1.16123. The limit is about 1.10. (The exact value is <span class="math notranslate nohighlight">\(\ln 3 \approx 1.0986\)</span>.)</p>
 <p><strong>23.</strong> (a) 2. (b) Undefined: there is an open circle and no dot. (c) 1. (d) Does not exist: the left side leads to <span class="math notranslate nohighlight">\(-1\)</span> and the right side to 1. (e) 1.</p>
 <p><strong>24.</strong> The slope is <span class="math notranslate nohighlight">\(\displaystyle \frac{4.4 - 4.3}{2 - (-2)} = 0.025\)</span>. The midpoint of the two points is at <span class="math notranslate nohighlight">\(t = 0\)</span>, so the line is <span class="math notranslate nohighlight">\(4.35 + 0.025t\)</span> and the limit is 4.35. The answer changed because a different model was used. September and November are closer to October, so 4.45 uses better evidence for a limit. Neither number is the October rate.</p>
 <p><strong>25.</strong> Answers vary. The curve must lead to height 4 from both sides of <span class="math notranslate nohighlight">\(x = 2\)</span>, with an open circle at <span class="math notranslate nohighlight">\((2, 4)\)</span> and a filled dot at <span class="math notranslate nohighlight">\((2, 1)\)</span>.</p>

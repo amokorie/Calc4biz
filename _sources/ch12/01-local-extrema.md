@@ -49,7 +49,7 @@ A new house under construction in Michigan. Photo: [Dwight Burdette](https://com
 *Figure 12.1. The graph of $f(x) = x^3 - 6x^2 + 9x + 1$. Green: rising. Red: falling.*
 
 <!-- live -->
-**Interactive figure for Section 12.1: The sign of the derivative.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 12.1: The sign of the derivative.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/12-1.html" title="Interactive figure: The sign of the derivative" loading="lazy"></iframe>
 

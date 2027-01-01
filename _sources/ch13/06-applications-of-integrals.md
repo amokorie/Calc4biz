@@ -132,7 +132,7 @@ $$\text{Producers' surplus} = \int_0^{x_0} \big(p_0 - S(x)\big)\,dx$$
 *Figure 13.13. The market of Example 13.6.4. The buyers gain the upper area, and the sellers gain the lower one.*
 
 <!-- live -->
-**Interactive figure for Section 13.6: What buyers and sellers gain.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 13.6: What buyers and sellers gain.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/13-6.html" title="Interactive figure: What buyers and sellers gain" loading="lazy"></iframe>
 

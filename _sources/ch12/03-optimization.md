@@ -132,7 +132,7 @@ The reason: after a minimum the graph rises. To go lower again, it would have to
 *Figure 12.8. The sheet with the cuts, and the volume of the box.*
 
 <!-- live -->
-**Interactive figure for Section 12.3: Fold the best box.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 12.3: Fold the best box.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu also has other sheet sizes, and you can type your own.
 
 <iframe class="live-figure" src="../_static/interactive/12-3.html" title="Interactive figure: Fold the best box" loading="lazy"></iframe>
 

@@ -142,7 +142,7 @@ Both sides approach 7. We say that the cost rises at an **instantaneous rate** o
 *Figure 11.11. The second point moves toward the first. The secant lines turn toward one line, the tangent line. (To make the picture clear, this curve bends more than the cost function.)*
 
 <!-- live -->
-**Interactive figure for Section 11.3: The average rate of change between two weeks.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 11.3: The average rate of change between two weeks.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/11-3.html" title="Interactive figure: The average rate of change between two weeks" loading="lazy"></iframe>
 

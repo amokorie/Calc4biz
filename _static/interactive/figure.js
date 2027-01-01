@@ -1,6 +1,6 @@
 /* The same small engine for every interactive figure. A figure gives its controls and one function draw(values). */
 const NAVY = "#1f3a6b", RED = "#c00000", GREEN = "#1b7a3d", GOLD = "#b36b00", GREY = "#6b7690";
-const num = (v, d = 2) => { let [w, p = ""] = Math.abs(v).toFixed(d).split("."); p = p.replace(/0+$/, ""); const s = w.replace(/\B(?=(\d{3})+$)/g, ",") + (p ? "." + p : ""); return (v < 0 && +(w + "." + (p || 0)) !== 0 ? "\u2212" : "") + s; };
+const num = (v, d = 2) => { if (!Number.isFinite(v)) return "undefined"; if (Math.abs(v) >= 1e12) return v.toExponential(2).replace("-", "\u2212").replace("e+", " \u00b7 10^"); let [w, p = ""] = Math.abs(v).toFixed(d).split("."); p = p.replace(/0+$/, ""); const s = w.replace(/\B(?=(\d{3})+$)/g, ",") + (p ? "." + p : ""); return (v < 0 && +(w + "." + (p || 0)) !== 0 ? "\u2212" : "") + s; };
 const curve = (f, a, b, o = {}) => { const n = o.n || 240, x = [], y = []; for (let i = 0; i <= n; i++) { const t = a + (b - a) * i / n; x.push(t); y.push(f(t)); }
   return Object.assign({ x, y, mode: "lines", line: { color: o.color || NAVY, width: o.width || 3, dash: o.dash || "solid" }, name: o.name || "", showlegend: !!o.name, hovertemplate: "x = %{x:.2f}<br>height = %{y:.2f}<extra></extra>" }, o.more || {}); };
 const line = (x, y, o = {}) => ({ x, y, mode: "lines", line: { color: o.color || GREY, width: o.width || 2, dash: o.dash || "solid" }, name: o.name || "", showlegend: !!o.name, hoverinfo: "skip", ...(o.more || {}) });
@@ -9,29 +9,60 @@ const fill = (x, y, color, o = {}) => ({ x, y, mode: "lines", fill: "toself", fi
 const between = (f, g, a, b, color, o = {}) => { const x = [], y = [], n = 120; for (let i = 0; i <= n; i++) { const t = a + (b - a) * i / n; x.push(t); y.push(f(t)); } for (let i = n; i >= 0; i--) { const t = a + (b - a) * i / n; x.push(t); y.push(g(t)); } return fill(x, y, color, o); };
 const axis = (title, lo, hi, o = {}) => ({ title: { text: title, standoff: 6 }, range: [lo, hi], zeroline: true, zerolinecolor: "#333", zerolinewidth: 1.5, gridcolor: "#dfe3ea", ...o });
 const second = (o = {}) => ({ xaxis: "x2", yaxis: "y2", ...o });
+/* For a function from the menu or a typed one: a height for the graph, a curve with gaps, a tangent line, and the table of a limit. */
+const span = (fs, lo, hi, o = {}) => { let Y = []; for (const f of [].concat(fs)) for (let i = 0; i <= 400; i++) { const y = f(lo + (hi - lo) * i / 400); if (Number.isFinite(y)) Y.push(y); } if (!Y.length) return [-1, 1]; Y.sort((p, q) => p - q); const q = t => Y[Math.round(t * (Y.length - 1))]; let a = Y[0], b = q(1), r = q(.9) - q(.1);
+  if (b - a > 6 * r && r > 0) { a = Math.max(a, q(.1) - r); b = Math.min(b, q(.9) + r); } for (const y of o.with || []) if (Number.isFinite(y)) { a = Math.min(a, y); b = Math.max(b, y); } if (b - a < 1e-9) { a -= 1; b += 1; } const p = .08 * (b - a); return [a - p, b + p]; };
+const plotf = (f, lo, hi, [y0, y1], o = {}) => { const c = curve(f, lo, hi, { n: 800, ...o }), x = [], y = []; c.x.forEach((t, i) => { const v = c.y[i], u = c.y[i - 1]; if (i && ((u > y1 && v < y0) || (u < y0 && v > y1))) { x.push(t); y.push(null); } x.push(t); y.push(Number.isFinite(v) ? v : null); }); return Object.assign(c, { x, y }); };
+const tangent = (f, x, m, lo, hi, o = {}) => line([lo, hi], [f(x) + m * (lo - x), f(x) + m * (hi - x)], { color: RED, width: 2.5, name: "tangent line", ...o });
+const limitTable = (f, a, name = "f(x)") => { const D = [-.1, -.01, -.001, 0, .001, .01, .1], c = t => "<td>" + t + "</td>"; return "<span class='scroll'><table><tr><th>x</th>" + D.map(d => c(num(a + d, 4))).join("") + "</tr><tr><th>" + name + "</th>" + D.map(d => c(d ? num(f(a + d), 4) : "\u2013")).join("") + "</tr></table></span>"; };
+const nice = r => { const e = 10 ** Math.floor(Math.log10(r)), m = r / e; return +((m < 1.8 ? 1 : m < 4 ? (e < 1 ? 2.5 : 2) : 5) * e).toPrecision(3); };
+/* spec.menu = {id, label, base: [names], more: [[function, from, to, {other controls}]], fn: "f(x)", v: "x", two: {fn, v}, plain}. The first functions (base) belong to the tasks of the course. The others come from functions.js. */
+/* joins the first functions of a figure with the menu of more functions (interactive/more.py) */
+function extend(section, base, x) { const draw = base.draw, c = base.controls.filter(k => k.id !== x.menu.id), old = base.controls.find(k => k.id === x.menu.id); for (const k of c) { if (x.dyn.includes(k.id)) k.dyn = 1; if ((x.hide || []).includes(k.id)) k.when = v => v.K < 0; if (x.when && x.when[k.id]) k.when = x.when[k.id]; if (x.names && x.names[k.id]) k.other = x.names[k.id]; }
+  return { ...base, section, menu: { ...x.menu, reset: old && old.reset }, controls: [...(x.add || []), ...c], draw: v => v.K >= 0 ? x.more(v) : draw(v) }; }
 function figure(spec) {
   document.title = "Section " + spec.section + ": " + spec.title;
   const el = (t, a = {}, h) => { const e = document.createElement(t); for (const k in a) e.setAttribute(k, a[k]); if (h !== undefined) e.innerHTML = h; return e; };
   document.body.append(el("h1", {}, spec.title)); const box = el("div", { class: "controls" }); document.body.append(box);
-  const get = {}, show = {};
+  const M = spec.menu, B = M ? M.base.length : 0, v1 = M && (M.v || "x"), fn = M && (M.fn || "f(x)");
+  if (M) { const nm = p => M.plain ? p[0] : fn + " = " + p[0].replace(/\*/g, "\u00b7").replace(/-/g, "\u2212") + (M.two && !M.two.free ? ", " + M.two.fn + " = " + p[3].own2.replace(/\*/g, "\u00b7").replace(/-/g, "\u2212") : "");
+    const own = v => v.OWN, more = v => v.K >= 0; spec.controls = [{ id: M.id, label: M.label || "Function", options: [...M.base, ...M.more.map(nm), M.ownName || (M.two && !M.two.free ? "Your own functions" : "Your own function")], menu: 1, reset: M.reset && (i => i < B && M.reset(i)) },
+      ...(M.plain ? [] : [{ id: "own", label: (M.ownLabel || "Your function") + " " + fn + " =", text: M.more[0][0], when: own }]), ...(M.two ? [{ id: "own2", label: (M.two.label || "Your function") + " " + M.two.fn + " =", text: M.more[0][3].own2, when: M.two.free ? more : own }] : []),
+      ...(M.plain ? [] : [{ id: "lo", label: M.from || "Graph from " + v1 + " =", number: M.more[0][1], when: own }, { id: "hi", label: M.to || "Graph to " + v1 + " =", number: M.more[0][2], when: own }]), ...spec.controls.filter(c => c.id !== M.id)]; }
+  const get = {}, show = {}, wrap = {}, at = id => document.getElementById(id), C = id => spec.controls.find(c => c.id === id);
   for (const c of spec.controls) {
-    const w = el("div", { class: "control" }); let e;
-    if (c.options) { w.append(el("label", { for: c.id }, c.label)); e = el("select", { id: c.id }); c.options.forEach((t, i) => e.append(el("option", { value: i }, t))); w.append(e); get[c.id] = () => +e.value; e.addEventListener("change", () => { if (c.reset) c.reset(+e.value); draw(); }); }
+    const w = wrap[c.id] = el("div", { class: "control" }); let e;
+    if (c.options) { w.append(el("label", { for: c.id }, c.label)); e = el("select", { id: c.id }); c.options.forEach((t, i) => e.append(el("option", { value: i }, t))); w.append(e); get[c.id] = () => +e.value; e.addEventListener("change", () => { if (c.menu) pick(+e.value); if (c.reset) c.reset(+e.value); draw(); }); }
     else if (c.check) { w.className = "control check"; const l = el("label", {}); e = el("input", { type: "checkbox", id: c.id }); l.append(e, " " + c.label); w.append(l); get[c.id] = () => e.checked; e.addEventListener("change", draw); }
-    else { const L = c.list, l = el("label", { for: c.id }, c.label + ": "), o = el("output", { for: c.id }); l.append(o);
+    else if (c.text !== undefined) { w.append(el("label", { for: c.id }, c.label)); e = el("input", { type: "text", id: c.id, autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-describedby": "help" }); e.value = c.text; w.append(e); get[c.id] = () => e.value; e.addEventListener("input", draw); }
+    else if (c.number !== undefined) { w.classList.add("small"); w.append(el("label", { for: c.id }, c.label)); e = el("input", { type: "number", step: "any", id: c.id }); e.value = c.number; w.append(e); get[c.id] = () => e.value.trim() === "" ? NaN : +e.value; e.addEventListener("input", draw); }
+    else { const L = c.list, l = el("label", { for: c.id }), n = el("span", {}, c.label), o = el("output", { for: c.id }); l.append(n, ": ", o); c.tag = n;
       e = el("input", { type: "range", id: c.id, min: L ? 0 : c.min, max: L ? L.length - 1 : c.max, step: L ? 1 : c.step }); e.value = L ? L.indexOf(c.value) : c.value; w.append(l, e);
-      get[c.id] = () => L ? L[+e.value] : +e.value; show[c.id] = () => { const t = (c.format || (v => num(v, 3)))(get[c.id]()); o.textContent = t; e.setAttribute("aria-valuetext", t); }; e.addEventListener("input", draw); }
+      get[c.id] = () => L ? L[+e.value] : +(+e.value).toFixed(9); show[c.id] = () => { const t = (c.format || (v => num(v, 3)))(get[c.id]()); o.textContent = t; e.setAttribute("aria-valuetext", t); }; e.addEventListener("input", draw); }
     box.append(w); }
+  const help = el("p", { id: "help" }, "Type for example <code>x^2 - 3x</code>, <code>(x + 1)/(x - 4)</code>, <code>sqrt(x)</code>, <code>e^(-x)</code>, <code>ln(x)</code> or <code>abs(x)</code>."), err = el("p", { id: "error", role: "alert" }); if (M && !M.plain) box.after(help, err); else box.after(err);
   const plot = el("div", { id: "plot", role: "img", "aria-label": spec.about }), read = el("div", { id: "read", "aria-live": "polite" }); if (spec.height) plot.style.height = spec.height + "px";
-  document.body.append(plot, read, el("p", { class: "about" }, spec.about + " Move a slider with the mouse, with a finger, or with the arrow keys."));
+  const about = el("p", { class: "about" }); document.body.append(plot, read, about);
+  /* sliders marked dyn follow the graph from lo to hi; the first functions keep their own range */
+  let last = ""; const range = (K, lo, hi) => { const key = K < 0 ? "base" : lo + "|" + hi; if (key === last) return; last = key; for (const c of spec.controls) if (c.dyn) { const e = at(c.id), old = +e.value, st = nice((hi - lo) / 40); if (K < 0) { e.min = c.min; e.max = c.max; e.step = c.step; e.value = c.value; } else { e.min = lo; e.max = hi; e.step = st; e.value = old >= lo && old <= hi ? old : lo + Math.round(.25 * c.dyn * (hi - lo) / st) * st; } } };
+  const put = (id, x) => { const c = C(id), e = at(id); if (c.check) e.checked = x; else e.value = c.list ? c.list.indexOf(x) : x; };
+  const pick = i => { const k = i - B, p = M.more[k]; if (k < 0) { if (last !== "base") { range(-1); for (const c of spec.controls) if (c.list || (c.options && !c.menu) || c.min !== undefined) put(c.id, c.options ? 0 : c.value); } return; } if (!p) return; const s = M.plain && p[1]; if (s) range(k, ...M.span(s)); if (!M.plain) { put("own", p[0]); put("lo", p[1]); put("hi", p[2]); range(k, p[1], p[2]); } for (const id in p[M.plain ? 1 : 3] || {}) put(id, p[M.plain ? 1 : 3][id]); };
   function draw() {
-    const v = {}; for (const k in get) v[k] = get[k](); for (const k in show) show[k]();
-    const r = spec.draw(v); window.STATE = r.read; r.traces.forEach(t => { if (t.name) t.name += "\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0"; });
-    Plotly.react(plot, r.traces, { margin: { l: 58, r: 14, t: 30, b: innerWidth < 600 ? 100 : 78 }, font: { family: "Source Sans 3, Segoe UI, Arial, sans-serif", size: 15, color: "#1b2233" }, paper_bgcolor: "#fff", plot_bgcolor: "#fff", dragmode: false, hovermode: "closest", uirevision: "keep" + (v.f || 0), showlegend: true, legend: { orientation: "h", x: 0, yref: "container", y: 0, yanchor: "bottom", font: { size: 14 } }, ...r.layout },
+    const v = {}; for (const k in get) v[k] = get[k](); v.K = M ? v[M.id] - B : -1; v.OWN = M && v.K === M.more.length; for (const c of spec.controls) if (c.when) wrap[c.id].hidden = !c.when(v); help.hidden = !v.OWN && !(M && M.two && M.two.free && v.K >= 0);
+    let r; try {
+      if (v.K >= 0) { for (const c of spec.controls) if (c.number !== undefined && !wrap[c.id].hidden && !Number.isFinite(v[c.id])) throw "Type a number for \u201c" + c.label + "\u201d.";
+        if (!M.plain) { if (!(v.lo < v.hi)) throw "The graph must start at a smaller number than it ends."; v.F = makeF(v.own, v1); if (!Array.from({ length: 401 }, (_, i) => v.F.f(v.lo + (v.hi - v.lo) * i / 400)).some(Number.isFinite)) throw "The function has no values between " + num(v.lo) + " and " + num(v.hi) + "."; if (M.two) v.G = makeF(v.own2, M.two.v || "x"); range(v.K, v.lo, v.hi); for (const c of spec.controls) if (c.dyn) v[c.id] = get[c.id](); } }
+      if (v.K >= 0 && M.plain) { const s = M.span(v); range(v.K, s[0], s[1]); for (const c of spec.controls) if (c.dyn) v[c.id] = get[c.id](); }
+      if (M && v.K < 0) { range(-1); for (const c of spec.controls) if (c.dyn) v[c.id] = get[c.id](); }
+      for (const c of spec.controls) if (c.other) c.tag.textContent = v.K >= 0 ? c.other : c.label; for (const k in show) show[k](); r = spec.draw(v); err.textContent = ""; window.ERROR = "";
+    } catch (e) { if (typeof e !== "string") throw e; err.textContent = e + " The graph below still shows the last function."; window.ERROR = e; return; }
+    about.textContent = (v.K >= 0 ? "" : spec.about + " ") + "Move a slider with the mouse, with a finger, or with the arrow keys." + (M ? " The menu has more choices, and the last one is your own." : ""); plot.setAttribute("aria-label", v.K >= 0 ? "The graph of the function that you chose. The text below the graph gives its numbers." : spec.about); const names = r.traces.filter(t => t.name).length;
+    window.STATE = r.read; r.traces.forEach(t => { if (t.name) t.name += "\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0"; });
+    Plotly.react(plot, r.traces, { margin: { l: 58, r: 14, t: 30, b: innerWidth < 600 ? (names > 2 ? 62 + 23 * names : 100) : 78 }, font: { family: "Source Sans 3, Segoe UI, Arial, sans-serif", size: 15, color: "#1b2233" }, paper_bgcolor: "#fff", plot_bgcolor: "#fff", dragmode: false, hovermode: "closest", uirevision: "keep" + (v.f || 0) + "," + (M ? v[M.id] : 0) + (v.OWN ? [v.own, v.lo, v.hi].join() : ""), showlegend: true, legend: { orientation: "h", x: 0, yref: "container", y: 0, yanchor: "bottom", font: { size: 14 } }, ...r.layout },
       { responsive: true, displaylogo: false, displayModeBar: true, modeBarButtons: [["zoomIn2d", "zoomOut2d", "resetScale2d"]] });
-    read.innerHTML = r.read.map(t => "<p>" + t + "</p>").join("");
+    read.innerHTML = r.read.map(t => "<div>" + t + "</div>").join("");
     try { const F = window.frameElement, h = document.body.scrollHeight + 6; if (F && h > (F.offsetHeight || 0)) F.style.height = h + "px"; } catch (e) { }
   }
-  window.SET = (o) => { for (const k in o) { const c = spec.controls.find(x => x.id === k), e = document.getElementById(k); if (c.check) e.checked = o[k]; else e.value = c.list ? c.list.indexOf(o[k]) : o[k]; if (!c.check && Math.abs((c.options ? +e.value : get[k]()) - o[k]) > 1e-9) throw k + " cannot be " + o[k]; } draw(); return window.STATE.join(" | ").replace(/<[^>]+>/g, ""); };
+  window.SET = (o) => { if (M && M.id in o) { put(M.id, o[M.id]); pick(o[M.id]); } const typed = Object.keys(o).filter(k => C(k).text !== undefined || C(k).number !== undefined); typed.forEach(k => put(k, o[k])); if (typed.length) draw(); for (const k in o) put(k, o[k]); draw(); for (const k in o) { const c = C(k); if (!c.check && c.text === undefined && Math.abs(get[k]() - o[k]) > 1e-9) throw k + " cannot be " + o[k]; } return window.ERROR || window.STATE.join(" | ").replace(/<[^>]+>/g, " "); };
   draw();
 }

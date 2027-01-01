@@ -98,7 +98,13 @@ $$B(x) = \begin{cases} 12x & \text{if } 0 \le x < 50 \\ 10x & \text{if } x \ge 5
 
 Find the one-sided limits at 50. What do they tell a customer?
 
-*Solution.* $\displaystyle\lim_{x \to 50^-} B(x) = 12(50) = 600$ and $\displaystyle\lim_{x \to 50^+} B(x) = 10(50) = 500$. The sides are different, so $\displaystyle\lim_{x \to 50} B(x)$ does not exist. The bill drops by about \$100 at 50 shirts. A customer who needs 45 shirts would pay $12(45) = 540$ dollars, and 50 shirts cost only \$500.
+*Solution.* A table shows the two sides.
+
+| $x$ | 49.9 | 49.99 | 49.999 | 50 | 50.001 | 50.01 | 50.1 |
+|---|---|---|---|---|---|---|---|
+| $B(x)$ | 598.80 | 599.88 | 599.988 | – | 500.01 | 500.10 | 501.00 |
+
+The left side approaches 600, and the right side approaches 500. The formulas give the same numbers. $\displaystyle\lim_{x \to 50^-} B(x) = 12(50) = 600$ and $\displaystyle\lim_{x \to 50^+} B(x) = 10(50) = 500$. The sides are different, so $\displaystyle\lim_{x \to 50} B(x)$ does not exist. The bill drops by about \$100 at 50 shirts. A customer who needs 45 shirts would pay $12(45) = 540$ dollars, and 50 shirts cost only \$500.
 
 ```{admonition} Common Mistakes
 :class: warning
@@ -127,7 +133,7 @@ Divide 1 by a very small positive number and you get a very large one: $\display
 *Figure 11.7. Left: $\displaystyle \frac1x$ goes to $-\infty$ on one side of 0 and to $\infty$ on the other. Right: $\displaystyle \frac{1}{x^2}$ goes to $\infty$ on both sides.*
 
 <!-- live -->
-**Interactive figure for Section 11.2: One side at a time, and far to the right.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 11.2: One side at a time, and far to the right.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/11-2.html" title="Interactive figure: One side at a time, and far to the right" loading="lazy"></iframe>
 
@@ -379,27 +385,19 @@ def B(x):
 
 a = 50                                   # CHANGE the number x approaches
 
-distance = [1, 0.1, 0.01, 0.001]
-table = pd.DataFrame({
-    "x on the left":  [a - d for d in distance],
-    "B(x), left":     [B(a - d) for d in distance],
-    "x on the right": [a + d for d in distance],
-    "B(x), right":    [B(a + d) for d in distance],
-})
-print(table.to_string(index=False))
+points = [a - 0.1, a - 0.01, a - 0.001, a + 0.001, a + 0.01, a + 0.1]
+table = pd.DataFrame([points, [B(x) for x in points]], index=["x", "B(x)"])
+print(table.round(3).to_string(header=False))
 ```
 
 *Result:*
 
 ```text
- x on the left  B(x), left  x on the right  B(x), right
-        49.000     588.000          51.000       510.00
-        49.900     598.800          50.100       501.00
-        49.990     599.880          50.010       500.10
-        49.999     599.988          50.001       500.01
+x      49.9   49.99   49.999   50.001   50.01   50.1
+B(x)  598.8  599.88  599.988  500.010  500.10  501.0
 ```
 
-*Read it:* the left column approaches 600 and the right column approaches 500. The words `if` and `else` choose the formula, just like the two lines of a piecewise function.
+*Read it:* the first three columns are on the left of 50, and their values approach 600. The last three are on the right, and their values approach 500. The words `if` and `else` choose the formula, just like the two lines of a piecewise function.
 
 **Python Example 2 (Limits with infinity).** This block checks several answers from this section. In `sympy`, `oo` (two small letters o) means $\infty$.
 

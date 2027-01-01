@@ -54,7 +54,7 @@ Suppose that the city has these numbers (made up):
 *Figure 11.19. Each arrow is a rate. The rate for the whole chain is the product.*
 
 <!-- live -->
-**Interactive figure for Section 11.7: Two rates in a chain.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 11.7: Two rates in a chain.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/11-7.html" title="Interactive figure: Two rates in a chain" loading="lazy"></iframe>
 

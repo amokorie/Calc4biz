@@ -180,7 +180,7 @@ Up to \$6,000, each additional thousand dollars brings *more* new sales than the
 *Figure 12.6. The sales curve is steepest at the inflection point.*
 
 <!-- live -->
-**Interactive figure for Section 12.2: Sales, and how fast they grow.** Move a slider with the mouse, with a finger, or with the arrow keys.
+**Interactive figure for Section 12.2: Sales, and how fast they grow.** Move a slider with the mouse, with a finger, or with the arrow keys. The menu has more functions. To type one, choose **Your own** at the end of the menu.
 
 <iframe class="live-figure" src="../_static/interactive/12-2.html" title="Interactive figure: Sales, and how fast they grow" loading="lazy"></iframe>
 
